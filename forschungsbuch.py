@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Forschungsbuch – baut aus dem Dlf-Podcast „Forschung aktuell" ein wachsendes Wissensbuch.
+Forschungsbuch – baut aus Wissenschaftsquellen ein wachsendes Wissensbuch:
+Dlf-Podcast „Wissen aktuell“ (bis 11/2026 „Forschung aktuell“) plus Wissenschafts-Webseiten per RSS.
 
 Ablauf pro Lauf:
   1. RSS-Feed abrufen (URL aus config, sonst automatisch über die iTunes-Suche ermittelt)
@@ -99,6 +100,12 @@ def db_oeffnen() -> sqlite3.Connection:
         con.execute("ALTER TABLE themen ADD COLUMN fakten TEXT")
     if "ausblenden" not in spalten:
         con.execute("ALTER TABLE themen ADD COLUMN ausblenden INTEGER DEFAULT 0")
+    fspalten = {r[1] for r in con.execute("PRAGMA table_info(folgen)")}
+    if "quelle_name" not in fspalten:
+        con.execute("ALTER TABLE folgen ADD COLUMN quelle_name TEXT")
+        con.execute("UPDATE folgen SET quelle_name='Deutschlandfunk'")
+    if "art" not in fspalten:
+        con.execute("ALTER TABLE folgen ADD COLUMN art TEXT DEFAULT 'podcast'")
     con.execute("UPDATE themen SET fachgebiet='Gesellschaft & Politik' WHERE fachgebiet='Wissenschaftspolitik'")
     con.commit()
     return con
@@ -176,6 +183,47 @@ def apple_folgen() -> list[dict]:
     return folgen
 
 
+def text_folgen(cfg: dict, con: sqlite3.Connection | None = None) -> list[dict]:
+    """Neue Artikel aus den Web-Quellen (RSS) – je Quelle höchstens `max_pro_lauf` der neuesten."""
+    bekannt = set()
+    if con is not None:
+        bekannt = {r[0] for r in con.execute("SELECT guid FROM folgen WHERE art='text'")}
+    folgen = []
+    for q in cfg.get("quelle", []):
+        if q.get("art", "text") != "text" or not q.get("url", "").strip() or q.get("aus"):
+            continue
+        try:
+            eintraege = feed_lesen(q["url"], nur_audio=False)
+        except Exception as ex:
+            print(f"Quelle {q['name']} nicht erreichbar: {ex}")
+            continue
+        neu = [e for e in eintraege if "web:" + e["guid"] not in bekannt and e["link"]]
+        neu.sort(key=lambda e: e["datum"], reverse=True)
+        for e in neu[: q.get("max_pro_lauf", 8)]:
+            e.update(guid="web:" + e["guid"], art="text", quelle_name=q["name"], audio_url="",
+                     volltext=q.get("volltext", True))
+            folgen.append(e)
+        print(f"Quelle {q['name']}: {len(eintraege)} Einträge, {len(neu)} neu, "
+              f"{min(len(neu), q.get('max_pro_lauf', 8))} werden verarbeitet.")
+    return folgen
+
+
+def artikel_text(f: dict, max_zeichen: int = 8000) -> str:
+    """Artikeltext von der Webseite holen; fällt auf den RSS-Teaser zurück."""
+    text = ""
+    if f.get("volltext", True):
+        try:
+            import trafilatura
+            r = requests.get(f["link"], headers={"User-Agent": "Mozilla/5.0 (Forschungsbuch; privat)"}, timeout=30)
+            r.raise_for_status()
+            text = trafilatura.extract(r.text, include_comments=False, include_tables=False) or ""
+        except Exception as ex:
+            print(f"   Volltext nicht abrufbar ({ex}) – nutze Teaser")
+    if len(text) < 300:
+        text = f"{f['titel']}. {f.get('beschreibung', '')}".strip()
+    return text[:max_zeichen]
+
+
 def alle_folgen(cfg: dict) -> list[dict]:
     """Feed + Apple-Katalog zusammenführen, Dubletten entfernen."""
     folgen = feed_lesen(feed_url_ermitteln(cfg))
@@ -190,10 +238,12 @@ def alle_folgen(cfg: dict) -> list[dict]:
         gesehen.add(f["guid"])
         extra += 1
     print(f"{len(folgen) - extra} Folgen aus dem Feed, {extra} zusätzliche aus dem Apple-Katalog.")
+    for f in folgen:
+        f.update(art="podcast", quelle_name="Deutschlandfunk")
     return folgen
 
 
-def feed_lesen(url: str) -> list[dict]:
+def feed_lesen(url: str, nur_audio: bool = True) -> list[dict]:
     r = requests.get(url, headers=UA, timeout=30)
     r.raise_for_status()
     feed = feedparser.parse(r.content)
@@ -202,14 +252,14 @@ def feed_lesen(url: str) -> list[dict]:
         audio = next((l.href for l in e.get("links", []) if l.get("rel") == "enclosure"), None)
         if not audio and e.get("enclosures"):
             audio = e.enclosures[0].get("href")
-        if not audio:
+        if not audio and nur_audio:
             continue
         datum = ""
         if e.get("published_parsed"):
             datum = datetime(*e.published_parsed[:6]).strftime("%Y-%m-%d %H:%M")
         beschreibung = re.sub(r"<[^>]+>", " ", e.get("summary", "") or "")
         folgen.append({
-            "guid": e.get("id") or audio,
+            "guid": e.get("id") or audio or e.get("link", ""),
             "titel": (e.get("title") or "").strip(),
             "datum": datum,
             "link": e.get("link", ""),
@@ -281,6 +331,34 @@ Die Zusammenfassung enthält nur den Inhalt – Fachgebiet und Schlagworte gehö
 ihre eigenen Felder. Keine wörtlichen Zitate, nichts erfinden, was nicht im Transkript steht."""
 
 
+PROMPT_ARTIKEL = """Du erstellst Einträge für ein persönliches Wissensbuch über aktuelle Forschung.
+Hier ist ein Artikel von {quelle}.
+
+Titel: {titel}
+Datum: {datum}
+Text:
+\"\"\"{text}\"\"\"
+
+Wenn der Artikel über ein konkretes Forschungsergebnis, eine Studie oder eine wissenschaftliche
+Entdeckung berichtet, erstelle GENAU EINEN Eintrag. Bei Meinungsbeiträgen, Rätseln, Werbung,
+Veranstaltungshinweisen, Personalien oder reiner Politik ohne Forschungsbezug gib eine leere Liste zurück.
+Antworte NUR mit JSON in genau diesem Format:
+{{
+  "themen": [
+    {{
+      "titel": "Kurzer, sachlicher Titel",
+      "kernaussage": "Ein Satz: die wichtigste wissenschaftliche Erkenntnis.",
+      "zusammenfassung": "3–5 Sätze in eigenen Worten: Was wurde herausgefunden, von wem (Institution), wie (Methode), warum ist es relevant, welche Einschränkungen gibt es?",
+      "fachgebiet": "genau eines aus: {gebiete}",
+      "schlagworte": ["3 bis 6 kurze Schlagworte"],
+      "fakten": ["0 bis 2 kurze, merkfähige Fakten (höchstens 15 Wörter) – nur eindeutig belegte Aussagen, sonst leere Liste"]
+    }}
+  ]
+}}
+Schreibe auf Deutsch, auch wenn der Artikel englisch ist. Die Zusammenfassung enthält nur den Inhalt –
+Fachgebiet und Schlagworte gehören in ihre eigenen Felder. Keine wörtlichen Zitate, nichts erfinden."""
+
+
 def abschnitte(text: str, laenge: int) -> list[str]:
     """Langen Text an Satzgrenzen in Stücke von höchstens etwa `laenge` Zeichen teilen."""
     saetze = re.split(r"(?<=[.!?])\s+", text)
@@ -297,6 +375,8 @@ def abschnitte(text: str, laenge: int) -> list[str]:
 
 def zusammenfassen(folge: dict, text: str, cfg: dict) -> list:
     """Lange Sendungen (z. B. das einstündige „Wissen aktuell“) werden abschnittsweise ausgewertet."""
+    if folge.get("art") == "text":
+        return _abschnitt_zusammenfassen(folge, text, cfg, artikel=True)[:1]
     teile = abschnitte(text, cfg.get("llm", {}).get("max_zeichen", 18000))
     themen = []
     for i, teil in enumerate(teile, 1):
@@ -309,10 +389,11 @@ def zusammenfassen(folge: dict, text: str, cfg: dict) -> list:
     return themen
 
 
-def _abschnitt_zusammenfassen(folge: dict, text: str, cfg: dict) -> list:
+def _abschnitt_zusammenfassen(folge: dict, text: str, cfg: dict, artikel: bool = False) -> list:
     llm = cfg.get("llm", {})
-    prompt = PROMPT.format(
-        titel=folge["titel"], datum=folge["datum"],
+    vorlage = PROMPT_ARTIKEL if artikel else PROMPT
+    prompt = vorlage.format(
+        titel=folge["titel"], datum=folge["datum"], quelle=folge.get("quelle_name", ""),
         text=text, gebiete=", ".join(FACHGEBIETE),
     )
     anbieter = llm.get("anbieter", "ollama")
@@ -409,6 +490,8 @@ def verarbeiten(con: sqlite3.Connection, cfg: dict, limit: int, ab: str = "", ma
     offen = [f for f in folgen if bekannt.get(f["guid"]) != "fertig"]
     offen.sort(key=lambda f: f["datum"])  # älteste zuerst -> Buch wächst chronologisch
     offen = offen[-limit:] if limit else offen
+    offen += text_folgen(cfg, con)  # Web-Artikel (je Quelle begrenzt, schon gesehene werden übersprungen)
+    offen.sort(key=lambda f: f["datum"])
     print(f"{len(folgen)} Folgen verfügbar, {len(offen)} werden jetzt verarbeitet.")
 
     neu = 0
@@ -417,13 +500,17 @@ def verarbeiten(con: sqlite3.Connection, cfg: dict, limit: int, ab: str = "", ma
             print(f"Zeitbudget von {max_minuten} min erreicht – Rest folgt beim nächsten Lauf.")
             break
         print(f"[{i}/{len(offen)}] {f['datum']}  {f['titel']}")
+        f.setdefault("art", "podcast")
+        f.setdefault("quelle_name", "Deutschlandfunk")
         con.execute(
-            "INSERT OR IGNORE INTO folgen (guid, titel, datum, link, audio_url, beschreibung) "
-            "VALUES (:guid, :titel, :datum, :link, :audio_url, :beschreibung)", f)
+            "INSERT OR IGNORE INTO folgen (guid, titel, datum, link, audio_url, beschreibung, art, quelle_name) "
+            "VALUES (:guid, :titel, :datum, :link, :audio_url, :beschreibung, :art, :quelle_name)", f)
         try:
             row = con.execute("SELECT transkript FROM folgen WHERE guid=?", (f["guid"],)).fetchone()
             text = row["transkript"]
-            if not text:
+            if f["art"] == "text":
+                text = artikel_text(f)
+            elif not text:
                 text = transkribieren(f["audio_url"], cfg)
                 con.execute("UPDATE folgen SET transkript=? WHERE guid=?", (text, f["guid"]))
                 con.commit()
@@ -437,6 +524,8 @@ def verarbeiten(con: sqlite3.Connection, cfg: dict, limit: int, ab: str = "", ma
                      t["fachgebiet"], json.dumps(t.get("schlagworte", []), ensure_ascii=False),
                      json.dumps(t.get("fakten", []), ensure_ascii=False)))
             print(f"   {len(themen)} Themen")
+            if f["art"] == "text":
+                doppelt_ausblenden(con, f["guid"])
             con.execute(
                 "UPDATE folgen SET quelle=?, status='fertig', fehler=NULL, verarbeitet_am=? WHERE guid=?",
                 (cfg.get("llm", {}).get("anbieter", "ollama"),
@@ -455,6 +544,26 @@ def verarbeiten(con: sqlite3.Connection, cfg: dict, limit: int, ab: str = "", ma
         con.commit()
         time.sleep(1)
     return neu
+
+
+def _woerter(t: str) -> set:
+    return {w for w in re.findall(r"\w+", t.lower()) if len(w) > 4}
+
+
+def doppelt_ausblenden(con: sqlite3.Connection, guid: str) -> None:
+    """Dieselbe Studie aus mehreren Quellen nur einmal ins Buch nehmen (Vergleich mit den letzten 7 Tagen)."""
+    neu = con.execute("SELECT nr, titel, kernaussage, zusammenfassung FROM themen WHERE guid=?", (guid,)).fetchall()
+    alt = con.execute(
+        "SELECT t.titel, t.kernaussage, t.zusammenfassung FROM themen t JOIN folgen f ON f.guid = t.guid "
+        "WHERE t.guid != ? AND COALESCE(t.ausblenden, 0) = 0 AND f.datum >= date('now', '-7 day')", (guid,)).fetchall()
+    for n in neu:
+        wn = _woerter(f"{n['titel']} {n['kernaussage']} {n['zusammenfassung']}")
+        for a in alt:
+            wa = _woerter(f"{a['titel']} {a['kernaussage']} {a['zusammenfassung']}")
+            if wn and wa and len(wn & wa) / len(wn | wa) > 0.35:
+                con.execute("UPDATE themen SET ausblenden=1 WHERE guid=? AND nr=?", (guid, n["nr"]))
+                print(f"   Doppelt (schon im Buch: {a['titel'][:60]}) – ausgeblendet")
+                break
 
 
 # --------------------------------------------------------------------------- Buch erzeugen
@@ -503,12 +612,12 @@ def korrigieren(text: str, korrekturen: dict) -> str:
 
 
 def buch_daten(con: sqlite3.Connection, cfg: dict) -> dict:
-    """Alle sichtbaren Themen, korrigiert und sortiert, gruppiert nach Monat und Sendung."""
+    """Alle sichtbaren Themen, korrigiert und sortiert, gruppiert nach Monat und Tag."""
     korr = lade_glossar().get("korrekturen", {})
     neueste_zuerst = cfg.get("buch", {}).get("reihenfolge", "neueste_zuerst") == "neueste_zuerst"
     zeilen = con.execute(
         "SELECT t.guid, t.nr, t.titel, t.kernaussage, t.zusammenfassung, t.fachgebiet, t.schlagworte, "
-        "t.fakten, f.datum, f.link, f.titel AS sendung FROM themen t JOIN folgen f ON f.guid = t.guid "
+        "t.fakten, f.datum, f.link, f.titel AS sendung, f.quelle_name FROM themen t JOIN folgen f ON f.guid = t.guid "
         "WHERE f.status='fertig' AND COALESCE(t.ausblenden, 0) = 0 "
         "ORDER BY f.datum, f.guid, t.nr").fetchall()
     eintraege = []
@@ -517,7 +626,7 @@ def buch_daten(con: sqlite3.Connection, cfg: dict) -> dict:
         eintraege.append({
             "id": "e" + hashlib.sha1(f"{r['guid']}#{r['nr']}".encode()).hexdigest()[:10],
             "guid": r["guid"], "datum": r["datum"], "link": r["link"] or "",
-            "sendung": k(r["sendung"]), "titel": k(r["titel"]), "kern": k(r["kernaussage"]),
+            "sendung": k(r["sendung"]), "quelle": r["quelle_name"] or "Deutschlandfunk", "titel": k(r["titel"]), "kern": k(r["kernaussage"]),
             "text": k(r["zusammenfassung"]), "gebiet": r["fachgebiet"] or "Sonstiges",
             "tags": [k(t) for t in json.loads(r["schlagworte"] or "[]")],
             "fakten": [k(t) for t in json.loads(r["fakten"] or "[]")],
@@ -529,12 +638,11 @@ def buch_daten(con: sqlite3.Connection, cfg: dict) -> dict:
     for e in eintraege:
         mk = e["datum"][:7]
         if not monate or monate[-1]["key"] != mk:
-            monate.append({"key": mk, "name": monat_name(e["datum"]), "sendungen": []})
-        sendungen = monate[-1]["sendungen"]
-        if not sendungen or sendungen[-1]["guid"] != e["guid"]:
-            sendungen.append({"guid": e["guid"], "datum": e["datum"], "titel": e["sendung"],
-                              "link": e["link"], "themen": []})
-        sendungen[-1]["themen"].append(e)
+            monate.append({"key": mk, "name": monat_name(e["datum"]), "tage": []})
+        tage = monate[-1]["tage"]
+        if not tage or tage[-1]["datum"][:10] != e["datum"][:10]:
+            tage.append({"datum": e["datum"], "themen": []})
+        tage[-1]["themen"].append(e)
 
     gebiete: dict[str, list] = {g: [] for g in FACHGEBIETE}
     for e in eintraege:
@@ -547,17 +655,25 @@ def buch_daten(con: sqlite3.Connection, cfg: dict) -> dict:
     datums = [e["datum"] for e in eintraege]
     return {
         "eintraege": eintraege, "monate": monate, "gebiete": gebiete, "fakten": fakten,
-        "n_sendungen": len({e["guid"] for e in eintraege}), "n_themen": len(eintraege),
+        "n_beitraege": len({e["guid"] for e in eintraege}), "n_themen": len(eintraege),
+        "quellen": sorted({e["quelle"] for e in eintraege}, key=lambda q: (q != "Deutschlandfunk", q.lower())),
         "n_fakten": sum(len(v) for v in fakten.values()),
         "von": min(datums) if datums else "", "bis": max(datums) if datums else "",
         "neueste_zuerst": neueste_zuerst,
     }
 
 
+def untertitel(b: dict) -> str:
+    return "Kurzfassungen aktueller Forschung · Quellen: " + ", ".join(b["quellen"])
+
+
+def quelle_link(e: dict) -> str:
+    return e["quelle"]
+
+
 def buch_markdown(b: dict, ziel: Path) -> None:
     z = ["# Forschungsbuch\n",
-         f"*Kurzfassungen aus „Forschung aktuell“ (Deutschlandfunk) · {b['n_themen']} Themen aus "
-         f"{b['n_sendungen']} Sendungen · Stand {datetime.now():%d.%m.%Y}. Maschinell erstellt – "
+         f"*{untertitel(b)} · {b['n_themen']} Themen · Stand {datetime.now():%d.%m.%Y}. Maschinell erstellt – "
          f"Details bitte im Originalbeitrag prüfen.*\n"]
     if b["fakten"]:
         z.append("## Kurz & knapp\n")
@@ -567,12 +683,11 @@ def buch_markdown(b: dict, ziel: Path) -> None:
             z.append("")
     for m in b["monate"]:
         z.append(f"## {m['name']}\n")
-        for s in m["sendungen"]:
-            link = f" · [Sendung anhören]({s['link']})" if s["link"] else ""
+        for s in m["tage"]:
             z.append(f"### {datum_lang(s['datum'])}\n")
-            z.append(f"*{s['titel']}*{link}\n")
             for e in s["themen"]:
                 z.append(f"#### {e['titel']}\n")
+                z.append(f"*{e['quelle']}*" + (f" · [Original]({e['link']})" if e["link"] else "") + "\n")
                 z.append(f"`{e['gebiet']}` **{e['kern']}**\n")
                 z.append(f"{e['text']}\n")
                 for f in e["fakten"]:
@@ -598,9 +713,7 @@ def buch_html(b: dict, ziel: Path) -> None:
     teile = []
     for m in b["monate"]:
         teile.append(f'<h2 class="monat" id="m{m["key"]}">{e_(m["name"])}</h2>')
-        for s in m["sendungen"]:
-            link = (f' · <a href="{e_(s["link"])}" target="_blank" rel="noopener">anhören</a>'
-                    if s["link"] else "")
+        for s in m["tage"]:
             karten = []
             for e in s["themen"]:
                 farbe = FARBEN.get(e["gebiet"], "#757575")
@@ -609,10 +722,12 @@ def buch_html(b: dict, ziel: Path) -> None:
                 karten.append(
                     f'<article id="{e["id"]}" data-g="{e_(e["gebiet"])}" style="--c:{farbe}">'
                     f'<div class="gebiet">{e_(e["gebiet"])}</div><h4>{e_(e["titel"])}</h4>'
+                    f'<div class="sendung">{e_(e["quelle"])}'
+                    + (f' · <a href="{e_(e["link"])}" target="_blank" rel="noopener">Original</a>' if e["link"] else "")
+                    + '</div>'
                     f'<p class="kern">{e_(e["kern"])}</p><p>{e_(e["text"])}</p>{merke}'
                     f'<div class="tags">{tags}</div></article>')
-            teile.append(f'<section class="tag"><h3>{datum_lang(s["datum"])}</h3>'
-                         f'<div class="sendung">{e_(s["titel"])}{link}</div>{"".join(karten)}</section>')
+            teile.append(f'<section class="tag"><h3>{datum_lang(s["datum"])}</h3>{"".join(karten)}</section>')
 
     seite = f"""<!doctype html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Forschungsbuch</title>
@@ -641,7 +756,7 @@ h4{{margin:.15em 0 .35em;font-size:1.08rem}} .kern{{font-weight:bold}}
 .versteckt{{display:none}}
 </style></head><body>
 <header><h1>Forschungsbuch</h1>
-<p class="unter">Kurzfassungen aus „Forschung aktuell“ (Deutschlandfunk) · {b['n_themen']} Themen aus {b['n_sendungen']} Sendungen ·
+<p class="unter">{e_(untertitel(b))} · {b['n_themen']} Themen ·
 {b['n_fakten']} Fakten · Stand {datetime.now():%d.%m.%Y}</p>
 <input id="q" placeholder="Durchsuchen …" oninput="filtern()">
 <div class="chips">{chips}</div><div class="monate">{monatsnav}</div></header>
@@ -742,13 +857,13 @@ def buch_pdf(b: dict, ziel: Path) -> None:
 
     # Titelseite
     zeitraum = f"{datum_kurz(b['von'])} – {datum_kurz(b['bis'])}" if b["von"] else ""
-    zahlen = Table([[Paragraph(str(b[k]), st["zahl"]) for k in ("n_sendungen", "n_themen", "n_fakten")],
-                    [Paragraph(t, st["zahltext"]) for t in ("Sendungen", "Themen", "Fakten")]],
+    zahlen = Table([[Paragraph(str(b[k]), st["zahl"]) for k in ("n_beitraege", "n_themen", "n_fakten")],
+                    [Paragraph(t, st["zahltext"]) for t in ("Beiträge", "Themen", "Fakten")]],
                    colWidths=[38 * mm] * 3)
     zahlen.setStyle(TableStyle([("LINEABOVE", (0, 0), (-1, 0), 0.6, colors.HexColor(akzent)),
                                 ("TOPPADDING", (0, 0), (-1, 0), 8)]))
     story = [Spacer(1, 32 * mm), Paragraph("Forschungsbuch", st["titel"]), Spacer(1, 3 * mm),
-             Paragraph("Kurzfassungen aus „Forschung aktuell“ (Deutschlandfunk)", st["unter"]),
+             Paragraph(e_(untertitel(b)), st["unter"]),
              Paragraph(f"{zeitraum} · Stand {datetime.now():%d.%m.%Y}", st["unter"]),
              Spacer(1, 14 * mm), zahlen, Spacer(1, 16 * mm),
              Paragraph("Maschinell erstellte Zusammenfassungen. Details bitte im verlinkten "
@@ -763,8 +878,8 @@ def buch_pdf(b: dict, ziel: Path) -> None:
         story.append(Paragraph(link("fakten", "Kurz & knapp", f"  {b['n_fakten']} Fakten"), st["inhalt"]))
     story.append(Spacer(1, 4))
     for m in b["monate"]:
-        n = sum(len(s["themen"]) for s in m["sendungen"])
-        story.append(Paragraph(link(f"m{m['key']}", m["name"], f"  {len(m['sendungen'])} Sendungen · {n} Themen"),
+        n = sum(len(s["themen"]) for s in m["tage"])
+        story.append(Paragraph(link(f"m{m['key']}", m["name"], f"  {n} Themen"),
                                st["inhalt"]))
     story += [Spacer(1, 4), Paragraph(link("register", "Register nach Fachgebiet"), st["inhalt"])]
 
@@ -784,17 +899,16 @@ def buch_pdf(b: dict, ziel: Path) -> None:
     # Chronik
     for m in b["monate"]:
         story += [PageBreak(), mit_lesezeichen(Paragraph(e_(m["name"]), st["h1"]), f"m{m['key']}", m["name"], 0)]
-        for s in m["sendungen"]:
-            anh = f' · <a href="{e_(s["link"])}" color="{akzent}">anhören</a>' if s["link"] else ""
+        for s in m["tage"]:
             kopf = [mit_lesezeichen(Paragraph(datum_lang(s["datum"]), st["tag"]),
-                                    "s" + hashlib.sha1(s["guid"].encode()).hexdigest()[:10],
-                                    datum_lang(s["datum"]), 1),
-                    Paragraph(f"{e_(s['titel'])}{anh}", st["sendung"])]
+                                    "t" + s["datum"][:10], datum_lang(s["datum"]), 1)]
             for i, e in enumerate(s["themen"]):
                 farbe = FARBEN.get(e["gebiet"], grau)
                 block = [Paragraph(f'<a name="{e["id"]}"/><font color="{farbe}">{e_(e["gebiet"]).upper()}</font>',
                                    st["gebiet"]),
                          Paragraph(e_(e["titel"]), st["eintrag"]),
+                         Paragraph(e_(e["quelle"]) + (f' · <a href="{e_(e["link"])}" color="{akzent}">Original</a>'
+                                                      if e["link"] else ""), st["sendung"]),
                          Paragraph(e_(e["kern"]), st["kern"]),
                          Paragraph(e_(e["text"]), st["text"])]
                 block += [Paragraph(f"<b>Merke:</b> {e_(f)}", st["merke"]) for f in e["fakten"]]
@@ -834,12 +948,18 @@ def buch_bauen(con: sqlite3.Connection, cfg: dict | None = None) -> None:
 def status_schreiben(con: sqlite3.Connection, ziel: Path) -> None:
     z = [f"# Verarbeitungsstand ({datetime.now():%d.%m.%Y %H:%M})\n"]
     for r in con.execute("SELECT status, COUNT(*) n, MIN(datum) von, MAX(datum) bis FROM folgen GROUP BY status"):
-        z.append(f"- **{r['status']}**: {r['n']} Sendungen ({(r['von'] or '')[:10]} bis {(r['bis'] or '')[:10]})")
+        z.append(f"- **{r['status']}**: {r['n']} Beiträge ({(r['von'] or '')[:10]} bis {(r['bis'] or '')[:10]})")
     n = con.execute("SELECT COUNT(*) FROM themen WHERE COALESCE(ausblenden, 0) = 0").fetchone()[0]
     nf = sum(len(json.loads(r[0] or "[]")) for r in
              con.execute("SELECT fakten FROM themen WHERE COALESCE(ausblenden, 0) = 0"))
     z.append(f"- **Themen im Buch**: {n}")
     z.append(f"- **Fakten**: {nf}\n")
+    z.append("## Themen je Quelle\n")
+    for r in con.execute("SELECT COALESCE(f.quelle_name, 'Deutschlandfunk') q, COUNT(*) n, MAX(f.datum) letzt "
+                         "FROM themen t JOIN folgen f ON f.guid = t.guid WHERE COALESCE(t.ausblenden, 0) = 0 "
+                         "GROUP BY q ORDER BY n DESC"):
+        z.append(f"- {r['q']}: {r['n']} (zuletzt {(r['letzt'] or '')[:10]})")
+    z.append("")
     fehler = con.execute("SELECT datum, titel, fehler FROM folgen WHERE status='fehler' "
                          "ORDER BY datum DESC LIMIT 10").fetchall()
     if fehler:

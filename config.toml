@@ -29,3 +29,46 @@ transkripte = false
 # "neueste_zuerst": aktuellste Sendung oben (praktisch fürs Handy)
 # "aelteste_zuerst": klassisch chronologisch wie ein Tagebuch
 reihenfolge = "neueste_zuerst"
+
+# ---------------------------------------------------------------------------------------------
+# Web-Quellen (RSS). Je Lauf werden pro Quelle höchstens `max_pro_lauf` der neuesten Artikel
+# verarbeitet (ältere werden übersprungen, damit sich kein Rückstau bildet). Dieselbe Studie aus
+# mehreren Quellen erscheint nur einmal im Buch. Eine Quelle abschalten: aus = true
+# Der Podcast (Deutschlandfunk „Wissen aktuell“) läuft zusätzlich über [feed].
+
+[[quelle]]
+name = "idw – Informationsdienst Wissenschaft"
+# Persönlichen Feed unter https://idw-online.de/de/rsssubscription erstellen
+# (Art der Meldung: „Forschungsergebnisse“) und den Link hier eintragen:
+url = ""
+max_pro_lauf = 10
+
+[[quelle]]
+name = "scinexx"
+url = "https://www.scinexx.de/feed/"
+max_pro_lauf = 8
+
+[[quelle]]
+name = "Spektrum.de"
+url = "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406"
+max_pro_lauf = 6
+
+[[quelle]]
+name = "tagesschau.de Wissen"
+url = "https://www.tagesschau.de/wissen/index~rss2.xml"
+max_pro_lauf = 5
+
+[[quelle]]
+name = "SPIEGEL Wissenschaft"
+url = "https://www.spiegel.de/wissenschaft/index.rss"
+max_pro_lauf = 4
+
+[[quelle]]
+name = "heise online Wissen"
+url = "https://www.heise.de/rss/heise-Rubrik-Wissen.rdf"
+max_pro_lauf = 3
+
+[[quelle]]
+name = "Fraunhofer"
+url = "http://www.fraunhofer.de/en/rss/press.rss"
+max_pro_lauf = 3
