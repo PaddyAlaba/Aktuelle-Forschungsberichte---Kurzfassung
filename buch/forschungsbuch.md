@@ -93,7 +93,6 @@
 
 ### Klima & Atmosphäre
 
-- [Leere Liste] *(8.12.2026)*
 - WMO prognostiziert, dass El Niño bis Mai anhält *(3.12.2026)*
 - El Niño ist der stärkste und längste seit 1950 gemessene *(3.12.2026)*
 - Die Luft in den Dörfern ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
@@ -180,10 +179,8 @@
 
 ### Technik & Informatik
 
-- [Leere Liste] *(8.12.2026)*
 - Römischer Zement ist dauerhaft *(1.12.2026)*
 - Fraunhofer-Institut entwickelt nachhaltige Baustoffe *(1.12.2026)*
-- [Leere Liste] *(1.12.2026)*
 - Nanoleitungen aus Niobphosphid leiten im Vergleich zu Kupfer besser, je schmaler sie sind. *(26.11.2026)*
 - Luftschiff kostet 50.000 Dollar, kann wochenlang in der Luft bleiben. *(11.11.2026)*
 - Die Angriffe wurden durch schwache Passwörter ermöglicht. *(4.11.2026)*
@@ -268,8 +265,6 @@ Forscher der Shizuoka University untersuchten magnetische Phasen in Pyrochlor-Kr
 
 Der Maker Gokul hat eine Flex-Platine entwickelt, die direkt auf 18650-Akkuzellen montiert werden kann, um den Ladestand zu anzeigen. Die Platine verwendet ein IC HM1160, vier LEDs und einen Taster. Sie arbeitet mit einer Zellenspannung von 2 bis 6,5 V und genehmigt sich selbst etwa 8 µA. Die Anzeige ist grob und basiert auf der Vergleichung der Zellenspannung mit festen Schwellenwerten. Die Platine ist flexibel und kann leicht montiert werden, aber Vorsicht bei der Montage ist ratsam, um Kurzschlüsse zu vermeiden.
 
-> **Merke:** [Leere Liste]
-
 *18650-Akkuzellen · Ladestandsanzeige · Flex-Platine · Maker*
 
 #### Geminiden-Sternschnuppen-Spektakel
@@ -341,8 +336,6 @@ Die Studie des Leibniz-Instituts für Bildungsverläufe in Bamberg hat gezeigt, 
 `Klima & Atmosphäre` **Tokio verzeichnet den nassesten Jahresniederschlagsrekord seit 1875.**
 
 Die japanische Hauptstadt Tokio hat 2026 das nasseste Jahr seit Beginn der Aufzeichnungen im Jahr 1875. Die Meteorologen berichten von 2230 Liter Regen pro Quadratmeter im Stadtzentrum. Die hohen Niederschläge führten zu Überschwemmungen und mehreren Todesfällen in der Präfektur Chiba. Diese Ereignisse sind Teil des El-Niño-Phänomens, das weltweit Wetterextreme verursacht.
-
-> **Merke:** [Leere Liste]
 
 *Niederschlagsrekord · Tokio · El-Niño · Überschwemmungen*
 
@@ -473,8 +466,6 @@ Fraunhofer-Forschungsentwickelt graphische Reinforcement-Learning-Methoden zur V
 `Technik & Informatik` **Fraunhofer-Entwicklungen weisen auf eine neue Methode hin, die Farbe von Materialien bei Druck zu verändern.**
 
 Fraunhofer-Forscher haben ein chromogenes Material entwickelt, das bei Anwendung von Druck eine umkehrbare Farbveränderung durchläuft. Dies ermöglicht es, zum Beispiel, dass ein Ball bei Berührungen rot oder grün leuchtet. Die Technologie kann auch zur Frühwarnung von Schäden in Schutzausrüstung eingesetzt werden. Die Forschung wurde durch die Fraunhofer-Institut für Angewandte Polymerforschung geleitet.
-
-> **Merke:** [Leere Liste]
 
 *Chromogene Materialien · Drucksensoren · Sportausrüstung*
 

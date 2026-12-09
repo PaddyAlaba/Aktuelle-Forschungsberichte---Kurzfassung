@@ -214,7 +214,9 @@ def artikel_text(f: dict, max_zeichen: int = 8000) -> str:
     if f.get("volltext", True):
         try:
             import trafilatura
-            r = requests.get(f["link"], headers={"User-Agent": "Mozilla/5.0 (Forschungsbuch; privat)"}, timeout=30)
+            r = requests.get(f["link"], timeout=20, headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                              "Chrome/131.0 Safari/537.36", "Accept-Language": "de-DE,de;q=0.9"})
             r.raise_for_status()
             text = trafilatura.extract(r.text, include_comments=False, include_tables=False) or ""
         except Exception as ex:
@@ -260,7 +262,7 @@ def feed_lesen(url: str, nur_audio: bool = True) -> list[dict]:
         beschreibung = re.sub(r"<[^>]+>", " ", e.get("summary", "") or "")
         folgen.append({
             "guid": e.get("id") or audio or e.get("link", ""),
-            "titel": (e.get("title") or "").strip(),
+            "titel": html.unescape(e.get("title") or "").strip(),
             "datum": datum,
             "link": e.get("link", ""),
             "audio_url": audio,
@@ -341,7 +343,8 @@ Text:
 
 Wenn der Artikel über ein konkretes Forschungsergebnis, eine Studie oder eine wissenschaftliche
 Entdeckung berichtet, erstelle GENAU EINEN Eintrag. Bei Meinungsbeiträgen, Rätseln, Werbung,
-Veranstaltungshinweisen, Personalien oder reiner Politik ohne Forschungsbezug gib eine leere Liste zurück.
+Veranstaltungshinweisen, Personalien, Produktvorstellungen, Bastelprojekten, Verbrauchertipps,
+Wetterberichten oder reiner Politik ohne Forschungsbezug gib eine leere Liste zurück: {{"themen": []}}
 Antworte NUR mit JSON in genau diesem Format:
 {{
   "themen": [
@@ -465,7 +468,8 @@ def _abschnitt_zusammenfassen(folge: dict, text: str, cfg: dict, artikel: bool =
             eindeutig.append(t)
     themen = eindeutig
     for t in themen:
-        t["fakten"] = [f.strip() for f in t.get("fakten", []) if isinstance(f, str) and 10 < len(f.strip()) < 160]
+        t["fakten"] = [f.strip() for f in t.get("fakten", []) if isinstance(f, str) and 10 < len(f.strip()) < 160
+                       and "leere liste" not in f.lower() and not f.strip().startswith("[")]
         # Kleine Modelle hängen gern „Das Fachgebiet ist … Schlagworte: …“ an – entfernen
         t["zusammenfassung"] = re.sub(r"\s*(Das )?Fachgebiet( ist)?:?\s.*$", "",
                                       t.get("zusammenfassung", ""), flags=re.S).strip()

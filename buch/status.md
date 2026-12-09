@@ -1,8 +1,8 @@
-# Verarbeitungsstand (09.12.2026 09:58)
+# Verarbeitungsstand (09.12.2026 12:33)
 
 - **fertig**: 137 Beiträge (2026-05-06 bis 2026-12-08)
 - **Themen im Buch**: 402
-- **Fakten**: 192
+- **Fakten**: 189
 
 ## Themen je Quelle
 
