@@ -113,16 +113,22 @@ def apple_podcast() -> dict:
     global _apple
     if _apple is None:
         _apple = {}
-        r = requests.get(
-            "https://itunes.apple.com/search",
-            params={"term": "Forschung aktuell Deutschlandfunk", "entity": "podcast", "country": "DE"},
-            headers=UA, timeout=20,
-        )
-        r.raise_for_status()
-        for t in r.json().get("results", []):
-            if "forschung aktuell" in t.get("collectionName", "").lower() and t.get("feedUrl"):
-                _apple = t
-                break
+        # Seit dem 30.11.2026 heißt „Forschung aktuell“ im Deutschlandfunk „Wissen aktuell“
+        namen = ["wissen aktuell", "forschung aktuell"]
+        for name in namen:
+            r = requests.get(
+                "https://itunes.apple.com/search",
+                params={"term": f"{name} Deutschlandfunk", "entity": "podcast", "country": "DE"},
+                headers=UA, timeout=20,
+            )
+            r.raise_for_status()
+            for t in r.json().get("results", []):
+                titel = t.get("collectionName", "").lower()
+                sender = (t.get("artistName", "") + " " + t.get("feedUrl", "")).lower()
+                if any(n in titel for n in namen) and t.get("feedUrl") and (
+                        "deutschlandfunk" in sender or "deutschlandradio" in sender):
+                    _apple = t
+                    return _apple
     return _apple
 
 
@@ -246,8 +252,9 @@ class TageslimitErreicht(Exception):
 
 
 PROMPT = """Du erstellst Einträge für ein persönliches Wissensbuch über aktuelle Forschung.
-Hier ist das Transkript einer Sendung „Forschung aktuell" (Deutschlandfunk). Eine Sendung enthält
-meist mehrere Beiträge zu verschiedenen Themen.
+Hier ist das Transkript (oder ein Abschnitt davon) einer Wissenschaftssendung des Deutschlandfunks
+(„Forschung aktuell“, seit Dezember 2026 „Wissen aktuell“). Sie enthält meist mehrere Beiträge zu
+verschiedenen Themen.
 
 Sendung: {titel}
 Datum: {datum}
@@ -274,11 +281,39 @@ Die Zusammenfassung enthält nur den Inhalt – Fachgebiet und Schlagworte gehö
 ihre eigenen Felder. Keine wörtlichen Zitate, nichts erfinden, was nicht im Transkript steht."""
 
 
-def zusammenfassen(folge: dict, text: str, cfg: dict) -> dict:
+def abschnitte(text: str, laenge: int) -> list[str]:
+    """Langen Text an Satzgrenzen in Stücke von höchstens etwa `laenge` Zeichen teilen."""
+    saetze = re.split(r"(?<=[.!?])\s+", text)
+    teile, akt = [], ""
+    for satz in saetze:
+        if akt and len(akt) + len(satz) > laenge:
+            teile.append(akt)
+            akt = ""
+        akt = f"{akt} {satz}".strip()
+    if akt:
+        teile.append(akt)
+    return teile or [text]
+
+
+def zusammenfassen(folge: dict, text: str, cfg: dict) -> list:
+    """Lange Sendungen (z. B. das einstündige „Wissen aktuell“) werden abschnittsweise ausgewertet."""
+    teile = abschnitte(text, cfg.get("llm", {}).get("max_zeichen", 18000))
+    themen = []
+    for i, teil in enumerate(teile, 1):
+        if len(teile) > 1:
+            print(f"   Abschnitt {i}/{len(teile)}")
+        for t in _abschnitt_zusammenfassen(folge, teil, cfg):
+            if not any(difflib.SequenceMatcher(None, t.get("zusammenfassung", ""),
+                                               u.get("zusammenfassung", "")).ratio() > 0.8 for u in themen):
+                themen.append(t)
+    return themen
+
+
+def _abschnitt_zusammenfassen(folge: dict, text: str, cfg: dict) -> list:
     llm = cfg.get("llm", {})
     prompt = PROMPT.format(
         titel=folge["titel"], datum=folge["datum"],
-        text=text[: llm.get("max_zeichen", 18000)], gebiete=", ".join(FACHGEBIETE),
+        text=text, gebiete=", ".join(FACHGEBIETE),
     )
     anbieter = llm.get("anbieter", "ollama")
     if anbieter == "github":
