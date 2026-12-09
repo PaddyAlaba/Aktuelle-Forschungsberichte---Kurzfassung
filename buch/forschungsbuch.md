@@ -1,6 +1,6 @@
 # Forschungsbuch
 
-*Kurzfassungen aus „Forschung aktuell“ (Deutschlandfunk) · 382 Themen aus 119 Sendungen · Stand 27.11.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aus „Forschung aktuell“ (Deutschlandfunk) · 385 Themen aus 120 Sendungen · Stand 09.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
@@ -226,6 +226,36 @@
 
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
+
+## Dezember 2026
+
+### Dienstag, 8. Dezember 2026
+
+*Klimawandel: Gefährlicher Meeresspiegel-Anstieg* · [Sendung anhören](https://www.deutschlandfunk.de/klimawandel-gefaehrlicher-meeresspiegel-anstieg-100.html)
+
+#### Meeresspiegelanstieg auf Hawaii
+
+`Geowissenschaften` **Die Kombination von Meeresspiegelanstieg, Erosion und Stürmen bedroht die Infrastuktur auf Hawaii.**
+
+Anna Mickelsen von der Dänischen Meeresforschung hat untersucht, wie der Meeresspiegelanstieg auf Hawaii mit Erosion und Stürmen zusammenwirkt. Ihre Modelle zeigen, dass die Straßen, Lebensmittelversorgung und Abwasseranlagen in großer Gefahr sind. Die Ergebnisse wurden auf der Jahrestagung der Amerikanischen Geowissenschaftlichen Union vorgestellt. Diese Studie ist relevant, da sie zeigt, wie Klimawandel die Infrastuktur von pazifischen Inseln bedroht. Eine Beschränkung ist, dass sie sich auf Oahu konzentriert, während andere Inseln möglicherweise andere Herausforderungen haben.
+
+*Meeresspiegelanstieg · Erosion · Stürme · Infrastuktur · Hawaii*
+
+#### Stromausfälle durch tropische Zyklen in den USA
+
+`Klima & Atmosphäre` **Stromausfälle durch tropische Zyklen werden durch Klimawandel verstärkt und können klimaresiliente Infrastruktur erfordern.**
+
+Evans Bowling von der Princeton University hat ein Modell entwickelt, das die Auswirkungen von tropischen Zyklen auf das Stromnetz in den USA berechnet. Die Ergebnisse zeigen, dass Stromausfälle in den vergangenen zehn Jahren verdoppelt sind. Die Kombination von starken Windböen, Niederschlägen und Sturmfluten kann zu schwerwiegenden Auswirkungen führen. Die Notwendigkeit klimaresilienter Infrastruktur wird diskutiert. Diese Studie ist relevant, da sie zeigt, wie Klimawandel die Stromversorgung in den USA beeinträchtigen kann.
+
+*Stromausfälle · tropische Zyklen · Klimawandel · Stromnetz · USA*
+
+#### Klimawandel und Atoll-Inseln
+
+`Klima & Atmosphäre` **Atoll-Inseln sind gefährdet durch Meeresspiegelanstieg, was zu Versalzung und Landflächenverlust führt.**
+
+Tessa Müller von der Internationalen Institut für angewandte Systemanalyse hat eine Studie über die Auswirkungen des Klimawandels auf Atoll-Inseln durchgeführt. Die Ergebnisse zeigen, dass etwa die Hälfte der heutigen Landflächen gefährdet ist, wenn der Meeresspiegel um 50 Zentimeter ansteigt. Die Versalzung des Grundwassers und die Verflutung von Landflächen beeinträchtigen die Lebensqualität und die Landwirtschaft. Diese Studie ist relevant, da sie zeigt, dass Atoll-Inseln bereits heute Probleme mit Überflutungen und Versalzung haben, die durch Klimawandel verschärft werden.
+
+*Atoll-Inseln · Meeresspiegelanstieg · Versalzung · Landflächenverlust · Klimawandel*
 
 ## November 2026
 
