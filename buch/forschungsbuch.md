@@ -1,6 +1,6 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 402 Themen · Stand 09.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 508 Themen · Stand 10.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
@@ -9,8 +9,16 @@
 - Eltern müssen Nachweise vorlegen *(3.12.2026)*
 - Ausnahmen für medizinische Gründe *(3.12.2026)*
 - 2.400 neue HIV-Infektionen in Deutschland 2025 *(1.12.2026)*
+- Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter. *(17.11.2026)*
 - Vier Säuglinge sind durch Maserninfektion gestorben in diesem Jahr. *(17.11.2026)*
+- Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren. *(13.11.2026)*
+- Schwankungsbreite von 1,5 Stunden hatte signifikanten Effekt. *(12.11.2026)*
+- 50% weniger Fälle anvisiert, 35% Rückgang der Todesfälle, 5 Jahre Verspätung bei Meilenstein. *(12.11.2026)*
+- 800.000 Menschen untersucht *(12.11.2026)*
+- Nachweis von GHB bis zu 28 Stunden möglich *(11.11.2026)*
+- Entdeckt durch Konjugat von GHB mit Ribose *(11.11.2026)*
 - Biomarker ermöglicht Nachweis von GHB bis zu 28 Stunden, was die aktuelle Methode um bis zu drei Tage verlängert. *(11.11.2026)*
+- Mücken können in Koffern oder Containern umgestiegen sein. *(10.11.2026)*
 - Malaria-Parasiten stammen wahrscheinlich aus Westafrika und wurden mit einem Flugzeug eingeschleppt. *(10.11.2026)*
 - Ein elektrisch steuerbarer Katalysator kann Blutzucker in Gluconat umwandeln. *(23.10.2026)*
 - Hirnfressende Amöben in Mexiko gefährden Badende vor allem in künstlich angelegten Seen. *(16.10.2026)*
@@ -45,7 +53,11 @@
 ### Biologie & Evolution
 
 - Hummeln haben ein Gehirn, das nur eine Million Nervenzellen besitzt, verglichen mit 86 Milliarden in menschlichem Gehirn. *(20.11.2026)*
+- 330 Mal pro Sekunde schlagen ihre vier Flügel auf und ab. *(18.11.2026)*
 - Kelb kann sich durch Samenzellen asexuell vermehren, was ungewöhnlich ist. *(17.11.2026)*
+- 7% der Meeltau-Pilze sind von Ampelomyces befallen. *(12.11.2026)*
+- 6000 Gesänge von 399 Vögelarten und 52 menschen Sprachen wurden analysiert. *(6.11.2026)*
+- Mandrillweibchen mit anstrengenden Jungtieren haben eine höhere Wahrscheinlichkeit, Fehlgeburten zu erleiden. *(4.11.2026)*
 - 52 von 356 Schwangerschaften endeten in Fehlgeburten (ca. 7%). *(4.11.2026)*
 - Wasseramseln verständigen sich an lauten Bächen per Blinzeln. *(30.10.2026)*
 - Afrikanische Wildhunde treffen Gruppenentscheidungen per Niesen. *(28.10.2026)*
@@ -73,6 +85,8 @@
 
 - Bastöpeln und Balliarensturmtauchern registrieren täglich 68 Minuten Schiffsgeräusche, davon 22 Minuten ohne passende Positionsdaten. *(26.11.2026)*
 - Laubwälder zeigten eine positive Tendenz im Vergleich zu Nadelbäumen und Monokulturen. *(25.11.2026)*
+- Die Weltbevölkerung wird bis 2080 den Höhepunkt bei 10,3 Milliarden erreichen. *(13.11.2026)*
+- Erste genetische Abgrenzung von Eichhörnchen in verschiedenen Grünflächen in Berlin. *(12.11.2026)*
 - Kiefernprachtkäfer spüren Waldbrände auf und fliegen gezielt dorthin. *(27.10.2026)*
 - Der Amazonas-Regenwald gibt inzwischen mehr CO2 ab, als er aufnimmt. *(22.10.2026)*
 - Sommerhitze beeinträchtigt die Entwicklung von Hummeln stark. *(25.9.2026)*
@@ -97,9 +111,14 @@
 - El Niño ist der stärkste und längste seit 1950 gemessene *(3.12.2026)*
 - Die Luft in den Dörfern ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
 - Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten. *(17.11.2026)*
+- Der menschengemachte Klimawandel schädigt grundlegende Abläufe im Erzsystem, darunter die Krügersphäre. *(13.11.2026)*
+- Polarwirbel ist sehr schwach seit den 1950er Jahren *(13.11.2026)*
+- Wahrscheinlichkeit für kaltes Wetter erhöht *(13.11.2026)*
 - Kanadas Waldbrände freisetzen 800 Millionen Tonnen CO2, fast 50% des jährlichen Ausstoßes. *(11.11.2026)*
+- US-Präsident Donald Trumps Iran-Krieg führte zu einem Rückgang der Energienachfrage weltweit. *(10.11.2026)*
 - Weltweite CO2-Emissionen sinken leicht, trotz Anstieges durch Entwaldung. *(10.11.2026)*
 - USA haben die Demokratische Partei gewonnen, was Hoffnung gibt, dass sie bald wieder aktiv werden. *(10.11.2026)*
+- Reduzierung der Methanemissionen könnte den Temperaturanstieg in den nächsten zehn Jahren um 12 Prozent verringern. *(6.11.2026)*
 - 12 % Temperaturanstieg verringert *(6.11.2026)*
 - 1,8-Grad-Zelsius über das vorindustrielle Niveau *(6.11.2026)*
 - Die Erwärmung über 1,5 Grad Celsius ist unumkehrbar für die Kryosphäre. *(3.11.2026)*
@@ -139,6 +158,8 @@
 - Es soll 500 Terabyte Daten pro Jahr sammeln *(8.12.2026)*
 - Der Krater auf Dimorphos ist so groß wie ein Stadion, und es gibt viele Perlenkettenartige Linien, die von hunderten kleineren Brocken stammen. *(26.11.2026)*
 - BepiColombo ist eine Kooperation zwischen ESA und JAXA, um Merkur zu untersuchen. *(20.11.2026)*
+- Starship ist die größte, jemals gebaute Rakete mit einer Höhe von 120 Metern. *(13.11.2026)*
+- Ringstruktur von M87 existiert und kein Bildfehler. *(12.11.2026)*
 - Hera wird die Bahn des Morphos überprüfen, indem sie 30 Kilometer vor dem Asteroiden fliegt. *(3.11.2026)*
 - 2026 ED138 könnte der sechste bekannte Zwergplanet des Sonnensystems sein. *(29.10.2026)*
 - Der Rover Idefix soll als erstes Fahrzeug auf dem Marsmond Phobos fahren. *(20.10.2026)*
@@ -158,6 +179,7 @@
 
 ### Chemie & Materialien
 
+- Das Kochen alleine bringt kein Fasermaterial, das einem Zellstoff entspricht. *(13.11.2026)*
 - Chemie-Nobelpreis 2026 für die asymmetrische Katalyse – spiegelbildliche Moleküle für die Medizin. *(7.10.2026)*
 - Regentropfen können sich stark elektrisch aufladen und so Korrosion fördern. *(27.8.2026)*
 - Phosphor lässt sich effizient aus Klärschlamm zurückgewinnen. *(2.7.2026)*
@@ -167,6 +189,9 @@
 
 ### Energie
 
+- Hyper-Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten *(17.11.2026)*
+- 2015 verließ Bruno Merck Deutschland und ging an die Uni Liverpool. *(6.11.2026)*
+- Der Reaktor soll Strom für 300 Jahre für Deutschland erzeugen. *(6.11.2026)*
 - Fünf Jahre Planung und Bau *(6.11.2026)*
 - 2 Milliarden Euro Kosten *(6.11.2026)*
 - Wasserstoff lässt sich in Erdgaskavernen speichern – Schwefelwasserstoff kann aber Probleme machen. *(21.10.2026)*
@@ -182,7 +207,11 @@
 - Römischer Zement ist dauerhaft *(1.12.2026)*
 - Fraunhofer-Institut entwickelt nachhaltige Baustoffe *(1.12.2026)*
 - Nanoleitungen aus Niobphosphid leiten im Vergleich zu Kupfer besser, je schmaler sie sind. *(26.11.2026)*
+- Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge. *(13.11.2026)*
+- Die Simulation wurde so gestaltet, dass sie dem realen Verhalten der Maschine sehr nahekommt. *(12.11.2026)*
 - Luftschiff kostet 50.000 Dollar, kann wochenlang in der Luft bleiben. *(11.11.2026)*
+- Passwörter, die relativ leicht zu erraten waren, ermöglichten die Angriffe. *(4.11.2026)*
+- KI-Modelle könnten Sicherheitslücken finden, um Angriffe zu ermöglichen. *(4.11.2026)*
 - Die Angriffe wurden durch schwache Passwörter ermöglicht. *(4.11.2026)*
 - KI-Werkzeuge haben kritische Sicherheitslücken in PHP-Webseiten aufgespürt. *(22.10.2026)*
 - Gehirnorganoide konnten lernen, Brailleschrift zu entziffern. *(16.10.2026)*
@@ -199,6 +228,8 @@
 - FoodTrue hat einen Elektrodenschip in einem Menschen eingesetzt, um die Wahrnehmung von Berührung in der Hand zu ermöglichen. *(26.11.2026)*
 - KI-Systeme haben keine Körpersprache *(6.11.2026)*
 - Muster in Sprachmodellen nicht durch Trainingsdaten abgebildet *(6.11.2026)*
+- AI-System identifiziert gefährliche Gebiete *(2.11.2026)*
+- Integriert Daten aus verschiedenen Quellen *(2.11.2026)*
 - Aus der Sprache lässt sich das biologische Alter abschätzen – ein möglicher Frühhinweis auf Demenz. *(1.10.2026)*
 - Eine KI-Analyse stuft den „Mann mit dem Goldhelm“ als wahrscheinlich echten Rembrandt ein. *(2.9.2026)*
 - Mit KI entworfene Bakteriophagen konnten Bakterien infizieren und töten. *(7.8.2026)*
@@ -218,6 +249,7 @@
 
 ### Archäologie & Anthropologie
 
+- Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs. *(5.11.2026)*
 - Das Team analysierte fast 4.800 Genomdaten, um die Bewegungen und Differenzierung der Sprachen zu rekonstruieren. *(5.11.2026)*
 - Bei den Skythen war die Herrscherelite untereinander verwandt, Frauen und Männer weitgehend gleichgestellt. *(7.7.2026)*
 - Die Homo-naledi-Knochen aus einer südafrikanischen Höhle stammen ausschließlich von Frauen und Mädchen. *(25.6.2026)*
@@ -238,6 +270,7 @@
 
 ### Sonstiges
 
+- Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül. *(5.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 
@@ -615,6 +648,86 @@ Forscher haben Paklitaxel, ein Wirkstoff für Krebsmedikamente, aus Tabakpflanze
 
 ### Freitag, 20. November 2026
 
+#### Solar-Elektrischer Antrieb für Merkurmission
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ankunft-beim-goetterboten-europas-sonde-bepicolombo-erreicht-merkur-100.html)
+
+`Astronomie & Raumfahrt` **Der solar-electrische Antrieb ermöglicht es, Beppi-Colombo zum Merkur zu bringen.**
+
+Die Raumsonde Beppi-Colombo nutzt einen solar-electrischen Antrieb, um zum Merkur zu gelangen, da herkömmliche chemische Triebwerke bei der Anreise der Sonne überfordert wären. Dieser Antrieb ist notwendig, um dem Schwerkrafteinfluss der Sonne entgegenzuwirken und gleichzeitig Beschleunigung zu erzielen, um im gleichen Orbit wie Merkur zu landen. Diese Methode ist die einzige Möglichkeit, um mit dem notwendigen Energiebudget die Mission zu realisieren. Das Projekt ist von der Europäischen Weltraumagentur ESA geleitet.
+
+*Beppi-Colombo · Merkur · solar-electrischer Antrieb*
+
+#### Bremsmanöver zur Einfangbahn um Merkur
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ankunft-beim-goetterboten-europas-sonde-bepicolombo-erreicht-merkur-100.html)
+
+`Astronomie & Raumfahrt` **Beppi-Colombo wird durch Bremsmanöver in eine Umlaufbahn um Merkur eingebracht.**
+
+Nach der Trennung von der Transferstufe und der Anreise der Sonne, wird Beppi-Colombo durch Bremsmanöver in eine Umlaufbahn um Merkur eingebracht. Diese Methode ist notwendig, um dem Schwerkrafteinfluss der Sonne entgegenzuwirken und gleichzeitig Beschleunigung zu erzielen, um im gleichen Orbit wie Merkur zu landen. Die Sonde wird dann im Orbit floten, ohne aktive Orbit-Kontrolle durchzuführen, da die Steuerdüsen auf der Seite mit den Instrumenten liegen. Dies ist eine komplexe Prozess, der die Raumfahrtagentur ESA leitet.
+
+*Beppi-Colombo · Merkur · Bremsmanöver*
+
+#### Untersuchungen des Merkur-Magnetfelds
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ankunft-beim-goetterboten-europas-sonde-bepicolombo-erreicht-merkur-100.html)
+
+`Geowissenschaften` **Die japanische Sonde wird das Magnetfeld des Merkur analysieren.**
+
+Die japanische Sonde von Beppi-Colombo wird das Magnetfeld des Merkur analysieren, da es sehr schwach ist und nicht klar ist, ob es eine Barriere gegen den Sonnenwind bildet. Diese Messungen werden durch Mats Holström vom Schwedischen Institut für Weltraumphysik im Kiruna geleitet. Die Ergebnisse werden durch die europäische Sonde bestätigt, die die Oberfläche des Merkur untersucht. Diese Informationen sind wichtig, um das Verständnis des Merkur-Magnetfelds und der Interaktion mit dem Sonnenwind zu verbessern.
+
+*Merkur · Magnetfeld · Sonnenwind*
+
+#### Beobachtung des Sonnenwinds auf Merkur
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ankunft-beim-goetterboten-europas-sonde-bepicolombo-erreicht-merkur-100.html)
+
+`Geowissenschaften` **Die Beobachtung des Sonnenwinds auf Merkur wird durch die Sonde ermöglicht.**
+
+Die Sonde von Beppi-Colombo wird das Verhalten des Sonnenwinds auf Merkur beobachten, da Merkur keine Atmosphäre hat und die Teilchen des Sonnenwinds direkt auf die Oberfläche kollidieren. Diese Informationen werden durch Mats Holström vom Schwedischen Institut für Weltraumphysik im Kiruna und Gomura Kami vom Institut für Weltraum und Astronautische Wissenschaften der japanischen Raumfahrt Agentur Jaksa geleitet. Diese Beobachtungen sind wichtig, um das Verständnis der Interaktion zwischen dem Sonnenwind und dem Merkur-Magnetfeld zu verbessern.
+
+*Merkur · Sonnenwind · Beobachtung*
+
+#### Wissenschaftskritik auf Weltklimakonferenz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/weltklimakonferenz-geht-zu-ende-erkenntnisse-der-cop-in-antalya-100.html)
+
+`Klima & Atmosphäre` **Länder wie Saudi-Arabien, Indien und Russland diskreditieren wissenschaftliche Studien über Klimawandel.**
+
+Länder wie Saudi-Arabien, Indien und Russland versuchen, die wissenschaftlichen Grundlagen des Klimawandels zu diskreditieren, um ihre Positionen bei der COP zu stärken. Dies geschieht durch Angriffe auf Studien, die die globale Erwärmung in den letzten Jahren bestätigen. Wissenschaftler betonen, dass diese Kritik ungrundiert ist, da verschiedene Forschungszentren zu gleichen Ergebnissen kommen. Diese Angriffe könnten die Umsetzung des Pariser Klimazieles gefährden, da sie den IPCC-Bericht verzögern könnten.
+
+*Klimawandel · Wissenschaftskritik · IPCC*
+
+#### Finanzierung des IPCC
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/weltklimakonferenz-geht-zu-ende-erkenntnisse-der-cop-in-antalya-100.html)
+
+`Klima & Atmosphäre` **Die Finanzierung des IPCC ist bedroht, da der USA ihre Zahlung eingestellt haben.**
+
+Die Finanzierung des IPCC ist in Gefahr, da die USA ihre Zahlung eingestellt haben. Dies könnte den nächsten Weltklimabericht verzögern, da andere Länder nun einspringen müssen, um die Finanzierung aufrechtzuerhalten. Die COP hat unmissverständlich gesagt, dass an der Klimawissenschaft und am IPCC nicht gerüttelt wird, aber die Unterfinanzierung könnte trotzdem die Veröffentlichung des nächsten Berichts verzögern.
+
+*IPCC · Finanzierung · Klimabericht*
+
+#### Ausstieg aus fossilen Energien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/weltklimakonferenz-geht-zu-ende-erkenntnisse-der-cop-in-antalya-100.html)
+
+`Energie` **Die COP in Antalya hat sich nicht für den Ausstieg aus fossilen Energien gezeigt.**
+
+Die COP in Antalya hat sich nicht für den Ausstieg aus fossilen Energien gezeigt. Im sogenannten Mantelbeschluss wird kein Wort über fossile Brennstoffe verloren. Mehr als 20 Länder haben jedoch einen Fahrplan zum Ausstieg aus der Nutzung fossiler Brennstoffe beschlossen oder vorbereitet, darunter Deutschland und weitere EU-Länder. Die Initiative 35 bis 35, die 35% der weltweit verbrauchten Energie bis 2035 elektrisch bereitstellen soll, wird ebenfalls diskutiert, aber es ist unklar, was am Ende in den Dokumenten steht.
+
+*fossile Energieträger · Ausstieg · Initiative 35 bis 35*
+
+#### Anpassung an den Klimawandel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/weltklimakonferenz-geht-zu-ende-erkenntnisse-der-cop-in-antalya-100.html)
+
+`Klima & Atmosphäre` **Finanzhilfen für Anpassung an den Klimawandel sind weiterhin ungelöst.**
+
+Finanzhilfen der reichen Industriestaaten für arme Länder zur Anpassung an den Klimawandel sind weiterhin ungelöst. Ein bereits beschlossener 120 Milliarden Dollar Topf für Maßnahmen zur Anpassung an den Klimawandel wurde in Antalya nicht vereinbart. Die COP hat unmissverständlich gesagt, dass an der Klimawissenschaft und am IPCC nicht gerüttelt wird, aber die Unterfinanzierung des IPCC könnte den nächsten Weltklimabericht verzögern.
+
+*Klimaanpassung · Finanzhilfen · IPCC*
+
 #### Intelligente Hummeln: Ein neuer Lichtstrahl auf die Evolution der Intelligenz
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/abschluss-weltklimakonferenz-bepicolombo-erreicht-merkur-schlaue-hummeln-100.html)
@@ -650,6 +763,86 @@ Die Raumsonde BepiColombo, eine Kooperation zwischen der Europäischen Weltrauma
 *BepiColombo · Merkur · Raumfahrt · Magnetfeld*
 
 ### Donnerstag, 19. November 2026
+
+#### Homo erectus in Asien: Langfristige Anwesenheit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/homo-erectus-fruehmenschen-lebten-deutlich-laenger-in-asien-als-gedacht-100.html)
+
+`Archäologie & Anthropologie` **Homo erectus lebte in Asien deutlich länger als bisher angenommen.**
+
+Eine Studie im Fachmagazin Nature hat gezeigt, dass Homo erectus bis 324.000 bis 184.000 Jahre zurückreicht, was die frühere Annahme von 400.000 Jahren um mehr als die Hälfte verlängert. Die Forscher untersuchten Zähne in Höhlen in China und datierten sie mit fünf verschiedenen Methoden. Sie fanden Anzeichen für eine Flexibilität dieser Menschenart, die bisher eher mit Homo sapiens assoziiert wurde. Die Ergebnisse wurden von Frido Welker und Kira Westaway der Universität Kopenhagen und der Macquarie Universität in Sydney veröffentlicht.
+
+*Homo erectus · Fossilien · Datierung · Flexibilität*
+
+#### Museumsschädlinge im Zeitalter des Klimawandels
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/klimawandel-exotische-schaedlinge-breiten-sich-in-museen-aus-100.html)
+
+`Ökologie & Artenvielfalt` **Die Klimaveränderungen beeinflussen die Entwicklung von Schädlingen in Museen.**
+
+Das Deutsche Forschungsprojekt untersucht, wie Klimawandel die Entwicklung von Schädlingen in Museen beeinflusst. Das Naturhistorische Museum Wien hat hierfür mit dem deutschen Bundesstiftung Umwelt zusätzliche Unterstützung erhalten. Die Studie befasst sich mit Schädlingen wie Kleidermotte, Silberfisch und Papierfisch, die auf organische Materialien spezialisiert sind. Die Forscher haben gezeigt, dass höhere Temperaturen die Entwicklungszeit dieser Tiere verkürzen, was zu mehr Schäden führt. Die Studie wurde durch das Naturhistorische Museum Wien durchgeführt, wobei sie mit verschiedenen Klimaanpassungsmethoden experimentiert hat, wie z.B. kühle Tiefspeicher und intelligente Lüftung. Diese Maßnahmen können die Schäden durch Schädlinge in Museen reduzieren.
+
+*Klimawandel · Museumsschädlinge · Entwicklungszeit · Klimaanpassung*
+
+#### Motten orientieren sich am Erdmagnetfeld
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-19-11-102.html)
+
+`Biologie & Evolution` **Bogong-Motten nutzen das Erdmagnetfeld für ihre Wanderung.**
+
+Ein internationales Forschungsteam hat festgestellt, dass Bogong-Motten das Erdmagnetfeld zur Orientierung bei ihrer 1.000 km weiten Wanderung verwenden. Sie fliegen von ihrem Geburtsort im Landesinneren nach Snowy Mountains im Südosten Australiens, um dort in Höhlen zu überwintern. Diese Erkenntnis wurde in der Fachzeitschrift Nature veröffentlicht. Die Studie zeigt, dass die Motten sich auch an den Sternen orientieren, was ihre Fähigkeit zur Orientierung verstärkt.
+
+*Motten · Erdmagnetfeld · Orientierung · Bogong-Motten*
+
+#### El Nino verstärkt Waldbrände in Indonesien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-19-11-102.html)
+
+`Klima & Atmosphäre` **El Nino hat zu intensiven Waldbränden in Indonesien und Papua Neuguinea geführt.**
+
+Daten des EU-Klimadienstes Copernicus deuten darauf hin, dass die Waldbrände in Indonesien und Papua Neuguinea durch die Kombination intensiver Hitze und Trockenheit in Kombination mit einem starken El Nino verstärkt wurden. Bis Mitte November verursachten die Brände CO2-Emissionen von bis zu 200 Megatonnen. Die Rauchentwicklung beeinträchtigte die Luftqualität in Singapur, Malaysia und den Philippinen. Diese Erkenntnisse stammen aus der Analyse von Daten des Copernicus-Klimadienstes.
+
+*El Nino · Waldbrände · CO2-Emissionen · Luftqualität*
+
+#### Schmale Körperform kam früher in Mode
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-19-11-102.html)
+
+`Gesellschaft & Politik` **Schmale Körperform für Frauen wurde früher als angenommen angenommen.**
+
+Forscher aus Frankreich und Großbritannien haben festgestellt, dass die Ideale der Schönheit für Frauen sich über die Zeit verändert haben. Sie analysierten Porträtmalereien von 1650 bis 1950 und fanden heraus, dass sich die Körperform von üppiger zu schmaler und androgynen Silhouette entwickelt hat. Diese Erkenntnisse wurden in den Proceedings of the Royal Society B veröffentlicht. Die Studie zeigt, dass Schönheitsideale sich über die Zeit ändern und dass eine schmale Körperform schon lange als erstrebenswert angesehen wurde.
+
+*Schönheitsideale · Körperform · Zeitgeschichte*
+
+#### Kartoffeln wachsen in Mondstaub
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-19-11-102.html)
+
+`Geowissenschaften` **Kartoffeln könnten im Mondstaub angebaut werden.**
+
+Ein Forschungsteam aus den USA hat gezeigt, dass Kartoffeln im Mondstaub angebaut werden könnten, wenn sie mit Dünger versorgt werden. Die Pflanzen wuchsen jedoch klein und produzierten nur wenige Knäuel. Bei einem Kompostanteil von 30% war die Ernte ähnlich gut wie beim Anbau in Erde. Diese Erkenntnisse wurden im Fachmagazin NPG Micro Gravity veröffentlicht. Die Studie untersucht, wie andere Faktoren wie Schwerelosigkeit und Strahlungsbedingungen auf den Anbau von Pflanzen im Mond Einfluss haben könnten.
+
+*Kartoffeln · Mondstaub · Anbau · Dünger*
+
+#### Fransen-Fledermaus ist Tier des Jahres 2027
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-19-11-102.html)
+
+`Ökologie & Artenvielfalt` **Die Deutsche Wildtierstiftung hat die Fransen-Fledermaus zum Tier des Jahres 2027 ernannt.**
+
+Die Deutsche Wildtierstiftung hat die Fransen-Fledermaus zum Tier des Jahres 2027 ernannt. Diese Fledermausart lebt in Parks mit lockerem Baumbestand oder auf Streuobstwiesen und gehört zu den mittelgroßen Fledermausarten. Die Wahl des Tieres weist die Stiftung auf Tierarten hin, deren Lebensraum in Gefahr ist oder die in Konflikt mit dem Menschen geraten. Diese Entscheidung wurde mitgeteilt, ohne weitere Details zu den Forschungsresultaten.
+
+*Fransen-Fledermaus · Tier des Jahres · Wildtierstiftung*
+
+#### Geothermie unter den Alpen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/erneuerbare-energien-suche-nach-geothermie-unter-den-alpen-100.html)
+
+`Geowissenschaften` **Schweizer Forscher haben Methoden entwickelt, um tiefe Geothermie-Systeme unter den Alpen aufzuspüren.**
+
+Schweizer Forscher untersuchten, wie man tiefe Geothermie-Systeme unter den Alpen aufspüren kann. Sie kombinierten hydrochemische Messdaten, Karten mit Störungszonen und Seismizität, um Wahrscheinlichkeitskarten zu erstellen. Diese Karten markieren Gebiete, in denen Thermalwasser aus der Tiefe aufsteigen könnte. Die Methode eignet sich nicht nur für die Alpen, sondern auch für andere Gebirge mit ähnlichen Voraussetzungen. Die Forschung ist relevant, um alternative Energiequellen zu finden. Die Methode hat bisher nur in Theorie getestet und muss noch in der Praxis überprüft werden.
+
+*Geothermie · Alpen · Wärmenetz · Tiefe Geothermie*
 
 #### Weltenergieausschau: Iran-Krieg und Geopolitik beeinflussen Energiemärkte
 
@@ -691,7 +884,131 @@ Zwei Studien in der Fachzeitschrift Nature haben neue Fossilienfunde von Homo er
 
 *Homo erectus · Fossilien · Flexibilität · Regenwälder · China*
 
+#### Erneuerbare Energien steigen weltweit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/world-energy-outlook-aufwind-fuer-die-erneuerbaren-100.html)
+
+`Sonstiges` **Erneuerbare Energieträger gewinnen an Bedeutung, insbesondere in Asien.**
+
+Der World Energy Outlook 2026 der internationalen Energieagentur zeigt, dass erneuerbare Energieträger wie Solar- und Windkraft weltweit zunehmend an Bedeutung gewinnen. Dies tritt insbesondere in Asien besonders deutlich zutage, wo die Zahl von Solarprojekten in den letzten 9 Monaten um 40% gestiegen ist. Die IEA sieht dies als einen wichtigen Wendepunkt, der die globale Energiewende vorantreibt. Die Zahlen der Agentur deuten darauf hin, dass die Krise am Persischen Golf diese Entwicklung beschleunigt hat, indem sie Ländern die Notwendigkeit erkannt hat, unabhängiger von fossilen Brennstoffen zu werden. Schlagworte: Erneuerbare Energien, globale Energiewende, Solar- und Windkraft.
+
+#### Steigende Kühlbedarf verändert Energieverbrauch
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/world-energy-outlook-aufwind-fuer-die-erneuerbaren-100.html)
+
+`Sonstiges` **Die Kühlung von Gebäuden nimmt global an Bedeutung zu.**
+
+Der World Energy Outlook 2026 der internationalen Energieagentur betont, dass der Energiebedarf für Kühlung von Gebäuden weltweit ansteigt. Insbesondere in Schwellen- und Entwicklungsländern außerhalb Chinas leiden 85% der Haushalte unter steigenden Temperaturen, aber nur ein Fünftel von ihnen hat heute eine Klimaanlage. Dies führt zu einem raschen wachsenden Energiebedarf für Kühlung. Die IEA und ihr Chefökonom Tim Gold sehen dies als einen markanten Wendepunkt, der die globale Energiewende beeinflusst. Schlagworte: Kühlung, Energieverbrauch, globale Erwärmung.
+
+#### Krieg im Nahen Osten beeinflusst Energieversorgung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/world-energy-outlook-aufwind-fuer-die-erneuerbaren-100.html)
+
+`Sonstiges` **Der Iran-Krieg und die blockierte Straße von Hormuz haben die globale Energieversorgung stark beeinflusst.**
+
+Der Iran-Krieg und die blockierte Straße von Hormuz haben den globale Energieversorgung stark beeinflusst, laut World Energy Outlook 2026 der internationalen Energieagentur. Die Agentur berichtet, dass bisher fast 3 Milliarden Fässer Öl und 60 Milliarden Kubikmeter Erdgas verloren gegangen sind. Dies hat dazu geführt, dass Länder unabhängiger von fossilen Brennstoffen werden und auf erneuerbare Energieträger umsteigen. Die IEA sieht dies als eine positive Entwicklung, da sie die Versorgungssicherheit verbessert. Schlagworte: Iran-Krieg, Straße von Hormuz, Energieversorgung, globale Krise.
+
+#### Atomkraft wird wieder populär
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/world-energy-outlook-aufwind-fuer-die-erneuerbaren-100.html)
+
+`Sonstiges` **Atomkraft wird in vielen Ländern wieder populär und in Bau oder Planung.**
+
+Der World Energy Outlook 2026 der internationalen Energieagentur zeigt, dass Atomkraft in vielen Ländern wieder populär wird. Die IEA berichtet, dass Atomkraftwerke mit einer Gesamtleistung von 90 Gigawatt derzeit im Bau oder geplant in insgesamt 50 Ländern sind. Dies ist der stärkste Zuwachs in den letzten 40 Jahren. Die Krise am Persischen Golf trägt dazu bei, dass Länder Atomkraft als Alternative zu fossilen Brennstoffen in Betracht ziehen. Schlagworte: Atomkraft, Energieversorgung, globale Krise.
+
 ### Mittwoch, 18. November 2026
+
+#### Kritische Sicherheitslücke in Java
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
+
+`Technik & Informatik` **Java-Vorschell ermöglicht Angreifern, Code auszuführen oder Computer zu lahmzulegen.**
+
+Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat eine kritische Sicherheitslücke in Java, genannt Java-Vorschell, gewarnt. Diese Lücke erlaubt es, auf fremden Computersystemen Code auszuführen oder diese zu lahmzulegen. Forscher haben Details zur Lücke veröffentlicht, und Oracle hat bereits ein Update für das OpenJava Development Kit bereitgestellt. Java ist eine der am weltweit am häufigsten genutzten Programmiersprachen. Die Lücke ist relevant, da sie potenziell zu schwerwiegenden Sicherheitsproblemen führen kann. Es gibt bisher keine Berichte über erfolgreiche Angriffe.
+
+*Java · Sicherheitslücke · Programmiersprache · Update · Angreifer*
+
+#### DNA-Auswertung von Wahlen ohne Berührung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
+
+`Biologie & Evolution` **Wissenschaftler gewinnen DNA von Wahlen aus Atemwolken, um Erbgut zu analysieren.**
+
+Ein Team der St. Andrews University hat erfolgreich das komplette Erbgut von Wahlen aus Atemwolken gewonnen, ohne die Tiere dabei zu berühren. Dabei haben sie mit einer Drohne Blasen von Buckelwahlen entflogen und die in den Atemwolken enthaltenen Schleimtröpfchen aufgenommen. Aus diesen konnten sie die DNA der Wale extrahieren und analysieren. Dieses Verfahren ist eine Innovation, da bisher Biopsy-Pfeile notwendig waren. Es könnte Artenschützern helfen, die Gesundheitverwandtschaft und Inzucht von Wahlbeständen zu erfassen. Zudem könnten mit diesem Verfahren Erkenntnisse zum Mikrobiom, Krankheitserregern und hormonellen Zustand der Wale gewonnen werden.
+
+*Wahlen · DNA · Erbgut · Atemwolken · Drohne*
+
+#### Große Studie zur Verboten von Social Media
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
+
+`Gesellschaft & Politik` **Die Wellcome-Stiftung startet eine Studie zur Wirkung von Social Media-Verbots für Kinder.**
+
+Die britische Wellcome-Stiftung startet eine große Studie zur Wirkung von Social Media-Verbots für Kinder unter 16 Jahren. Die britische Regierung plant, im kommenden Frühjahr die Nutzung von Social Media wie Instagram, YouTube, TikTok, Snapchat und Facebook für Kinder unter 16 Jahren zu verbieten. Die Wellcome-Stiftung fördert zehn Studienprojekte mit umgerechnet 11 Millionen Euro, um Daten von mehr als 300.000 jungen Menschen zu sammeln. Die Studien sollen psychische Gesundheit, Schlaf und Bewegung vor und nach der Einführung des Social Media-Verbots erforschen. Es gibt bisher kaum belastbare Belege dafür, inwieweit solche Verbote tatsächlich etwas bewirken. Experten sehen in dieser Studie eine einmalige Gelegenheit, die Wirkung solcher Beschränkungen im großen Maßstab wissenschaftlich zu erfassen.
+
+*Social Media · Verbote · Studie · Wellcome-Stiftung · Kinder*
+
+#### Entwicklung des kleinsten Laser der Welt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
+
+`Physik` **Wissenschaftler haben den kleinsten Laser der Welt entwickelt, der nur 100 Nanometer misst.**
+
+Wissenschaftler haben den kleinsten Laser der Welt entwickelt, der nur 100 Nanometer misst und tiefrotes Laserlicht mit einer Wellenlänge von 730 Nanometern aussendet. Das Bauteil besteht aus dem Halbleiter Indiumphosphid auf einer Goldoberfläche. Die Entwicklung basiert auf einem Effekt, bei dem Licht freie Elektronen im Metall kollektiv zum Mitschwingen anregt, sogenannte Plasmonen. Diese können das Licht auf engstem Raum bündeln. Dieser Laser im Nanoformat ist eine wichtige Erweiterung der physikalischen Grenzen der Miniaturisierung. Die Forschung könnte zu weiteren technologischen Fortschritten führen.
+
+*Laser · Nanoformat · Plasmonen · Miniaturisierung*
+
+#### Voyager 1 erreicht einen Lichttag von der Erde
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
+
+`Astronomie & Raumfahrt` **Raumsonde Voyager 1 ist seit heute einen Lichttag von der Erde entfernt.**
+
+Die Raumsonde Voyager 1 ist seit heute einen Lichttag von der Erde entfernt, was bedeutet, dass sie rund 25,9 Milliarden Kilometer von der Erde entfernt ist. Das hat die US-Raumfahrtbehörde NASA mitgeteilt. Voyager 1 wurde 1977 mit dem Ziel gestartet, die Planeten Jupiter und Saturn zu erkunden. Die ursprünglich fünfjährige Mission war ursprünglich auf fünf Jahre ausgelegt. Voyager 1 ist der erste von Menschen gebaute Objekt, der so weit von der Erde entfernt ist. Die Raumsonde hat bereits mehrere wichtige wissenschaftliche Beobachtungen gemacht, einschließlich der Entdeckung von Magnetfeldern und Strahlung in der Heliosphäre.
+
+*Voyager 1 · Raumsonde · Lichttag · Entfernung*
+
+#### Flugroboter in Biologie & Evolution
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/landung-auf-der-sonnenblume-flugroboter-im-bienenformat-100.html)
+
+`Biologie & Evolution` **Künstliche Insekten können autonom fliegen und potenzielle Anwendungen in Gewächshäusern und Katastrophenhilfe eröffnen.**
+
+Ein US-Team präsentierte einen autonom fliegenden Roboter-Insekten, der 330 Mal pro Sekunde seine Flügel schlägt. Entwickelt am MIT, ist der Roboter 1,29 Gramm schwer und tragt drei Sensoren. Er wurde in einem Parkour getestet und landete auf einer Sonnenblume. Die Anwendung in Gewächshäusern und Katastrophenhilfe ist erwartet, aber autonomie und Batterieintegrierung sind noch zu überwindende Herausforderungen.
+
+> **Merke:** 330 Mal pro Sekunde schlagen ihre vier Flügel auf und ab.
+
+*Roboter-Insekten · autonomes Fliegen · Gewächshäuser · Katastrophenhilfe*
+
+#### Gebirge als Evolutionsschub
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hohe-berge-wie-mount-everest-co-die-evolution-beschleunigten-100.html)
+
+`Geowissenschaften` **Gebirgsentstehung führte zu einem erhöhten chemischen Input in die Atmosphäre und Ozeane, was die Evolution beschleunigte.**
+
+Geologen haben herausgefunden, dass die Entstehung von Gebirgen zu einer erhöhten Verfügbarkeit chemischer Elemente führte, die für das Leben notwendig sind. Diese Theorie wurde von Fachleuten der Erpilung für Erdwissenschaften der Rijksuniversiteit Utrecht vorgeschlagen. Sie basiert auf der Analyse der Erdgeschichte und der chemischen Veränderungen, die mit der Bergfaltung einhergehen. Diese Erkenntnisse könnten die Evolution und die Entwicklung des Lebens auf anderen Planeten erklären. Allerdings ist der Mars, der ohne Platten-Tektonik ist, ein Beispiel dafür, dass diese Verbindung nicht immer besteht.
+
+*Gebirgsentstehung · Evolution · Sauerstoffkatastrophe · Bergfaltung*
+
+#### Musik und autobiografische Erinnerungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/musik-verbindet-wie-wir-uns-an-songs-erinnern-100.html)
+
+`Psychologie & Neurowissenschaft` **Bekannte Pop-Songs wecken ähnliche Erinnerungen bei verschiedenen Menschen.**
+
+Ein Forschungsteam der Princeton University untersuchte, ob bekannte Pop-Songs bei verschiedenen Studierenden ähnliche Erinnerungen hervorrufen. 233 Teilnehmer, im Alter von 18 bis 23 Jahren, wurden mit Ausschnitten aus 30 Chart-Hits aus ihrer Jugend oder der ihrer Eltern konfrontiert. Die Teilnehmenden beschrieben ihre Erinnerungen, die von unglaublich detailliert bis schlicht variierten. Die Studie zeigte, dass viele Teilnehmer ähnliche Situationen und Erfahrungen mit denselben Liedern assoziierten, was auf soziale Normen und geteilte Erfahrungen zurückzuführen ist. Die Ergebnisse sind jedoch auf eine spezielle Gruppe beschränkt und können nicht verallgemeinert werden. Dies zeigt, dass autobiografische Erinnerungen stark kulturell geprägt sind.
+
+*Musik · Erinnerungen · Autobiografie · Kognition · Soziale Normen*
+
+#### Gezeitensperrwerke als Schlüssel für Aale
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/artenschutz-hilfe-fuer-den-europaeischen-aal-100.html)
+
+`Ökologie & Artenvielfalt` **Öffnung von Gezeitensperrwerken während der Flut verbessert die Überlebenschancen von Aalen.**
+
+Isak-Familiens Forschung im Belgischen Forschungsinstitut für Natur und Wald in Brüssel zeigte, dass die Öffnung von Gezeitensperrwerken während der Flut 200-mal mehr Aale durch die Tore gelangen lässt, als bei geschlossenen Toren. Dies verbessert die Überlebenschancen der Aale, die an den Gezeitensperrwerken hängen. Die Methode wurde in den letzten zehn Jahren getestet und hat sich als sehr erfolgreich erwiesen. Diese Ergebnisse sind relevant, da sie eine mögliche Lösung für die Schutzbedürfnisse der Aale in Flüssen bieten. Eine Einschränkung besteht darin, dass nicht alle Tore gleichzeitig geöffnet werden können, da dies die Flussströmung beeinträchtigen könnte.
+
+*Aale · Gezeitensperrwerke · Flussströmung · Überleben*
 
 #### Europäischer Aal: Gezeitensperrwerke als Hindernis
 
@@ -735,6 +1052,100 @@ Ein Team am MIT hat einen Roboterlibelle entwickelt, der autonom fliegen kann, i
 
 ### Dienstag, 17. November 2026
 
+#### Sandkorngröße als Windgeschwindigkeitsmesser
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-17-11-100.html)
+
+`Geowissenschaften` **Dünenkorngrößen lassen auf Windgeschwindigkeiten schließen, die sie formten.**
+
+Ein internationales Team hat in PNAS gezeigt, dass Sandkorngrößen von Dünen Rückschlüsse auf die Windgeschwindigkeiten zulassen, die sie formten. Dies gilt sowohl für den Mars als auch für Erde. Die Methode könnte zur Bestimmung der Windgeschwindigkeiten in der Vergangenheit verwendet werden, was wertvolle Informationen über die Atmosphäre früherer Planeten liefert. Die Ergebnisse sind relevant für die Klimaforschung und die Modellierung der Planetenatmosphäre. Es gibt jedoch keine direkte Messung der Windgeschwindigkeiten, sondern nur eine Schätzung basierend auf der Sandkorngröße.
+
+*Dünen · Sandkorngröße · Windgeschwindigkeit · Mars*
+
+#### Seehundbestand im Wattenmeer sinkt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-17-11-100.html)
+
+`Ökologie & Artenvielfalt` **Die Seehundpopulation im Wattenmeer nimmt weiter ab.**
+
+Im August 2026 wurden 23.150 Seehunde im Wattenmeer gezählt, was 3% weniger als im Vorjahr ist. Zudem wurden 12% weniger Jungtiere gezählt. Die Ursachen für den Rückgang sind weiterhin unklar. Die Daten stammen von dem gemeinsamen Wattenmeersekretariat in Wilhelmshaven. Die Bestände sind nach früheren Erhebungen als hoch angesehen, aber der langfristige Rückgang ist beunruhigend. Es gibt keine direkten Maßnahmen zur Erklärung der Ursachen, aber es wird weiterhin untersucht.
+
+*Seehunde · Wattenmeer · Bestand · Rückgang*
+
+#### Wetterextreme fordern immer mehr Opfer
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-17-11-100.html)
+
+`Klima & Atmosphäre` **Wetterextreme verursachen weltweit jährlich Hunderttausende von Todesfällen.**
+
+German Watch hat einen Klimarisikoindex veröffentlicht, der zeigt, dass weltweit in den vergangenen 30 Jahren mehr als 900.000 Menschen durch Wetterextreme wie Stürme, Hitzewellen und Überflutungen gestorben sind. Im vergangenen Jahr wurden fast 35.000 Tote, mehr als 100 Millionen Betroffene und Schäden in Höhe von 158 Milliarden US-Dollar gemeldet. Die schwersten Betroffenen sind Länder in globalen Süden, aber auch EU-Staaten. Die Daten basieren auf 178 Ländern. Es gibt keine spezifischen Maßnahmen zur Verhinderung, aber die Erkenntnisse helfen, die Auswirkungen von Klimawandel zu verstehen.
+
+*Wetterextreme · Todesfälle · Klimawandel · Betroffenheit*
+
+#### Impfantikörper schützen vor SARS-CoV-2-Variante
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-17-11-100.html)
+
+`Medizin & Gesundheit` **Impfung schützt vor der neuen SARS-CoV-2-Variante PIJ 2.1.**
+
+Ein Team vom Deutschen Primatenzentrum hat im Journal of Infection gezeigt, dass die neue SARS-CoV-2-Variante PIJ 2.1 stark an den Rezeptor bindet, der SARS-CoV-2 in menschliche Zellen eintritt. Dennoch werden die Antikörper, die durch die Impfung gebildet werden, die neue Variante wirksam neutralisieren. Die Ergebnisse deuten darauf hin, dass die Impfung vor der neuen Variante schützt. Es könnte jedoch sein, dass sich die Variante weiter mutiert, was die Schutzfähigkeit beeinträchtigen könnte. Die Forschung ist relevant für die Entwicklung von Impfstoffen und die Verständnis der Immunität gegenüber SARS-CoV-2-Varianten.
+
+*SARS-CoV-2 · Impfung · Antikörper · Variante*
+
+#### Neandertaler-Gen beeinflusst Gehirn
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-17-11-100.html)
+
+`Archäologie & Anthropologie` **Ein Neandertaler-Gen beeinflusst das Gehirnvolumen und die psychische Gesundheit.**
+
+Palio Genetica und Nobelpreisträger Swante Pääbo haben eine Neandertaler-Gen-Variante entdeckt, die bei heutigen Menschen das Gehirnvolumen und die psychische Gesundheit prägt. Diese Segment liegt in der Nähe eines Genes für die Hirnentwicklung und sorgt dafür, dass der Hirnbereich mit dem Seezentrum eher klein bleibt. Jedoch erkranken diese Menschen seltener an Anschitzsofrenie. Die Ergebnisse wurden im Fachmagazin PNAS veröffentlicht. Die Forschung ist relevant für die Verständnis der genetischen Abstammung und die Auswirkungen von Neandertaler-Genen auf das menschliche Gehirn. Es gibt jedoch keine direkten Maßnahmen zur Veränderung des Genoms.
+
+*Neandertaler · Gen · Gehirn · psychische Gesundheit*
+
+#### Umwelteinflüsse im Mutterleib und ihre späten Folgen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/spaetfolgen-fuer-die-gesundheit-wie-sich-fruehkindliche-umwelteinfluesse-auswirken-100.html)
+
+`Medizin & Gesundheit` **Umwelteinflüsse während der Schwangerschaft und in den ersten Lebensjahren können langfristige Gesundheitsprobleme verursachen.**
+
+Ein Forscherteam des Barcelona Institute for Global Health untersuchte, wie verschiedene Umwelteinflüsse, wie Rauchen, hoher Fleischkonsum und Feinstaub, zusammenwirken und auf die Gesundheit von Kindern und Jugendlichen einwirken. Sie analysierten Daten von 600 Mutter-Kind-Paaren und fanden Verbindungen zwischen frühen Expositionen und späteren Gesundheitsproblemen. Diese Studie unterstreicht die Bedeutung von Umweltbelastungen in frühen Lebensphasen und deren spätere Auswirkungen, obwohl die Ergebnisse noch nicht allgemeingültig sind.
+
+> **Merke:** Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter.
+
+*Umweltbelastungen · Frühe Lebensphase · Späte Folgen · Gesundheitsprobleme*
+
+#### Kelp kann sich asexuell vermehren
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/nachwuchs-ohne-partner-kelp-kann-sich-asexuell-vermehren-100.html)
+
+`Biologie & Evolution` **Kelp kann sich durch Samenzellen asexuell fortpflanzen, was ungewöhnlich ist.**
+
+Ein Forschungsteam hat festgestellt, dass Kelp, eine braunalgen Art, sich durch Samenzellen asexuell vermehren kann. Dieses Verhalten ist ungewöhnlich, da Samenzellen normalerweise wenig Ressourcen haben. Die Männchen der Kelp besitzen jedoch die genetischen Kapazitäten, sich zu teilen, ähnlich wie weibliche Geschlechtszellen. Dieses Verhalten wurde auf der Ebene der Genexpression untersucht. Die Erkenntnisse sind relevant für die Biologie und Evolution, da Kelp wichtige Habitatbilder sind und eine der fünf Linien im Stammbaum des Lebens sind, die unabhängig voneinander Mehrzelligkeit und komplexe Sexualsysteme entwickelt haben. Die Forscher haben festgestellt, dass über 90% der isolierten Erwachsenen Kelp asexuell formieren konnten, was ein großes Rätsel darstellt, da es keinen offensichtlichen Vorteil für die Art gibt. (Helmholtz Zentrum für Ozeanforschung Kiel)
+
+*Kelp · Asexuelle Vermehrung · Genexpression · Biologie · Evolution*
+
+#### USA könnten ihren masernfreien Status verlieren
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/rueckschritt-beim-infektionsschutz-usa-nicht-mehr-masernfrei-100.html)
+
+`Medizin & Gesundheit` **Die USA könnten ihren masernfreien Status verlieren, da die Impfrate zu niedrig ist.**
+
+Die USA könnten ihren masernfreien Status verlieren, da die Impfrate zu niedrig ist. Dies wurde von der panamerikanischen Gesundheitsbehörde PAHO angekündigt. Die Regularien für den masernfreien Status erfordern eine Impfrate von 95 Prozent, was in den USA nicht erreicht wird. Dies führt zu einem stetigen Anstieg an Maserninfektionen, insbesondere bei Säuglingen, die nicht geimpft werden können. Die Rückkehr der Masern in den USA ist ein Teil eines globalen Trends, da andere Länder wie Kanada und Österreich ebenfalls den Status verloren haben.
+
+*Masern · Impfrate · masernfreies Land*
+
+#### Hyper-Rechenzentren und ihr Energieverbrauch
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/gefraessige-it-energieverbrauch-von-hyperrechenzentren-100.html)
+
+`Energie` **Hyper-Rechenzentren verbrauchen enormen Strom, was zu hohen CO2-Emissionen führt.**
+
+Ein Forschungsteam der Harvard-Universität hat den Stromverbrauch von 400 Hyper-Rechenzentren in den USA zwischen Mai 2024 und April 2025 berechnet. Sie verbrauchen bis zu 100 Terawattstunden pro Jahr, was so viel wie ganze US-Bundesstaaten entspricht. Der Strommix ist entscheidend für die Klimaschädlichkeit, da über die Hälfte der Energie aus fossilen Quellen stammt. Die CO2-Emissionen sind in verschiedenen Regionen stark variierend, was die Bedeutung des Strommix hervorhebt. Diese Studie ist relevant, da Hyper-Rechenzentren immer größer und mehr werden, was zu weiteren Energiebedarf und Klimaschäden führen kann.
+
+> **Merke:** Hyper-Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten
+
+*Hyper-Rechenzentren · Energieverbrauch · Klimaschutz · CO2-Emissionen*
+
 #### Hyper-Rechenzentren und ihre Umweltbelastung
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/rechenzentren-masern-in-den-usa-parthenogenese-100.html)
@@ -772,6 +1183,102 @@ Kelb, eine Art von braunalgen, kann sich ohne Partner für Nachwuchs verwenden, 
 *Parthenogenese · Kelb · braunalgen · Genexpression · Evolution*
 
 ### Freitag, 13. November 2026
+
+#### Weltbevölkerung und Zukunftsperspektiven
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-13-11-102.html)
+
+`Ökologie & Artenvielfalt` **Die Weltbevölkerung wird bis 2080 weiter wachsen, bis sie den Höhepunkt bei 10,3 Milliarden erreicht.**
+
+Eine Studie des Teams um Heinz von Förster vorgestellt 1960 prognostizierte, dass die Weltbevölkerung im Jahr 2026 unendlich groß werden und sich daher selbst auslöschen würde. Die Berechnung basierte auf dem Bevölkerungswachstum, das sich zwischen den Jahren 0 und 1958 immer kürzer gestaltete. Die Prognose wurde jedoch nicht als echte Vorhersage, sondern als Warnung formuliert. Aktuelle Prognosen deuten darauf hin, dass die Weltbevölkerung bis 2080 den Höhepunkt bei 10,3 Milliarden erreichen wird, bevor sie wieder sinken könnte. Diese Prognose wurde in der Fachzeitschrift Science veröffentlicht.
+
+> **Merke:** Die Weltbevölkerung wird bis 2080 den Höhepunkt bei 10,3 Milliarden erreichen.
+
+*Bevölkerungswachstum · Prognose · Weltuntergang*
+
+#### Krügersphäre und menschengemachter Klimawandel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-13-11-102.html)
+
+`Klima & Atmosphäre` **Der menschengemachte Klimawandel bedroht grundlegende Abläufe im Erzsystem, darunter die Krügersphäre.**
+
+Ein internationales Forschungsteam untersuchte die Komponenten des Erzsystems, in denen Wasser in gefrorener Form vorkommt, und kam zu dem Schluss, dass der menschengemachte Klimawandel die Eisschilde, Gewirksgletscher, das Meer, Eis, Permafrost und Schneedecken über ihre Belastungsgrenzen hinaus schädigt. Dies bedroht grundlegende Abläufe im Erzsystem, von denen die Menschheit abhängt. Das Team orientierte sich an dem Konzept der planetaren Grenzen, das bisher neue Bereiche umfasst, und schlug vor, die Krügersphäre zukünftig auch aufzunehmen. Die Krügersphäre ist damit eine weitere Dimension, die berücksichtigt werden muss, um die Auswirkungen des Klimawandels zu verstehen.
+
+> **Merke:** Der menschengemachte Klimawandel schädigt grundlegende Abläufe im Erzsystem, darunter die Krügersphäre.
+
+*Klimawandel · Krügersphäre · Erzsystem*
+
+#### Reform des Befristungsrechts in der Wissenschaft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-13-11-102.html)
+
+`Technik & Informatik` **Der Bundestag hat eine Reform des Befristungsrechts in der Wissenschaft beschlossen, um die Arbeitsbedingungen angehender Wissenschaftler zu verbessern.**
+
+Der Bundestag hat eine Reform des Befristungsrechts in der Wissenschaft beschlossen, um die Arbeitsbedingungen angehender Wissenschaftler zu verbessern. Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge, mit drei Jahren vor einer Promotion und zwei Jahren nach dem Erwerb eines Doktortitels. Das Bundesministerium für Forschung, Technologie und Raumfahrt betonte, dass das Gesetz Mehrverlässigkeit für wissenschaftliche Karrieren schafft. Diese Reform soll den Arbeitsbedingungen in der Wissenschaft verbessern und die Stabilität von wissenschaftlichen Karrieren erhöhen.
+
+> **Merke:** Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge.
+
+*Befristungsreform · Wissenschaft · Karrieren*
+
+#### Genetische Verwandtschaft des Hantavirus
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-13-11-102.html)
+
+`Medizin & Gesundheit` **Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren.**
+
+Ein internationales Forschungsteam untersuchte die Erbgutsequenzen des Hantavirus und verglich sie mit älteren Proben aus Südamerika. Demnach gibt es eine enge genetische Verwandtschaft zwischen dem Hantavirus und Viren, die 2018 in Argentinien nachgewiesen worden waren. Die genaue Ursache des Ausbruchs des Hantavirus auf dem Kreuzfahrtsschiff Hondius ist jedoch weiter ungeklärt. Die Krankheitsausbrüche in Patagonien lagen zu weit vor der Inkubationszeit des Virus, um eine direkte Verbindung herzustellen. Die Forscher vermuten, dass es zu einer unentdeckten Zwischeninfektion oder infiziertes Nage-Tiere als blinde Passagiere mit gereist sein könnte.
+
+> **Merke:** Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren.
+
+*Hantavirus · Genetische Verwandtschaft · Viren*
+
+#### Start von Starship
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-13-11-102.html)
+
+`Astronomie & Raumfahrt` **Starship soll morgen vom Weltraumbahnhof Starbase zu einem weiteren Testflug starten.**
+
+Das US-Raumfahrtunternehmen SpaceX plant den Start der Riesenrakelle Starship vom Weltraumbahnhof Starbase zu einem weiteren Testflug. Starship ist die größte, jemals gebaute Rakete mit einer Höhe von 120 Metern, davon ist die untere Stufe der etwa 70 Meter hohe Booster superheavy und die obere Stufe 50 Meter hoch. Der Testflug soll mit Greifarmen beide Raketenstufen wieder aufgefangen werden. Starship soll mit diesem Testflug die ersten Schritte in Richtung kommerzieller Raumfahrt machen und die Entwicklung von zukünftigen Raumfahrtsystemen vorantreiben.
+
+> **Merke:** Starship ist die größte, jemals gebaute Rakete mit einer Höhe von 120 Metern.
+
+*Starship · Raumfahrt · Testflug*
+
+#### Papierfasern aus einjährigen Pflanzen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/recycling-papierfasern-aus-stroh-hanf-und-banane-100.html)
+
+`Chemie & Materialien` **Papierfasern aus Stroh und anderen einjährigen Pflanzen können die Nachfrage nach Holz reduzieren.**
+
+Ein Unternehmen in Baden-Württemberg entwickelt Papierfasern aus Stroh und anderen einjährigen Pflanzen, um die Nachfrage nach Holz zu reduzieren. Das Verfahren, Dampf-Schockentspannung, erlaubt es, Fasern aus Pflanzen zu gewinnen, die innerhalb eines Jahres wachsen. Das Material wird in einem Kochkessel gekocht, um die Fasern zu lösen, und dann durch Expansion auseinandergerissen. Das Unternehmen hat mehrere Anlagen in Deutschland, die dezentral eingesetzt werden können. Dieser Ansatz könnte die Papierproduktion nachhaltiger machen, indem es den Bedarf an langwachsenden Bäumen verringert.
+
+> **Merke:** Das Kochen alleine bringt kein Fasermaterial, das einem Zellstoff entspricht.
+
+*Papierfaser · Stroh · Dampf-Schockentspannung · Nachhaltigkeit · Holzersatz*
+
+#### Soziale Veränderungen bei asiatischen Elefanten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sozialer-kipppunkt-wenn-elefantengesellschaften-zerfallen-100.html)
+
+`Ökologie & Artenvielfalt` **Elefantengruppen in Sri Lanka zerfallen, da sie schwache soziale Bindungen verlieren.**
+
+Forscher beobachteten, dass die soziale Struktur der asiatischen Elefanten in Sri Lanka zwischen 2006 und 2012 verändert wurde. Die Weibchen bildeten größere Gruppen, um in der Trockenzeit zu überleben, aber mit der Zeit wurden diese Gruppen kleiner und die sozialen Beziehungen schwächer. Diese Veränderungen wurden durch Netzwerkanalysen und 12 Jahre Beobachtungen bestätigt. Die Forscher sprechen von einem möglichen sozialen Kipppunkt, da Elefanten Schwierigkeiten haben, neue soziale Beziehungen aufzubauen. Diese Veränderungen sind besonders bedeutsam, da die Elefanten in Sri Lanka anders als afrikanische Savannenelefanten keine festen Familienverbände haben. Die Studie wurde von der University of California San Diego und der University of Cincinnati durchgeführt.
+
+*Elefanten · Sri Lanka · soziale Struktur · Kipppunkt*
+
+#### Der Polarwirbel und sein Einfluss auf das Wetter
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/eisig-oder-mild-wie-der-polarwirbel-unser-winterwetter-beeinflusst-100.html)
+
+`Klima & Atmosphäre` **Der Polarwirbel ist besonders schwach, was die Wahrscheinlichkeit für kaltes Wetter erhöht.**
+
+Der stratospherische Polarwirbel ist aktuell sehr schwach, was seit den 1950er Jahren nicht mehr der Fall war. Atmosphärenphysiker vom Alfred-Wegener-Institut untersuchen, ob das El Nino eine Rolle spielt. Die Wahrscheinlichkeit für kaltes Wetter ist erhöht, aber es ist schwierig, konkretes Wetter vorherzusagen. Der Zusammenbruch des Polarwirbels hat keinen direkten Einfluss auf den Winterdauer oder den Übergang zum Frühling.
+
+> **Merke:** Polarwirbel ist sehr schwach seit den 1950er Jahren
+
+> **Merke:** Wahrscheinlichkeit für kaltes Wetter erhöht
+
+*Polarwirbel · Wettervorhersage · El Nino*
 
 #### Polarwirbel und kommendes Winterwetter
 
@@ -815,6 +1322,110 @@ Weltuntergangsprophezeiungen sind nicht neu und haben sich in verschiedenen Kult
 
 ### Donnerstag, 12. November 2026
 
+#### Schlafenszeiten und psychische Gesundheit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-12-11-102.html)
+
+`Medizin & Gesundheit` **Schwankende Schlafenszeiten korrelieren mit erhöhter psychischer Belastung.**
+
+Eine Studie der Universität von Kalifornien untersuchte 23.000 Menschen über mehrere Monate und fand, dass stärkere Schwankungen in den Schlafenszeiten mit erhöhter Wahrscheinlichkeit für psychische Probleme verbunden sind. Die Schwankungsbreite von 1,5 Stunden hatte einen signifikanten Effekt. Die Studie belegt nur eine Korrelation und nicht Kausalität. Dies bedeutet, dass unregelmäßige Schlafzeiten möglicherweise eine Folge oder Ursache seelischer Krisen sein können.
+
+> **Merke:** Schwankungsbreite von 1,5 Stunden hatte signifikanten Effekt.
+
+*Schlaf · Depressionen · Ängste · Korrelation*
+
+#### Existenz des Rings um das Schwarze Loch in M87
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-12-11-102.html)
+
+`Astronomie & Raumfahrt` **Das leuchtende Ring um das Schwarze Loch in M87 existiert.**
+
+Ein neues KI-unterstütztes Verfahren hat die Existenz des leuchtenden Rings um das Schwarze Loch in der Galaxie M87 bestätigt. Die australische Forschungsbehörde Syro hat die gleichen Beobachtungsdaten mit einem neuen Verfahren ausgewertet und kam zu dem Schluss, dass die Ringstruktur real ist und kein Bildfehler ist. Dies ist ein wichtiger Bestandteil der Theorie der Schwarzen Löcher und unterstützt die Vorstellung, dass das Schwarze Loch einen leuchtenden Ring umgeben kann.
+
+> **Merke:** Ringstruktur von M87 existiert und kein Bildfehler.
+
+*Schwarzes Loch · Galaxie M87 · Kontinuumserstrahlung*
+
+#### Hyperparasiten bei Meeltau-Pilzen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-12-11-102.html)
+
+`Biologie & Evolution` **7% der Meeltau-Pilze sind von einem Hyperparasit befallen.**
+
+Eine Studie der North Carolina State University hat ergeben, dass 7% der Meeltau-Pilze von einem mikroskopisch kleinen Hyperparasit namens Ampelomyces befallen sind. Dies ist unerwartet häufig, da Ampelomyces hochspezialisiert ist. Die Forscher analysierten historische Pflanzenproben aus 150 Jahren und fanden, dass dieser Hyperparasit häufiger vorkommt, als bisher angenommen. Dies könnte in Zukunft helfen, Meeltau-Pilze gezielt biologisch zu bekämpfen.
+
+> **Merke:** 7% der Meeltau-Pilze sind von Ampelomyces befallen.
+
+*Hyperparasiten · Meeltau-Pilze · Ampelomyces*
+
+#### Genetische Abgrenzung von Berliner Eichhörnchen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-12-11-102.html)
+
+`Ökologie & Artenvielfalt` **Genetische Abgrenzung von Eichhörnchen in verschiedenen Grünflächen in Berlin.**
+
+Forscher des Leibniz Instituts für Zoo- und Wildtierforschung haben das Erbgut von mehr als 100 Eichhörnchen aus einem Park, einem Friedhof und einem Wald am Stadtrand Berlins verglichen. Obwohl die genetische Vielfalt unter den Nagern hoch ist, zeigen sich erste genetische Abgrenzungen, die durch die isolierte Lage der Grünflächen zustande kommen. Diese Ergebnisse deuten darauf hin, dass die Eichhörnchen in den verschiedenen Grünflächen sich langfristig weiter voneinander abgrenzen könnten.
+
+> **Merke:** Erste genetische Abgrenzung von Eichhörnchen in verschiedenen Grünflächen in Berlin.
+
+*Eichhörnchen · Genetische Abgrenzung · Stadtbewohner*
+
+#### Fehlschlag der WHO bei Tuberkulose-Kampagne
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-12-11-102.html)
+
+`Medizin & Gesundheit` **Die WHO hat ihre Etappenziele im Kampf gegen Tuberkulose deutlich verfehlt.**
+
+Die Weltgesundheitsorganisation (WHO) hat ihre Etappenziele im Kampf gegen Tuberkulose verfehlt. Im Jahr 2025 erkrankten weltweit rund 10,6 Millionen Menschen an Tuberkulose, was eine Neuerkrankungsrate von 14% sinken lässt. Die WHO hatte jedoch 50% weniger Fälle anvisiert. Der Rückgang der Todesfälle um 35% hängt hinter den Plänen hinterher, und der Meilenstein wurde erst mit fünf Jahren Verspätung erreicht. Die WHO muss ihre Strategie überdenken, um die Ziele für die Bekämpfung der Tuberkulose-Epidemie zu erreichen.
+
+> **Merke:** 50% weniger Fälle anvisiert, 35% Rückgang der Todesfälle, 5 Jahre Verspätung bei Meilenstein.
+
+*Tuberkulose · WHO · Bekämpfung*
+
+#### Akrobatische Bewegungen in hydraulisch angetriebenen Maschinen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/akrobatischer-kompaktlader-ki-fuer-autonome-baumaschinen-100.html)
+
+`Technik & Informatik` **Ein Kompaktlader wurde mit akrobatischen Bewegungen ausgestattet, um seine Effizienz zu verbessern.**
+
+Ein Team der ETH Zürich hat einen Kompaktlader mit akrobatischen Bewegungen ausgestattet, um seine Beweglichkeit zu verbessern. Dies wurde durch das Reinforcement Learning erreicht, eine Technik, die in der Regel auf elektrisch angetriebenen Robotern angewendet wird. Die Studie zeigt, dass auch hydraulisch angetriebene Maschinen mit komplexen Bewegungen kontrolliert werden können, was neue Anwendungsmöglichkeiten in der Baubranche eröffnet. Die Hauptkontribution des Papers liegt in der erfolgreichen Übertragung von Simulationen auf den realen Kompaktlader.
+
+> **Merke:** Die Simulation wurde so gestaltet, dass sie dem realen Verhalten der Maschine sehr nahekommt.
+
+*Reinforcement Learning · hydraulische Maschinen · akrobatische Bewegungen · Kompaktlader · Baumaschinen*
+
+#### Kakteen unter extremen Hitzebedingungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hitzestress-der-klimawandel-bedroht-sogar-kakteen-100.html)
+
+`Ökologie & Artenvielfalt` **Kakteen könnten durch den Klimawandel erhebliche Lebensraumverluste erleiden.**
+
+Eine Studie im Fachmagazin Nature untersuchte die Auswirkungen des Klimawandels auf Kaktäen. Die Forscher analysierten knapp 650.000 Funddaten von Kaktäenarten aus Nord-, Mittel- und Südamerika. Sie berechneten, wie sich die klimatisch günstigen Gebiete bis zum Ende des Jahrhunderts verändern könnten. Dabei konnten sie feststellen, dass bis zu 85 Prozent der untersuchten Kaktäenarten einen Teil ihrer möglichen Lebensräume verlieren könnten, wenn sie sich nicht ausbreiten können. Die Studie wurde durch die Universität Arizona durchgeführt und berücksichtigte historische Klimadaten sowie mögliche Phasen extremer Dürre. Die Forschung wurde mit Modellierungsmethoden durchgeführt und ist relevant, da sie die Bedeutung extremer Dürren hervorhebt, die bisher unterschätzt wurden. Es bleibt unklar, ob die Ergebnisse auf andere Arten übertragen lassen.
+
+*Kakteen · Klimawandel · extreme Dürre · Lebensraumverlust*
+
+#### Alternativer Maßstab für Adipositas
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/adipositas-forschende-schlagen-alternative-zu-bmi-vor-100.html)
+
+`Medizin & Gesundheit` **Ein neuer Maßstab berücksichtigt Körperfett und klinische Folgen.**
+
+Eine Studie in der Fachzeitschrift Nature vorgestellt eine alternative Definition des Bodymass-Index (BMI), um Übergewicht und Adipositas differenzierter zu betrachten. Die neue Methode kombiniert den BMI mit Maßbandmessungen um Hüfte und Teile, um das Körperfett zu berücksichtigen. Darüber hinaus wird untersucht, ob klinische Folgen wie Bluthochdruck oder Knieatrose vorhanden sind. Dies ermöglicht eine klare Trennung zwischen präklinischer und klinischer Adipositas. Die Studie basiert auf einer Analyse von über 800.000 Menschen und zeigt, dass die neue Definition besser das Risiko für gesundheitliche Probleme identifiziert. Die Erweiterung des BMI könnte die Finanzierung von Behandlungen beeinflussen, da der Konsens darüber nicht vollständig ist.
+
+> **Merke:** 800.000 Menschen untersucht
+
+*BMI · Adipositas · Körperfett · Klinische Folgen*
+
+#### 3D-Karte des Kosmos durch Euklid
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/inventur-des-universums-esa-teleskop-euclid-praesentiert-3d-karte-des-kosmos-100.html)
+
+`Astronomie & Raumfahrt` **Euklid hat 1,7 Millionen Gigabyte Daten über 900 Millionen Galaxien gesammelt.**
+
+Das Europäische Weltraumteleskop Euklid hat im ersten Jahr 1,7 Millionen Gigabyte Daten gesammelt, darunter 900 Millionen Galaxien, von denen 100 Millionen ihre Entfernung genau vermessen wurden. Diese Daten bilden das Fundament für eine 3D-Karte des Kosmos, die die Position, Entfernung und Aussehen von einer Milliarde Galaxien erfassen soll. Die ESA veröffentlichte diese Daten, um die sichtbare Materie und dunkle Komponenten des Universums zu erforschen, insbesondere die dunkle Materie und die dunkle Energie, die die sichtbaren Galaxien beeinflussen. Die Daten sind frei zugänglich, was eine wertvolle Ressource für die wissenschaftliche Gemeinschaft darstellt.
+
+*Euklid · Galaxien · 3D-Karte · dunkle Materie · dunkle Energie*
+
 #### 3D-Karte des Universums durch Euklid
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/3d-karte-des-universums-bmi-alternative-akrobatische-baumaschinen-100.html)
@@ -857,6 +1468,130 @@ Eine Studie in der aktuellen Ausgabe von Science Robotics beschreibt, wie ein Ko
 
 ### Mittwoch, 11. November 2026
 
+#### Schimpansen lernen Kommunikationsregeln
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-11-11-102.html)
+
+`Biologie & Evolution` **Schimpansen lernen, wann bestimmte Laute angebracht sind, von erwachsenen Artgenossen.**
+
+Eine Studie französischer Forscher im Fachblatt PNAS hat gezeigt, dass wilde Schimpansen bestimmte Laute nur bei der Fellpflege prusten, während verwaiste Jungtiere dies auch in anderen Situationen tun. Die Nutzung dieser Laute wird durch die Anwesenheit erwachsener Tiere eingeschränkt. Diese Erkenntnis gehört zum
+
+*Kommunikation · Schimpansen · Lernen*
+
+#### Blutest für Eierstockkrebs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-11-11-102.html)
+
+`Medizin & Gesundheit` **Ein RNA-Molekül namens Tustroma kann als Biomarker für Vorstufen von Eierstockkrebs dienen.**
+
+US-Forscher haben im Blut von Frauen mit einer bestimmten Vorstufe von Eierstockkrebs im Eileiter ein RNA-Molekül namens Tustroma entdeckt. Laut dem Fachmagazin Nature Meds kann Tustroma als Biomarker dienen, um mikroskopisch kleine Zellveränderungen im Eileiter zu erkennen, die als Ursprung aggressiver Fälle von Eierstockkrebs gelten. Diese Erkenntnis gehört zum
+
+*Eierstockkrebs · Biomarker · Tustroma*
+
+#### Mangarnknollen im Pazifik
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-11-11-102.html)
+
+`Ökologie & Artenvielfalt` **Mangarnknollen im Pazifik bieten Lebensraum für zahlreiche winzige Tiere.**
+
+Ein Team des Bremer Forschungszentrums Marum hat 244 Mangarnknollen im Pazifik untersucht und fand darin zahlreiche winzige Tiere, darunter Fadenwürmer und kleine Krebse. Die Gemeinschaften auf den Knollen unterscheiden sich deutlich von denen im ansonsten weichen Schlamm und Meeresgrund der Tiefsee. Diese Erkenntnis ist wichtig für mögliche Tiefseebergbau und gehört zum
+
+*Mangarnknollen · Ökologie · Tiefsee*
+
+#### Frühmenschen sammeln Souvenirs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-11-11-102.html)
+
+`Archäologie & Anthropologie` **Frühmenschen sammelten Erinnerungsstücke, was die Entwicklung des autobiografischen Gedächtnisses und des Selbstbewusstseins mitgeprägt haben könnte.**
+
+Forschende der Universität Tel Aviv haben Funde aus der Kesem-Höhle und dem Sachnintal in Israel untersucht, darunter bunte Kiesel ohne praktischen Nutzen und wenig genutzte Feuersteinwerkzeuge. Diese Funde deuten darauf hin, dass Frühmenschen Erinnerungsstücke sammelten, was die Entwicklung des autobiografischen Gedächtnisses und des Selbstbewusstseins mitgeprägt haben könnte. Diese Erkenntnis gehört zum
+
+*Frühmenschen · Sammeln · Gedächtnis*
+
+#### Unberührte Atolle im Pazifik
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-11-11-102.html)
+
+`Ökologie & Artenvielfalt` **Atolle Bika und Bokak sind weit von anderen Landmassen entfernt und unberührt vom Menschen.**
+
+Meeresökologen der Universität Hawaii haben die Atolle Bika und Bokak im Pazifik untersucht und fanden darin große Seevogelkolonien, nistende Meeresschildkröten und eine außergewöhnliche Vielfalt an Riff- und Freivasserfischen. Zwei Fischarten könnten sogar neu für die Wissenschaft sein. Diese Atolle sind weit von anderen Landmassen entfernt und unberührt vom Menschen, was sie zu den am wenigsten vom Menschen beeinflussten Ökosystemen der Erde macht. Diese Erkenntnis gehört zum
+
+*Atolle · Ökologie · Unberührt*
+
+#### Schönes-Wetter-Gesundheitssystem
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/die-naechste-pandemie-kommt-bestimmt-wie-gut-ist-deutschland-vorbereitet-100.html)
+
+`Medizin & Gesundheit` **Das Gesundheitswesen in Krisen zeichnet sich durch unklare Zuständigkeiten und fehlende Infektionsstationen aus.**
+
+Infektiologe Life Erich Sander von der Charité in Berlin beschreibt das Gesundheitswesen als 'Schönes-Wetter-Gesundheitssystem', das im Krisenfall an seine Grenzen stoßen kann. Dies liegt daran, dass Zuständigkeiten oft unklar sind und Infektionsstationen in Krankenhäusern eingespart werden, anstatt eine resiliente Infrastruktur zu investieren. Diese Situation stellt eine Herausforderung für die Vorbereitung auf eine nächste Pandemie dar.
+
+*Krisenmanagement · Infektionsstationen · Zuständigkeiten*
+
+#### Herausforderungen in der Gesundheitsinfrastruktur
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/die-naechste-pandemie-kommt-bestimmt-wie-gut-ist-deutschland-vorbereitet-100.html)
+
+`Medizin & Gesundheit` **Die Infrastruktur des Gesundheitswesens in Deutschland ist weiterhin unvollständig und bedarf einer ständigen Verbesserung.**
+
+Roman Wölfe, Direktor des Instituts für Mikrobiologie an der Universität der Bundeswehr, betont, dass die Infrastruktur des Gesundheitswesens in Deutschland immer noch unvollständig ist und ständig verbessert werden muss. Die Vorbereitung zur Überwachung, Eindämmung und Reaktion auf eine mögliche nächste Pandemie stellt große Herausforderungen dar. Die Bundeswehr hat spezielle Fähigkeiten, die nur punktuell eingesetzt werden können, um die Leistungsfähigkeit des zivilen Gesundheitswesens zu verstärken.
+
+*Infrastruktur · Bundeswehr · Krisenbereitschaft*
+
+#### Gesundheits-Sicherstellungsgesetz des Bundes
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/die-naechste-pandemie-kommt-bestimmt-wie-gut-ist-deutschland-vorbereitet-100.html)
+
+`Medizin & Gesundheit` **Ein Gesundheits-Sicherstellungsgesetz des Bundes soll Verbesserungen bringen, aber bislang ist kein Entwurf vorliegend.**
+
+Ein Gesundheits-Sicherstellungsgesetz des Bundes soll Verbesserungen in der Vorbereitung auf große Katastrophen oder militärische Konflikte bringen. Es sieht vor, Patienten zentral zu verteilen und Ernstfälle regelmäßig zu üben. Der Entwurf war für diesen Sommer angekündigt, aber bislang ist er nicht vorliegend. Die Neufassung des nationalen Pandemie-Plans, der von 2017 datiert ist, wird ebenfalls auf sich warten lassen, obwohl es nach Beginn der Corona-Pandemie durch das Robert-Koch-Institut etwas ergänzt wurde.
+
+*Gesundheits-Sicherstellungsgesetz · Pandemie-Plan · Entwurf*
+
+#### Beobachtung von Erreger-Familien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/die-naechste-pandemie-kommt-bestimmt-wie-gut-ist-deutschland-vorbereitet-100.html)
+
+`Biologie & Evolution` **Fachleute beobachten jetzt ganze Erreger-Familien, um auf neuartige Erreger aufmerksam zu werden.**
+
+Walter Haas, Leiter der Abteilung für Atemwegs-Infektionen am Robert-Koch-Institut, berichtet, dass Fachleute jetzt ganze Erreger-Familien beobachten, um auf neuartige Erreger aufmerksam zu werden. Sie analysieren aktuelle Proben im Labor und sind im Austausch mit Kollegen in anderen Gebieten der Erde. Die Familie der Orte Mücksoviren und die Familie der Corona-Viren sind von besonderer Bedeutung. Diese Beobachtung ist relevant, um auf neue Erreger zu reagieren, die bisher nicht im Fokus standen.
+
+*Erreger-Familien · Orte Mücksoviren · Corona-Viren*
+
+#### Bundeswehr und Infektionsbeobachtung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/die-naechste-pandemie-kommt-bestimmt-wie-gut-ist-deutschland-vorbereitet-100.html)
+
+`Geowissenschaften` **Die Bundeswehr beobachtet weltweit vorherrschende Krankheitskeime, um die Gesundheitssicherheit zu stärken.**
+
+Die Bundeswehr beobachtet weltweit vorherrschende Krankheitskeime, um die Gesundheitssicherheit zu stärken. Roman Wölfe, Direktor des Instituts für Mikrobiologie an der Universität der Bundeswehr, betont, dass die Bundeswehr spezielle Fähigkeiten hat, die nur punktuell eingesetzt werden können, um die Leistungsfähigkeit des zivilen Gesundheitswesens zu verstärken. Diese Beobachtung ist wichtig, um auf neue Erreger zu reagieren, die in anderen Teilen der Welt auftreten könnten.
+
+*Bundeswehr · Infektionsbeobachtung · Gesundheitssicherheit*
+
+#### Neuer Biomarker für nachhaltig längeren Nachweis von GHB
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/k-o-tropfen-neuer-biomarker-koennte-nachweis-verbessern-100.html)
+
+`Medizin & Gesundheit` **Ein neuer Biomarker ermöglicht den Nachweis von Gamma-Hydroxybutter-Säure (GHB) bis zu 28 Stunden nach Einnahme.**
+
+Andreas Steuer vom Institut für Rechtsmedizin der Uni Zürich hat mit seinem Team einen neuen Biomarker entwickelt, der Gamma-Hydroxybutter-Säure (GHB) bis zu 28 Stunden nach Einnahme in Urin und Blut nachweisen kann. Die Forschung basiert auf der Identifikation eines Konjugats von GHB mit Ribose. Die Methode wurde in kontrollierten Studien und rechtsmedizinischen Fällen getestet. Der Biomarker könnte die Nachweiszitese von GHB erheblich verlängern, was die Rechtsmedizin und Kriminalpolizei erheblich verbessern würde. Allerdings sind noch Untersuchungen notwendig, um die Stabilität des Biomarkers in alten Fällen zu bestätigen.
+
+> **Merke:** Nachweis von GHB bis zu 28 Stunden möglich
+
+> **Merke:** Entdeckt durch Konjugat von GHB mit Ribose
+
+*GHB · Biomarker · Rechtsmedizin · Nachweis · Ribose*
+
+#### Kommunikationsflugkörper für arktische Jagd
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kommunikation-in-der-arktis-notrufe-per-satellit-und-luftschiff-100.html)
+
+`Technik & Informatik` **Ein Luftschiff wurde entwickelt, um Satellitennetzwerke in der Arktis zu verbessern.**
+
+Philipp Ferguson, Ingenieur der Universität von Manitoba, hat ein Luftschiff entwickelt, das Satellitensignale verstärkt und an den Boden schickt, um Kommunikation in der Arktis zu verbessern. Das Luftschiff, ein 3 Meter durchmessender Ballon mit Motoren und Sensoren, fliegt 50-60 Meter über den Jägern und ermöglicht es ihnen, auf verschiedene Satelliten-Netze zuzugreifen. Das Projekt wurde mit den Inuit in Chesterfield Inlet zusammengearbeitet, um sicherzustellen, dass die Technik in den Bedingungen der Arktis funktioniert. Die kanadische Regierung unterstützt das Projekt als Teil der Wiedergutmachung gegenüber den kanadischen Ureinwohnern und wegen der militärischen Vorteile. Die Fähigkeit, das Luftschiff zu bauen, kostet 50.000 Dollar, was für einen Inuit-Jäger zu teuer ist.
+
+*Luftschiff · Arktis · Kommunikation · Satelliten · Inuit*
+
 #### Waldbrände in Europa und Kanada
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/waldbraende-arktis-notfaelle-nachweis-k-o-tropfen-100.html)
@@ -893,7 +1628,151 @@ Forscher haben einen neuen Biomarker entdeckt, der GHB im Urin bis zu 28 Stunden
 
 *GHB · Biomarker · Nachweis · Rechtsmedizin*
 
+#### Waldbrände in Europa und Nordamerika
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/statusbericht-waldbraende-extreme-flaechenbraende-in-europa-und-nordamerika-100.html)
+
+`Klima & Atmosphäre` **Waldbrände in Europa und Nordamerika sind extrem geworden, beeinflusst durch Klimawandel.**
+
+Der Bericht über die Feuersaison 2025-2026 in Europa und Nordamerika zeigte, dass diese Regionen besonders betroffen waren. Es wurden 17 Tote gemeldet, mit hohen Verlusten in Spanien und Portugal. Klimawandel vergrößert das Risiko, da trockene Sommer und üppige Frühjahrsvegetation brennbares Material bereitstellen. Forscher warnen, dass die Flächenbrände in Zukunft noch extremer ausfallen könnten, wenn keine Maßnahmen zur Klimaschutz ergriffen werden.
+
+*Waldbrände · Klimawandel · Feuerjahr*
+
 ### Dienstag, 10. November 2026
+
+#### Ameisenkolonien als Superorganismen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-10-11-100.html)
+
+`Biologie & Evolution` **Ameisenkolonien verhalten sich anders als herkömmliche Organismen, indem ihre Reproduktionsrate mit dem Alter steigt.**
+
+Ein internationales Forschungsteam analysierte Daten von fast 3.300 Ameisenkolonien über 30 Jahre. Die Kolonien, die als Superorganismen bezeichnet werden, zeigen eine ungewöhnliche Verhaltensweise, bei der die Reproduktionsrate mit dem Alter steigt, während das Sterberisiko sinkt. Dies liegt daran, dass die Arbeiterinnen kontinuierlich ersetzt werden, sodass der Körper der Kolonie nicht altern kann. Die Kolonien wachsen ihr gesamtes Leben lang, da die Anzahl der Arbeiterinnen zunimmt und dies die Überlebens- und Fortpflanzungschancen erhöht. Diese Erkenntnisse wurden im Fachblatt PNAS veröffentlicht.
+
+*Ameisenkolonien · Superorganismen · Reproduktionsrate · Alter*
+
+#### NASA sucht neue Astronautinnen und Astronauten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-10-11-100.html)
+
+`Astronomie & Raumfahrt` **Die NASA startet eine neue Bewerbungsphase für zukünftige Raumfahrer, um mögliche Flüge zum Mond und Mars vorzubereiten.**
+
+Die US-amerikanische Luft- und Raumfahrtbehörde NASA hat eine neue Runde für zukünftige Raumfahrer eröffnet. Die Bewerbungsphase läuft bis zum 3. Dezember und erfordert US-Staatsbürgerschaft, einen Masterabschluss in einem naturwissenschaftlichen Studienfach, mindestens 3 Jahre Berufserfahrung oder 750 Stunden Flugtraining, sowie einen bestandenen Fitness-Test. Voraussetzungen sind führungsstarke Teamwork- und Kommunikationsfähigkeiten. Bei erfolgreicher Bewerbung könnten Bewerber und Bewerberinnen an Flügen zum Mond und möglicherweise auch Reisen zum Mars teilnehmen.
+
+*NASA · Astronauten · Bewerbung · Raumfahrt*
+
+#### Unsymmetrische Schädel bei Wirbeltieren
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-10-11-100.html)
+
+`Biologie & Evolution` **Einige Wirbeltiere, wie Pottwale, haben asymmetrische Schädel, die spezielle Organe zur Schallproduktion und -ortung beherbergen.**
+
+Paläontologen beschreiben den Fund einer bislang unbekannten Zwerg-Pottwahlart, die vor rund 6 Millionen Jahren lebte. Diese Art besaß einen stark asymmetrischen Schädel mit einem nach unten gebogenen Kopf, wobei beide knöchernen Nasenöffnungen vollständig auf der linken Schädelseite lagen. Dies ist der schiefste bislang bekannte Schädel eines Säugetiers. Die neue Art, mit dem wissenschaftlichen Namen Scarfo Kogia Huachafo, lebte an der Küste des heutigen Perus und war etwa 2,70 m lang. Diese asymmetrischen Schädel sind ein Ergebnis der Evolution, um spezielle Organe zur Schallproduktion und -ortung zu entwickeln.
+
+*Pottwale · Schädel · Asymmetrie · Evolution*
+
+#### Faustkeile als Statussymbol in der Steinzeit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-10-11-100.html)
+
+`Archäologie & Anthropologie` **Einige Faustkeile aus der Steinzeit könnten als Statussymbol oder zur Demonstration von Fähigkeiten verwendet worden sein.**
+
+Ein Team um MedPope vom University College Langton untersuchte mehr als 800 Faustkeile aus sieben britischen Fundorten mithilfe dreidimensionaler Scans. Darunter befanden sich auch 18 Riesenfaustkeile, die über 22 cm lang waren und nicht praktisch waren. Die Analyse zeigt, dass diese Faustkeile möglicherweise als Statussymbol oder zur Demonstration von Fähigkeiten verwendet worden sein könnten. Archäologen können nicht ausschließen, dass sie vor mehr als 300.000 Jahren als solche Funktionen dienten. Diese Erkenntnisse wurden im Journal of Archaeological Science veröffentlicht.
+
+*Faustkeile · Steinzeit · Statussymbol · Fähigkeiten*
+
+#### Malaria-Fälle in Frankfurt: Eingeschleppte Mücken
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/malaria-faelle-in-frankfurt-offenbar-wurden-drei-mal-muecken-eingeschleppt-100.html)
+
+`Medizin & Gesundheit` **Die Malaria-Fälle in Frankfurt stammen wahrscheinlich von dreimal eingeschleppten tropischen Mücken.**
+
+Die Frankfurter Gesundheitsbehörde hat festgestellt, dass die Malaria-Erreger aus Westafrika stammen und in drei getrennte Gruppen einteilen ließen. Bioinformatiker Peter Moris und das Gesundheitsamt vermuten, dass die Mücken mit einem Flugzeug nach Frankfurt gelangt sind. Die Mücken könnten auch in Koffern oder Containern umgestiegen sein. Die Mücken überleben in Deutschland nicht lange, da sie bei Temperaturen unter 20 Grad nicht überleben. Die Gesundheitsbehörde empfiehlt, Ärzte und Krankenhäuser in der Umgebung des Flughafens über die Gefahr zu informieren.
+
+> **Merke:** Mücken können in Koffern oder Containern umgestiegen sein.
+
+*Malaria · Mücken · Flughafen · Tropenmedizin · Genetik · Klimawandel*
+
+#### Energiepreise und ihre Auswirkungen auf die Elektrifizierung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Energie` **Die steigenden Energiepreise drängen die Elektrifizierung voran.**
+
+Die steigenden Öl- und Gaspreise, die aufgrund der Iran-Krise und der Energiekrise zu einem neuen Hochstand gestiegen sind, drängen die Elektrifizierung voran. Dies bezieht sich sowohl auf die Verwendung von Elektroautos als auch auf die Erhöhung des Anteils von Strom in der Energieversorgung. Diese Entwicklung wird als ein Hoffnungsschimmer angesehen, da sie die Energieversorgung in Richtung erneuerbarer Energien lenkt, obwohl die globale Emissionen immer noch sehr hoch sind. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Elektrifizierung · Energiepreise · Erneuerbare Energien*
+
+#### Globale Emissionen und ihre Entwicklung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Klima & Atmosphäre` **Globale Emissionen sind rasant zurückgegangen, trotz weiterhin hoher Werte.**
+
+Die globale Emissionen sind rasant zurückgegangen, was auf die steigenden Energiepreise und den Einsatz neuer klimafreundlicher Technologien zurückzuführen ist. Trotzdem sind die Emissionen immer noch sehr hoch, was bedeutet, dass sie nur um einen kleinen Prozentsatz gesunken sind. Dies wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Globale Emissionen · Klimafreundliche Technologien*
+
+#### Die Rolle der Politik und der Wirtschaft bei der Klimapolitik
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Gesellschaft & Politik` **Politik bremst, aber die Wirtschaft drängt die Elektrifizierung voran.**
+
+Die Klimapolitik ist in der Welt in einer schwierigen Phase, da die Politik zurückzog und die Kritik an Bundeskanzler Merz, der nicht an der COP31-Konferenz teilnimmt, laut wurde. Gleichzeitig drängt die Wirtschaft durch steigende Energiepreise und den Einsatz neuer klimafreundlicher Technologien die Elektrifizierung voran. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Klimapolitik · Elektrifizierung · Wirtschaft*
+
+#### Die Rahmenbedingungen der COP31-Konferenz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Klima & Atmosphäre` **Die COP31-Konferenz in Antalya wird unter schwierigen politischen Bedingungen stattfinden.**
+
+Die COP31-Konferenz in Antalya wird unter schwierigen politischen Bedingungen stattfinden, da die Welt in einer Konfrontationsphase steht und die Klimawandelpolitik nicht das Nummer-1-Thema ist. Trotzdem gibt es positive Aspekte, wie die Hoffnung auf eine wiederholte Teilnahme der USA und die steigenden Energiepreise, die die Elektrifizierung voranbringen. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*COP31 · Antalya · Klimawandel*
+
+#### Die Bedeutung von Klimakonferenzen und ihre Herausforderungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Klima & Atmosphäre` **Klimakonferenzen sind wichtig, aber sie müssen mit politischer Willenskraft und Unterstützung der Industrieländer durchsetzt werden.**
+
+Klimakonferenzen wie die COP31 in Antalya sind wichtig, um die völkerrechtlich verbindlichen Beschlüsse von 2015 konkret umzusetzen. Die Herausforderungen liegen in der politischen Willenskraft und der Unterstützung der Industrieländer, die bisherige Zusagen einhalten müssen. Die Präsidentschaft der COP31-Konferenz wird von der Türkei und Australien übernommen, die selbst stark abhängig von fossilen Energien sind. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Klimakonferenzen · Präsidentschaft · Klimapolitik*
+
+#### Die Rolle von Geld und Finanzierung bei der Klimapolitik
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Klima & Atmosphäre` **Die Finanzierung der Klimapolitik ist ein großes Hindernis, da Industriestaaten ihre Zusagen nicht einhalten.**
+
+Die Finanzierung der Klimapolitik ist ein großes Hindernis, da Industriestaaten ihre Zusagen nicht einhalten. Die USA, einer der größten Geldgeber, haben sich zurückgezogen, was zu einem Riesenvakuum führt. Die UN-Klimakonferenz in Antalya muss trotzdem versuchen, mehr Finanzierung zu generieren, indem sie an die Länder appelliert, die gerade sehr viel Geld machen, oder andere Geldquellen anzapft. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Finanzierung · Klimapolitik · Geld*
+
+#### Initiativen von einzelnen Ländern und Gruppen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/was-kann-die-un-klimakonferenz-in-antalya-leisten-interview-niklas-hoehne-100.html)
+
+`Klima & Atmosphäre` **Kleinere Gruppen können Fortschritte bei der Klimapolitik erzielen, indem sie Vorreiterrolle übernehmen.**
+
+Kleinere Gruppen können Fortschritte bei der Klimapolitik erzielen, indem sie Vorreiterrolle übernehmen. Dies wurde im Kontext der COP31-Konferenz in Antalya von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, betont. Solche Initiativen sind wichtig, um die globale Klimapolitik voranzutreiben, obwohl die Erwartungen an die UN-Klimakonferenz relativ niedrig sind. Diese Entwicklung wurde von Niklas Höne, Klimawissenschaftler und Mitbegründer des New Climate Institute, im Kontext der COP31-Konferenz in Antalya berichtet.
+
+*Initiativen · Klimapolitik · Vorreiter*
+
+#### Weltweite CO2-Emissionen 2026
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/global-carbon-budget-wie-haben-sich-die-co2-emissionen-zuletzt-entwickelt-100.html)
+
+`Klima & Atmosphäre` **Die weltweiten CO2-Emissionen aus fossilen Energieträgern sinken leicht, während der Gesamtausstoß durch Landnutzung gestiegen ist.**
+
+Die CO2-Emissionen aus fossilen Energieträgern werden in diesem Jahr voraussichtlich um 0,4% sinken, während der Gesamtausstoß durch Landnutzung, insbesondere Waldbrände, gestiegen ist. Diese Erkenntnisse stammen aus dem Global Carbon Budget, einem Bericht eines internationalen Forschungsteams, der auf der UN-Klimakonferenz in Antalya vorgestellt wurde. Die Erkenntnisse basieren auf einer Kombination von Modellierung und Messungen. Obwohl der Rückgang der fossilen Emissionen durch den Iran-Krieg und den Fortschritt in der Nutzung von Solar- und Windenergie sowie der E-Mobilität eintritt, sind die CO2-Emissionen insgesamt leicht gestiegen. Diese Entwicklung hat Auswirkungen auf das 1,5- und 2-Grad-Ziel aus dem Paris-Abkommen. Natürliche Senken wie Ozeane und Wälder helfen, CO2 aus der Atmosphäre zu entziehen, aber künstliche Methoden sind derzeit noch sehr begrenzt.
+
+> **Merke:** US-Präsident Donald Trumps Iran-Krieg führte zu einem Rückgang der Energienachfrage weltweit.
+
+*CO2-Emissionen · Global Carbon Budget · Klimakonferenz · Waldbrände · Klimafolgen*
 
 #### Globaler CO2-Budget-Report
 
@@ -932,6 +1811,94 @@ In Frankfurt wurden acht Menschen im Sommer 2026 an Malaria erkrankt, drei davon
 *Malaria · Frankfurt · Flughafen · Parasiten · Westafrika*
 
 ### Freitag, 6. November 2026
+
+#### Cannabiskonsum bei den Sküten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-06-11-102.html)
+
+`Archäologie & Anthropologie` **Die Sküten konsumierten Cannabis, was das älteste bekannte Beispiel für menschlichen Cannabiskonsum ist.**
+
+Forscher haben in Haaren von Skuten-Gräbern in Südrostland Spuren von CBD und THC gefunden, was den Cannabiskonsum dieses Nomadenvolkes belegt. Die Studie wurde im Fachjournal Science veröffentlicht. Die Funde stammen aus Gräbern, die mehr als 4.000 Jahre alt sind. Diese Erkenntnisse sind relevant für die Geschichte des Cannabisspiels und die Kultur der Sküten. Ein Limitierungsaspekt ist, dass weitere archäologische Beweise fehlen könnten.
+
+*Skuten · Cannabis · Archäologie · Gräber*
+
+#### Wirtschaftliche Rendite von Impfstoffen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-06-11-102.html)
+
+`Medizin & Gesundheit` **Die weltweiten Investitionen in Impfstoffe für die Bekämpfung des Coronavirus haben eine hohe Rendite gebracht.**
+
+Gesundheitswissenschaftler aus London haben in einem Fachjournal berichtet, dass jeder Dollar, der in die Entwicklung, Herstellung und Verteilung von Impfstoffen für den Coronavirus investiert wurde, eine Rendite von 60 bis 800 Dollar erzielte. Die Rendite ergab sich aus Einsparungen im weiteren Verlauf der Pandemie, wie z.B. durch die Reduzierung der Anzahl der Krankheitsfälle und der Notfallaufnahmen in Krankenhäusern. Die Analyse basiert auf Daten aus mehr als 170 Ländern weltweit. Diese Studie ist die erste, die so umfassende weltweiten Datensätze verwendet, um die Investitionen in Impfstoffe und ihre Rendite zu untersuchen.
+
+*Impfstoffe · Coronavirus · Rendite · Investitionen*
+
+#### Desinformationen auf Twitter nach der Übernahme durch Elon Musk
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-06-11-102.html)
+
+`Technik & Informatik` **Die Übernahme von Twitter durch Elon Musk hat zu einer Steigerung der Desinformationen zum Ukraine-Krieg geführt.**
+
+Wissenschaftler des Leibniz-Zentrums für Europäische Wirtschaftsforschung in Mannheim und der Universität Rotterdam haben eine Studie durchgeführt, die zeigt, dass die Übernahme von Twitter durch Elon Musk zu einer Steigerung der Desinformationen zum Ukraine-Krieg geführt hat. Viele Accounts, die später Desinformationen verbreiteten, wurden in der Umbruchphase eingerichtet. Die Aktivität dieser Accounts stieg besonders stark an, als Elon Musk die Beschränkungen für Beiträge von staatlich kontrollierten Medien im Frühjahr 2023 aufhob. Diese Narrative, die das russische Regime gerne verbreitet, verbreiteten sich besonders rasch. Diese Erkenntnisse sind relevant für die Analyse der Rolle von Social Media in der Ausbreitung von Falschinformationen.
+
+*Twitter · Desinformation · Ukraine-Krieg · Social Media*
+
+#### Mittagsschlaf in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-06-11-102.html)
+
+`Medizin & Gesundheit` **Nur wenige Menschen in Deutschland machen regelmäßig einen Mittagsschlaf.**
+
+Wissenschaftler des Robert-Koch-Instituts haben eine Umfrage an mehr als 8.000 Menschen in Deutschland durchgeführt, um ihre Schlafgewohnheiten zu erforschen. Nur 45% der Befragten machen mindestens einmal pro Woche einen Mittagsschlaf. Die meisten der Mittagsschläfer kommen ein bis zwei Mal pro Woche dazu, sich mittags hinzulegen. Etwas mehr als 10% der Befragten schaffen es sogar täglich. Diese Erkenntnisse sind relevant für die Gesundheitsforschung und die Analyse von Schlafgewohnheiten in Deutschland. Ein Limitierungsaspekt ist, dass die Umfrage nur telefonisch durchgeführt wurde, was möglicherweise eine Auswahlbias erzeugen könnte.
+
+*Mittagsschlaf · Schlafgewohnheiten · Robert-Koch-Institut*
+
+#### Vögel und Menschen: Akustische Muster im Vergleich
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/akustische-muster-wie-sich-musik-menschliche-sprache-und-vogelgesang-aehneln-100.html)
+
+`Biologie & Evolution` **Forscher haben akustische Muster von Vögeln und menschlicher Sprache verglichen, erkannten Gemeinsamkeiten.**
+
+Eine Studie der McGill University in Montreal verglich die Vielfalt des Vogelgesangs mit der menschlichen Sprache und Musik. 6000 Gesänge von 399 Vögelarten und 52 menschlichen Sprachen wurden analysiert. Gemeinsamkeiten wurden in der Tonhöhe und der Lautproduktion festgestellt. Diese Gemeinsamkeiten könnten biologische Effekte und die Wahrnehmung erklären. Die Studie hilft, die Lücke zwischen Menschen und anderen Tieren zu überbrücken.
+
+> **Merke:** 6000 Gesänge von 399 Vögelarten und 52 menschen Sprachen wurden analysiert.
+
+*Vogelgesang · Menschliche Sprache · Akustische Muster · Forschung · McGill University*
+
+#### Maschinenpsychologie: Eine neue Methode zur Analyse künstlicher Intelligenz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sprachmodelle-maschinen-mit-psychologischen-methoden-untersuchen-100.html)
+
+`Künstliche Intelligenz` **Maschinenpsychologie ermöglicht es, das Verhalten von Sprachmodellen mit psychologischen Tests zu untersuchen, um ihre kognitiven Fähigkeiten besser zu verstehen.**
+
+Maschinenpsychologie ist ein neues Forschungsfeld, das Sprachmodelle mit psychologischen Tests untersucht, um ihre kognitiven Fähigkeiten zu erforschen. Tilo Hagendorf, KI-Forscher an der Universität Stuttgart, betont, dass dies hilft, Phänomene zu verstehen, die nicht durch Trainingsdaten abgebildet sind. Die Methode ist relevant, da sie Erklärungsleistungen in der KI-Forschung ergänzt. Allerdings gibt es Einschränkungen, da man überattribuiert, wenn man Begriffe aus der menschlichen Psychologie auf Maschinen überträgt, ohne empirische Evidenz. Schlagworte: Maschinenpsychologie, KI, Sprachmodelle, Verhalten, Experimente.
+
+*Maschinenpsychologie · Künstliche Intelligenz · Sprachmodelle · Verhalten · Experimente*
+
+#### Klimaerwärmung und ihre Zukunft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/russ-und-methan-wie-die-pariser-klimaziele-kurzfristig-gehalten-werden-koennten-100.html)
+
+`Klima & Atmosphäre` **Die globale Erwärmung könnte bis 2029 über 1,5 Grad Celsius erreichen, aber Methan- und Rußreduzierung könnte die Erwärmung abbremsen.**
+
+Eine aktuelle Studie legt nahe, dass die globale Erwärmung über 1,5 Grad Celsius in den nächsten Jahrzehnten abgebremst werden könnte, wenn der Ausstoß von Methan und Ruß reduziert wird. Anna Kendall aus dem Klimaforschungs- und Politik-Institut Climate Analytics in Berlin hat abgeschätzt, dass die Erwärmung in den nächsten zehn Jahren um 12 Prozent verringert werden könnte, wenn Methan- und Rußemissionen stark reduziert werden. Die Methan-Initiative, eine globale Initiative mit fast 160 Teilnehmern, hat das Ziel, den Ausstoß von Methan im laufenden Jahrzehnt um 30 Prozent zu senken. Allerdings gibt es noch keine Anzeichen dafür, dass fossile Energiekonzerne ihre Methan-Emissionen tatsächlich herunterschrauben. Die Methanreduzierung ist der schnellste Hebel, um die Erwärmung abzubremsen.
+
+> **Merke:** Reduzierung der Methanemissionen könnte den Temperaturanstieg in den nächsten zehn Jahren um 12 Prozent verringern.
+
+*Klimaerwärmung · Methan · Ruß · Erwärmung*
+
+#### Transmutationsforschung als Alternative zum Atommüll-Lager
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atommuell-als-energiequelle-sachsen-plant-neuen-forschungsreaktor-100.html)
+
+`Energie` **Ein neuer Forschungsreaktor soll Atommüll zu weniger gefährlichen Abfallprodukten verarbeiten.**
+
+Ein sächsisches Forschungsteam plant einen Reaktortyp, der Atommüll regelrecht verbrennt und damit entschärft, ohne den Müll zuvor aufzuarbeiten. Dieser Prozess soll Energie erzeugen und eine Alternative zum Atommüll-Lager darstellen. Die TU Dresden hat eine Machbarkeitsstudie vorgelegt, um offene Fragestellungen zu identifizieren, wie Materialkorrosion und die Herkunft des Brennstoffes. Das Projekt ist teuer und politisch umstritten, da es eine Entscheidung des Bundes bedarf.
+
+> **Merke:** 2015 verließ Bruno Merck Deutschland und ging an die Uni Liverpool.
+
+> **Merke:** Der Reaktor soll Strom für 300 Jahre für Deutschland erzeugen.
+
+*Transmutation · Atommüll · Reaktor · Entschärfung · Energieerzeugung*
 
 #### Transmutationsforschung für radioaktiven Müll
 
@@ -977,6 +1944,100 @@ Maschinenpsychologie ist ein Forschungsfeld, das Sprachmodelle als Teilnehmer in
 
 ### Donnerstag, 5. November 2026
 
+#### Malaria-Fälle in Frankfurt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-05-11-102.html)
+
+`Medizin & Gesundheit` **8 Malaria-Fälle in Frankfurt wurden von 3 verschiedenen Mücken verursacht.**
+
+Genetische Untersuchungen der Malaria-Erreger in Blutproben der Infizierten zeigten, dass die Erreger aus Westafrika stammen und von infizierten Mücken eingeschleppt wurden. Dies entkräftet die Sorgen, dass heimische Mücken die Erreger übertragen könnten. Die Ergebnisse wurden vom Gesundheitsamt in Frankfurt am Main mitgeteilt. Die Forschung wurde durch die genetische Analyse der Erreger durchgeführt.
+
+*Malaria · Mücken · Genetik · Westafrika*
+
+#### Chlorwasserstoff auf dem Mars
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-05-11-102.html)
+
+`Astronomie & Raumfahrt` **Chlorwasserstoff wurde in der Atmosphäre des Alba Mons auf dem Mars nachgewiesen.**
+
+Eine Raumsonde hat Chlorwasserstoff in der Atmosphäre über dem Alba Mons, einer Vulkanformation auf der Mars-Oberfläche, nachgewiesen. Das Gas könnte auf vulkanische Aktivität unter der Oberfläche des Planeten hinweisen. Die Gase treten vermutlich durch schmale Spalten im Boden aus. Diese Ergebnisse wurden in der Fachzeitschrift Science Advances veröffentlicht. Ob das Chlorwasserstoff auf magmatische Aktivität im Marsinneren hinweist, ist noch unklar, da bisher weder Vulkanausbrüche noch Lavaströme direkt beobachtet wurden.
+
+*Mars · Chlorwasserstoff · Vulkanismus · Raumfahrt*
+
+#### Be-Ready-Strategie bei Mäusen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-05-11-102.html)
+
+`Biologie & Evolution` **Mäuse, die Kämpfe beobachtet haben, sind besser auf einen Kampf vorbereitet.**
+
+Mäuse, die zuvor Artgenossen beim Kampf zugesehen hatten, griffen schneller an und verbrachten weniger Zeit mit dem Rücken zu dem Gegner, als Mäuse, die im Vorfeld mit einem Spielzeug gespielt hatten. Dieses Verhalten wird als Be-Ready-Strategie bezeichnet und steht für ein proaktives Aggressionsverhalten. Die Forschung wurde in der Fachzeitschrift Nature veröffentlicht. Ob sich die Ergebnisse auf den Menschen übertragen lassen, ist unklar.
+
+*Mäuse · Aggression · Be-Ready-Strategie · Kampf*
+
+#### Blinzeln und Kopfbewegungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-05-11-102.html)
+
+`Physik` **Wir blinzeln weniger kurz vor Kopfbewegungen und nutzen die Gelegenheit, um zu blinzeln, während der Bewegung.**
+
+Forscher aus Gießen und Orstin in Texas haben gezeigt, dass wir unser Blinzeln unbewusst auf unsere Kopfbewegungen abstimmen. Kurz vor dem Beginn einer Kopfbewegung blinzeln wir weniger und holen es während der Bewegung nach. Das heißt, dass wir das Blinzeln aufschieben können, um den zeitlichen Kontext zu optimieren. Die Augen sind dadurch, während der Planung der nächsten Bewegung offen, dann wird die Kopfbewegung als Gelegenheit zum Blinzeln genutzt. Die Ergebnisse wurden im Fachmagazin PNAS veröffentlicht.
+
+*Blinzeln · Kopfbewegungen · Optimierung · Unbewusstes*
+
+#### Jugendliche und Sport
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-05-11-102.html)
+
+`Gesellschaft & Politik` **Viele Jugendliche treiben keinen Sport.**
+
+Befragungsdaten von rund 3,2 Millionen Jugendlichen im Alter von 11 bis 17 Jahren zeigten, dass 28 Prozent der befragten Mädchen in der vorangegangenen Woche an keinem Tag Sport getrieben haben. Bei den jungen waren es 22 Prozent. Nur 14 Prozent der Befragten gaben an, mindestens eine Stunde täglich körperlich so aktiv zu sein, dass Herz und Kreislauf mäßig bis intensiv gefordert werden. Die Ergebnisse wurden im Fachjournal The Lancet veröffentlicht. Mädchen sind in fast allen untersuchten Ländern weniger aktiv als jungen.
+
+*Jugendliche · Sport · Aktivität · Geschlechterunterschiede*
+
+#### Germanische Sprachen und alte DNA
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/germanische-sprachen-fossile-dna-liefert-hinweise-auf-ursprung-und-verbreitung-100.html)
+
+`Archäologie & Anthropologie` **Forscher haben mittels alten Genoms die Verbreitung kältischer und germanischer Sprachen in Europa untersucht.**
+
+Forscher von der Universität Copenhagen präsentierten in der Fachzeitschrift Nature zwei Studien, die auf Basis von uralter DNA die Verbreitung der indro-germanischen Sprachfamilie in Europa untersuchten. Sie analysierten fast 4.800 Genoms und identifizierten eine Gruppe, die vor 4.000 Jahren aus dem Ostseeraum nach Schweden eingewandert ist. Diese Gruppe hat sich bis 3.500 Jahre vor Christus in ganz Skandinavien ausgebreitet und könnte den Weg für die Einführung der germanischen Sprache in Skandinavien geebnet haben. Die neuen Daten legen auch weitere, bisher unbekannte Wanderungsbewegungen nahe. Die Forschung ist relevant, um die Geschichte der Sprachentwicklung in Europa zu verstehen. Eine Einschränkung ist, dass die DNA-Untersuchungen nicht direkt auf Sprache schließen können, sondern auf Verwandtschaften und Bewegungen von Gruppen.
+
+> **Merke:** Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs.
+
+*alte DNA · Sprachentwicklung · Germanische Sprachen · Wanderungsbewegungen · Eisenzeit · Skandinavien*
+
+#### Moleküle als Quantenbits
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/quantenspeicher-aus-dem-chemielabor-ulmer-forscher-nutzen-molekuele-als-qubits-100.html)
+
+`Sonstiges` **Forscher in Ulm nutzen organische Moleküle als Quantenbits für Quantencomputer.**
+
+Forschende Physiker an der Universität Ulm arbeiten an der Nutzung organischer Moleküle als Quantenbits, um Quantencomputer zu realisieren. Sie untersuchten mehr als 150 Kandidaten und fanden schließlich ein Molekül, das die notwendigen Eigenschaften besitzt. Das Team plant, mehrere Moleküle auf einem Chip zu verbinden, um einen funktionsfähigen Quantencomputer zu entwickeln. Dieser Ansatz könnte eine neue Richtung in der Entwicklung von Quantencomputern eröffnen, da die Skalierung von anderen Technologien schwierig ist.
+
+> **Merke:** Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül.
+
+*Quantencomputer · Quantenbits · Moleküle · Ulm*
+
+#### Die Auswirkungen der Wahl der Demokraten auf KI-Konzerne
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/trump-und-die-tech-bros-was-bedeutet-der-sieg-der-demokraten/id79538418?i=1000800070584&uo=4)
+
+`Technik & Informatik` **Die Demokraten gewinnen die Mehrheit im US-Kongress, was KI-Konzerne in eine schwierige Position bringt.**
+
+Die Demokraten gewinnen die Mehrheit im US-Kongress, was KI-Konzerne in eine schwierige Position bringt. Es wird erwähnt, dass einige Tech-Milliardäre, wie Elon Musk, nach dem Ergebnis witzelten, während andere, wie Reed Hoffman, jubelten. Es wird auch erwähnt, dass die KI und Rechenzentren in einigen Regionen eine Rolle bei den Wahlen spielten, aber die Hauptthemen waren Wirtschaft, Korruption und Demokratie. Die Tech-Branche muss sich auf strengere Regulierungen einstellen, die von den Demokraten vorgeschlagen werden.
+
+*Künstliche Intelligenz · Rechenzentren · Regulierung · US-Kongress*
+
+#### Swift: Ein neuer Sternentstehungskreislauf
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/absturz-nach-22-jahren-das-weltraumteleskop-swift-wird/id79538418?i=1000800070638&uo=4)
+
+`Astronomie & Raumfahrt` **Swift hat gezeigt, dass Gamma-Strahlung von gewaltigen Sternenexploditionen stammt.**
+
+Das Weltraumteleskop Swift hat die Gamma-Strahlung von Gamma-Rebustern beobachtet, die mit der Zerrissenheit von Sternen zusammenhängen. Diese Beobachtungen wurden durch das NASA-Observatorium ermöglicht, das schnell auf Gamma-Blitze reagieren konnte und die Position präzise bestimmen konnte. Diese Daten konnten dann an Erdteleskope weitergeleitet werden, um die Explosionsreste zu beobachten. Diese Beobachtungen sind wichtig für unser Verständnis der Sternentstehung und des Universums.
+
+*Swift · Gamma-Strahlung · Sternenexploditionen · Sternentstehung*
+
 #### Moleküle als Quantenbits
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/swift-trump-und-die-tech-bros-molekuele-als-qubits-germanische-sprachen-100.html)
@@ -1002,6 +2063,82 @@ Wissenschaftler von der Universität Copenhagen haben durch Erbgutanalysen die A
 *Erbgut · Germanische Sprachen · Sprachfamilie*
 
 ### Mittwoch, 4. November 2026
+
+#### Regionale Unterschiede in der Lebenserwartung
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/wissenschaftsmeldungen-04-11-2026/id79538418?i=1000799841335&uo=4)
+
+`Medizin & Gesundheit` **Die Lebenserwartung in Deutschland variiert stark zwischen den Bundesländern.**
+
+Berechnungen des Bundesinstituts für Bevölkerungsforschung zeigen, dass die Lebenserwartung in Deutschland regional unterschiedlich ist. Bei Männern liegt die Lebenserwartung in Baden-Württemberg am höchsten mit 80,6 Jahren, während sie in Sachsen-Anhalt am niedrigsten mit 76,8 Jahren ist. Bei Frauen ist die Lebenserwartung in Baden-Württemberg ebenfalls am höchsten mit 84,6 Jahren. Die Unterschiede sind bei Frauen geringer als bei Männern. Diese Unterschiede könnten durch sozioökonomische Faktoren verursacht werden.
+
+*Lebenserwartung · Bundesländer · Regionale Unterschiede*
+
+#### Sprachliche Höflichkeit bei jungen Menschen
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/wissenschaftsmeldungen-04-11-2026/id79538418?i=1000799841335&uo=4)
+
+`Psychologie & Neurowissenschaft` **Jüngere Menschen verwenden höflichere Formulierungen als ältere.**
+
+Forscher aus Bielefeld und Berlin haben festgestellt, dass jüngere Menschen, insbesondere 30-Jährige, weniger häufig das Wort Bitte verwenden als 70-Jährige. Stattdessen greifen sie häufiger auf höfliche Formulierungen wie vielleicht oder eventuell zurück. Diese Formulierungen ermöglichen mehr Spielraum für eine Reaktion und sind sprachlich milde. Die Daten stammen vom Forschungsprojekt 'Variante Pragmatik des Deutschen'.
+
+*Höflichkeit · Sprachliche Veränderungen · Altersunterschiede*
+
+#### Bakterium nutzt Aceton als Nahrungsquelle
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/wissenschaftsmeldungen-04-11-2026/id79538418?i=1000799841335&uo=4)
+
+`Biologie & Evolution` **Ein Bakterium nutzt Aceton als Nahrungsquelle durch Aceton-Karboxylierung.**
+
+Wissenschaftler aus Kanada haben durch Genom-Analysen festgestellt, dass das Bakterium Porticoccus arcticus Aceton als Nahrungsquelle nutzt. Dies geschieht durch Aceton-Karboxylierung, bei der im Wasser gelöstes CO2 an Aceton gekoppelt wird, um Acet-Acetat zu entstehen. Diese Fähigkeit könnte den Bakterien im arktischen Ozean helfen, in nährstoffarmen Umgebungen zu überleben. Die Forschung wurde im Fachmagazin Nature Communications veröffentlicht.
+
+*Bakterien · Nahrungsquelle · Aceton-Karboxylierung*
+
+#### Zugvögel beeilen sich, um Verspätungen auszugleichen
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/wissenschaftsmeldungen-04-11-2026/id79538418?i=1000799841335&uo=4)
+
+`Ökologie & Artenvielfalt` **Zugvögel können Verspätungen durch kürzere Flugzeiten ausgleichen.**
+
+Ein internationales Forschungsteam hat festgestellt, dass Zugvögel, die zehn Tage später als ihre Artgenossen losfliegen, etwa sechs Tage Rückstands wieder aufholen können. Dies gilt für Zugvögel, die im Herbst nach Süden oder im Frühjahr nach Norden fliegen. Trotz der kürzeren Flugzeiten kommen diese Tiere später an, was zu Nachteilen bei der Auswahl von Brutplätzen oder Nahrungsquellen führen kann. Die Forschung wurde in der Fachzeitschrift Nature Ecology and Evolution veröffentlicht.
+
+*Zugvögel · Verspätungen · Flugzeiten*
+
+#### Gemeine Esche wird Baum des Jahres 2027
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/wissenschaftsmeldungen-04-11-2026/id79538418?i=1000799841335&uo=4)
+
+`Ökologie & Artenvielfalt` **Die Gemeine Esche wird Baum des Jahres 2027.**
+
+Die Dr. Silvius Wodatz Stiftung hat die Gemeine Esche zum Baum des Jahres 2027 ernannt. Diese Esche wächst vor allem auf nährstoffreichen Böden und ist auf eine gute Wasserversorgung angewiesen. Sie kann bis zu 40 Meter hoch werden. Seit rund 20 Jahren macht ein Schadpilz das Eschen-Triebsterben aus. Mit dem Titel Baum des Jahres weist die Stiftung auf die ökologische, kulturelle und forstwirtschaftliche Bedeutung heimischer Baumarten hin.
+
+*Gemeine Esche · Baum des Jahres · Schadpilz*
+
+#### Fehlgeburten bei Mandrillweibchen während der Stillzeit
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/mandrill-weibchen-h%C3%A4ufige-fehlgeburten-w%C3%A4hrend-der/id79538418?i=1000799838714&uo=4)
+
+`Biologie & Evolution` **Mandrillweibchen, die gleichzeitig ein Jungtier stillen, haben eine höhere Wahrscheinlichkeit, Fehlgeburten zu erleiden.**
+
+Eine Studie von Nikolaus Smith und seiner Forschungsgruppe untersuchte 356 Schwangerschaften bei 117 wild lebenden Mandrillweibchen im zentralafrikanischen Gabun. Sie fanden heraus, dass 52 Schwangerschaften, also etwa jede siebte, in Fehlgeburten endeten, insbesondere bei Weibchen, die gleichzeitig ein Jungtier stillten. Die Forscher vermuten, dass die Mütter mit besonders anstrengenden Jungtieren, wie z.B. denen mit häufigen Wutanfällen, eine höhere Wahrscheinlichkeit haben, Fehlgeburten zu erleiden. Sie schlagen vor, dass Fehlgeburten eine biologische Strategie sein könnten, um Ressourcen zwischen aktuellem und künftigem Nachwuchs zu teilen. Das Studienergebnis wurde in der Wissenschaftssendung 'Wissen aktuell' des Deutschlandfunks präsentiert.
+
+> **Merke:** Mandrillweibchen mit anstrengenden Jungtieren haben eine höhere Wahrscheinlichkeit, Fehlgeburten zu erleiden.
+
+*Mandrill · Fehlgeburt · Stillzeit · Schwangerschaftsschwellung*
+
+#### Cyberangriffe auf kritische Infrastruktur
+
+*Deutschlandfunk* · [Original](https://podcasts.apple.com/de/podcast/cyberangriff-auf-superm%C3%A4rkte-gehackte-k%C3%BChlschr%C3%A4nke/id79538418?i=1000799841393&uo=4)
+
+`Technik & Informatik` **Cyberangriffe können kritische Infrastruktur wie Kühl- und Gefrierschränke in Supermärkten manipulieren.**
+
+Cyberangriffe auf Kühl- und Gefrierschränke in Supermärkten wurden in mehreren europäischen Ländern gemeldet. Dirk Engling, Sprecher des Chaos Computer Clubs, bespricht die Ursachen und die Sicherheitslücken, die diese Angriffe ermöglichten. Es wird erwähnt, dass Passwörter, die relativ leicht zu erraten waren, eine Rolle spielten. KI-Modelle könnten dabei eine Rolle gespielt haben, um Sicherheitslücken zu finden. Die Angriffe haben zu großen Verlusten an Lebensmitteln geführt und zeigen die Bedrohung der Lebensmittelversorgung durch Cyberangriffe. Die EU-Regelungen und die Zentralisierung der Überwachung von Kühlkästen könnten zu einem Angriffsszenario geführt haben. Es wird empfohlen, die Sicherheit von kritischer Infrastruktur zu verbessern und nicht in ein Gefühl der Überforderung zu verfallen.
+
+> **Merke:** Passwörter, die relativ leicht zu erraten waren, ermöglichten die Angriffe.
+
+> **Merke:** KI-Modelle könnten Sicherheitslücken finden, um Angriffe zu ermöglichen.
+
+*Cyberangriffe · Kühlkästen · Sicherheit · Kritische Infrastruktur · Passwörter · Künstliche Intelligenz*
 
 #### Forschung und Politik: Die Auswirkungen der US-Midterms
 
@@ -1076,6 +2213,22 @@ Eine Studie des Max-Planck-Instituts für Bildungsforschung hat gezeigt, dass Me
 > **Merke:** Die Verbindung zwischen Führungsposition und Risikobereitschaft ist stärker bei Schimpansen als bei Menschen.
 
 *Führungskräfte · Risikobereitschaft · Schimpansen · Evolution · Bildung*
+
+### Montag, 2. November 2026
+
+#### AI-Driven Dashboard für Regionalen Katastrophenmanagement
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/november-2026/an-ai-driven-platform-to-better-protect-the-public.html)
+
+`Künstliche Intelligenz` **Ein AI-System identifiziert frühzeitig Gefahren und unterstützt die Planung von Katastrophenresponse.**
+
+Fraunhofer EMI entwickelt ein AI-System für regionales Katastrophenmanagement, das Daten aus verschiedenen Quellen integriert und analysiert. Das System unterstützt die frühe Erkennung von Gefahren und die Planung von Katastrophenresponse. Es basiert auf früheren Projekten AKRIMA und HERAKLION und wird in Trier, Mainz und Wildau getestet.
+
+> **Merke:** AI-System identifiziert gefährliche Gebiete
+
+> **Merke:** Integriert Daten aus verschiedenen Quellen
+
+*AI · Katastrophenmanagement · Forschung · Digitale Plattform*
 
 ## Oktober 2026
 
