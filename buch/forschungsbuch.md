@@ -1,6 +1,6 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 508 Themen · Stand 10.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 589 Themen · Stand 11.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
@@ -8,7 +8,15 @@
 
 - Eltern müssen Nachweise vorlegen *(3.12.2026)*
 - Ausnahmen für medizinische Gründe *(3.12.2026)*
+- 13 HIV-Patienten weltweit wurden geheilt durch Stammzellen-Transplantation. *(1.12.2026)*
 - 2.400 neue HIV-Infektionen in Deutschland 2025 *(1.12.2026)*
+- Bis 2025 wurden nur 700 von mehr als 15.000 Anträgen auf Anerkennung eines Impfschadens positiv beschieden. *(30.11.2026)*
+- Die Zahl der Autismusdiagnosen in Großbritannien stieg um 800 Prozent zwischen 2008 und 2018. *(30.11.2026)*
+- Die Zahl der Autismusdiagnosen in Großbritannien ist um 787% gestiegen zwischen 2008 und 2018. *(30.11.2026)*
+- Die Anzahl der Autismusdiagnosen in Deutschland ist gestiegen, mit einer Antragssteigerung von 180fach in den letzten Jahren. *(30.11.2026)*
+- Influenza D infiziert viele verschiedene Spezies, einschließlich Menschen. *(27.11.2026)*
+- Paklitaxel kann in Tabakpflanzen produziert werden, was eine nachhaltigere Herstellung ermöglicht. *(24.11.2026)*
+- Ungefähr jedes zweihundertste Kind ist mit CMV infiziert. *(20.11.2026)*
 - Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter. *(17.11.2026)*
 - Vier Säuglinge sind durch Maserninfektion gestorben in diesem Jahr. *(17.11.2026)*
 - Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren. *(13.11.2026)*
@@ -52,6 +60,8 @@
 
 ### Biologie & Evolution
 
+- Spuren ihres Erbguts wurden in zahlreichen Proben nachgewiesen. *(20.11.2026)*
+- Hummeln haben ungefähr eine Million Nervenzellen, während das menschliche Gehirn 86 Milliarden hat. *(20.11.2026)*
 - Hummeln haben ein Gehirn, das nur eine Million Nervenzellen besitzt, verglichen mit 86 Milliarden in menschlichem Gehirn. *(20.11.2026)*
 - 330 Mal pro Sekunde schlagen ihre vier Flügel auf und ab. *(18.11.2026)*
 - Kelb kann sich durch Samenzellen asexuell vermehren, was ungewöhnlich ist. *(17.11.2026)*
@@ -109,7 +119,9 @@
 
 - WMO prognostiziert, dass El Niño bis Mai anhält *(3.12.2026)*
 - El Niño ist der stärkste und längste seit 1950 gemessene *(3.12.2026)*
+- Die Luft in Dörfern um Delhi ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
 - Die Luft in den Dörfern ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
+- Topografische Eigenschaften haben den größten Einfluss auf das Schmelzen von Gletscher Seen. *(20.11.2026)*
 - Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten. *(17.11.2026)*
 - Der menschengemachte Klimawandel schädigt grundlegende Abläufe im Erzsystem, darunter die Krügersphäre. *(13.11.2026)*
 - Polarwirbel ist sehr schwach seit den 1950er Jahren *(13.11.2026)*
@@ -189,6 +201,8 @@
 
 ### Energie
 
+- 37% Sonnenenergie in Strom konvertiert *(27.11.2026)*
+- 11% mehr als beste industrielle Solarzellen *(27.11.2026)*
 - Hyper-Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten *(17.11.2026)*
 - 2015 verließ Bruno Merck Deutschland und ging an die Uni Liverpool. *(6.11.2026)*
 - Der Reaktor soll Strom für 300 Jahre für Deutschland erzeugen. *(6.11.2026)*
@@ -206,6 +220,12 @@
 
 - Römischer Zement ist dauerhaft *(1.12.2026)*
 - Fraunhofer-Institut entwickelt nachhaltige Baustoffe *(1.12.2026)*
+- Sensor-EDGE speichert nicht alle Rohdaten im Cloud, sondern verarbeitet sie am Rande. *(1.12.2026)*
+- Manuel Judasche verwendet Tablets und KI, um Projekte zu unterstützen. *(30.11.2026)*
+- Der Hitzeschild wird für den Start zusammengefaltet und erst vor dem Wiedereintritt aufgeblasen. *(26.11.2026)*
+- ATMOS rechnet mit einer Entwicklungszeit von drei bis fünf Jahren. *(26.11.2026)*
+- Materialien leiten besser an der Oberfläche als im Inneren *(26.11.2026)*
+- Kupfer wird bei sehr feinen Leiterbahnen abgebremst *(26.11.2026)*
 - Nanoleitungen aus Niobphosphid leiten im Vergleich zu Kupfer besser, je schmaler sie sind. *(26.11.2026)*
 - Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge. *(13.11.2026)*
 - Die Simulation wurde so gestaltet, dass sie dem realen Verhalten der Maschine sehr nahekommt. *(12.11.2026)*
@@ -213,6 +233,7 @@
 - Passwörter, die relativ leicht zu erraten waren, ermöglichten die Angriffe. *(4.11.2026)*
 - KI-Modelle könnten Sicherheitslücken finden, um Angriffe zu ermöglichen. *(4.11.2026)*
 - Die Angriffe wurden durch schwache Passwörter ermöglicht. *(4.11.2026)*
+- 90% Paketlieferung *(2.11.2026)*
 - KI-Werkzeuge haben kritische Sicherheitslücken in PHP-Webseiten aufgespürt. *(22.10.2026)*
 - Gehirnorganoide konnten lernen, Brailleschrift zu entziffern. *(16.10.2026)*
 - Community Notes auf X funktionieren vor allem bei wenig polarisierten Themen. *(2.7.2026)*
@@ -240,7 +261,11 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Die Effekte der Lehrkraftqualität sind mehr als 3-mal so groß wie die Effekte einer Verkleinerung der Schulklassen. *(30.11.2026)*
+- Kinder und Jugendliche spüren, dass Lehrkräfte sich für ihre Lebenswelt interessieren, was das Lernen verbessert. *(30.11.2026)*
+- Die Lehrkräfte-Ausbildung hat sich verbessert, aber es gibt immer noch Raum für Verbesserungen. *(30.11.2026)*
 - Depressionen und Psychosen könnten voneinander getrennte Krankheitskategorien sein. *(25.11.2026)*
+- Die Menschen im Rentenalter sind im Durchschnitt geistig fitter als in früheren Generationen. *(20.11.2026)*
 - Die Verbindung zwischen Führungsposition und Risikobereitschaft ist stärker bei Schimpansen als bei Menschen. *(3.11.2026)*
 - Forschende suchen nach LSD-Varianten, die ohne Halluzinationen wirken. *(8.9.2026)*
 - Im Winterschlaf bleibt das Gedächtnis erhalten, obwohl viele Synapsen abgebaut werden. *(14.8.2026)*
@@ -261,6 +286,8 @@
 
 ### Gesellschaft & Politik
 
+- Die Effekte der Lehrkraft auf den Lernerfolg sind dreimal so groß wie die Effekte durch Verkleinerung von Schulklassen. *(30.11.2026)*
+- Lehrkräfte haben einen doppelt so starken Einfluss auf den Lernerfolg wie die Verkleinerung von Schulklassen. *(30.11.2026)*
 - Die Demokraten haben die Kontrolle über den Senat und das Repräsentantenhaus gewonnen. *(4.11.2026)*
 - Die Mehrheit der Deutschen unterstützt Klimaschutzziele – die Einstellung ist kaum polarisiert. *(14.10.2026)*
 - Der CO2-Fußabdruck hängt in Deutschland stark vom Einkommen ab. *(14.10.2026)*
@@ -270,6 +297,8 @@
 
 ### Sonstiges
 
+- 8% des menschlichen Genoms stammen aus Retrovieren. *(1.12.2026)*
+- Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten. *(30.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül. *(5.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
@@ -502,6 +531,170 @@ Fraunhofer-Forscher haben ein chromogenes Material entwickelt, das bei Anwendung
 
 *Chromogene Materialien · Drucksensoren · Sportausrüstung*
 
+#### HIV-Infektionen in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **2.400 neue HIV-Infektionen wurden in Deutschland 2025 gemeldet, während 100.000 Menschen mit HIV leben.**
+
+In Deutschland wurden 2.400 neue HIV-Infektionen gemeldet, während 100.000 Menschen mit HIV leben. Die Zahl der Menschen, die antiretrovirale Therapie erhalten, hat sich von 7 Millionen 2010 auf über 30 Millionen 2026 erhöht. Die WHO hat das Ziel, AIDS bis 2030 zu eliminieren, aber die Kürzung von Auslandshilfen unter Donald Trump untergräbt diese Ambitionen.
+
+*HIV · Infektionen · Deutschland · Therapie · WHO*
+
+#### HIV-Heilungsforschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **HIV-Heilungsforschung konzentriert sich auf sterile und funktionelle Heilung, mit spezifischen Ansätzen wie Gen- und Zelltherapien.**
+
+HIV-Heilungsforschung konzentriert sich auf sterile und funktionelle Heilung. Sterile Heilung versucht das gesamte Virusreservoir zu entfernen, während funktionelle Heilung die Virus-DNA in den Immunzellen inaktiviert. Ansätze wie Gen- und Zelltherapien, CRISPR-Cas9 und breitneutralisierende Antikörper werden untersucht. Die Berlin Center for HIV-Cure untersucht diese Ansätze, um eine in der Breite anwendbare Heilung zu entwickeln.
+
+*HIV · Heilung · Gen- und Zelltherapien · CRISPR · Antikörper*
+
+#### Stammzellentransplantationen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **Stammzellentransplantationen können HIV-Infektionen heilen, sind aber risikobehaftet und in der Breite anwendbar nicht.**
+
+Stammzellentransplantationen können HIV-Infektionen heilen, sind aber risikobehaftet und in der Breite anwendbar nicht. Diese Therapie ersetzt das infizierte Immunsystem durch das eines gesunden Spenders, das gegen das Virus resistent ist. In Einzelfällen wie dem zweiten Berliner Patienten konnte diese Methode Erfolg haben, aber sie ist nicht in der Breite anwendbar.
+
+*Stammzellentransplantation · HIV · Heilung · Risiko*
+
+#### Gentherapeutische Heilungsforschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **Gentherapeutische Ansätze versuchen, HIV-Viren aus dem Erbgut menschlicher Immunzellen herauszuschneiden.**
+
+Gentherapeutische Ansätze versuchen, HIV-Viren aus dem Erbgut menschlicher Immunzellen herauszuschneiden. Ein Team aus Hamburg nutzt eine sogenannte Rekombinase, die bestimmte Stellen im Genom herausschneiden kann. In den USA wird die Gen-Schere CRISPR-Cas9 eingesetzt, um spezifische Stellen im Erbgut von HIV zu entfernen. Diese Ansätze sind noch in der Frühschritt und in Zellkulturexperimenten.
+
+*Gentherapie · HIV · CRISPR · Rekombinase*
+
+#### CRISPR-Technologie in der HIV-Forschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **CRISPR-Konstrukte können HIV-Viren in menschlichen Zellen lahmlegen, aber die Übertragung ins gesamte Körpertissue ist noch ein Problem.**
+
+Wissenschaftler haben CRISPR-Konstrukte entwickelt, die HIV-Viren in menschlichen Zellen lahmlegen. Diese Technologie wurde an drei HIV-Patienten getestet, wobei die HIV-Level im Blut zurückgingen, aber nach einiger Zeit wieder stiegen. Die Herausforderung besteht darin, die HIV-Infizierten Zellen im gesamten Körper zu finden und zu behandeln, da übersprungen Zellen die Infektion wieder aktivieren können. Die Firma ProVirex plant, im nächsten Jahr eine klinische Studie mit acht Patienten durchzuführen, um diese Methode zu testen.
+
+*CRISPR · HIV · Gen-Scheren · Stammzellen*
+
+#### Nebenwirkungen von Stammzellentherapien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Medizin & Gesundheit` **Nebenwirkungen von Stammzellentherapien, wie sie in HIV-Heilungsstudien genutzt werden, können schwierig und riskant sein.**
+
+Die Stammzellentherapie, die HIV-Infizierten Zellen im Körper behandeln soll, kann schwierige Nebenwirkungen haben. Patienten müssen eine intensive Chemotherapie durchmachen, um Platz für die neuen Stammzellen zu schaffen. Dies kann das Immunsystem schwächen und die Patienten infektiös machen. Die Einnahme von antiretroviralen Medikamenten ist einfacher und wirkt effektiver, aber die Stammzellentherapie könnte das Stigma von HIV reduzieren, da es die Infektion aus der DNA entfernen könnte.
+
+*Stammzellen · Chemotherapie · Nebenwirkungen · HIV-Heilung*
+
+#### Sexuelle Aufklärung und Prävention von HIV
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hiv-wann-und-wie-koennten-infektionen-bei-allen-betroffenen-heilbar-sein-100.html)
+
+`Gesellschaft & Politik` **Die Prävention von HIV durch sexuelle Aufklärung ist wichtig, aber es gibt noch Lücken in der Prävention und Aufklärung.**
+
+Jana Krüger von der Prävention FAQ Health arbeitet an der sexuellen Aufklärung und Prävention von HIV, insbesondere bei Jugendlichen. Sie bemerkt, dass die Gesundheitskompetenz im Allgemeinen in Deutschland rückfällig wird und dass Jugendliche oft digitale Ressourcen bevorzugen. Die Prävention FAQ Health arbeitet mit wissenschaftlichen Institutionen zusammen, um die Aufklärung zu verbessern. Trotz Fortschritte gibt es immer noch Lücken in der Prävention, insbesondere in der digitalen Welt, wo Jugendliche ohne Orientierung und Verifizierung des Inhalts Informationen suchen. Es wird empfohlen, die Aufklärung auch in digitalen Räumen zu verbessern, um HIV-Infektionen zu vermeiden.
+
+*Sexuelle Aufklärung · HIV-Prävention · Jugendliche · Digitalisierung*
+
+#### HIV-Heilung durch Stammzellen-Transplantation
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **HIV-Infektionen können durch Stammzellen-Transplantation geheilt werden, wenn das Immunsystem durch Krebs behandelt wird.**
+
+Die Berliner Charité hat 2024 gezeigt, dass HIV-Infektionen durch Stammzellen-Transplantation geheilt werden können, wenn das Immunsystem durch Krebs behandelt wird. Dieser Ansatz ist aber risikobereich und nur in wenigen Fällen anwendbar. Forschungsprioritäten liegen bei der Entwicklung verträglicher Therapiestrategien, die für die breite Masse zugänglich sind.
+
+> **Merke:** 13 HIV-Patienten weltweit wurden geheilt durch Stammzellen-Transplantation.
+
+*HIV · Stammzellen-Transplantation · Krebsbehandlung · Immunsystem*
+
+#### Gen-therapeutische Heilungsansätze für HIV
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Sonstiges` **Gen-therapeutische Ansätze zielen darauf ab, HIV-Viren aus dem Erbgut menschlicher Immunzellen herauszuschneiden.**
+
+Gen-therapeutische Ansätze zielen darauf ab, HIV-Viren aus dem Erbgut menschlicher Immunzellen herauszuschneiden, um HIV-Infektionen zu heilen. Diese Methode ist noch in der Forschung und hat bisher nur in Einzelfällen Erfolg gezeigt. Es wird erwartet, dass diese Ansätze in der Zukunft verträglicher und breit anwendbarer werden.
+
+> **Merke:** 8% des menschlichen Genoms stammen aus Retrovieren.
+
+*Gen-therapie · HIV · Virenreservoir · Stammzellen*
+
+#### Breck-1 als Methode zur HIV-Heilung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **Breck-1 kann HIV aus dem Genom von Immunzellen herausgeschnitten, aber es gibt noch keine erfolgreiche Anwendung im Patienten.**
+
+Ein Team aus Hamburg und Resten hat das Enzym Breck-1 vorgestellt, das HIV aus dem Genom von Immunzellen herausgeschnitten kann. Diese Methode wurde bisher nur in Zellkulturexperimenten getestet. In klinischen Studien blieben immer noch genügend Viren übrig, um die Infektion wieder zu aktivieren. Eine Firma in den USA hat das CRISPR-Konstrukt an drei HIV-Patienten erprobt, das ebenfalls nur eine temporäre Beeinflussung hatte. Die Herausforderung liegt in der Übertragung des Enzyms in den Körper und der genaue Zellanschluss.
+
+*Breck-1 · CRISPR · HIV-Heilung · Genetik · Klinische Studien*
+
+#### CRISPR-Cas9 zur HIV-Heilung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **CRISPR-Cas9 kann spezifische Stellen im HIV-Erbgut entfernen, aber auch hier gibt es noch keine erfolgreiche Anwendung im Patienten.**
+
+CRISPR-Cas9 wurde als Methode zur HIV-Heilung eingesetzt, um spezifische Stellen im HIV-Erbgut zu entfernen. Ein Team aus Nebraska konnte in Versuchen alle HIV-Reste in menschlichen Zellen lahmlegen. Eine Firma in den USA hat das CRISPR-Konstrukt an drei HIV-Patienten erprobt, das ebenfalls nur eine temporäre Beeinflussung hatte. Die Herausforderung liegt in der Übertragung des Gen-Scherens in den Körper und der genaue Zellanschluss.
+
+*CRISPR-Cas9 · HIV-Heilung · Genetik · Klinische Studien*
+
+#### Stammzellentherapie zur HIV-Heilung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **Eine neue Strategie besteht darin, Breck-1 nicht direkt im Körper, sondern im Labor bei isolierten Stammzellen von HIV-Patienten anzuwenden.**
+
+Eine neue Strategie besteht darin, das Enzym Breck-1 nicht direkt im Körper, sondern im Labor bei isolierten Stammzellen von HIV-Patienten anzuwenden. Die geheilten Stammzellen könnten dann zurückübertragen werden, aber dies würde eine intensive Chemotherapie erfordern. Die Firma ProVerex in Deutschland plant, im nächsten Jahr in der ersten klinischen Studie mit acht Patienten zu experimentieren. Die Herausforderung liegt in der Übertragung des Gen-Scherens in den Körper und der genaue Zellanschluss.
+
+*Breck-1 · Stammzellentherapie · HIV-Heilung · Genetik · Klinische Studien*
+
+#### Nebenwirkungen von HIV-Heilungsstrategien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **Nebenwirkungen von HIV-Heilungsstrategien, insbesondere bei Stammzellentherapie, können schwer sein und die Heilung ist noch nicht sicher.**
+
+Nebenwirkungen von HIV-Heilungsstrategien, insbesondere bei Stammzellentherapie, können schwer sein und die Heilung ist noch nicht sicher. Die Einnahme von antiretroviralen Medikamenten ist einfacher und wirkt langwierig, aber ohne Risiken. Die Stammzellentherapie erfordert eine intensive Chemotherapie, die Nebenwirkungen haben können. Die Stigmatisierung von HIV und AIDS ist immer noch sehr real und kann zu schweren Folgen führen.
+
+*Nebenwirkungen · HIV-Heilung · Stammzellentherapie · Stigma · Antiretrovirale Therapie*
+
+#### Prävention von HIV durch sexuelle Aufklärung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Medizin & Gesundheit` **Sexuelle Aufklärung und Prävention von HIV sollten früh beginnen, insbesondere bei Kindern und Jugendlichen, um die Ansteckung zu verhindern.**
+
+Sexuelle Aufklärung und Prävention von HIV sollten früh beginnen, insbesondere bei Kindern und Jugendlichen, um die Ansteckung zu verhindern. Die Organisation FAQ Health arbeitet digital und an Schulen für sexuelle Aufklärung und die Prävention von HIV. Sie bilden Schülerinnen und Schüler aus, die dann wiederum an Schulen Aufklärungsworkshops geben. Die häufigsten Fragen beziehen sich auf Risikokontakte und Symptome. Die Aufklärung sollte auf den Kanälen stattfinden, auf denen die Jugendlichen unterwegs sind, um den Zugang zu wichtigen Informationen zu erleichtern.
+
+*Sexuelle Aufklärung · HIV-Prävention · Jugendliche · Digitalisierung · Präventionsarbeit*
+
+#### Künstliche Intelligenz und Verschlüsselung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Technik & Informatik` **Künstliche Intelligenz könnte kryptografische Verfahren des Internet durchbrechen.**
+
+Das US-Unternehmen Anthropic hat einen Ansatz vorgestellt, wie künstliche Intelligenz (KI) kryptografische Verfahren des Post-Quanten-Kryptografie-Verfahrens entschlüsseln könnte. Dieser Ansatz wurde von Expertengremien als nicht konkrete Gefahr für die Sicherheit im Internet bezeichnet. Allerdings bleibt die Gefahr, dass KI-Modelle in Zukunft weiterentwickelt werden und möglicherweise solche Verfahren knacken könnten. Es wird empfohlen, sich auf Post-Quanten-Algorithmen zu konvertieren, um vorbereitet zu sein. Diese Entwicklung ist relevant für die Sicherheit im Internet und die Zukunft der Kryptografie.
+
+*Künstliche Intelligenz · Verschlüsselung · Post-Quanten-Kryptografie*
+
+#### Sternbild Schild des Sobieski
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/heilung-und-praevention-bei-hiv-ki-und-internet-verschluesselung-100.html)
+
+`Astronomie & Raumfahrt` **Das Sternbild Schild des Sobieski wurde erst im 19. Jahrhundert als offizielle Sternkonstellation anerkannt.**
+
+Das Sternbild Schild des Sobieski, das ursprünglich Schild des Herrn Sobieski hieß, wurde erst Ende des 19. Jahrhunderts als offizielle Sternkonstellation anerkannt. Es ist Teil des Körpers und Gegenstand einer historischen Persönlichkeit, der polnischen König Jan III Sobieski. Das Haar der Königin Birinike, die seit der Antike am Himmel steht, ist dagegen Teil des Firmaments seit der Antike. Dieses Sternbild ist ein Beispiel für die langsame Anerkennung und Integration neuer Sternkonstellationen in die astronomischen Karten.
+
+*Sternbild · Sobieski · astronomische Geschichte*
+
 #### Anstieg der HIV-Neuinfektionen in Deutschland
 
 *tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html)
@@ -514,9 +707,411 @@ Das Robert Koch-Institut schätzte 2025 etwa 2.400 neue HIV-Infektionen in Deuts
 
 *HIV · Neuinfektionen · Deutschland · Prävention · Behandlung*
 
+#### Chip-Level-IP-Untersuchungen
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/december-2026/detecting-chip-level-ip-infringement.html)
+
+`Technik & Informatik` **Fraunhofer EMFT entwickelt Methoden zur Erkennung von Patentverletzungen in Mikrochips.**
+
+Fraunhofer EMFT bietet Analysen von Mikrochips und Systemen zur Erkennung von Patentverletzungen. Die Forscher verwenden hochauflösende Techniken, um die Struktur von Mikrochips zu untersuchen und mögliche Verletzungen zu identifizieren. Dies ist besonders wichtig, da die Herstellung von Mikrochips in Asien zunimmt, während die Patentrechte in Nordamerika und Europa konzentriert sind. Die Analysen helfen Unternehmen, ihre Eigentumsrechte zu schützen und Produkte zu optimieren.
+
+*Patentverletzung · Mikrochips · IP-Schutz · Forschung*
+
+#### Reliabler Brückenüberwachung
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/december-2026/reliable-bridge-monitoring.html)
+
+`Technik & Informatik` **Ein neues Überwachungssystem erlaubt die frühe Erkennung von Schäden in Brücken.**
+
+Fraunhofer IZFP entwickelt vier sensorische Systeme zur frühzeitigen Erkennung von Brückenfehlern. Die Systeme, wie MAUS und Sensor-EDGE, integrieren Daten aus mehreren Sensoren und verwenden KI, um relevante Informationen direkt an die Betreiber zu senden. Dies reduziert die Kosten für Reparaturen und verbessert die Sicherheit. Die Technologie wird in einem lebendigen Labor getestet und optimiert.
+
+> **Merke:** Sensor-EDGE speichert nicht alle Rohdaten im Cloud, sondern verarbeitet sie am Rande.
+
+*Brückenüberwachung · Sensorik · Künstliche Intelligenz · Früherkennung · Energieeffizienz*
+
 ## November 2026
 
+### Montag, 30. November 2026
+
+#### Haftung bei Corona-Impfschäden
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-bund-zahlt-bei-behandlungsfehlern-bei-corona-impfungen-100.html)
+
+`Medizin & Gesundheit` **Der Bundesgerichtshof entschied, dass der Bund für Schadensersatz bei nachgewiesenen Impfschäden verantwortlich ist.**
+
+Der Bundesgerichtshof in Karlsruhe hat festgestellt, dass der Bund und nicht die Bundesländer für Schadensersatz bei nachgewiesenen Impfschäden verantwortlich ist. Dies basiert auf der Tatsache, dass der Bund die Corona-Verordnung erlassen hat, während die Bundesländer die praktische Umsetzung übernommen haben. Die Haftung basiert auf der Amtshaftung. Es ist wichtig zu beachten, dass nicht jede Impfnebenwirkung als Schaden angesehen wird, sondern nur langanhaltende Erkrankungen. Bislang gibt es nur wenige nachgewiesene Fälle, da die Haftung schwierig zu beweisen ist.
+
+> **Merke:** Bis 2025 wurden nur 700 von mehr als 15.000 Anträgen auf Anerkennung eines Impfschadens positiv beschieden.
+
+*Haftung · Corona-Impfung · Schadensersatz · Bund · Amtshaftung*
+
+#### Die Bedeutung von Lehrkräften für den Lernerfolg
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-lehrkraeftepreis-zeichnet-exzellent-leistungen-aus-100.html)
+
+`Gesellschaft & Politik` **Die Art und Weise, wie Lehrkräfte unterrichten, hat einen doppelt so starken Einfluss auf den Lernerfolg wie die Verkleinerung von Schulklassen.**
+
+John Hattie untersuchte in einer umfangreichen Studie die Faktoren, die den Lernerfolg beeinflussen. Er fand heraus, dass die Art und Weise, wie Lehrkräfte unterrichten, einen doppelt so starken Einfluss hat wie die Verkleinerung von Schulklassen. Diese Ergebnisse basieren auf 50.000 Einzelstudien und wurden in einer großen Übersichtsstudie von 2009 veröffentlicht. Hatties Befunde sind international anerkannt und haben einen großen Einfluss auf die Bildungspolitik. Die Bedeutung der pädagogischen Beziehung zwischen Lehrkräften und Schülern ist zentral, da sie die Lernbeziehung stärken und Schüler dazu anregen, selbstständig zu lernen und zu reflektieren.
+
+> **Merke:** Die Effekte der Lehrkraft auf den Lernerfolg sind dreimal so groß wie die Effekte durch Verkleinerung von Schulklassen.
+
+*Lehrkräfte · Lernerfolg · Pädagogik · John Hattie · Forschung*
+
+#### Innovative Unterrichtsmethoden in der Schule
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-lehrkraeftepreis-zeichnet-exzellent-leistungen-aus-100.html)
+
+`Technik & Informatik` **Manuel Judasche, Englisch-Lehrer an einer Realschule, verwendet authentische Situationen und Musik, um Schüler zu aktivieren und ihre Meinungen zu fördern.**
+
+Manuel Judasche, Englisch-Lehrer an einer Realschule in Arnstein, wurde mit dem deutschen Lehrkräftepreis ausgezeichnet. Sein Unterricht ist innovativ, da er authentische Situationen und Musik einbezieht, um Schüler zu aktivieren und ihre Meinungen zu fördern. Ein Beispiel ist das Positionieren der Schüler an einer imaginären Linie zu Aussagen. Musik wird gezielt ausgewählt, um gesellschaftliche Themen zu behandeln und den Unterricht zu fächerübergreifend zu gestalten. Manuel Judasche verwendet technische Hilfsmittel wie Tablets und KI, um Projekte zu unterstützen. Seine Methode zielt darauf ab, dass Schüler das Schulhaus verlassen, mit einem positiven Gefühl und dem Wunsch, am Unterricht teilzunehmen.
+
+> **Merke:** Manuel Judasche verwendet Tablets und KI, um Projekte zu unterstützen.
+
+*Lehrkräftepreis · innovative Unterrichtsmethoden · Musik im Unterricht · KI in der Bildung*
+
+#### Die Rolle von Lehrkräften in der Bildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-lehrkraeftepreis-zeichnet-exzellent-leistungen-aus-100.html)
+
+`Gesellschaft & Politik` **Exzellente Lehrkräfte sind entscheidend für den Lernerfolg, aber auch Rahmenbedingungen spielen eine wichtige Rolle.**
+
+Myrla Jagmaler, Expertin für Lehrkräfte bei der Montagstiftung, betont, dass Lehrkräfte eine zentrale Rolle in der Bildung spielen. Sie haben eine doppelt so starke Einfluss auf den Lernerfolg wie die Verkleinerung von Schulklassen. Allerdings spielen Rahmenbedingungen auch eine wichtige Rolle. Jagmaler betont, dass Lehrkräfte, die eine gute Beziehung zu ihren Schülern aufbauen, Schüler dazu anregen, selbstständig zu lernen und zu reflektieren. Sie kritisiert die Fokussierung auf Unterricht in der Lehrkraftausbildung und fordert stattdessen eine stärkere Betonung auf Lernen und die Ausrichtung auf die individuellen Potenziale der Schüler. Diese Betonung auf individuelle Förderung und pädagogische Beziehung ist entscheidend für den Lernerfolg.
+
+> **Merke:** Lehrkräfte haben einen doppelt so starken Einfluss auf den Lernerfolg wie die Verkleinerung von Schulklassen.
+
+*Lehrkräfte · Lernerfolg · Beziehung · Förderung · Pädagogik*
+
+#### Lehrkräftepreis und Lehrerkrise
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-lehrkraeftepreis-zeichnet-exzellent-leistungen-aus-100.html)
+
+`Gesellschaft & Politik` **Lehrkräftepreis zeichnet herausragende Leistungen im Bereich der Bildung aus.**
+
+Die Sendung beleuchtet die aktuelle Lehrerkrise in Deutschland, bei der sich Lehrkräfte mit sicheren Beamtenstellen und der Enge des Systems abfinden, anstatt den Schuldienst zu verlassen. Expertin Mürle Jagmaler fordert mehr Flexibilität und Autonomie in der Schulleitung, um Innovationen und individuelle Förderung zu ermöglichen. Die Politik hat versucht, den Lehrerdefizit mit Quereinsteigern zu kompensieren, aber mehr Zugänge zum Lehramtsstudium könnten das System bereichern und den Schulunterricht verbessern. Diese Themen werden in der Deutschlandfunk-App und in der Sendung 'Wissen aktuell' weiter vertieft.
+
+*Lehrerkrise · Lehrkräftepreis · Schulreform · Quereinsteiger · Lehramtsstudium*
+
+#### Autismus-Spektrum: Definition und Diagnose
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-diskussionen-um-autismus-und-diagnosen-100.html)
+
+`Medizin & Gesundheit` **Die Definition des Autismus-Spektrums wird umstritten, da es kritisiert wird, zu weit gefasst zu sein.**
+
+Wissenschaftlerin Uta Frith kritisiert die breite Definition des Autismus-Spektrums, da sie viele Diagnosen, insbesondere bei Erwachsenen, fragwürdig findet. Ihre Forschung wurde in Fachzeitschriften veröffentlicht und hat zu heftigen Diskussionen geführt. In Großbritannien stieg die Zahl der Autismusdiagnosen um 800 Prozent zwischen 2008 und 2018. In Deutschland ist die Diagnoseboom auch bemerkt, mit einem Anstieg von 180 Fachantritten pro Quartal an der Humboldt-Universität in Berlin. Die Debatte um die Definition des Spektrums und die Diagnosekriterien ist in Deutschland und Großbritannien aktuell sehr heftig.
+
+> **Merke:** Die Zahl der Autismusdiagnosen in Großbritannien stieg um 800 Prozent zwischen 2008 und 2018.
+
+*Autismus · Diagnoseboom · Uta Frith · Spektrum · Erwachsene*
+
+#### Autismusdiagnosen in Großbritannien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Medizin & Gesundheit` **Die Zahl der Autismusdiagnosen in Großbritannien hat sich stark erhöht, was Uta Frith als Überdiagnose kritisiert.**
+
+Die Anzahl der Autismusdiagnosen in Großbritannien ist zwischen 2008 und 2018 um 787% gestiegen. Wissenschaftlerin Uta Frith kritisiert diese Erhöhung, da sie meint, dass das Spektrum zu weit gefasst ist und viele Diagnosen, insbesondere bei Erwachsenen, fragwürdig sind. Sie argumentiert, dass die Definition von Autismus zu eng war, um auf Kinder zu passen, die weitgehend sprachlos waren, und dass diese Definition jetzt zu weit ausgedehnt wurde, was zu einer Überdiagnose führt. Diese Kritik ist Teil eines breiteren Kulturkampfs um die Definition von Autismus und die Anzahl der Diagnosen.
+
+> **Merke:** Die Zahl der Autismusdiagnosen in Großbritannien ist um 787% gestiegen zwischen 2008 und 2018.
+
+*Autismus · Überdiagnose · Spektrum*
+
+#### Autismusdiagnosen in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Medizin & Gesundheit` **Die Anzahl der Autismusdiagnosen in Deutschland ist ebenfalls gestiegen, was sich auf die Diagnoseprozesse auswirkt.**
+
+Die Anzahl der Autismusdiagnosen in Deutschland ist in den letzten Jahren stark gestiegen. An der Humboldt-Universität in Berlin wurden die Anträge auf Diagnostik von 100 auf fast 4.000 gestiegen. Die Diagnoseprozesse sind intensiv und umfassen 8 Stunden langen Befragungen. Nur 40% der Bewerber erhalten eine Diagnose, während die anderen 60% enttäuscht werden. Die Debatte um die Definition von Autismus und die Anzahl der Diagnosen ist in Deutschland ebenfalls aktuell, mit unterschiedlichen Positionen von Fachleuten und Autistenorganisationen.
+
+> **Merke:** Die Anzahl der Autismusdiagnosen in Deutschland ist gestiegen, mit einer Antragssteigerung von 180fach in den letzten Jahren.
+
+*Autismus · Diagnoseprozesse · Debatte*
+
+#### Die Bedeutung von Lehrkraftqualität für das Lernen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Psychologie & Neurowissenschaft` **Die Qualität der Lehrkräfte hat einen doppelt so starken Einfluss auf den Lernerfolg wie die Schulklassengröße.**
+
+John Hetty hat eine umfangreiche Studie über erfolgreiche Lernen durchgeführt, die zeigt, dass die Art und Weise, wie Lehrkräfte unterrichten, einen doppelt so starken Einfluss auf den Lernerfolg haben als die Schulklassengröße. Die Studie basiert auf 50.000 Einzelstudien und wurde 2009 veröffentlicht. Sie ist relevant, da sie die Bedeutung der pädagogischen Beziehung zwischen Lehrkräften und Schülern betont, die für den Lernerfolg entscheidend ist. Einige Einschränkungen sind die Fokussierung auf die Unterrichtsmethode und die Tatsache, dass die Studie vor dem digitalen Zeitalter durchgeführt wurde.
+
+> **Merke:** Die Effekte der Lehrkraftqualität sind mehr als 3-mal so groß wie die Effekte einer Verkleinerung der Schulklassen.
+
+*Lehrkraftqualität · Lernerfolg · Pädagogische Beziehung*
+
+#### Innovative Unterrichtsmethoden im Englischunterricht
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Sonstiges` **Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten.**
+
+Manuel Judasche, Englisch-Lehrer in Arnstein, verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten. Er führt Diskussionen durch, bei denen Schülerinnen und Schüler sich auf einer imaginären Linie positionieren, um ihre Meinungen zu äußern. Musik wird als Werkzeug eingesetzt, um Themen wie Protest und Gleichberechtigung zu behandeln. Manuel Judasche wird für sein Projekt 'From Songs to Society' mit dem deutschen Lehrkräftepreis ausgezeichnet. Die Methode ist innovativ, da sie Themen über den Englischunterricht hinausgeht und Fächer übergreifend ist.
+
+> **Merke:** Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten.
+
+*Innovative Unterrichtsmethoden · Musik im Unterricht · Authentische Situationen*
+
+#### Die Bedeutung von Beziehungen in der Bildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Psychologie & Neurowissenschaft` **Kinder und Jugendliche spüren, dass Lehrkräfte sich für ihre Lebenswelt interessieren, was das Lernen verbessert.**
+
+John Hetty hat eine Studie durchgeführt, die zeigt, dass die Beziehung zwischen Lehrkräften und Schülern einen doppelt so starken Einfluss auf den Lernerfolg hat wie strukturelle Rahmenbedingungen. Lehrkräfte, die Wert auf diese Beziehung legen, verbessern das Lernen, indem sie Schülerinnen und Schüler motivieren und ihnen Vertrauen entgegenbringen. Die Studie ist relevant, da sie die Bedeutung der pädagogischen Beziehung betont, die für den Lernerfolg entscheidend ist. Einige Einschränkungen sind die Fokussierung auf die Unterrichtsmethode und die Tatsache, dass die Studie vor dem digitalen Zeitalter durchgeführt wurde.
+
+> **Merke:** Kinder und Jugendliche spüren, dass Lehrkräfte sich für ihre Lebenswelt interessieren, was das Lernen verbessert.
+
+*Beziehung zwischen Lehrkräften und Schülern · Lernbeziehung · Pädagogische Beziehung*
+
+#### Die Herausforderungen der Lehrkräfte-Ausbildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Psychologie & Neurowissenschaft` **Die Lehrkräfte-Ausbildung hat sich verbessert, aber es gibt immer noch Raum für Verbesserungen.**
+
+Myrla Jagmaler, ausgebildete Lehrerin und Expertin für Lehrkräfte, betont, dass die Person, die Persönlichkeit der Lehrkraft und ihre Beziehung zu ihren Schülerinnen und Schülern zentral sind. Sie glaubt, dass die Lehrkräfte-Ausbildung verbessert wurde, aber es gibt immer noch Raum für Verbesserungen. Die Ausbildung sollte nicht nur auf Unterricht konzentriert sein, sondern auch auf die Bedeutung der Beziehung zum Schüler. Myrla Jagmaler betont, dass es nicht nur um die Fähigkeit der Lehrkräfte, Wissen zu vermitteln, geht, sondern auch um die Fähigkeit, Schülerinnen und Schüler zu motivieren und ihnen Vertrauen entgegenzubringen. Einige Einschränkungen sind die Fokussierung auf die Unterrichtsmethode und die Tatsache, dass die Studie vor dem digitalen Zeitalter durchgeführt wurde.
+
+> **Merke:** Die Lehrkräfte-Ausbildung hat sich verbessert, aber es gibt immer noch Raum für Verbesserungen.
+
+*Lehrkräfte-Ausbildung · Beziehung zum Schüler · Motivation*
+
+#### Lehrkräftepreis und Schulsystem
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Gesellschaft & Politik` **Die Politik hat Wege gefunden, um Lehrkräfte dauerhaft zu qualifizieren, aber mehr Zugänge zum Lehramtsstudium könnten das System bereichern.**
+
+Mirle Jack Mahler, Expertin für Lehrkräfte der Montagstiftung, argumentiert, dass mehr Zugänge zum Lehramtsstudium das System bereichern und mehr Flexibilität und Freiheit für Schulen schaffen könnten. Sie kritisiert den aktuellen Fokus auf Quereinsteiger und fordert mehr Standardisierung der Ausbildungswege. Diese Diskussion bezieht sich auf die Qualität und Struktur des deutschen Schulsystems und die Qualität der Lehrkräfte.
+
+*Lehrkräfte · Lehramtsstudium · Schulsystem · Qualifikation · Flexibilität*
+
+#### Urteil des Bundesgerichtshofes über Corona-Impfschäden
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Medizin & Gesundheit` **Der Bundesgerichtshof hat entschieden, dass der Bund und nicht die Bundesländer haftet bei nachweisbaren Impfschäden durch Fehler bei einer Corona-Impfung.**
+
+Der Bundesgerichtshof hat entschieden, dass der Bund und nicht die Bundesländer haftet bei nachweisbaren Impfschäden durch Fehler bei einer Corona-Impfung. Dies bezieht sich auf die juristische Verantwortung und die Amtshaftung. Es wird erläutert, dass Ärzte, die Corona-Impfungen verabreicht haben, öffentliche Aufgaben erfüllt haben und dass Kläger gegen den zuständigen Staat verklagen müssen. Die Entscheidung hat wichtige Auswirkungen auf mögliche Schadensersatzansprüche.
+
+*Bundesgerichtshof · Corona-Impfschäden · Amtshaftung · Schadensersatz*
+
+#### Himmelsaussichten im Dezember
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-11-26-autismus-lehrkraeftepreis-100.html)
+
+`Astronomie & Raumfahrt` **Im Dezember sind 4 Planeten sichtbar, darunter Saturn, Jupiter und Mars, die in verschiedenen Phasen des Monats mit dem Mond begleitet werden.**
+
+Im Dezember sind 4 Planeten sichtbar, darunter Saturn, Jupiter und Mars, die in verschiedenen Phasen des Monats mit dem Mond begleitet werden. Die Venus ist ebenfalls sichtbar, und der Vollmond am Heiligabend leuchtet hoch in den Zwillingen. Diese Informationen sind nützlich für Astronomen und interessierte Beobachter, um den Himmel im Dezember zu beobachten und zu verstehen, welche Himmelskörper sichtbar sind und wann.
+
+*Planeten · Venus · Mond · Himmelsbeobachtung · Zwillinge*
+
+### Freitag, 27. November 2026
+
+#### Neuerungen beim Deutschlandfunk
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/trailer-podcastfeed-wissen-aktuell-statt-forschung-aktuell-100.html)
+
+`Sonstiges` **Die Sendung 'Forschung aktuell' wird ab dem 30. November 'Wissen aktuell' umbenannt.**
+
+Ab dem 30. November 2026, wird die Sendung 'Forschung aktuell' beim Deutschlandfunk in 'Wissen aktuell' umbenannt. Die neue Sendung deckt eine Vielzahl von Themen aus dem Bereich des Wissens ab, von Naturwissenschaften bis hin zu Technik und KI. Weitere Informationen und neue Sendungen finden sich in der Deutschlandfunk-App, den Show-Notes und auf deutschlandfunk.de.
+
+*Deutschlandfunk · Umbenennung · Podcast*
+
+#### Rekordhochtemperaturen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-27-11-102.html)
+
+`Klima & Atmosphäre` **Die globale Durchschnittstemperatur lag sechs Tage hintereinander mindestens zwei Grad über dem vorindustriellen Mittel.**
+
+Die britische Zeitschrift Guardian berichtete, dass die globale Durchschnittstemperatur sechs Tage hintereinander mindestens zwei Grad über dem vorindustriellen Mittel lag. Diese Messung basiert auf vorläufigen Daten des EU-Erdbeobachtungsprogramms Copernicus und begann am 18. November. Die höchste Abweichung betrug 2,24 Grad, während der Rekord vorher bei 2,05 Grad lag, aufgestellt im Jahr 2023. Diese Erkenntnis ist von großer Bedeutung für die Klimaforschung und die Veränderungen im globalen Wettermuster.
+
+*Klimawandel · Globale Durchschnittstemperatur · Wetterextreme*
+
+#### Fehler bei Beppi Kolombo
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-27-11-102.html)
+
+`Astronomie & Raumfahrt` **Die europäische Weltraumsonde Beppi Kolombo hat Softwareprobleme und benötigt mehr Zeit für einen Umlauf um Merkur.**
+
+Die europäische Weltraumagentur ESA meldete, dass die Sonde Beppi Kolombo Softwareprobleme hatte, die die Umlaufzeit um Merkur verlängerten. Ursache war ein zu kurzer Einschub der Triebwerke, der die Umlaufzeit von 58 Stunden auf 75 Stunden verlängerte. Die Fehlerkorrektur erfolgt durch angepasste Steuermanöver, und der Zeitplan bleibt unverändert. Diese technischen Schwierigkeiten unterstreichen die Komplexität von Weltraummissionen.
+
+*Beppi Kolombo · Weltraummission · Softwareprobleme*
+
+#### Durchfallmedikament gegen Ebola
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-27-11-102.html)
+
+`Medizin & Gesundheit` **Ein Durchfallmedikament könnte bei Ebola-Hitzen helfen, reduziert die Sterblichkeit.**
+
+Ein internationales Team analysierte Daten von 20 Ebola-Behandlungszentren in Guinea, Liberia und Sierra Leone und fand heraus, dass gut ein Drittel der Erkrankten Loperamid, ein Durchfallmedikament, erhalten hatte. Diese Gruppe zeigte eine deutlich reduzierte Sterblichkeit. Das Fachblatt The Lancet Global Health berichtete, dass der Wirkstoff Loperamid, der billig ist und nicht gekühlt werden muss, nicht auf der WHO-Empfehlungsliste steht. Die Studie ist von großer Bedeutung, da Ebola eine tödliche Infektion ist und derzeit keine Impfung verfügbar ist.
+
+*Ebola · Durchfallmedikament · Loperamid · Sterblichkeit*
+
+#### Wassermangel aufgrund Klimawandel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-27-11-102.html)
+
+`Ökologie & Artenvielfalt` **Der globale Wasserhaushalt reagiert sensibler auf den Klimawandel als gedacht.**
+
+Eine Studie der TU Wien zeigte, dass in den beiden Rekord-Hitziaren 2023 und 2024 die Wassermengen in Flüssen, Seen und Stauseen weltweit stark zurückgingen. Die Forscher analysierten Abflussmessungen aus 150 großen Fluss-Einzugsgebieten und Satellitendaten von mehr als 1,2 Millionen Seen und Stauseen. Sie konnten die globale Wasserverfügbarkeit für den Zeitraum 1991 bis 2025 rekonstruieren. Der weltweite Abfluss in den Flüssen lag um 5,7 Prozent unter dem langjährigen Mittel, und das aktive Wasservolumen in den Seen und Stauseen ging um 9,5 Prozent zurück. Diese Erkenntnisse sind von großer Bedeutung für die Wasserressourcenplanung und den Klimawandel.
+
+*Wasserhaushalt · Klimawandel · Wassermangel*
+
+#### Muscheln in Seeigeln
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-27-11-102.html)
+
+`Biologie & Evolution` **Eine neue Muschelart lebt in der Speiseröhre von Seeigeln.**
+
+Ein Team vom Santa Barbara Museum of Natural History untersuchte den Meeresboden in 4 bis 5.000 Metern Tiefe vor der Südküste Australiens und fand eine unbekannte Muschelart, die sich im Inneren eines glatten Röhrenförmigen Gebildes angeheftet hatte. An der Lüse handelt es sich um die Speiseröhre einer Seeigels. Die Muscheln haben sich mit ihren Haftfäden im Rachen der Stachelhäuter festgeklebt, aber sie wurden nicht gefressen. Die Muscheln zeigen keine besonderen Anpassungen an diesen ungewöhnlichen Lebensraum. Die genauen Lebensweise und Fortpflanzung der Muscheln sind noch nicht bekannt. Diese Entdeckung ist von großer Bedeutung für die Artenvielfalt im Meeresraum.
+
+*Muscheln · Seeigeln · Speiseröhre · Artenvielfalt*
+
+#### Influenza D bei Rindern und Menschen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/influenza-d-gefaehrdet-das-bei-rindern-verbreitete-virus-auch-menschen-100.html)
+
+`Medizin & Gesundheit` **Influenza D infiziert Rinder und Menschen, aber seine Bedeutung für Menschen ist noch unklar.**
+
+Forscher untersuchen das Virus Typ D, das 2011 bei Schweinen in Oklahoma entdeckt wurde. Es zirkuliert weltweit, insbesondere in den USA, wo es zum Verschiffungsfieber beiträgt. In Deutschland wird es in Kühen untersucht, aber es scheint nicht entscheidend für schwere Erkrankungen zu sein. Cody Rarren und sein Team fanden heraus, dass Influencer D sich gut in menschlichen Lungenzellen verbreitet, aber bisher keine Krankheitssymptome bei Menschen dokumentiert wurden. Die Forschung ist noch in den Anfängen, da es nur wenige Studien zu diesem Virus gibt.
+
+> **Merke:** Influenza D infiziert viele verschiedene Spezies, einschließlich Menschen.
+
+*Influenza D · Rinder · Menschen · Virus · Grippewelle*
+
+#### Konzentrierter Photovoltaik-Modultyp Mikro-CPV
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/klein-aber-oho-photovoltaik-mit-konzentriertem-licht-100.html)
+
+`Energie` **Mikro-CPV-Module konvertieren 37% der Sonnenenergie in elektrische Energie.**
+
+Die Forscher am Fraunhofer-Institut für Solare-Energiesysteme haben Mikro-CPV-Module entwickelt, die aus kleinen Solarzellen und einem zweistufigen Linsensystem bestehen. Die Zellen sind nur so groß wie ein Monkorn und konvertieren 37% der Sonnenenergie in Strom, was 11% mehr als die besten industriell gefertigten Solarzellen aus Silizium. Das Linsensystem konzentriert das Licht um einen Faktor von 1000. Die Technologie ist für sonnenreiche Regionen wie Südspanien, Portugal, die arabischen Länder und die USA interessant, da sie den Wirkungsgrad und die Ressourceneffizienz erhöht, aber in Deutschland weniger relevant ist, da die Konzentration des Lichts durch grauen Himmel schwierig ist.
+
+> **Merke:** 37% Sonnenenergie in Strom konvertiert
+
+> **Merke:** 11% mehr als beste industrielle Solarzellen
+
+*Konzentrator-PV · Mikro-CPV · Solarzellen · Linsensystem · Ressourceneffizienz*
+
+#### Kohesin-Verstärkung für Eizellen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/verjuengungskur-fuer-eizellen-startup-ovolab-stabilisiert-chromosomen-100.html)
+
+`Medizin & Gesundheit` **Forscher haben einen neuen Klebstoff entwickelt, der Chromosomen in alten Eizellen stabilisiert.**
+
+Eine Max-Planck-Forscherin und ihr Team haben eine Methode entwickelt, um Kohesin, ein Protein, das Chromosomen zusammenhält, in alten Eizellen zu verstärken. Dies wurde in Versuchen an jungen Mäuse-Eizellen getestet und hat bei älteren Eizellen erfolgreich funktioniert. Das sogenannte Talhesin kann die Erfolgsquote von In vitrofertilisationen potenziell steigern. Die Forscherin ist Mitgründerin von OvoLabs, einem Unternehmen, das die IVF-Technologie verbessern will. Ob das Talhesin auch bei menschlichen Eizellen funktioniert, ist noch unklar, da weitere Forschungen notwendig sind. Die Forscherin betont, dass Sicherheitsrisiken bei der Anwendung auf menschliche Eizellen ausgeschlossen werden müssen.
+
+*Eizellen · Kohesin · IVF · Talhesin · Altersfaktoren*
+
 ### Donnerstag, 26. November 2026
+
+#### Technologie für Waffendepots im Weltraum
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/waffendepots-orbit-100.html)
+
+`Technik & Informatik` **Deutsche Forscher entwickeln einen aufblasbaren Hitzeschild für den schnellen Transport von Waffen aus dem Orbit auf die Erde.**
+
+ATMOS Space Cargo und MBDA untersuchen, wie große Nutzlasten aus der Erdumlaufbahn schnell an nahezu jeden Ort der Welt transportiert werden können. Sie entwickeln einen aufblasbaren Hitzeschild, der den Transport von Waffen ermöglichen soll. Das Projekt ist noch in einer frühen Entwicklungsphase und steht unter rechtlichen Diskussionen.
+
+> **Merke:** Der Hitzeschild wird für den Start zusammengefaltet und erst vor dem Wiedereintritt aufgeblasen.
+
+> **Merke:** ATMOS rechnet mit einer Entwicklungszeit von drei bis fünf Jahren.
+
+*Weltraum · Waffentransport · Hitzeschild · Raketenforschung*
+
+#### Wespen erkennen Gesichter
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-26-11-102.html)
+
+`Biologie & Evolution` **Wespen nutzen spezialisierte Nervenzellen im Gehirn, um Gesichter ihrer Artgenossen zu erkennen.**
+
+Ein Forschungsteam in den USA untersuchte die Gehirnaktivität von Papierwesten mit Elektroden. Sie identifizierten zwei Zelltypen: einen auf Form und Kontraste und einen auf Farbverteilung spezialisierten. Dies zeigt, dass Wespen ihre Artgenossen durch komplexe visuelle Analyse erkennen können. Die Ergebnisse wurden im Fachmagazin Cell Systems veröffentlicht.
+
+*Wespen · Gesichtserkennung · Nervenzellen · Gehirn*
+
+#### Steigende Masernfälle in den USA
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-26-11-102.html)
+
+`Medizin & Gesundheit` **Die Zahl der Masernfälle in den USA hat sich 2026 stark erhöht, was zu mehr Todesfällen führt.**
+
+Die Gesundheitsbehörde CDC meldete 2026 6039 Masernfälle, was doppelt so viele wie im gesamten Jahr 2025 sind. 2024 gab es nur 285 gemeldete Fälle. Die Zahl der Todesfälle hat sich mit 9 im Vergleich zum Vorjahr verdreifacht. Die CDC greift auf die amtliche Todesursachenstatistik zurück, was die tatsächlichen Zahlen vermutlich noch höher macht. Diese Erkenntnisse sind von großer Bedeutung für die Gesundheitspolitik und die Prävention von Masern.
+
+*Masern · Masernfälle · Todesfälle · CDC*
+
+#### Keramikgefäße enthielten fermentierte Milch
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-26-11-102.html)
+
+`Archäologie & Anthropologie` **Archäologen aus Dänemark haben gezeigt, dass Keramikgefäße aus der Jungsteinzeit fermentierte Milch enthielten, nicht Bier.**
+
+Archäologen aus Dänemark untersuchten Keramikgefäße nach historischen Vorbildern und füllten sie mit verschiedenen Getränken. Rohmilch begann zu fermentieren und hinterließ Korrosionsspuren, die denen an den Grabbeigaben ähnelten. Bier, Honigwein und Essig wurden schlecht und hinterließen keine passenden Spuren. Die Ergebnisse wurden im Fachjournal Antiquity veröffentlicht. Diese Erkenntnisse ändern unsere Vorstellung von den Grabbeigaben der Jungsteinzeit und die Nutzung von Milch in der frühen Geschichte.
+
+*Keramikgefäße · Jungsteinzeit · fermentierte Milch · Grabbeigaben*
+
+#### Dinosaurierzähne schnitten wie Steakmesser
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-26-11-102.html)
+
+`Biologie & Evolution` **Dinosaurier nutzten ihre Zähne, um Fleisch zu zerschneiden, ähnlich wie Raubvögel.**
+
+Forscher aus den USA untersuchten die Form der Zähne vieler Theropoden und fanden heraus, dass sie horizontal gezogen wurden, um Fleisch zu zerschneiden. Dies erforderte weniger Kraft als ein vertikaler Zug. Die Ergebnisse wurden in der Fachzeitschrift Paleontology veröffentlicht. Diese Erkenntnisse ändern unser Verständnis der Nahrungsaufnahme bei Dinosauriern und die Evolution von Raubtieren.
+
+*Dinosaurier · Zähne · Fressweise · Paleontology*
+
+#### Salzige Snacks erhöhen Risiko für Damerkrankungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-26-11-102.html)
+
+`Medizin & Gesundheit` **Salzige Snacks im Jugendalter könnten das Risiko für chronisch-entzündliche Damerkrankungen erhöhen.**
+
+Ein Forschungsteam aus Dänemark analysierte langfristige Daten von mehr als 110.000 Personen und fand heraus, dass Jugendliche, die häufig salzige Snacks zu sich nahmen, ein gut ein Drittel höheres Risiko hatten, eine chronisch-entzündliche Damerkrankung zu entwickeln. Das Risiko für Colitis Ulcerosa stieg sogar um 50 Prozent. Diese Erkenntnisse sind von großer Bedeutung für die Ernährung und Prävention von Damerkrankungen.
+
+*Snacks · Salz · Damerkrankungen · Chronische Erkrankungen*
+
+#### Topologische Halbmetalle als neue Leitermaterialien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/duenne-draehte-neues-nanomaterial-koennte-energieeffizientere-chips-ermoeglichen-100.html)
+
+`Technik & Informatik` **Ein neues Nanomaterial könnte den Energieverbrauch von Computerchips senken.**
+
+Ein US-Forschungsteam untersuchte Niobphosphit, ein topologisches Halbmetall, als Alternative zu Kupfer für Leiterbahnen in Chips. Die Studie, publiziert im Fachjournal Nature, zeigte, dass diese Materialien die Leitungsfähigkeit der Oberfläche besser als des Inneren aufweisen, was bei feineren Leiterstruktur eine Verbesserung des Energieverbrauchs ermöglicht. Die Forscher arbeiten an der Optimierung des Systems und der Anwendung in verschiedenen Chips. Die Praxis profitiert möglicherweise von einem Material, das auch kleine Kristallstrukturfehler erträgt, was für die Herstellung nützlich ist. Die genaue Energieersparnis hängt von der spezifischen Chiparchitektur ab.
+
+> **Merke:** Materialien leiten besser an der Oberfläche als im Inneren
+
+> **Merke:** Kupfer wird bei sehr feinen Leiterbahnen abgebremst
+
+*Nanomaterialien · Computerchips · Energieeffizienz · Topologische Halbmetalle · Kupferleitungen*
+
+#### Neurochips von FoodTrue
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/deutscher-musk-bayrische-firma-will-neurochips-implantieren-100.html)
+
+`Technik & Informatik` **FoodTrue, eine deutsche Firma, implantierte einen Elektrodenship in einem Menschen.**
+
+FoodTrue, ein Unternehmen aus Bayern, implantierte einen Elektrodenship in einem Menschen, um die Wahrnehmung von Böhrung in der Hand zu verbessern. Die Operation wurde durchgeführt in der TUM-Klinik für Neurochirurgie. Das Implantat, eine Folie mit 512 Kontakten, soll in Zukunft helfen, Roboterarme zu steuern und zu fühlen. Die Forschung ist noch in der Frühphase, aber FoodTrue plant, im nächsten Jahr den ersten Patienten mit einem solchen System zu versorgen. Das Unternehmen wurde von Clemens Fischer finanziert und strebt an, Neuralink zu überholen. Die Forschung ist unabhängig geprüft und soll in wissenschaftlichen Journalen veröffentlicht werden.
+
+*Neurochips · BCI · FoodTrue · Implantate · Roboterarm*
+
+#### Erste Ergebnisse der Hera-Mission
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/abgelenkter-asteroid-ergebnisse-der-hera-mission-100.html)
+
+`Astronomie & Raumfahrt` **Die ESA hat erste Ergebnisse der Raumsonde Hera zur Ablenkung von Asteroiden vorgestellt.**
+
+Die ESA hat ihre Raumsonde Hera zum Einschlagsort des NASA-Projekts auf dem Asteroidenmond Dimorphos geschickt, um die Auswirkungen des Einschlags genauer zu untersuchen. Die Ergebnisse wurden im Naturkunde-Museum in Berlin vorgestellt. Es wurde festgestellt, dass sich Dimorphos nicht mehr gleichmäßig um seine Achse dreht, was darauf hindeutet, dass der Einschlag von NASA-Sonde Dat eine signifikante Veränderung verursacht hat. Darüber hinaus wurden viele Perlenkettenartige Linien auf Bildern von Hera entdeckt, die von hunderten kleineren Brocken stammen, die etwa so groß sind wie Autos oder Busse. Diese Brocken kreisen ebenfalls auf einer Umlaufbahn um Dimorphos. Die Forscher gehen davon aus, dass das Ziel der Hera-Mission jetzt genau verstehen, was beim Einschlag passiert, um in Zukunft gefährliche Asteroiden sicher ablenken zu können. Die Forschung ist noch in den Anfängen und viele Fragen blieben unklar.
+
+*Hera-Mission · Asteroidenablenkung · Dimorphos · NASA-Sonde Dat*
+
+#### Akustische Detektion von Fischereischiffen durch Vögel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/verraeterische-voegel-unsichtbare-schiffe-hoerbar-machen-100.html)
+
+`Ökologie & Artenvielfalt` **Forscher nutzen Vögel, um unsichtbare Fischereischiffe zu orten.**
+
+Forscher aus der University of Oxford haben Vögel mit Audiorecordern ausgestattet, um unsichtbare Fischereischiffe zu orten. Die Vögel aufnahmen Schiffsmotoren, die bis zu 5 Kilometer weit hören lassen. In der Umgebung von Großbritannien und Irland wurden mindestens ein Drittel der Schiffsmotorennachweise von Schiffen, die in den Ordnungsdaten fehlten, registriert. Diese Methode hilft, die Auswirkungen der Fischerei auf Vögel und andere Meerestiere besser zu verstehen.
+
+*Fischereischiffe · Akustik · Vögel · Ortung · Ökologie*
 
 #### Akustische Methode zur Überwachung von Fischereischiffen
 
@@ -568,6 +1163,108 @@ Ein US-Forschungsteam hat ein neues Material, Nanoleitungen aus Niobphosphid, en
 
 ### Mittwoch, 25. November 2026
 
+#### Genveränderte Schweineniere in Menschen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-25-11-102.html)
+
+`Medizin & Gesundheit` **Eine 58-jährige Frau lebt seit einem Jahr mit einer genetisch veränderten Schweinenniere.**
+
+Eine Frau aus New Hampshire lebt seit einem Jahr mit einer genetisch veränderten Schweinenniere, ohne Dialyse zu benötigen. Dies ist der bisher längste Zeitraum, in dem ein solches Organ funktionstüchtig in einem Menschen blieb. Das Massachusetts General Hospital und das Unternehmen eGenesis entwickelten diese Niere. Eine klinische Studie mit bis zu 33 Patienten soll im Januar 2027 starten. Das Forschungsgebiet betrifft Medizin & Gesundheit. Schlagworte: Xenotransplantation, eGenesis, genveränderte Organe.
+
+*Xenotransplantation · eGenesis · genveränderte Organe*
+
+#### Erhöhung der Blitzaktivität durch Klimawandel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-25-11-102.html)
+
+`Klima & Atmosphäre` **Die Zahl der Wolke-Erde-Blitze könnte bis zum Jahr 2100 verdoppelt werden.**
+
+Modellrechnungen der Technischen Universität München deuten darauf hin, dass die Zahl der Wolke-Erde-Blitze bis zum Jahr 2100 verdoppelt werden könnte, wenn die Treibhausgasemissionen weiterhin hoch bleiben. Die Studie wurde in der Fachzeitschrift Earth's Future veröffentlicht. Das Forschungsgebiet betrifft Klima & Atmosphäre. Schlagworte: Blitzaktivität, Klimawandel, Wolke-Erde-Blitze, Modellrechnungen.
+
+*Blitzaktivität · Klimawandel · Wolke-Erde-Blitze · Modellrechnungen*
+
+#### Zusammenhalt von tuberkulose Erregersträngen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-25-11-102.html)
+
+`Biologie & Evolution` **Die tuberkulose Erreger bilden eine gemeinsame Membran, die ihre Zellverbände stabil macht.**
+
+Forscher der Universitäten Heidelberg und Zürich haben herausgefunden, dass tuberkulose Erreger durch eine gemeinsame äußere Membran zusammengehalten werden. Dieser Mechanismus ermöglicht es den Erregern, der Immunabwehr und Antibiotika besser zu widerstehen. Die Studie wurde im Fachmagazin Cell veröffentlicht. Das Forschungsgebiet betrifft Biologie & Evolution. Schlagworte: tuberkulose, Membran, Zellverbände, Immunabwehr, Antibiotika.
+
+*tuberkulose · Membran · Zellverbände · Immunabwehr · Antibiotika*
+
+#### Länger Leben durch Geselligkeit bei Delfinen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-25-11-102.html)
+
+`Ökologie & Artenvielfalt` **Gesellige Delfine leben länger als solitäre Tiere.**
+
+Ein Team der University of Queensland hat tausende Beobachtungsdaten von Delfinen in der Shark Bay ausgewertet. Tiere, die in größeren Gruppen unterwegs waren, wurden länger im untersuchten Gebiet gesichtet. Dies deutet darauf hin, dass Geselligkeit bei Delfinen das Leben verlängern könnte. Die Studie wurde im Fachmagazin Plus Biology veröffentlicht. Das Forschungsgebiet betrifft Ökologie & Artenvielfalt. Schlagworte: Delfine, Geselligkeit, Lebensdauer, Beobachtungsdaten, Shark Bay.
+
+*Delfine · Geselligkeit · Lebensdauer · Beobachtungsdaten · Shark Bay*
+
+#### Änderung des Sexualverhaltens bei jungen Menschen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-25-11-102.html)
+
+`Gesellschaft & Politik` **Junge Menschen in Deutschland haben heute seltener Sex als vor 20 Jahren.**
+
+Daten der Stiftung für Zukunftsfragen zeigen, dass nur noch 43% der unter 35-Jährigen in Deutschland mindestens einmal pro Woche Sex mit einem Partner hatten, verglichen mit 64% vor 20 Jahren. Experten nennen mehr Singles, das Internet, Optimierungsdruck, finanzielle Sorgen und reduzierter Alkoholkonsum als Gründe. Das Forschungsgebiet betrifft Gesellschaft & Politik. Schlagworte: Sexualverhalten, junge Menschen, Alkoholkonsum, Singles, Optimierungsdruck.
+
+*Sexualverhalten · junge Menschen · Alkoholkonsum · Singles · Optimierungsdruck*
+
+#### Früherkennung von Psychosen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/psychose-oder-depression-wo-verlaeuft-biologisch-die-grenze-100.html)
+
+`Medizin & Gesundheit` **Psychosen können durch spezifische biologische Marker im Blut und Gehirn erkannt werden.**
+
+Psychiater untersuchen, ob Depressionen und Psychosen Teil eines Spektrums oder getrennte Krankheitskategorien sind. Studien des Proniakonsortiums haben gezeigt, dass zwei Hauptsignaturen im Blut und Gehirn Depressionen und Psychosen unterscheiden können. Diese Ergebnisse könnten die Früherkennung von Psychosen verbessern, obwohl weitere Studien notwendig sind, um die Zuverlässigkeit zu bestätigen. Forschungsinstitute wie das Max-Planck-Institut für Psychiatrie in München sind beteiligt. Schlagworte: Psychosen, Früherkennung, Biomarker, Gehirnscans, Depressionen. Fakten: Keine.
+
+*Psychosen · Früherkennung · Biomarker · Gehirnscans · Depressionen*
+
+#### Feinstaubkonzentration in Dörfern um Delhi
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/feinstaub-warum-die-werte-auf-dem-land-schlechter-sind-als-in-der-stadt-100.html)
+
+`Klima & Atmosphäre` **Die Luft in Dörfern um Delhi ist im Durchschnitt 20% verschmutzter als in der Metropole.**
+
+Ein amerikanisch-indisches Forscher-Team hat mit Feinstaubsensoren die Feinstaubkonzentration in Dörfern und um Delhi gemessen. Sie ergaben, dass die Luft in den Dörfern im Durchschnitt 20% stärker verschmutzt ist als in der Stadt. Die Messungen wurden über 160 Kilometer hinweg in 49 Stationen durchgeführt. Die Verschmutzung ist besonders stark morgens und abends, als Menschen kochen und Wasser erhitzen. Diese Ergebnisse könnten die gesundheitlichen Folgen der Luftverschmutzung in Indien überbewertet haben, da bisherige Messungen oft im Mittagszeitraum durchgeführt wurden, wo die Luft in den Dörfern weniger verschmutzt ist. Die Studie wurde in der Fachzeitschrift PNRS veröffentlicht.
+
+> **Merke:** Die Luft in Dörfern um Delhi ist im Durchschnitt 20% stärker verschmutzt als in der Stadt.
+
+*Feinstaub · Luftverschmutzung · Delhi · Dörfer · Messungen*
+
+#### Wald-Ökosystembericht: Flächendeckende Walduntersuchungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/welche-waelder-ueberstehen-die-duerre-1-wald-oekosystem-bericht-p-ibisch-100.html)
+
+`Ökologie & Artenvielfalt` **Deutschland hat in den letzten zehn Jahren 13,3% Waldfläche verloren.**
+
+Der Wald-Ökosystembericht, erstellt von einer Gruppe von Institutionen der Zivilgesellschaft, verwendet hochauflösende Satellitendaten, um die Flächendeckung der Walduntersuchungen zu verbessern. Die Studie, die 10 Jahre von 2017 bis 2026 umfasst, hat gezeigt, dass Deutschland eine Waldfläche von 13,3% verloren hat. Die Forscher kritisieren die jährlichen Wald-Zustandsberichte der Bundesländer, die auf Stichprobepunkten basieren. Satellitendaten ermöglichen es, die Grünheit von Waldflächen, die Oberflächentemperaturen und die Bäumeinflüsse zu messen. Diese Daten sind besonders relevant, um die Auswirkungen der Hitze und Dürre auf verschiedene Waldgesellschaften zu untersuchen.
+
+*Wald-Ökosystembericht · Satellitendaten · Waldflächenverlust*
+
+#### Kühlung durch Laubwälder
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/welche-waelder-ueberstehen-die-duerre-1-wald-oekosystem-bericht-p-ibisch-100.html)
+
+`Klima & Atmosphäre` **Buchenwälder sind 4,7 Grad kühler als ihre direkte Umgebung.**
+
+Der Wald-Ökosystembericht hat gezeigt, dass Laubwälder, insbesondere Buchenwälder, die Hitze und Dürre besser aushalten als andere Waldgesellschaften. Die Kühlung durch Wälder wurde mit Satellitenbasierter Oberflächentemperaturmessung untersucht, und es wurde festgestellt, dass Wälder im Durchschnitt 3,7 Grad kühler sind als ihre direkte Umgebung. Buchenwälder sind sogar 4,7 Grad kühler als die direkte Umgebung. Diese Erkenntnisse sind besonders relevant, um die Klimaanlagefunktion von Wäldern zu verstehen und ihre Bedeutung für die Kühlung der Umgebung zu betonen.
+
+*Laubwälder · Kühlung · Satellitendaten*
+
+#### Bewirtschaftungspraktiken und Waldzustand
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/welche-waelder-ueberstehen-die-duerre-1-wald-oekosystem-bericht-p-ibisch-100.html)
+
+`Ökologie & Artenvielfalt` **Intensive Bewirtschaftung und Monokulturen verschlechtern den Zustand des Waldes.**
+
+Der Wald-Ökosystembericht hat gezeigt, dass Bewirtschaftungspraktiken, die auf Nadelbäume abzielen und Monokulturen fördern, den Zustand des Waldes verschlechtern. Intensive Bewirtschaftung, die mit starkem Befahren eingeht, und die Zerschneidung des Waldes durch Landnutzung, Siedlungen und Infrastruktur sind besonders schädlich. Schadflächen und Kahlflächen, die sich stark aufheizen, haben negative Rückwirkungen auf den Rest des Waldes. Die Waldstruktur, insbesondere das Kronendach, ist hochrelevant für die Vitalität und Leistungsfähigkeit des Waldes. Diese Erkenntnisse sind wichtig für das adaptative Management und die Kontrolle von Förderung.
+
+*Bewirtschaftungspraktiken · Waldzustand · Monokulturen*
+
 #### Wald-Ökosystembericht
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wald-oekosystem-bericht-luftverschmutzung-psychose-oder-depression-100.html)
@@ -605,6 +1302,128 @@ Eine Studie des Max-Planck-Instituts für Psychiatrie in München hat herausgefu
 *Psychosen · Früherkennung · Entzündungsmarker*
 
 ### Dienstag, 24. November 2026
+
+#### BP Colombo erreicht Zielplaneten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-24-11-100.html)
+
+`Astronomie & Raumfahrt` **BP Colombo erreicht den sonnennahen Planeten nach achtjähriger Reise.**
+
+Die Europäische Weltraumbehörde ESA meldete, dass der Flugkörper BP Colombo den sonnennahen Planeten erreicht hat. Die beiden Satelliten werden bald trennen und ihre eigenen Umlaufbahnen erreichen. Die wissenschaftliche Arbeit soll im April beginnen. Das Forschungsteam besteht aus Europa und Japan.
+
+*BP Colombo · sonnennaher Planet · Europa · Japan · Weltraumforschung*
+
+#### Feinstaubbelastung sinkt in EU
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-24-11-100.html)
+
+`Ökologie & Artenvielfalt` **Die Zahl der vorzeitigen Todesfälle aufgrund von Feinstaub in der EU ist rückläufig.**
+
+Die EU-Umwelthagentur EAA schätzte, dass 2024 etwa 222.000 vorzeitige Todesfälle auf eine langfristige Belastung mit Feinstaub zurückzuführen sind. Das EU-Ziel, die Zahl der Todesfälle bis 2030 um 55% im Vergleich zum Jahr 2005 zu reduzieren, wurde bereits erreicht. Bis 2050 soll die Luftverschmutzung auf ein gesundheitsschonendes Niveau sinken.
+
+*Feinstaub · EU · Umwelthagentur · Todesfälle · Luftverschmutzung*
+
+#### China schickt Nicht-Chinesen auf Raumstation
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-24-11-100.html)
+
+`Astronomie & Raumfahrt` **China schickt einen Nicht-Chinesen auf seine Raumstation Tiangong.**
+
+China plant den ersten kurzen Aufenthalt eines Nicht-Chinesen auf der Weltraumstation Tiangong. Der Raumfahrer, Zumuha Mats Xie Shan Ali aus Pakistan, wird als Nutzlast-Spezialist Experimente durchführen. Der Start ist für 1.18 Uhr unserer Zeit geplant. Die chinesische Behörde für bemannte Raumfahrt hat die Mission bekanntgegeben.
+
+*China · Raumstation · Tiangong · Raumfahrt · Bemannte Raumfahrt*
+
+#### Tiefster Vulkanausbruch entdeckt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-24-11-100.html)
+
+`Geowissenschaften` **Internationales Geoforschungsteam entdeckt tiefste bekannte Unterwassererruption.**
+
+Ein internationales Geoforschungsteam hat bei Tauchgängen am Mariannengraben Spuren eines Vulkanausbruchs entdeckt, die als die tiefsten, je dokumentierten Unterwassererruptionen gelten. Die Spuren unterscheiden sich von anderen, da der Wasserdruck die vulkanischen Gase in superkritische Fluide verwandelt hat. Die Funde legen nahe, dass der Mariannengraben noch heute vulkanisch aktiv sein könnte. Die vulkanischen Gesteine sind weniger als 5 Millionen Jahre alt.
+
+*Vulkanismus · Mariannengraben · Tiefsee · Vulkanausbruch · Superkritische Fluide*
+
+#### Fahrtauglichkeits-Tests für alte Menschen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-24-11-100.html)
+
+`Medizin & Gesundheit` **Änderung der Fahrtauglichkeits-Tests für alte Menschen führt zu mehr medizinischen Kontrollen.**
+
+Südaustralien änderte 2014 seine Regelungen zur medizinischen Fahrtauglichkeit, indem sie abgeschaffte die ab 70-jährigen jährlichen ärztlichen Untersuchungen und durch eine Selbsteinschätzung für Autofahrer ab 75 Jahren ersetzt. Eine Untersuchung von Daten von 1997 bis 2023 zeigte, dass die Rate entzogener Führerscheine aus medizinischen Gründen bei den älteren Autofahrern gestiegen ist. Der Wechsel von Pauschalen zu gezielteren medizinischen Kontrollen könnte sinnvoll sein.
+
+*Fahrtauglichkeits-Tests · Alte Menschen · Führerscheine · Medizinische Kontrollen · Südaustralien*
+
+#### Paklitaxel aus Tabakpflanzen herstellen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/paclitaxel-krebsmedikament-in-tabakblaettern-herstellen-100.html)
+
+`Medizin & Gesundheit` **Forscher haben Paklitaxel, ein wichtigeres Krebsmedikament, in Tabakpflanzen produzieren können.**
+
+Forscher an der Universität von Kopenhagen haben den vollständigen Herstellungsprozess von Paklitaxel in Tabakpflanzen rekonstruiert. Sie haben die nötigen Enzyme in die Pflanzen eingeschleust, wobei diese temporär verbleiben. Durch genetische Tricks konnten sie die Produktion von Paklitaxel in den Blättern deutlich erhöhen. Dies könnte eine nachhaltigere und kostengünstigere Herstellung des Wirkstoffs ermöglichen, ohne die pazifische Albe zu gefährden. Die Forschung ist noch im Anfangsstadium, aber sie bietet eine neue Perspektive auf die Herstellung von Wirkstoffen in Pflanzen.
+
+> **Merke:** Paklitaxel kann in Tabakpflanzen produziert werden, was eine nachhaltigere Herstellung ermöglicht.
+
+*Paklitaxel · Tabakpflanze · Genetik · Krebsmedikament · Nachhaltigkeit*
+
+#### Riemannsche Vermutung gelöst durch KI?
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/riemann-problem-anthropic-mathematiker-behauptet-raetsel-mit-ki-geloest-zu-haben-100.html)
+
+`Künstliche Intelligenz` **Ein Mathematiker glaubt, mit KI-Claw einen Beweis für die Riemannsche Vermutung gefunden zu haben.**
+
+Levent Alpöge, Mathematiker der KI-Firma Entropic, behauptet, mit KI-Claw einen Beweis für die Riemannsche Vermutung gefunden zu haben, eines der größten Rätsel der Mathematik. Der Beweis wurde in einer formalisierten mathematischen Sprache generiert und ist unlesbar für Alpöge selbst. Andere Mathematiker bestätigen, dass der Beweis durch Lean, ein mathematisches Tool, überprüft wurde. Die Korrektheit des Beweises und der KI-Tool Lean sind noch unter Diskussion.
+
+*Riemannsche Vermutung · Künstliche Intelligenz · Mathematik · Formalisierung*
+
+#### Klimakonferenzen und ihre Grenzen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/nach-der-weltklimakonferenz-braucht-es-alternative-buendnisse-100.html)
+
+`Gesellschaft & Politik` **Die UN-Klimakonferenzen COP sind an ihre Einigstimmigkeitsprinzipien gebunden, was ihre Effektivität einschränkt.**
+
+Die UN-Klimakonferenzen COP haben an ihre Grenzen gestoßen, da sie nach dem Einigstimmigkeitsprinzip arbeiten, was es schwierig macht, bindende Abkommen zu erzielen. Experten wie Wolfgang Obergassel vom Wuppertal-Institut für Klima, Umwelt und Energie sehen in parallelen Prozessen wie dem Santa Marta-Prozess eine mögliche Lösung. Diese Initiative bezieht nur ernsthaft klimaschutzorientierte Staaten ein, was die Effektivität erhöht, obwohl es keine bindenden Beschlüsse gibt. Deutschland und die EU sollten sich hinter der Fossil Treaty Initiative stellen, um den Klimaschutz voranzutreiben.
+
+*Klimakonferenzen · COP · Einigstimmigkeitsprinzip · Santa Marta-Prozess · Fossil Treaty Initiative*
+
+#### Starfish Prime: Präzedenzfall für Atomwaffen im Weltraum
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomwaffen-im-weltraum-saebelrasseln-oder-reale-bedrohung-100.html)
+
+`Astronomie & Raumfahrt` **Die Detonation einer Atombombe im All im Jahr 1962 verursachte unerwartete Strahlungsgürtel, die Satelliten beschädigten.**
+
+Die Bombe Starfish Prime, gezündet im Jahr 1962, löste unerwartete Strahlungsgürtel aus, die mehrere Jahre bestanden und Satelliten beschädigten. Dies wurde von dem US-Militär getestet, aber die Auswirkungen wurden unterschätzt. Die Forschung wurde durch die Geheimdienstinformationen über Russlands Pläne erneut an die Bedeutung erinnert. Diese Erkenntnis ist relevant, da sie zeigt, wie eine Atombombe im All unvorhergesehene Folgen haben kann. Die Hauptbeschränkung liegt in der Tatsache, dass dies ein historischer Fall ist und nicht unmittelbar mit aktuellen Plänen in Verbindung gebracht werden kann.
+
+*Starfish Prime · Strahlungsgürtel · Atombombe im Weltraum*
+
+#### Russlands Pläne für Atombombe im Weltraum
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomwaffen-im-weltraum-saebelrasseln-oder-reale-bedrohung-100.html)
+
+`Astronomie & Raumfahrt` **Russland plant, eine Atombombe in Umlaufbahn um die Erde zu stationieren, um Satelliten zu beschädigen.**
+
+Russland plant, eine Atombombe in Umlaufbahn um die Erde zu stationieren, um Satelliten zu beschädigen. Dies wurde aus Geheimdienstinformationen bekannt. Die Motivation könnte psychologische Kriegsführung sein, da die westlichen Streitkräfte möglicherweise stärker betroffen wären. Allerdings könnte dies auch viele Satelliten von China schädigen, was einen Konfliktpotenzial zwischen den beiden Mächten darstellen würde. Russland hat auch andere Methoden zur Störung von Satelliten, wie das Blenden mit Lasern. Diese Erkenntnis ist relevant, da sie die aktuelle Raumfahrtpolitik und -strategie Russlands beleuchtet. Eine Beschränkung besteht darin, dass die offiziellen Motive nicht vollständig bekannt sind.
+
+*Russland · Atomwaffen im Weltraum · Satelliten*
+
+#### Möglichkeiten zur Störung von Satelliten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomwaffen-im-weltraum-saebelrasseln-oder-reale-bedrohung-100.html)
+
+`Astronomie & Raumfahrt` **Staaten können Satelliten mit Lasern blendend oder durch konventionelle Raketen abschießen, um sie zu stören.**
+
+Staaten haben verschiedene Möglichkeiten, Satelliten zu stören, darunter das Blenden mit Lasern und das Abschießen mit konventionellen Raketen. Dies wird aktuell in Dutzenden Fällen im Erdorbit durchgeführt. Diese Techniken sind effektiv, da sie Satelliten blind machen oder direkt zerstören können. Russland nutzt diese Methoden, um Satelliten zu stören, ohne die Nutzung von Atomwaffen zu riskieren. Diese Erkenntnis ist relevant, da sie zeigt, wie Staaten ihre Raumfahrtpolitik und -strategie gestalten. Eine Beschränkung besteht darin, dass diese Techniken auch von anderen Mächten eingesetzt werden können, was zu einem potenziellen Konflikt führen könnte.
+
+*Satellitenstörung · Laser · konventionelle Raketen*
+
+#### Inspektorsatelliten zur Überwachung von Atomwaffen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomwaffen-im-weltraum-saebelrasseln-oder-reale-bedrohung-100.html)
+
+`Astronomie & Raumfahrt` **Ein Ingenieur vom MIT hat einen Konzept für Inspektorsatelliten vorgeschlagen, um Atomwaffen an Satelliten zu erkennen.**
+
+Ein Ingenieur vom Massachusetts Institute of Technology (MIT) hat ein Konzept für Inspektorsatelliten vorgeschlagen, um Atomwaffen an Satelliten zu erkennen. Diese Satelliten würden sich einem verdächtigen Satelliten annähern und überprüfen, ob eine schwache Neutronenstrahlung von ihm ausgeht, was ein deutlicher Hinweis auf spaltbares Material einer Nuklearwaffe an Bord wäre. Diese Technik ist noch im Konzept-Phase, aber sie könnte zukünftig zur Überwachung von Atomwaffen im Weltraum beitragen. Diese Erkenntnis ist relevant, da sie eine mögliche Lösung für die Überwachung von Atomwaffen im Weltraum anbietet. Eine Beschränkung besteht darin, dass die Realisierung dieser Technik noch weit entfernt ist.
+
+*Inspektorsatelliten · Atomwaffen · Nuklearüberwachung*
 
 #### Atomwaffen im Weltraum: Ein neues Horror-Szenario
 
@@ -647,6 +1466,76 @@ Forscher haben Paklitaxel, ein Wirkstoff für Krebsmedikamente, aus Tabakpflanze
 *Paklitaxel · Tabakpflanze · Krebsmedikamente*
 
 ### Freitag, 20. November 2026
+
+#### Neue Virengruppe EGOviren entdeckt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-20-11-102.html)
+
+`Biologie & Evolution` **Wissenschaftler haben eine neue Virengruppe entdeckt, die wichtige Hinweise auf den Übergang von Einzeller- zu tierischen Zelleninfektionen bei POX-Viren liefert.**
+
+Ein internationales Forschungsteam präsentierte in der Fachzeitschrift Nature eine neue Virengruppe, die EGOviren genannt wird. Sie wurden in menschlichen und tierischen Proben nachgewiesen und deuten darauf hin, dass sie Einzeller infizieren, die im Darm leben. Dies könnte den Ursprung der POX-Viren vom Einzeller auf tierische Zellen erklären. Die Studie liefert wichtige Erkenntnisse zur Evolution der POX-Viren.
+
+> **Merke:** Spuren ihres Erbguts wurden in zahlreichen Proben nachgewiesen.
+
+*Viren · EGOviren · Evolution · POX-Viren · Darm*
+
+#### Topografische Eigenschaften beeinflussen Schmelzprozess von Gletscher Seen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-20-11-102.html)
+
+`Klima & Atmosphäre` **Topografische Eigenschaften wie Hanglage und Neigung haben einen größeren Einfluss auf das Schmelzen von Gletscher Seen als klimatische Faktoren.**
+
+Ein internationales Forschungsteam kartierte alle Gletscher Seen weltweit und analysierte die Prozesse, die auf die Gletscher einwirken. Im Fachmagazin Nature Climate Change berichteten die Wissenschaftler, dass topografische Eigenschaften wie Hanglage und Neigung den größten Einfluss auf das Schmelzen von Gletscher Seen haben, mit 46 Prozent. Klimatische Faktoren wie Temperatur und Niederschlag folgen mit 25 Prozent. Der Einfluss von Gletscher Seen auf das Schmelzen der benachbarten Gletscher beträgt 11 Prozent. Diese Erkenntnisse könnten zur Verbesserung der Modellierung des Gletscher Rückzugs beitragen.
+
+> **Merke:** Topografische Eigenschaften haben den größten Einfluss auf das Schmelzen von Gletscher Seen.
+
+*Gletscher · Gletscher Seen · Schmelzprozess · Topografie · Hanglage*
+
+#### Rentner sind geistig fitter als frühere Generationen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-20-11-102.html)
+
+`Psychologie & Neurowissenschaft` **Menschen im Rentenalter sind heute geistig fitter als in früheren Generationen, obwohl das Risiko für Demenz weltweit steigt.**
+
+Eine Auswertung mehrerer Langzeitstudien im Fachmagazin Nature zeigte, dass Menschen im Rentenalter heute geistig fitter sind als in früheren Generationen. Das Risiko für Demenz ist weltweit gestiegen, aber die Menschen sind im Durchschnitt geistig fitter. Diese Tendenz wurde bereits durch mehrere Langzeitstudien hingedeutet, die nun auf einer breiteren Datenbasis bestätigt wurden. Die genauen Gründe für diese Verbesserung sind jedoch noch nicht klar.
+
+> **Merke:** Die Menschen im Rentenalter sind im Durchschnitt geistig fitter als in früheren Generationen.
+
+*Rentner · Geistige Gesundheit · Demenz · Langzeitstudien · Trend*
+
+#### Solarien sollten komplett verbieten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-20-11-102.html)
+
+`Medizin & Gesundheit` **Krebsmediziner empfehlen, Solarien komplett zu verbieten, da sie das Risiko für fast alle Hautkrebsarten erhöhen, auch für den schwarzen Hautkrebs.**
+
+Krebsmediziner empfehlen in der neuen Leitlinie zur Prävention von Hautkrebs, dass Solarien komplett verbieten sollten. Sich auf der Sonnenbank die Haut mit UV-Strahlen künstlich bräunen zu lassen, steigert das Risiko für fast alle Hautkrebsarten, auch für den besonders gefährlichen schwarzen Hautkrebs. In Deutschland dürfen seit 2009 nur noch Erwachsene ein Solarium besuchen, aber diese Regelung geht den Wissenschaftlern nicht weit genug. Sie empfehlen, dass das gesamte Angebot von Solarien verbieten sollte, um das Risiko für Hautkrebs zu reduzieren.
+
+*Solarien · UV-Strahlen · Hautkrebs · Sicherheit · Prävention*
+
+#### Zytomegalivirus überwunden die Plazenta
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/bedrohung-fuer-ungeborene-wie-das-zytomegalievirus-die-plazenta-ueberwindet-100.html)
+
+`Medizin & Gesundheit` **Das Zytomegalivirus nutzt Antikörper, um die Plazenta zu überwinden und Ungeborene zu infizieren.**
+
+Forscher aus Freiburg untersuchten, wie das Zytomegalivirus die Plazenta überwindet. Sie züchteten ein Syncytium in einem Trichter und analysierten, welche Rezeptoren das Virus benutzt, um Antikörper anzugreifen. Dies ermöglichte es dem Virus, als blinder Passagier durch die Plazenta zu gelangen. Die Erkenntnisse helfen, Ansätze für Impfstoffe oder andere Therapien zu entwickeln, um Ungeborene besser zu schützen. Das Zytomegalivirus ist die häufigste Infektion des Ungeborenen während der Schwangerschaft weltweit, infiziert etwa jedes zweihundertste Kind.
+
+> **Merke:** Ungefähr jedes zweihundertste Kind ist mit CMV infiziert.
+
+*Zytomegalivirus · Plazenta · Ungeborene · Antikörper · Impfstoff*
+
+#### Hummeln lernen komplexes Verhalten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schlaue-insekten-hummel-hirn-liefert-hinweise-auf-den-ursprung-der-intelligenz-100.html)
+
+`Biologie & Evolution` **Hummeln können schwierige Probleme lösen, was auf die Evolution von Intelligenz hinweist.**
+
+Forscher aus Finnland und Schweden haben Hummeln in Experimenten schwierige Aufgaben gestellt, die sie selbstständig lösen konnten. Dies deutet darauf hin, dass Intelligenz in kleineren Gehirnen wie dem der Hummeln auch komplexes Verhalten ermöglichen kann. Die Studie wurde durch Stanley Heinze von der Universität Lund geführt und erscheint in der Zeitschrift Science. Die Ergebnisse könnten die Verständigung von Intelligenz auf neuronaler Ebene und die Evolution von Intelligenz in kleineren Gehirnen weiter vorantreiben.
+
+> **Merke:** Hummeln haben ungefähr eine Million Nervenzellen, während das menschliche Gehirn 86 Milliarden hat.
+
+*Hummel · Intelligenz · Evolution · Gehirn*
 
 #### Solar-Elektrischer Antrieb für Merkurmission
 
@@ -2229,6 +3118,18 @@ Fraunhofer EMI entwickelt ein AI-System für regionales Katastrophenmanagement, 
 > **Merke:** Integriert Daten aus verschiedenen Quellen
 
 *AI · Katastrophenmanagement · Forschung · Digitale Plattform*
+
+#### Akustische Unterwasser-Netzwerke
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/november-2026/buoys-the-communication-link-between-the-underwater-and-surface-worlds.html)
+
+`Technik & Informatik` **Fraunhofer FKIE entwickelt akustische Netzwerke für unterwasserliche Kommunikation.**
+
+Fraunhofer FKIE arbeitet an akustischen Netzwerken, die unterwasserliche Sensoren und autonome Unterwasserfahrzeuge miteinander verbinden. Diese Netzwerke nutzen Soundwellen, da elektromagnetische Wellen im Wasser nicht funktionieren. Die Forscher entwickeln neue Protokolle, um die Kommunikation zu verbessern, insbesondere in schwierigen Umgebungen. Das Ziel ist es, die Kommunikation zwischen unter Wasser und der Oberfläche zu vereinfachen und zu verbessern, um Anwendungen wie die Überwachung von Windkraftanlagen und die Suche nach Minen zu unterstützen.
+
+> **Merke:** 90% Paketlieferung
+
+*Akustische Kommunikation · Unterwasser-Netzwerke · Autonome Unterwasserfahrzeuge*
 
 ## Oktober 2026
 
