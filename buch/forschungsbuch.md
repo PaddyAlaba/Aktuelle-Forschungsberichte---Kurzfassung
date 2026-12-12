@@ -1,13 +1,25 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 589 Themen · Stand 11.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 677 Themen · Stand 12.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Tiere erhalten genug Flüssigkeit, um krank zu werden. *(8.12.2026)*
+- Dopamin-Ausschüttung in der Amygdala über einen längeren Zeitraum *(5.12.2026)*
+- Dopamin-Ausschüttung im Gehirn über mehrere Minuten *(4.12.2026)*
 - Eltern müssen Nachweise vorlegen *(3.12.2026)*
 - Ausnahmen für medizinische Gründe *(3.12.2026)*
+- Kulibakterien in Rohwurst können zu schweren Magendarmfekten und Nierenversagen führen. *(3.12.2026)*
+- Rohwurst kann Bakterien enthalten, die zu schweren Magen-Darmkrankheiten und Nierenversagen führen können. *(3.12.2026)*
+- Feinstaubpartikel mit einer Größe bis 2,5 Mikrometer können die Tumor-Entstehung von Lungenkrebs fördern. *(2.12.2026)*
+- Tamoxifen kann Zellen in eine unkontrollierte Wachstumsphase bringen, indem es eine bestimmte Mutation induziert. *(2.12.2026)*
+- Die HPV-Impfung kann die Prävalenz von Gebärmutterhalskrebs reduzieren, aber die Impfquote ist noch zu niedrig. *(2.12.2026)*
+- KI-Apps zur Hautkrebsdiagnose sind noch nicht zuverlässig genug, um sie als Ersatz für professionelle Hautarztuntersuchungen zu verwenden. *(2.12.2026)*
+- Rund 180 Millionen Euro für die Förderung von Projekten seit 2016 *(2.12.2026)*
+- 55% der 15-jährigen Mädchen und 36% der Jungen in Deutschland sind vollständig geimpft gegen HPV *(2.12.2026)*
+- Apps sind nicht zuverlässig genug für die Diagnose von Hautkrebs. *(2.12.2026)*
 - 13 HIV-Patienten weltweit wurden geheilt durch Stammzellen-Transplantation. *(1.12.2026)*
 - 2.400 neue HIV-Infektionen in Deutschland 2025 *(1.12.2026)*
 - Bis 2025 wurden nur 700 von mehr als 15.000 Anträgen auf Anerkennung eines Impfschadens positiv beschieden. *(30.11.2026)*
@@ -60,6 +72,8 @@
 
 ### Biologie & Evolution
 
+- Tiere erhalten tägliche Flüssigkeitszufuhr *(8.12.2026)*
+- Versuche werden von Ethik-Kommissionen überwacht *(8.12.2026)*
 - Spuren ihres Erbguts wurden in zahlreichen Proben nachgewiesen. *(20.11.2026)*
 - Hummeln haben ungefähr eine Million Nervenzellen, während das menschliche Gehirn 86 Milliarden hat. *(20.11.2026)*
 - Hummeln haben ein Gehirn, das nur eine Million Nervenzellen besitzt, verglichen mit 86 Milliarden in menschlichem Gehirn. *(20.11.2026)*
@@ -117,6 +131,7 @@
 
 ### Klima & Atmosphäre
 
+- Kombinierte Auswirkungen von Meeresspiegelanstieg, Erosion und Stürmen bedrohen die Infrastruktur auf Hawaii. *(8.12.2026)*
 - WMO prognostiziert, dass El Niño bis Mai anhält *(3.12.2026)*
 - El Niño ist der stärkste und längste seit 1950 gemessene *(3.12.2026)*
 - Die Luft in Dörfern um Delhi ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
@@ -155,6 +170,8 @@
 
 ### Geowissenschaften
 
+- Helium bleibt im Untergrund, auch wenn Wasserstoff chemisch reagiert oder aufgefressen ist. *(7.12.2026)*
+- 5,6 Billionen Tonnen Wasserstoff könnten in der Erde vorhanden sein, aber die Konzentration und Verbreitung sind noch unklar. *(7.12.2026)*
 - Viele Millionenstädte sinken ab – Hauptursache ist die Entnahme von Grundwasser. *(13.10.2026)*
 - Sturzfluten im Himalaya entstehen oft durch das Bersten von Gletscherseen. *(27.8.2026)*
 - Donner erzeugt Bodenbeben, mit denen sich der Untergrund erkunden lässt. *(25.8.2026)*
@@ -168,6 +185,7 @@
 - Die Geminiden erscheinen am 14. Dezember. *(8.12.2026)*
 - Das Teleskop ist schneller und leistungsstärker als Hubble *(8.12.2026)*
 - Es soll 500 Terabyte Daten pro Jahr sammeln *(8.12.2026)*
+- Die Europa-Klipper-Sonde wird mit Gravity Assist an der Erde vorbeifliegen, um Kurs auf Jupiter zu nehmen. *(2.12.2026)*
 - Der Krater auf Dimorphos ist so groß wie ein Stadion, und es gibt viele Perlenkettenartige Linien, die von hunderten kleineren Brocken stammen. *(26.11.2026)*
 - BepiColombo ist eine Kooperation zwischen ESA und JAXA, um Merkur zu untersuchen. *(20.11.2026)*
 - Starship ist die größte, jemals gebaute Rakete mit einer Höhe von 120 Metern. *(13.11.2026)*
@@ -191,7 +209,14 @@
 
 ### Chemie & Materialien
 
+- Blei und Quecksilber kumulieren in Organismen und können schädlich sein. *(3.12.2026)*
+- Phenole können hormonähnliche Wirkungen haben. *(3.12.2026)*
+- Gemahlener Zimt aus dem Handel enthält häufig höhere Blei- und Quecksilberwerte. *(3.12.2026)*
+- Bisphenole wirken wie Hormone und sind in der EU als besonders besorgniserregend eingestuft. *(3.12.2026)*
+- Forscher haben chemische Komponenten identifiziert, die Bier alkoholisch schmecken lassen. *(2.12.2026)*
 - Das Kochen alleine bringt kein Fasermaterial, das einem Zellstoff entspricht. *(13.11.2026)*
+- Solid-state Chlorierung *(2.11.2026)*
+- Elektrochemische Prozesse *(2.11.2026)*
 - Chemie-Nobelpreis 2026 für die asymmetrische Katalyse – spiegelbildliche Moleküle für die Medizin. *(7.10.2026)*
 - Regentropfen können sich stark elektrisch aufladen und so Korrosion fördern. *(27.8.2026)*
 - Phosphor lässt sich effizient aus Klärschlamm zurückgewinnen. *(2.7.2026)*
@@ -201,6 +226,7 @@
 
 ### Energie
 
+- 34 Millionen Tonnen Wasserstoff könnten in Lotringen vorhanden sein, was ein Drittel des globalen Jahresbedarfs darstellt. *(7.12.2026)*
 - 37% Sonnenenergie in Strom konvertiert *(27.11.2026)*
 - 11% mehr als beste industrielle Solarzellen *(27.11.2026)*
 - Hyper-Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten *(17.11.2026)*
@@ -218,6 +244,9 @@
 
 ### Technik & Informatik
 
+- 1,6 Milliarden Euro für neun Jahre *(4.12.2026)*
+- 2% Zuwachs reichen knapp aus *(4.12.2026)*
+- 170 Millionen Euro pro Jahr *(4.12.2026)*
 - Römischer Zement ist dauerhaft *(1.12.2026)*
 - Fraunhofer-Institut entwickelt nachhaltige Baustoffe *(1.12.2026)*
 - Sensor-EDGE speichert nicht alle Rohdaten im Cloud, sondern verarbeitet sie am Rande. *(1.12.2026)*
@@ -234,6 +263,7 @@
 - KI-Modelle könnten Sicherheitslücken finden, um Angriffe zu ermöglichen. *(4.11.2026)*
 - Die Angriffe wurden durch schwache Passwörter ermöglicht. *(4.11.2026)*
 - 90% Paketlieferung *(2.11.2026)*
+- Fraunhofer-ZenBio-Projekt *(2.11.2026)*
 - KI-Werkzeuge haben kritische Sicherheitslücken in PHP-Webseiten aufgespürt. *(22.10.2026)*
 - Gehirnorganoide konnten lernen, Brailleschrift zu entziffern. *(16.10.2026)*
 - Community Notes auf X funktionieren vor allem bei wenig polarisierten Themen. *(2.7.2026)*
@@ -243,6 +273,7 @@
 
 ### Künstliche Intelligenz
 
+- KI übernimmt administrative Aufgaben, was die Anforderungen an Berufseinsteiger erhöht. *(7.12.2026)*
 - KI löst 167-jähriges Problem *(2.12.2026)*
 - Beweis nicht vollständig nachvollziehbar *(2.12.2026)*
 - AI-Methoden verbessern Krisenplanung und -analyse. *(1.12.2026)*
@@ -261,6 +292,11 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Die Anwesenheit von Schülerinnen mit Förderbedarf hat keine negativen Auswirkungen auf die Entwicklung anderer Kinder. *(8.12.2026)*
+- Unser Gehirn kann Schokoalternativen als Schokolade wahrnehmen, wenn der Geschmack ähnlich ist. *(5.12.2026)*
+- Kinder mögen normalerweise kein Kaffee, aber durch die Erfahrung von Koffeinschub und Erschöpfung kann dieser Geschmack zu einer Vorliebe werden. *(5.12.2026)*
+- Unser Gehirn verknüpft Geschmacksreize mit Erwartungen, um Lebensmittel zu bewerten. *(4.12.2026)*
+- Die Pubertät kann die Klassengemeinschaften in der vierten Klasse beeinflussen *(3.12.2026)*
 - Die Effekte der Lehrkraftqualität sind mehr als 3-mal so groß wie die Effekte einer Verkleinerung der Schulklassen. *(30.11.2026)*
 - Kinder und Jugendliche spüren, dass Lehrkräfte sich für ihre Lebenswelt interessieren, was das Lernen verbessert. *(30.11.2026)*
 - Die Lehrkräfte-Ausbildung hat sich verbessert, aber es gibt immer noch Raum für Verbesserungen. *(30.11.2026)*
@@ -274,6 +310,9 @@
 
 ### Archäologie & Anthropologie
 
+- Der Aachner Dom klingt homogen, egal wo man sich befindet. *(7.12.2026)*
+- Kakao wurde 5000 Jahre vor Christus genutzt *(5.12.2026)*
+- Reife Kakao-Früchte sind 30 Zentimeter lang und bis zu einem Kilogramm schwer *(4.12.2026)*
 - Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs. *(5.11.2026)*
 - Das Team analysierte fast 4.800 Genomdaten, um die Bewegungen und Differenzierung der Sprachen zu rekonstruieren. *(5.11.2026)*
 - Bei den Skythen war die Herrscherelite untereinander verwandt, Frauen und Männer weitgehend gleichgestellt. *(7.7.2026)*
@@ -282,10 +321,29 @@
 
 ### Landwirtschaft & Ernährung
 
+- Alternativen entstehen durch Herstellung aus Sonnenblumenkerne, Hafer und Zucker *(5.12.2026)*
+- Kakaopreise um mehr als 70% gestiegen seit Februar 2026 *(4.12.2026)*
 - Rund 25 % der international gehandelten Düngemittel passieren die Straße von Hormus. *(27.5.2026)*
 
 ### Gesellschaft & Politik
 
+- Geburtenrate in Deutschland ist 1,32 *(8.12.2026)*
+- Westdeutschland hat bessere Personalien, aber weniger Plätze *(8.12.2026)*
+- Familien mit Migrationshintergrund zeigen hohe Bedarfe an Kita-Plätzen. *(8.12.2026)*
+- Manuel Judaschke integriert Musik in seinen Englischunterricht, um die Motivation und Aktivität der Schüler zu erhöhen. *(5.12.2026)*
+- Die Professionalität der Lehrkräfte, insbesondere ihre Haltung, ist entscheidend für den Lernprozess der Schüler. *(5.12.2026)*
+- Finanzierung bis 2040 *(4.12.2026)*
+- 2% Zuwachs pro Jahr *(4.12.2026)*
+- Verträge bis 2040 *(4.12.2026)*
+- Mindesthöhe der Schutzmauer *(4.12.2026)*
+- 2,85 Millionen Studierende *(4.12.2026)*
+- 0,2% weniger Studienanfänger *(4.12.2026)*
+- Nachholbedarf von 140 Milliarden Euro *(4.12.2026)*
+- 2% weniger Studienanfänger in diesem Studienjahr *(4.12.2026)*
+- 140 Milliarden Euro Nachholbedarf für Infrastruktur *(4.12.2026)*
+- 50% der Befragten sind für eine sechsjährige Grundschule *(3.12.2026)*
+- Segregation kann auch in sechsjährigen Grundschulen passieren *(3.12.2026)*
+- 6,2 Millionen Erwachsene in Deutschland haben Schwierigkeiten mit Lesen und Schreiben. *(2.12.2026)*
 - Die Effekte der Lehrkraft auf den Lernerfolg sind dreimal so groß wie die Effekte durch Verkleinerung von Schulklassen. *(30.11.2026)*
 - Lehrkräfte haben einen doppelt so starken Einfluss auf den Lernerfolg wie die Verkleinerung von Schulklassen. *(30.11.2026)*
 - Die Demokraten haben die Kontrolle über den Senat und das Repräsentantenhaus gewonnen. *(4.11.2026)*
@@ -301,6 +359,8 @@
 - Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten. *(30.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül. *(5.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
+- AI-Algorithmen personalisieren Bewegungstherapie *(2.11.2026)*
+- Daten aus Smartwatches und Apps *(2.11.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 
 ## Dezember 2026
@@ -391,6 +451,102 @@ Die Studie des Leibniz-Instituts für Bildungsverläufe in Bamberg hat gezeigt, 
 
 *Inklusion · sozioökonomischer Hintergrund · Schulstrukturierung*
 
+#### Gehirnforschung mit Affen in Bremen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/tierwohl-kampf-um-die-affenforschung-in-bremen-100.html)
+
+`Medizin & Gesundheit` **Affen werden in Bremen experimentell untersucht, um das Gehirn besser zu verstehen.**
+
+Seit den 90er Jahren untersucht das Team um Andreas Kreiter an der Universität Bremen, wie das Gehirn Informationen verarbeitet. Tiere erhalten positive Verstärkung, um mitzumachen, und Elektroden werden an den Schädel gelegt, um Nervenzellen zu beobachten. Ziel ist eine bessere Verständigung von neurologischen Erkrankungen, aber Kritiker sehen das als Quälerei und fordern Alternativen.
+
+> **Merke:** Tiere erhalten genug Flüssigkeit, um krank zu werden.
+
+*Affenforschung · Gehirnforschung · Tierexperimente · Neurobiologie · Tierversuche*
+
+#### Ende der Primatenforschung an der Universität Bremen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Biologie & Evolution` **2030 wird die Primatenforschung an der Universität Bremen endgültig eingestellt.**
+
+Die Primatenforschung am Institut für Hirnforschung der Universität Bremen wird 2030 beendet. Das Team unter Andreas Kreiter untersucht seit den 90ern den Informationsverarbeitungsprozess im Gehirn. Die Tiere erhalten tägliche Flüssigkeitszufuhr, um Kritik über Quälerei zu widerlegen. Die Forschung wird durch Ethik-Kommissionen überwacht. Der Senat von Bremen hat die Versuche aufgrund politischer Motive beenden wollen, was kritisiert wird. Alternativen wie Mininachbildungen menschlicher Gehirne werden als nicht ausreichend angesehen.
+
+> **Merke:** Tiere erhalten tägliche Flüssigkeitszufuhr
+
+> **Merke:** Versuche werden von Ethik-Kommissionen überwacht
+
+*Primatenforschung · Gehirnforschung · Ethik-Kommissionen · Tierversuche*
+
+#### Auswirkungen der niedrigen Geburtenrate auf Kitas in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Gesellschaft & Politik` **Die niedrige Geburtenrate könnte die Situation in Kitas verbessern, wenn die Personalien nicht reduziert werden.**
+
+Die Geburtenrate in Deutschland ist auf 1,32 gesunken, was die Betreuungsverhältnisse in Kitas verbessern könnte. Eine Studie der Bertelsmann-Stiftung zeigt, dass die Situation in Kitas je nach Bundesland unterschiedlich ist. Ostdeutschland hat eine gute Platzbedarfslage, aber eine schlechtere Personalien. Westdeutschland hat eine bessere Personalien, aber weniger Plätze. Die Personalausstattung ist besonders wichtig für die Bildungsqualität. Die Kita-Gab-Portal zeigt, dass in bestimmten Regionen und Gesellschaftsgruppen eine Lücke zwischen Bedarf und Angebot besteht.
+
+> **Merke:** Geburtenrate in Deutschland ist 1,32
+
+> **Merke:** Westdeutschland hat bessere Personalien, aber weniger Plätze
+
+*Geburtenrate · Kitas · Personalausstattung · Kita-Gab-Portal*
+
+#### Kita-Platznachfrage in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Gesellschaft & Politik` **In Deutschland gibt es in bestimmten Regionen und Gruppen eine hohe Nachfrage nach Kindertagesstätten.**
+
+Eine Studie des Deutschen Jugendinstituts zeigt, dass in Deutschland, insbesondere in Regionen mit hohem Migrationsanteil, eine hohe Nachfrage nach Kindertagesstätten besteht. Die Eltern, insbesondere in Familien mit Migrationshintergrund, zeigten oft einen hohen Bedarf an Kita-Plätzen. Die Anmeldeprozeduren sind oft komplex und verständnislos, was zu einem geringen Umrealisierung der Bedürfnisse führt. Bremen hat durch eine erhöhte Kapazität und ein spezielles Einstickshaus erfolgreich die Nachfrage reduziert. Die Forscher plädieren für eine kleinräumigere Planung und Unterstützung für Eltern, um die Nachfrage effektiver zu erfüllen.
+
+> **Merke:** Familien mit Migrationshintergrund zeigen hohe Bedarfe an Kita-Plätzen.
+
+*Kita-Plätze · Migrationshintergrund · Elternbetreuung · Nachfrageanalyse*
+
+#### Inklusion in der Schule
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Psychologie & Neurowissenschaft` **Inklusion in der Schule hat keine negativen Auswirkungen auf die Entwicklung nicht behinderter Kinder.**
+
+Eine Studie des Leibniz-Instituts für Bildungsverläufe in Bamberg zeigt, dass die Anwesenheit von Schülerinnen mit pädagogischen Förderbedarfen in Klassen mit nicht behinderten Kindern keinen negativen Einfluss hat. Die soziale und emotionale Entwicklung der nicht behinderten Kinder wird nicht beeinträchtigt. Die Hauptschwierigkeit liegt in den socioökonomischen Hintergründen der Schüler, die die Klassengemeinschaft beeinflussen. Die Forscher plädieren für eine heterogene Klassengestaltung, um die Inklusion effektiver zu gestalten und die Überforderung einzelner Klassen zu vermeiden.
+
+> **Merke:** Die Anwesenheit von Schülerinnen mit Förderbedarf hat keine negativen Auswirkungen auf die Entwicklung anderer Kinder.
+
+*Inklusion · Pädagogik · Socioökonomischer Status · Klassengestaltung*
+
+#### Klimawandel und Inselrisiken
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Klima & Atmosphäre` **Klimawandel führt zu erheblichen Risiken für die Infrastruktur und Abwassersysteme auf Hawaii.**
+
+Die dänische Meeresforscherin Anna Mickelsen untersucht die Auswirkungen des Klimawandels auf die Insel Oahu in Hawaii. Ihre Modelle zeigen, dass der Meeresspiegel-Anstieg, Erosion und Stürme zusammenwirken, um eine Reihe von Risiken zu erzeugen. Straßen und Abwassersysteme sind besonders gefährdet. Die Forscherin plädiert für eine präventive Maßnahme, um die Infrastruktur vor dem Klimawandel zu schützen. Die Kombination von Meeresspiegelanstieg, Erosion und Stürmen macht die Insel besonders anfällig für Naturkatastrophen.
+
+> **Merke:** Kombinierte Auswirkungen von Meeresspiegelanstieg, Erosion und Stürmen bedrohen die Infrastruktur auf Hawaii.
+
+*Klimawandel · Hawaii · Erosion · Meeresspiegel*
+
+#### Klimaresiliente Infrastruktur in den USA
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Klima & Atmosphäre` **Tropische Zyklen führen zu häufigen Stromausfällen in den USA.**
+
+Ein Doktorant der Princeton University hat ein Computermodell entwickelt, um die Auswirkungen von Tropischen Zyklen auf das Stromnetz in den USA zu berechnen. Die Ergebnisse helfen Kommunen und Stromversorger, Vorkehrungen zu treffen, um die Infrastruktur klimaresilienter zu gestalten. Die Studie wurde durch die Universität Princeton durchgeführt und ist relevant, da die USA zunehmend Extremwetterereignisse beobachten. Ein Hauptproblem sind Sturmfluten und umstürzende Bäume, die zu Stromausfällen führen können. Die Ergebnisse können zur Verbesserung der Infrastruktur beitragen, um die Auswirkungen von Klimawandel zu mildern.
+
+*Klimawandel · Stromnetz · Tropische Zyklen · Stromausfälle · Infrastruktur*
+
+#### Klimawandel und Atollinseln
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-08-12-2026-primatenforschung-in-bremen-kitas-in-deutschland-100.html)
+
+`Klima & Atmosphäre` **Atollinseln sind gefährdet durch den Meeresspiegelanstieg.**
+
+Eine Studie des Internationalen Instituts für angewandte Systemanalyse zeigt, dass ungefähr die Hälfte der heute noch sicheren Landflächen von Atollen gefährdet wäre bei einem Meeresspiegelanstieg von 50 Zentimetern. Die Klimawissenschaftlerin Tessa Möller betont, dass die Inselbewohner bereits heute Probleme spüren, da die wellenbedingten Überflutungen öfter und schneller ansteigen als der menschengemachte Meeresspiegelanstieg. Dies führt zu Versalzungen der Grundwasser-Ressourcen und Schwierigkeiten in der Landwirtschaft. Die Studie wurde durch das Internationalen Institut für angewandte Systemanalyse durchgeführt. Es ist relevant, da die Inselstaaten bereits heute stark betroffen sind und Lösungen ergründen müssen, um ihre Existenz zu sichern.
+
+*Atollinseln · Meeresspiegelanstieg · Klimawandel · Überflutungen · Versalzung*
+
 #### Niederschlagsrekord in Tokio
 
 *SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/japan-wetterbehoerde-verzeichnet-2026-niederschlagsrekord-in-tokio-a-9186e83b-99fb-4e95-befc-b556e0e56528#ref=rss)
@@ -437,6 +593,466 @@ Der Satellit Shiyan 33 soll auf ein Ziel im All gefeuert haben, möglicherweise 
 
 *China · Abwehrschirm · Satellit · Weltraumwaffe · USA*
 
+#### AfD-Bildungsreformen in Sachsen-Anhalt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sachsen-anhalt-die-bildungspolitik-der-afd-100.html)
+
+`Gesellschaft & Politik` **Die AfD möchte den Schwerpunkt im Geschichtsunterricht auf das 19. Jahrhundert legen und die Schulpflicht ändern.**
+
+Die AfD-Schulpolitik in Sachsen-Anhalt würde den Schwerpunkt im Geschichtsunterricht auf das 19. Jahrhundert legen, um Bismarck und Preußen zu betonen, und die Schulpflicht aufweichen, Homeschooling ermöglichen und die schulische Inklusion abwenden. Diese Pläne könnten durch Erlasse und Verordnungen ohne parlamentarische Zustimmung umgesetzt werden, obwohl sie im Grundgesetz verankert sind. Die Lehrerorganisation GEW hat eine rechtliche Handreichung für Lehrer erstellt, um solche Maßnahmen zu widerlegen. Diese Reformen könnten die Hochschulen in Sachsen-Anhalt beeinflussen, indem sie Forschungsfelder einschränken und die Attraktivität für Studierende und Forscher reduzieren.
+
+*AfD · Bildungspolitik · Sachsen-Anhalt · Schulpflicht · Inklusion*
+
+#### Hochschulreformen unter AfD-Regierung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sachsen-anhalt-die-bildungspolitik-der-afd-100.html)
+
+`Gesellschaft & Politik` **Die AfD möchte Institutionen für kritische Islamforschung und Klimapolitik-Folgenforschung gründen und Forschungsfelder einschränken.**
+
+Die AfD-Schul- und Hochschulreformen in Sachsen-Anhalt könnten die Forschungsfelder einschränken, insbesondere Klimaforschung, postkoloniale Studien und Diversitäts- und Genderforschung. Hochschulen könnten Verträge mit befristeten Mitarbeitenden kürzen, was die Wissenschaftsfreiheit und die Attraktivität für Studierende und Forscher beeinträchtigen könnte. Die Hochschulen bereiten sich auf mögliche juristische Auseinandersetzungen vor, aber die Auswirkungen sind unklar. Die Autonomie der Hochschulen ist gesetzlich verankert, aber sie können geändert werden, wenn die AfD eine Mehrheit im Parlament erreicht.
+
+*AfD · Hochschulreform · Wissenschaftsfreiheit · Klimaforschung*
+
+#### Künstliche Intelligenz und Akademiker
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/macht-ki-akademiker-arbeitslos-interview-mit-anne-sophie-mayer-lmu-muenchen-100.html)
+
+`Künstliche Intelligenz` **Künstliche Intelligenz verändert die Einstiegschancen für Akademiker, indem sie administrative Aufgaben automatisiert.**
+
+Anne-Sophie Meyer, Professorin für digitale Arbeit an der LMU München, beobachtet eine steigende Arbeitslosigkeit unter Akademikern, insbesondere bei Berufseinsteigern, aufgrund der zunehmenden Rolle von KI in Unternehmen. Studien zeigen, dass KI nicht die einzige Ursache ist, aber sie beeinflusst die Arbeitsmarktsituation. Die Einstiegsrolle verändert sich, da Anforderungen steigen und frühere Aufgaben von KI übernommen werden. Studenten und Akademiker müssen bewusst Lernen und KI nutzen, um Kompetenzen aufzubauen. Forschung und Fachwissen bleiben wichtig, um sich im wachsenden KI-Umfeld zu behaupten.
+
+> **Merke:** KI übernimmt administrative Aufgaben, was die Anforderungen an Berufseinsteiger erhöht.
+
+*Künstliche Intelligenz · Akademiker · Arbeitsmarkt · Berufseinsteiger · Lernfähigkeit*
+
+#### Wasserstoff-Förderung in der Geowissenschaften
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Geowissenschaften` **Theoretisch gibt es riesige Mengen an Wasserstoff in der Erde, die potenziell abgebaut werden könnten.**
+
+Geophysiker und Geologen untersuchen, ob es unter der Erdoberfläche genügend Wasserstoff gibt, um als Energiequelle zu nutzen. Die internationale Energieagentur schätzt, dass es pro Jahr rund 100 Millionen Tonnen Wasserstoff gibt, von denen bis 2050 klimaneutral 430 Millionen Tonnen benötigt werden. Der Beginn der Forschung begann mit einem Unfall in Mali 1987, bei dem Gas aus einem Bohrloch strömte. Die Methode besteht darin, tiefe Tiefenbohrungen durchzuführen, um Wasserstoff zu finden. Die Forschung ist relevant, da sie die Möglichkeit eröffnet, eine umweltfreundliche Energiequelle zu nutzen, aber die technischen Herausforderungen sind groß.
+
+*Wasserstoff · Tiefenbohrung · Energiequelle · Geophysik · Geologie*
+
+#### Wasserstoff in der Erde: Neuer Suchansatz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Geowissenschaften` **Neue Methode nutzt Helium als Wegweiser für Wasserstoff in der Tiefe.**
+
+Forscher nutzen Helium, das zusammen mit Wasserstoff in der Tiefe entsteht, als Wegweiser, um tiefliegende Wasserstoffreserven zu finden. Diese Methode, entwickelt durch den Geochemiker Chris Valentine, nutzt die Unveränderlichkeit von Helium im Untergrund. Die Forschung konzentriert sich auf eisenreiche Muttergesteine, in denen Wasserstoff entsteht, und verwendet geophysikalische Methoden, um potenzielle Lagerstätten zu identifizieren. Der Fall Lotringen, Frankreich, zeigt, dass hier 34 Millionen Tonnen Wasserstoff potenziell verfügbar sein könnten, was ein Drittel des globalen Jahresbedarfs darstellt. Diese Methode ist ein wichtiger Schritt in Richtung wirtschaftlicher Nutzung natürlicher Wasserstoffreserven.
+
+> **Merke:** Helium bleibt im Untergrund, auch wenn Wasserstoff chemisch reagiert oder aufgefressen ist.
+
+*Wasserstoff · Untergrund · Helium · Suchstrategie*
+
+#### Wasserstoff-Förderung in Lotringen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Energie` **Forschung in Lotringen zielt auf wirtschaftliche Nutzung von Wasserstoff.**
+
+In Lotringen, Frankreich, wird eine innovative Methode zur Förderung von Wasserstoff entwickelt. Das Ziel ist es, Wasserstoff aus dem Untergrund zu gewinnen, ohne riesige Wassermengen zu pumpen. Dabei wird eine halbdurchlässige Membran eingesetzt, die das Gas durch den Boden treibt. Die Forschung, geleitet von Jacques Perronau, setzt auf die Entstehung von Wasserstoff in eisenreichen Muttergesteinen, die tief im Untergrund liegen. Die Theorie ist, dass 34 Millionen Tonnen Wasserstoff in der Region vorhanden sein könnten. Die Praktikabilität dieser Methode wird im März 2027 mit dem ersten Förderversuch getestet. Diese Forschung ist ein wichtiger Schritt in Richtung wirtschaftlicher Nutzung natürlicher Wasserstoffreserven.
+
+> **Merke:** 34 Millionen Tonnen Wasserstoff könnten in Lotringen vorhanden sein, was ein Drittel des globalen Jahresbedarfs darstellt.
+
+*Wasserstoff · Förderung · Lotringen · Membran*
+
+#### Wasserstoff in der Erde: Theoretische Schätzungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Geowissenschaften` **Theoretische Schätzungen legen nahe, dass Wasserstoff in großer Menge vorhanden sein könnte.**
+
+Die geologische Abteilung der USA (USGS) hat Schätzungen vorgelegt, dass in der Erde 5,6 Billionen Tonnen Wasserstoff vorhanden sein könnten. Diese Schätzungen basieren auf einem Modell und haben brisante Fehlerbalken. Selbst ein Bruchteil dieser Menge könnte den Bedarf der Menschheit für 500 Jahre decken. Allerdings ist es wichtig zu beachten, dass die Konzentration und die Verbreitung des Wasserstoffs noch nicht gut genug verstanden sind, um eine wirtschaftliche Nutzung zu ermöglichen. Die Schätzungen sind ein wichtiger Schritt in Richtung wissenschaftlicher Erkenntnis, aber die Praktikabilität der Nutzung muss noch bewiesen werden.
+
+> **Merke:** 5,6 Billionen Tonnen Wasserstoff könnten in der Erde vorhanden sein, aber die Konzentration und Verbreitung sind noch unklar.
+
+*Wasserstoff · Schätzungen · Untergrund*
+
+#### Akustik im Aachner Dom
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Archäologie & Anthropologie` **Akustische Messungen im Aachner Dom zeigen, dass der Raum klanglich homogen ist.**
+
+Akustische Messungen im Aachner Dom, einem der höchsten Kirchtürme nördlich der Alpen, zeigen, dass der Raum klanglich homogen ist. Die Messungen, durchgeführt von Martin Servas, Professor für Bauphysik und nachhaltiges Bauern, und Jan Richards, Dombaumeister, haben gezeigt, dass der Raum relativ ähnlich klingt, egal wo man sich befindet. Dieser Effekt wurde mutmaßlich beabsichtigt, um ein erhabenes, pferisches Gefühl zu erzeugen. Die Messungen haben auch gezeigt, dass der Dom schlecht für die Sprachverständlichkeit geeignet ist. Diese Messungen sind Teil eines größeren Projekts, das die klangliche und sprachverständliche Qualität des Raums in verschiedenen Zeiten simulieren soll.
+
+> **Merke:** Der Aachner Dom klingt homogen, egal wo man sich befindet.
+
+*Akustik · Aachner Dom · Messungen*
+
+#### Akustische Vermessung des Aachner Domes
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Sonstiges` **Die akustische Vermessung des Aachner Domes hilft bei der Optimierung des Chors und der Konzerte.**
+
+Martin Servas untersucht die akustischen Eigenschaften des Aachner Domes, um die optimalen Positionen für den Chor und Konzerte zu bestimmen. Diese Untersuchungen berücksichtigen die historische Architektur und die klanglichen Eigenschaften des Bauwerks. Die Forschung wird durch akustische Messungen und Vergleiche mit anderen Kirchen durchgeführt. Diese Arbeit ist relevant, da sie die klangliche Qualität des Domes verbessern kann, was die kulturelle und religiöse Bedeutung des Gebäudes stärkt. Eine Beschränkung besteht darin, dass die Messungen und Analysen spezifisch für den Aachner Dom sind und nicht allgemein anwendbar.
+
+*Akustik · Kirchenarchitektur · Historische Musik*
+
+#### Akademikerarbeitslosigkeit und KI
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-07-12-2026-afd-bildungspolitik-wasserstoff-foerderung-100.html)
+
+`Technik & Informatik` **Die Arbeitslosigkeit unter Akademikern ist gestiegen, da künstliche Intelligenz in vielen Unternehmen eine Rolle spielt.**
+
+Anne-Sophie Meyer, Professorin für digitale Arbeit an der LMU München, berichtet über die steigende Arbeitslosigkeit unter Akademikern, insbesondere bei Berufseinsteigern. KI spielt eine wichtige Rolle, da sie bestimmte Einstiegstätigkeiten automatisieren kann. Allerdings ist KI nicht der einzige Faktor, der die Arbeitslosigkeit beeinflusst. Es wird betont, dass Berufserfahrung und fachliches Wissen weiterhin wichtig sind. Die Forschung ist relevant, da sie die Auswirkungen von KI auf den Arbeitsmarkt und die Berufswahl von Studierenden untersucht. Eine Beschränkung besteht darin, dass die Aussagen auf die deutsche Arbeitsmarktbedingungen und die spezifische Branche der Akademiker zugeschnitten sind.
+
+*Künstliche Intelligenz · Arbeitsmarkt · Akademikerarbeitslosigkeit*
+
+### Samstag, 5. Dezember 2026
+
+#### Der neue Gesprächskanal zwischen Verdauungssystem und Gehirn
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Medizin & Gesundheit` **Das Gehirn lernt, dass Schokolade lecker ist, indem es die Rückmeldungen aus dem Verdauungssystem mit den Geschmacksperceptionen der Zunge verknüpft.**
+
+Wissenschaftler vom Max Planck-Institut für Stoffwechselforschung in Köln haben eine neue Verbindung zwischen Verdauungssystem und Gehirn entdeckt. Sie ermöglicht es dem Gehirn, Geschmacksinformationen mit Nährstoffinformationen zu verknüpfen. Dies führt zu einer lang anhaltenden Dopamin-Ausschüttung in der Amygdala, die den Geschmack von Schokolade mit der Energieversorgung des Körpers verbindet. Diese Erkenntnis wurde in der Fachzeitschrift Nature veröffentlicht. Die Forschung ist relevant, da sie die Grundlagen unseres Geschmacksverhaltens und unserer Nahrungspräferenzen erklärt. Eine Einschränkung ist, dass die Studie auf Mäusen und Menschen basiert, was die Anwendung auf alle Menschen begrenzt.
+
+> **Merke:** Dopamin-Ausschüttung in der Amygdala über einen längeren Zeitraum
+
+*Gehirn · Verdauungssystem · Dopamin · Amygdala · Geschmacksverhalten*
+
+#### Die uralte Geschichte des Kakao
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Archäologie & Anthropologie` **Kakao wird seit über 5000 Jahren genutzt und ist eine wichtige Nahrungsquelle in vielen Kulturen.**
+
+Die Geschichte des Kakao reicht bis in die Urzeit zurück. Funde in Ecuador deuten darauf hin, dass Kakao bereits 5000 Jahre vor Christus genutzt wurde. Die Maya und andere Kulturen in Mittelamerika haben den Kakao in ihre Kultur integriert, wobei er als wertvolles Gut und religiöses Symbol diente. Der Kakao wurde auch als Zahlungsmittel verwendet. Die Ersteigung der Kakao-Preise und die Bedrohung durch den Klimawandel haben die Lebensmittelindustrie dazu gebracht, alternative Zutaten zu entwickeln, um Schokolade zu produzieren. Diese Entwicklung hat Auswirkungen auf die Ernährung und den Lebensstandard weltweit. Die Forschung basiert auf archäologischen Funden und historischen Dokumenten.
+
+> **Merke:** Kakao wurde 5000 Jahre vor Christus genutzt
+
+*Kakao · Urzeit · Maya · Klimawandel · Ernährung*
+
+#### Alternativen zur traditionellen Schokolade
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Landwirtschaft & Ernährung` **Die Lebensmittelindustrie entwickelt Schokoladenalternativen, um auf die steigenden Kakao-Preise zu reagieren.**
+
+Die Lebensmittelindustrie reagiert auf die steigenden und unstabilen Kakao-Preise durch die Entwicklung von Schokoladenalternativen. Diese Alternativen werden aus Sonnenblumenkerne, Hafer und anderen Zutaten hergestellt, die den Geschmack von Schokolade nachahmen. Die Alternativen werden in Keksen, Müsli, Tafeln und Riegeln verwendet und sind in den Supermärkten erhältlich. Dies ist ein Marktsegment, das sich kontinuierlich erweitert, da große Süßwarenhersteller und Supermärkte die Alternativen nutzen. Die Alternativen sind wirtschaftlich und bieten eine Lösung für die Preiskrise, aber sie sind nicht Schokolade im herkömmlichen Sinne, da sie keine Kakao-Bohnen enthalten. Diese Entwicklung hat Auswirkungen auf die Ernährung und den Lebensstandard weltweit.
+
+> **Merke:** Alternativen entstehen durch Herstellung aus Sonnenblumenkerne, Hafer und Zucker
+
+*Schokoladenalternativen · Kakao-Preise · Ernährung · Alternativen*
+
+#### Geschmackserkennung bei Schokoalternativen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Psychologie & Neurowissenschaft` **Unser Gehirn kann Schokoalternativen als Schokolade wahrnehmen, wenn der Geschmack ähnlich ist.**
+
+Stoffwechselforscher Marc Titgemeier erklärt, dass unser Gehirn Schokoalternativen als Schokolade wahrnimmt, wenn sie den Geschmack ähnlich sind. Dies wird durch die Verknüpfung neuer Informationen mit bereits gelernten Geschmackern erfolgt. Die Max-Planck-Institut in Köln untersucht diese Prozesse. Diese Erkenntnisse sind relevant für die Verarbeitung von Lebensmitteln und können die Entwicklung von alternativen Lebensmitteln beeinflussen.
+
+> **Merke:** Unser Gehirn kann Schokoalternativen als Schokolade wahrnehmen, wenn der Geschmack ähnlich ist.
+
+*Geschmackserkennung · Gehirn · Schokoalternativen*
+
+#### Erwerb von Geschmacksvorlieben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Psychologie & Neurowissenschaft` **Geschmacksvorlieben können sich im Laufe des Lebens entwickeln, abhängig von Erfahrungen und Umweltfaktoren.**
+
+Stoffwechselforscher Marc Titgemeier und Psychologin Stefanie Kowalewski erklären, dass Geschmacksvorlieben sich im Laufe des Lebens entwickeln können. Kinder mögen normalerweise kein Kaffee, weil es bitter ist, aber durch die Erfahrung von Koffeinschub und Erschöpfung kann dieser Geschmack zu einer Vorliebe werden. Diese Erkenntnisse sind relevant für die Verständnis von Geschmacksentwicklung und können die Ernährung von Kindern beeinflussen.
+
+> **Merke:** Kinder mögen normalerweise kein Kaffee, aber durch die Erfahrung von Koffeinschub und Erschöpfung kann dieser Geschmack zu einer Vorliebe werden.
+
+*Geschmacksentwicklung · Kaffee · Erwachsenenentwicklung*
+
+#### Unterricht innovativ: Musik im Englischunterricht
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Gesellschaft & Politik` **Unterrichtskonzepte, die Musik integrieren, können die Motivation und Aktivität der Schüler erhöhen.**
+
+Manuel Judaschke, Englischlehrer an der Realschule in Arndt-Stein, integriert Musik in seinen Unterricht, um die Motivation und Aktivität der Schüler zu erhöhen. Er wählt Liedtitel aus, die sich mit gesellschaftlichen Themen beschäftigen und zum Lehrstoff passen. Die Schüler arbeiten mit Tablets und erstellen Musikvideos zu wichtigen Themen. Dieser Unterrichtskonzept wird mit dem deutschen Lehrkräftepreis ausgezeichnet. Diese Erkenntnisse sind relevant für den Entwurf innovativer Unterrichtskonzepte und können die Motivation von Schülern in verschiedenen Fächern steigern.
+
+> **Merke:** Manuel Judaschke integriert Musik in seinen Englischunterricht, um die Motivation und Aktivität der Schüler zu erhöhen.
+
+*Unterricht · Musik · Englischunterricht*
+
+#### Visible Learning: Die Rolle von Lehrkräften im Lernprozess
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Gesellschaft & Politik` **Die Professionalität von Lehrkräften, insbesondere ihre Haltung, ist entscheidend für den Lernprozess der Schüler.**
+
+Bildungsforscher John Hattie untersucht in seiner Arbeit 'Visible Learning' die Bedeutung von Lehrkräften für den Lernprozess. Er kommt zu dem Schluss, dass die Professionalität der Lehrkräfte, insbesondere ihre Haltung, entscheidend für den Erfolg des Lerners ist. Dies umfasst Überzeugungen, Ideen und Ideale, die die Lehrkräfte in den Unterricht bringen. Diese Erkenntnisse sind relevant für den Entwurf von Unterrichtskonzepten und können die Qualität des Unterrichts verbessern.
+
+> **Merke:** Die Professionalität der Lehrkräfte, insbesondere ihre Haltung, ist entscheidend für den Lernprozess der Schüler.
+
+*Visible Learning · Lehrkräfte · Professionalität*
+
+#### Lehrerbildung und pädagogische Haltung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Gesellschaft & Politik` **Pädagogische Haltung ist entscheidend für das Lernen von Schülern und muss in die Lehrerbildung integriert werden.**
+
+Die Lehrerbildung ist weltweit notleidend, da sie stark auf Fachwissen ausgerichtet ist und die pädagogische Haltung oft vernachlässigt wird. Dies wurde von John Hetty und Klaus Zierer betont. Die Haltung der Lehrkräfte, wie sie sich zu bestimmten Aspekten wie Schülern, Lernen und Lehrplänen verhalten, ist entscheidend für das Lernen von Schülern. Forschungen zeigen, dass höhere Bildung in manchen Bereichen Antisemitismus und Rechtsextremismus reduzieren kann, aber auch dass höhere Bildung nicht immer das Bewusstsein verändert, sondern die Kommunikation. Die Haltung der Lehrkräfte muss daher in die Lehrerbildung integriert werden, um die Professionalität zu erhöhen.
+
+*Lehrerbildung · pädagogische Haltung · Antisemitismus · Rechtsextremismus*
+
+#### Antisemitismus und Bildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-05-12-2026-lebensmittel-vorlieben-unterrichten-nach-hattie-100.html)
+
+`Gesellschaft & Politik` **Höheres Bildungslevel kann Antisemitismus in offenen Aussagen reduzieren, aber nicht in verdeckten.**
+
+Forschungen zeigen, dass Menschen mit höherem Bildungsabschluss in offenen Aussagen Antisemitismus weniger zeigen als die Gesamtbevölkerung. Dies wurde durch ein Experiment in Nordrhein-Westfalen bestätigt, bei dem die Antisemitismus-Aussagen von Personen mit höherem Bildungsabschluss in privaten Situationen stärker sichtbar wurden. Dies deutet darauf hin, dass höhere Bildung in offenen Aussagen Antisemitismus reduzieren kann, aber nicht in verdeckten. Es wird vorgeschlagen, dass Bildung nicht nur Wissen vermittelt, sondern auch emotionale Komponenten von Einstellungen erreichen muss, um Antisemitismus wirksam zu bekämpfen.
+
+*Antisemitismus · Bildung · privater Umstand · offene Aussagen*
+
+### Freitag, 4. Dezember 2026
+
+#### Zukunftsvertrag Studium und Lehre: Finanzierung bis 2040
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Gesellschaft & Politik` **Bund und Länder verlängern Finanzierung des Zukunftsvertrages Studium und Lehre bis 2040.**
+
+Bund und Länder haben den Zukunftsvertrag Studium und Lehre bis 2040 verlängert, was eine langfristige Stabilität für Hochschulen und Forschungseinrichtungen bietet. Die Finanzierung wird jährlich um 2% steigen, was insgesamt zu einem Anstieg von 4,5 Milliarden Euro im Jahr 2026 auf 5,7 Milliarden Euro im Jahr 2040 führen wird. Dies ist ein wichtiger Schritt zur Sicherung der Finanzierung der Hochschulen, obwohl die 2% Zuwächse möglicherweise nicht ausreichen, um die Inflation zu kompensieren. Die Verlängerung des Vertrages ist ein positives Signal für die Verlässlichkeit der Hochschulfinanzierung.
+
+> **Merke:** Finanzierung bis 2040
+
+> **Merke:** 2% Zuwachs pro Jahr
+
+*Zukunftsvertrag Studium und Lehre · Hochschulfinanzierung · Langfristige Stabilität*
+
+#### Resilienz des Hochschul- und Forschungssystems
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Gesellschaft & Politik` **Resilienz des Hochschul- und Forschungssystems durch Verträge bis 2040 sichergestellt.**
+
+Die gemeinsame Wissenschaftskonferenz hat Verträge für das Hochschul- und Forschungssystem bis 2040 verabschiedet, um die Widerstandsfähigkeit des Systems gegen mögliche Querschüsse zu erhöhen. Diese Verträge sind ein wichtiger Schritt zur Sicherung der Wissenschaftsfreiheit und Unabhängigkeit der Hochschulen und Forschungseinrichtungen. Obwohl die Schutzmauer eher auf Mindesthöhe angelegt ist, bietet sie eine gewisse Sicherheit. Die Verträge sind ein Kompromiss, der wahrscheinlich von allen akzeptiert werden kann, obwohl Kritik laut ist.
+
+> **Merke:** Verträge bis 2040
+
+> **Merke:** Mindesthöhe der Schutzmauer
+
+*Resilienz · Wissenschaftsfreiheit · Kompromiss*
+
+#### Deutsche Anwendungsforschungsgemeinschaft (DAFG)
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Technik & Informatik` **Deutsche Anwendungsforschungsgemeinschaft (DAFG) wird gegründet, um Forschungsunterstützung für Hochschulen und Fachhochschulen zu erhöhen.**
+
+Bund und Länder haben beschlossen, die Deutsche Anwendungsforschungsgemeinschaft (DAFG) zu gründen, um Forschungsunterstützung für Hochschulen und Fachhochschulen zu erhöhen. Dieser Schritt soll mehr als 1,6 Milliarden Euro für neun Jahre in den Bereich der angewandten Wissenschaften fließen. Die DAFG ist ein wichtiger Beitrag zur Förderung der wissenschaftlichen Innovation und der Anwendung von Forschungsergebnissen in der Praxis. Obwohl die Finanzierung knapp ist, bietet sie eine zusätzliche Quelle von Forschungsmitteln.
+
+> **Merke:** 1,6 Milliarden Euro für neun Jahre
+
+*Deutsche Anwendungsforschungsgemeinschaft · Forschungsmittel · Angewandte Wissenschaften*
+
+#### Hochschulfinanzierung: 2% Zuwachs reicht knapp
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Technik & Informatik` **2% Zuwachs reichen knapp aus, um die Inflation abzufedern, was zu einem geringen Abbau der Realwerte führen könnte.**
+
+Die 2% Zuwachs in der Hochschulfinanzierung reichen knapp aus, um die Inflation abzufedern. Dies könnte zu einem geringen Abbau der Realwerte führen, was für Hochschulen und Forschungseinrichtungen eine Herausforderung darstellt. Trotzdem sind die plus 2% für die Hochschulen wichtig, da sie einen Realwert von etwa 170 Millionen Euro pro Jahr bringen. Die Hochschulen müssen sich auf die Herausforderungen vorbereiten, insbesondere in Bezug auf die Anpassung der Lehre an neue Technologien wie KI und die Erhöhung der Personalanforderungen.
+
+> **Merke:** 2% Zuwachs reichen knapp aus
+
+> **Merke:** 170 Millionen Euro pro Jahr
+
+*Hochschulfinanzierung · Inflation · Realwerte*
+
+#### Studierendenzahlen an Hochschulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Gesellschaft & Politik` **Studierendenzahlen an Hochschulen sind stabil, obwohl es einen kleinen Dip in diesem Studienjahr gibt.**
+
+Die Studierendenzahlen an Hochschulen sind stabil, obwohl es einen kleinen Dip in diesem Studienjahr gibt. Es werden 2,85 Millionen Studierende an Hochschulen studieren, was 0,2% weniger als im Vorjahr entspricht. Die Prognosen deuten darauf hin, dass die alten Zahlen wieder erreicht werden werden, wenn der Übergang von G8 auf G9 abgeschlossen ist. Trotzdem gibt es Anforderungen, die Lehre anzupassen, insbesondere in Bezug auf KI und die Erhöhung der Personalanforderungen.
+
+> **Merke:** 2,85 Millionen Studierende
+
+> **Merke:** 0,2% weniger Studienanfänger
+
+*Studierendenzahlen · Dip · G8 zu G9*
+
+#### Infrastrukturprobleme in Hochschulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/hochschulen-bund-und-laender-vereinbaren-neue-finanzierung-100.html)
+
+`Gesellschaft & Politik` **Infrastrukturprobleme in Hochschulen sind weiterhin ein ungelöstes Problem, obwohl der Bund mit finanziellen Ansätzen beigetreten ist.**
+
+Die Infrastrukturprobleme in Hochschulen sind weiterhin ein ungelöstes Problem, obwohl der Bund mit finanziellen Ansätzen beigetreten ist. Es gibt einen Nachholbedarf von 140 Milliarden Euro, der nach wie vor nicht gelöst ist. Die Hochschulen müssen sich auf die Herausforderungen vorbereiten, insbesondere in Bezug auf die Anpassung der Lehre an neue Technologien wie KI und die Erhöhung der Personalanforderungen. Die Finanzierung der Infrastruktur ist ein weiterer wichtiger Aspekt der Hochschulfinanzierung, der noch nicht vollständig gelöst ist.
+
+> **Merke:** Nachholbedarf von 140 Milliarden Euro
+
+*Infrastrukturprobleme · Nachholbedarf · 140 Milliarden Euro*
+
+#### Gehirn-Verdauungskanal für Schokolade
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schokolade-warum-und-seit-wann-wir-sie-lieben-100.html)
+
+`Medizin & Gesundheit` **Gehirn-Verdauungskanal für Schokolade ermöglicht Geschmacks- und Nährstofferkennung.**
+
+Wissenschaftler vom Max-Planck-Institut für Stoffwechselforschung in Köln haben einen neuen Signalweg zwischen Verdauungssystem und Gehirn entdeckt, der Geschmacks- und Nährstoffinformationen verbindet. Dies ermöglicht dem Gehirn, Geschmacks- und Nährstoffsignale zu verknüpfen, um Geschmackspräferenzen zu formen. Die Forschung wurde an Mäusen und Menschen durchgeführt, indem sie Zuckerlösungen tranken und das Dopamin-Ausschüttungsprofil im Gehirn beobachteten. Diese Erkenntnisse sind relevant für die Verständigung von Geschmackspräferenzen und könnten Anwendungen in der Ernährungswissenschaft haben.
+
+> **Merke:** Dopamin-Ausschüttung im Gehirn über mehrere Minuten
+
+*Gehirn-Verdauungskanal · Dopamin · Geschmackspräferenz*
+
+#### Kakao-Spuren in der Geschichte
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schokolade-warum-und-seit-wann-wir-sie-lieben-100.html)
+
+`Archäologie & Anthropologie` **Kakao wurde seit über 5000 Jahren in Südamerika genutzt und hat eine lange Geschichte.**
+
+Die Geschichte des Kakao reicht bis in die Urzeit zurück, mit Funden in Südamerika, die über 5000 Jahre alt sind. Der Kakao wurde in verschiedenen Kulturen verwendet, von den Maya bis hin zu den Azteken. Die Spuren des Kakao sind in archäologischen Fundstätten und Schriftzeichen zu finden. Die Nutzung des Kakao war hochwertig und wurde von den Königen und Klerusen geschätzt. Der Kakao erreichte Europa erst in der Kolonialzeit, wo er schnell populär wurde. Heute steht der Kakao unter Druck durch Klimawandel und Ernteausfälle, was die Zukunft der Schokoladenindustrie beeinträchtigen könnte.
+
+> **Merke:** Reife Kakao-Früchte sind 30 Zentimeter lang und bis zu einem Kilogramm schwer
+
+*Kakao · Urzeit · Mittelamerika*
+
+#### Schokolade ohne Kakao
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schokolade-warum-und-seit-wann-wir-sie-lieben-100.html)
+
+`Landwirtschaft & Ernährung` **Schokoladenprodukte ohne Kakao werden zunehmend in der Lebensmittelindustrie eingesetzt.**
+
+Die Lebensmittelindustrie reagiert auf steigende Kakaopreise und Klimawandel durch die Entwicklung von Schokoladenalternativen, die ohne Kakao hergestellt werden. Diese Alternativen, die aus Sonnenblumenkerne, Hafer und anderen Zutaten hergestellt werden, erzielen ähnliche Geschmacksprofile wie echte Schokolade. Die Alternativen werden in Keksen, Müsli, Tafeln und Riegeln verwendet. Die Schokoladenindustrie setzt zunehmend auf diese Alternativen, was die Zukunft der Schokolade und der Kakao-Produktion beeinträchtigen könnte. Die Erkennung des Geschmacks durch das Gehirn bleibt unberührt, da die Alternativen ähnliche Geschmacksprofile erzeugen.
+
+> **Merke:** Kakaopreise um mehr als 70% gestiegen seit Februar 2026
+
+*Schokoladenalternative · Kakaopreise · Klimawandel*
+
+#### Gehirn-Verknüpfungen und Schokolade
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schokolade-warum-und-seit-wann-wir-sie-lieben-100.html)
+
+`Psychologie & Neurowissenschaft` **Unser Gehirn verknüpft Geschmacksreize mit Erwartungen und kann neue Vorlieben entwickeln.**
+
+Wissenschaftler haben festgestellt, dass unser Gehirn Geschmacksreize mit Erwartungen verknüpft, um Lebensmittel zu bewerten. Dies wurde von Magdit Gemeier am Beispiel von Schokolade und Kaffee erklärt. Das Gehirn lernt neue Geschmacksreize durch Assoziation und kann neue Vorlieben entwickeln. Diese Mechanismen helfen uns, Lebensmittel zu bewerten und zu bevorzugen. Diese Forschung ist relevant, da sie unser Verständnis von Ernährung und Vorlieben verändert. Einige Fragen bleiben jedoch unerklärt, wie zum Beispiel, warum bestimmte Geschmacksreize eine Belohnungsempfindung auslösen.
+
+> **Merke:** Unser Gehirn verknüpft Geschmacksreize mit Erwartungen, um Lebensmittel zu bewerten.
+
+*Gehirn · Verknüpfungen · Geschmack · Lernen · Vorlieben*
+
+#### Zwischenfall im Atomforschungszentrum Sarov
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomforschungszentrum-in-russland-was-wir-ueber-den-zwischenfall-wissen-100.html)
+
+`Energie` **Es gab einen schweren Unfall auf einem Testgelände, bei dem fünf Menschen verstorben sind.**
+
+Ein schwerer Unfall auf einem Testgelände im Atomforschungszentrum Sarov führte zu fünf Todesfällen. Die genaue Natur des Unfalls ist nicht klar, obwohl es sich möglicherweise um eine konventionelle Sprengung handelt. Die russische Katastrophenschutzministerium bestätigte einen nuklearen Zwischenfall, aber es gibt keine offiziellen Informationen über Strahlenbelastung. Die Anlage ist Teil des russischen Atomkonzerns Rausatom und spielt eine wichtige Rolle in der Entwicklung und Modernisierung der russischen Atomwaffen. Es gibt bisher keine Hinweise auf einen Zusammenhang mit ukrainischen Drohnenangriffen in der Region.
+
+*Atomforschung · Sarov · Unfall · Strahlenbelastung*
+
+#### Geschichte des Atomforschungszentrums Sarov
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atomforschungszentrum-in-russland-was-wir-ueber-den-zwischenfall-wissen-100.html)
+
+`Energie` **Sarov ist ein historisches Forschungszentrum, das an der Entwicklung sowjetischer Atomwaffen beteiligt war.**
+
+Das Atomforschungszentrum Sarov wurde 1946 gegründet und war ein wichtiger Ort für die Entwicklung sowjetischer Atomwaffen. Es hat an der Entwicklung der ersten sowjetischen Atombombe und der Wasserstoffbombe gearbeitet. Heute ist Sarov Teil des russischen Atomkonzerns Rausatom und konzentriert sich auf die Modernisierung des bestehenden Atomwaffenarsinals. Es wird auch an konventionellen Waffen und Sprengstoffen gearbeitet, einschließlich der Physik der Explosionen. Sarov ist bekannt für mehrere frühere Unfälle, darunter Kritikalitätsunfälle und einen Unfall auf einem Testgelände.
+
+*Atomforschung · Sarov · Geschichte · Unfälle*
+
+#### Zwischenfall im russischen Atomforschungszentrum Sarov
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Chemie & Materialien` **Es gab einen Unfall in einem Atomforschungszentrum, das für die Entwicklung sowjetischer Atomwaffen zuständig ist.**
+
+Ein Unfall im Atomforschungszentrum Sarov, das für die Entwicklung sowjetischer Atomwaffen zuständig ist, führte zu fünf Todesfällen. Es gibt keine offiziellen Bestätigungen über Strahlenbelastung, aber die Strahlungswerte liegen im Normalbereich. Das Zentrum ist ein geheimer Ort, der für Außenstehende nur mit besonderen Genehmigungen zugänglich ist. Es wird weiterhin als Akzentrum für Atomwaffen modernisiert und getestet.
+
+*Atomforschung · Sarov · Strahlenbelastung · Geheime Forschungsanlagen*
+
+#### Geschmackserkennung und Dopamin
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Biologie & Evolution` **Die Forscher haben einen neuen Signalweg zwischen Verdauungssystem und Gehirn entdeckt, der Geschmackserkennung und Nährstoffinformationen verknüpft.**
+
+Stoffwechselforscher aus dem Max-Planck-Institut für Stoffwechselforschung in Köln haben einen neuen Signalweg zwischen Verdauungssystem und Gehirn entdeckt. Sie haben gezeigt, dass Zuckerlösungen im Verdauungssystem zu einer verstärkten Dopamin-Ausschüttung in bestimmten Teilen des Gehirns führen, was dazu führt, dass wir Schokolade gerne essen. Dieser Prozess ist wichtig für die Ernährung und die Ermittlung von Nährstoffen.
+
+*Geschmackserkennung · Dopamin · Verdauungssystem · Gehirn*
+
+#### Kakao und seine Geschichte
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Archäologie & Anthropologie` **Die Geschichte des Kakao reicht bis in die Urzeit zurück, und es gibt Spuren, die älter als 5000 Jahre sind.**
+
+Archäologische Funde in Südamerika deuten darauf hin, dass der Kakao bereits über 5000 Jahre alt ist. Die Früchte wachsen direkt am Stamm des Kakao-Baums und sind bis zu einem Kilogramm schwer. Der Kakao wurde in verschiedenen Kulturen in Mittelamerika verwendet, und es gibt Spuren, dass er auch in Afrika verwendet wurde. Diese Erkenntnisse sind wichtig für die Verständigung der Geschichte der Ernährung und der Kultur.
+
+*Kakao · Urzeit · Archäologie · Mittelamerika*
+
+#### Entzifferung alter Maya-Schriftzeichen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Archäologie & Anthropologie` **Maya-Schriftzeichen wurden entziffert, die von Kakao handeln.**
+
+Wissenschaftler aus dem Atomforschungszentrum Sarow und der Universität Bonn entzifferten Maya-Schriftzeichen, die über Jahrhunderte über Kakao schrieben. Die Forschung wurde durch spezialisierte Experten unterstützt. Die Schriftzeichen deuten auf Weihetexte hin, die Kakao als wertvolles Gut in Mesoamerikanischen Kulturen beschreiben. Diese Erkenntnisse sind relevant für die Verständigung der Kulturgeschichte und die Wertung von Kakao in verschiedenen historischen Kontexten.
+
+*Maya · Schriftzeichen · Kakao · Weihetexte · Kulturgeschichte*
+
+#### Prozess der Schokoladenherstellung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Chemie & Materialien` **Kakao wird in mehrere Schritte verarbeitet, um Schokolade zu erzeugen.**
+
+Die Herstellung von Schokolade beginnt mit der Verarbeitung von Kakao, der fermentiert, getrocknet und geröstet wird. Die daraus resultierende Masse wird gemahlen und stundenlang gerührt, erhitzt, gewählt und verfeinert. Bei einem Mindestzuckeranteil von 1% wird die Masse in Formen eingefüllt, gerüttelt und in einen Kühltunnel gelegt, um zu Tafeln zu werden. Diese Prozesse sind essentiell für die Herstellung von Schokolade und veranschaulicht die Komplexität des Verarbeitungsprozesses.
+
+*Schokolade · Kakao · Herstellung · Fermentation · Rösten*
+
+#### Klimawandel und Kakaoproduktion
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Klima & Atmosphäre` **Klimawandel beeinträchtigt die Kakaoproduktion und führt zu steigenden Preisen.**
+
+Klimawandel verursacht unregelmäßige Regenmuster und steigende Temperaturen, die die Kakaoproduktion in vielen Regionen gefährden. Dies führt zu Ernteausfällen und steigenden Preisen, die seit Februar 2026 um mehr als 70% gestiegen sind. Die Lebensmittelindustrie reagiert auf diese Preisanstiege durch die Einführung von Schokoladenalternativen, die aus Sonnenblumenkerne und anderen Zutaten hergestellt werden. Diese Alternativen sind inzwischen in vielen Supermärkten erhältlich, obwohl sie nicht als echte Schokolade bezeichnet werden dürfen.
+
+*Klimawandel · Kakaoproduktion · Preisanstieg · Schokoladenalternative*
+
+#### Gehirnmechanismen der Schokoladenliebe
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Psychologie & Neurowissenschaft` **Gehirnmechanismen erklären, warum wir Schokolade lieben.**
+
+Stoffwechselforscher wie Marc Titke-Meier und Magdit Gemeier untersuchen, wie unser Gehirn lernen kann, Schokolade zu lieben. Sie erklären, dass der Geschmack von Schokolade mit dem bereits gelernten Geschmack in Verbindung gebracht wird, was unseren Verdauungshirn-Schaltkreis aktiviert. Obwohl Schokolade ohne Kakao auskommt, können wir den Geschmack als Schokolade wahrnehmen, solange die Menge an Fett und Zucker dem gelernten Geschmack entspricht. Diese Mechanismen helfen zu verstehen, warum wir Schokolade lieben und wie unser Gehirn neue Geschmacksverbindungen lernen kann.
+
+*Gehirn · Schokolade · Geschmack · Lernen · Verdauungshirn*
+
+#### Finanzierung der Hochschulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Gesellschaft & Politik` **Bund und Länder verhandeln über die Finanzierung der Hochschulen.**
+
+Die gemeinsame Wissenschaftskonferenz verhandelt über die Finanzierung der Hochschulen und Forschungseinrichtungen. Es wurde ein Kompromiss erzielt, der die Finanzierung bis 2040 sichert, mit einem Anstieg von 2% pro Jahr. Dies umfasst den Zukunftsvertrag Studium und Lehre, der bis 2040 verlängert wird, und den Pakt für Forschung und Innovation, der bis 2035 fortgesetzt wird. Die Verträge bieten eine langfristige Stabilität und Schutzmauer für die Wissenschaftsfreiheit, obwohl Kritiker die Kompromisse als knapp bezeichnen. Diese Ergebnisse sind entscheidend für die Zukunft der Hochschulen und der Forschung.
+
+*Hochschulen · Finanzierung · Wissenschaftskonferenz · Kompromiss*
+
+#### Hochschulfinanzierung und Studienprognosen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-04-12-2026-atomforschungszentrum-sarow-hochschulfinanzierung-100.html)
+
+`Gesellschaft & Politik` **Die Hochschulfinanzierung wird ab 2028 leicht reduziert, trotz Plus 2%.**
+
+Die Hochschulfinanzierung wird ab 2028 um 2% reduziert, was dennoch als positiver Entwurf angesehen wird, da es zu großen Einschränkungen führen würde. Die Studierendenzahlen haben um 0,2% abgenommen, was als kleiner Dip betrachtet wird. Die Prognosen sehen eine stabile, hohe Anzahl von Studierenden in den kommenden Jahren. Hochschulen müssen sich auf die Anforderungen wie KI vorbereiten und möglicherweise mehr Personal einstellen, um die Finanzierung bis 2040 zu nutzen. Die Infrastruktur ist jedoch weiterhin ein ungelöstes Problem mit einem Nachholbedarf von 140 Milliarden Euro.
+
+> **Merke:** 2% weniger Studienanfänger in diesem Studienjahr
+
+> **Merke:** 140 Milliarden Euro Nachholbedarf für Infrastruktur
+
+*Hochschulfinanzierung · Studierendenzahlen · Künstliche Intelligenz · Infrastruktur*
+
 ### Donnerstag, 3. Dezember 2026
 
 #### Kürzere Wartezeiten für Facharzt-Termine
@@ -463,6 +1079,244 @@ Das Bundesverwaltungsgericht hat bestätigt, dass Eltern für ihr schulpflichtig
 
 *Masern · Impfpflicht · Schulgesundheit · Elternverantwortung · Medizinische Ausnahmen*
 
+#### Sicherheit in der Forschungszusammenarbeit mit China
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsministerkonferenz-ergebnisse-zum-umgang-mit-china-100.html)
+
+`Technik & Informatik` **Die Wissenschaftsministerkonferenz fordert eine stärkere Sicherheitsbewusstsein in Forschungseinrichtungen.**
+
+Die Wissenschaftsministerkonferenz (WMK) hat sich mit der Sicherheit in der Zusammenarbeit mit chinesischen Forschungseinrichtungen befasst. Sie plant, Hochschulen und Forschungseinrichtungen mit einer nationalen Plattform für Forschungssicherheit zu unterstützen, um Spionage zu verhindern. Luca Mans, Geschäftsführer der Forschungsstelle Nachrichtendienste an der Kölner Uni, betont, dass China strategisch und risikofermiert vorgeht, indem es auf Gastwissenschaftler und Heckerangriffe setzt. Diese Maßnahmen sind besonders relevant für Luft- und Weltraumtechnik, Informations- und Verschlüsselungstechnik und Dual-Use-Güter.
+
+*Forschungssicherheit · Spionage · China · Gastwissenschaftler · Heckerangriffe*
+
+#### Schwermetalle in Zimt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schwermetall-im-zimt-ergebnisse-der-jaehrlichen-lebensmittelueberwachung-100.html)
+
+`Chemie & Materialien` **Viele Zimtproben enthielten Spuren von Blei und Quecksilber.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit analysierte 250 Zimtproben und fand in 13 Proben Übermaß an Blei und in 25% der Proben Übermaß an Quecksilber. Die Quellen dieser Schwermetalle liegen in natürlichen Bodenbestandteilen und künstlichem Anbau. Obwohl die Menge gering ist, empfiehlt das Bundesamt, Zimt selbst zu mahlen, um die Gefahr zu reduzieren. Diese Erkenntnisse sind relevant für die Lebensmittelsicherheit und die Gesundheit von Verbrauchern, insbesondere von Kindern und Schwangeren.
+
+> **Merke:** Blei und Quecksilber kumulieren in Organismen und können schädlich sein.
+
+*Schwermetalle · Zimt · Blei · Quecksilber*
+
+#### Industriechemikalien in Weihnachtsgeschenken
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schwermetall-im-zimt-ergebnisse-der-jaehrlichen-lebensmittelueberwachung-100.html)
+
+`Chemie & Materialien` **Phenole in recycelten Weihnachtsgeschenken können hormonähnliche Wirkungen haben.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit untersuchte recycelte Weihnachtsgeschenke und fand in geringem Maße Phenole, die hormonähnliche Wirkungen haben können. Diese sind besonders besorgniserregend in der EU. Obwohl keine generelle Empfehlung gegeben wird, sollten Eltern darauf achten, dass Kinder nicht zu lange an solchen Produkten lutschen. Dies ist relevant für die Lebensmittelsicherheit und die Gesundheit von Kleinkindern.
+
+> **Merke:** Phenole können hormonähnliche Wirkungen haben.
+
+*Phenole · Weihnachtsgeschenke · Hormone*
+
+#### Rohwurst und Bakterien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/schwermetall-im-zimt-ergebnisse-der-jaehrlichen-lebensmittelueberwachung-100.html)
+
+`Medizin & Gesundheit` **Viele Rohwurstproben enthielten Bakterien, die zu Magendarmfekten führen können.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit untersuchte mehr als 360 Rohwurstproben und fand Bakterien in vier davon, die zu schweren Magendarmfekten und Nierenversagen führen können. Die Amtsleiterin empfiehlt, Schwangere, Kleinkinder, ältere Menschen und Immungeschwächte auf Rohwurst und andere Rohfleischprodukte zu verzichten. Diese Erkenntnisse sind relevant für die Lebensmittelsicherheit und die Gesundheit von Verbrauchern, insbesondere von Risikogruppen.
+
+> **Merke:** Kulibakterien in Rohwurst können zu schweren Magendarmfekten und Nierenversagen führen.
+
+*Rohwurst · Bakterien · Salami*
+
+#### Klimafolgen von Raketenstarten für Star-Mind-Projekt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Klima & Atmosphäre` **Raketenstarte für Star-Mind-Satelliten würden nur ein geringes Klimafolgepotential haben.**
+
+Klimaforscher schätzen, dass Raketenstarte für das Star-Mind-Projekt nur ein geringes Klimafolgepotential haben würden. Allerdings könnten Abgase in der oberen Atmosphäre eine Wirkung aufs Klima haben. Raketenstarte fallen gegenüber Kraftwerken oder Zementwerken nicht ins Gewicht. Studienlage ist jedoch noch dünn, da sich die Menge verglühter Satelliten in der Atmosphäre zugenommen hat.
+
+*Raketenstarte · Klimafolgen · Star-Mind-Projekt*
+
+#### Umweltfolgen von Star-Mind-Satelliten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Klima & Atmosphäre` **Star-Mind-Satelliten könnten die chemische Zusammensetzung der Erdatmosphäre beeinflussen.**
+
+Star-Mind-Satelliten könnten die chemische Zusammensetzung der Erdatmosphäre beeinflussen, da sie bei ihrer Vernichtung in der Atmosphäre kleine, hoch in der Atmosphäre schwebende Tröpfchen und Partikel erzeugen. Diese Partikel könnten das chemische Abbau von Ozone beschleunigen, was das Potenzial hat, die Erholung der Ozone-Schicht zu verlangsamen. Studienlage ist jedoch noch dünn, da sich die Menge verglühter Satelliten in der Atmosphäre zugenommen hat.
+
+*Star-Mind-Satelliten · Umweltfolgen · Ozone-Schicht*
+
+#### Technische Herausforderungen von Star-Mind-Projekt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Technik & Informatik` **Star-Mind-Projekt ist wirtschaftlich und technisch mit Fragezeichen versehen.**
+
+Star-Mind-Projekt ist wirtschaftlich und technisch mit Fragezeichen versehen. Raketenstarte wären unerschwinglich, wenn sie nicht von SpaceX selbst finanziert würden. Satelliten könnten nicht länger als fünf Jahre durchhalten und bei ihrer Vernichtung in der Atmosphäre kleine, hoch in der Atmosphäre schwebende Tröpfchen und Partikel erzeugen. Studienlage ist jedoch noch dünn, da sich die Menge verglühter Satelliten in der Atmosphäre zugenommen hat.
+
+*Star-Mind-Projekt · Raketenstarte · Technische Herausforderungen*
+
+#### Astronomische Beeinträchtigungen durch Star-Mind-Satelliten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Astronomie & Raumfahrt` **Star-Mind-Satelliten könnten astronomische Beobachtungen stark stören.**
+
+Star-Mind-Satelliten könnten astronomische Beobachtungen stark stören, da sie den Himmel mit Tausenden von Satelliten überschwemmen würden. Das würde astronomische Teleskope blind machen und Radioastronomie praktisch unmöglich machen. Astronomie hat keine Lobby und steht auf verlorenem Posten. Mögliche Lösung wäre die Radioastronomie auf der Mondrückseite aufzubauen.
+
+*Star-Mind-Satelliten · Astronomische Beeinträchtigungen · Radioastronomie*
+
+#### Unvorhersehbare Effekte von Raumfahrtmissionen auf die Atmosphäre
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Klima & Atmosphäre` **Raumfahrtmissionen können unerwartete Effekte auf die Atmosphäre haben.**
+
+Wissenschaftler haben während der Startprozess der SLS-Rakete zum Mond einen Jonasphärenloch entstehen sehen, das Signalstörungen verursacht hat. Diese Beobachtungen wurden durch das NASA-Johnson-Space-Center gemacht. Die Methode bestand in der Beobachtung während des Fluges. Die Ergebnisse sind relevant, da sie zeigen, dass Raumfahrtmissionen unerwartete und möglicherweise negative Auswirkungen auf die Atmosphäre haben können. Es gibt jedoch keine detaillierten Informationen über die möglichen Ursachen oder die Auswirkungen dieser Phänomene.
+
+*Raumfahrt · Atmosphäre · Jonasphäre · Signalstörungen*
+
+#### Künstliche Intelligenz-Rechenzentren im All: Kritik an SpaceX-Projekt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ki-rechenzentren-im-all-welche-folgen-haette-das-projekt-von-spacex-100.html)
+
+`Künstliche Intelligenz` **Kritiker befürchten unkontrollierte Risiken durch KI-Rechenzentren im All.**
+
+SpaceX plant, eine Million Satelliten als KI-Rechenzentren ins All zu bringen. Experten kritisieren das Projekt als unkontrolliertes Großexperiment. Karl Urbahn bespricht die möglichen Folgen für die Atmosphärenchemie. Das Projekt könnte unerwartete Effekte auf die Atmosphäre haben, wie das Beispiel der SLS-Rakete zeigt, die einen Jonasphärenloch verursacht hat. Es wird jedoch noch nicht klar, ob SpaceX ähnliche Effekte bei ihrem Starship-Projekt beobachten wird.
+
+*Künstliche Intelligenz · Raumfahrt · Satelliten · Risiken*
+
+#### Längere Grundschulzeit und Chancengerechtigkeit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sechs-jahre-grundschule-ist-laengeres-gemeinsames-lernen-sinnvoll-100.html)
+
+`Gesellschaft & Politik` **Längere gemeinsame Lernzeit kann Chancengerechtigkeit erhöhen.**
+
+Studien zeigen, dass eine längere Grundschulzeit (sechs Jahre) Chancengerechtigkeit erhöht, da Kinder aus verschiedenen Hintergründen gemeinsam lernen können. Eine Umfrage des Themoskopischen Instituts Allensbach zeigte, dass 50% der Befragten für eine sechsjährige Grundschule einstimmten. Die Forderung wird in Baden-Württemberg diskutiert, obwohl es in Berlin und Brandenburg bereits sechs Jahre Grundschulzeit gibt. Einige Kritiker befürchten, dass leistungsstarke Kinder durch längere Grundschulzeit gebremst werden könnten. Forscher empfehlen, die Grundschulen zu stärken, um alle Leistungsstärken zu fördern.
+
+> **Merke:** 50% der Befragten sind für eine sechsjährige Grundschule
+
+*Grundschulzeit · Chancengerechtigkeit · Bildungsungerechtigkeit*
+
+#### Pubertät und Klassengemeinschaften
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sechs-jahre-grundschule-ist-laengeres-gemeinsames-lernen-sinnvoll-100.html)
+
+`Psychologie & Neurowissenschaft` **Die Pubertät kann die Klassengemeinschaften in der vierten Klasse beeinflussen.**
+
+Die Pubertät kann die Klassengemeinschaften in der vierten Klasse beeinflussen, da sie bei Kindern nach der vierten Klasse eingesetzt. Dies kann zu einem druckvollen Übergang in die weiterführende Schule führen. Kritiker argumentieren, dass die Klassengemeinschaften, wenn sie nach der vierten Klasse aufgelöst werden, in einer besonders sensiblen Lebensphase treffen. Diese Einschätzung wird von der Psychologin und Bildungswissenschaftlerin Miriam Fock unterstützt.
+
+> **Merke:** Die Pubertät kann die Klassengemeinschaften in der vierten Klasse beeinflussen
+
+*Pubertät · Klassengemeinschaften · Übergänge*
+
+#### Segregation in Grundschulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/sechs-jahre-grundschule-ist-laengeres-gemeinsames-lernen-sinnvoll-100.html)
+
+`Gesellschaft & Politik` **Segregation kann auch in sechsjährigen Grundschulen passieren.**
+
+Segregation kann auch in sechsjährigen Grundschulen passieren, besonders in Großstädten wie Berlin, wo sich Leistungsstände stark zwischen Grundschulen unterscheiden. Unterrichtskwalität kann unterschiedlich sein und ist extrem wichtig. Diese Fakten zeigen, dass eine Strukturveränderung alleine keine Rettung im Bildungssystem ist. Die Psychologin und Bildungswissenschaftlerin Miriam Fock betont, dass die Grundschulen stärker zu stärken und zu entwickeln sind, um alle Leistungsstärken zu fördern.
+
+> **Merke:** Segregation kann auch in sechsjährigen Grundschulen passieren
+
+*Segregation · Unterrichtskwalität · Bildungssystem*
+
+#### Sechsjährige Grundschulzeit in Baden-Württemberg
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Psychologie & Neurowissenschaft` **Die Verlängerung der Grundschulzeit auf sechs Jahre könnte Chancengerechtigkeit fördern.**
+
+Bildungswissenschaftlerin Miriam Fock von der Universität Potsdam argumentiert, dass längeres gemeinsames Lernen die Chancengerechtigkeit erhöht, da es die Aufteilung der Kinder auf den späteren Zeitpunkt verschiebt. In Deutschland, insbesondere in Baden-Württemberg, wird die Debatte um die Verlängerung der Grundschulzeit auf sechs Jahre intensiv geführt. Studien zeigen, dass Deutschland in der Chancengerechtigkeit unterliegt, was mit der frühen Aufteilung der Kinder in verschiedene Schularten zusammenhängt. Allerdings gibt es auch Skepsis, dass leistungsstarke Kinder durch eine längere Grundschulzeit gebremst werden könnten. Die Qualität der Grundschulen und die Fördung aller Leistungsstärken sind entscheidend.
+
+*Grundschulzeit · Chancengerechtigkeit · Bildungsforschung*
+
+#### StarMind-Projekt von SpaceX
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Astronomie & Raumfahrt` **SpaceX plant, bis zu 1.000.000 Satelliten ins All zu schicken, um KI-Rechenzentren zu erstellen.**
+
+Das Raumfahrtunternehmen SpaceX, geleitet von Elon Musk, plant, bis zu 1.000.000 Satelliten ins All zu schicken, um KI-Rechenzentren zu erstellen. Die US-Regulierungsbehörde Federal Communications Commission (FCC) hat das Projekt mit dem Namen StarMind genehmigt. Die Planung löst jedoch große Sorgen bei Astronomen und Astronominnen aus, da die vielen Satelliten die astronomische Forschung beeinträchtigen könnten. Die amerikanische Astronomische Gesellschaft hat in einem Statement bestürzt reagiert und die Genehmigung kritisiert. Die Planung könnte die astronomischen Teleskope blind machen und die astronomische Forschung beeinträchtigen.
+
+*SpaceX · StarMind · Satelliten · Künstliche Intelligenz*
+
+#### Astronomie und Weltraumforschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Astronomie & Raumfahrt` **Astronomie wird durch Star-Mind-Satelliten stark gestört.**
+
+Star-Mind-Satelliten, die von SpaceX in den Weltraum geschickt werden, stören astronomische Beobachtungen stark. Solarzellen von 75 Metern Spannweite machen das Himmelsbild unbrauchbar, insbesondere im sichtbaren Spektrum. Radioastronomie wird am härtesten betroffen, da sie von den Satelliten ständig gestört wird. Die Astronomie in der Erdoberfläche könnte in Zukunft nur noch mit Teleskopen auf dem Mond oder in der Weltall durchgeführt werden. Die EU-Weltraumgesetze bieten keinen klaren Schutz für die Astronomie.
+
+*Star-Mind-Satelliten · astronomische Beobachtungen · Weltraumforschung · Radioastronomie · Himmelsforschung*
+
+#### Wirtschaftlichkeit von Rechenzentren im Weltraum
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Technik & Informatik` **Rechenzentren im Weltraum sind wirtschaftlich nicht rentabel.**
+
+James O'Brien, Informatiker der University of California in Berkeley, argumentiert, dass Rechenzentren im Weltraum wirtschaftlich nicht rentabel sind. Solarenergie und Kühlung sind schwierig, und die Kosten pro Kilogramm Nutzlast sind hoch. SpaceX könnte sich selbst subventionieren, da es seine eigenen Raketen baut. Allerdings sind die Kosten für kleinere Unternehmen unerschwinglich. Raketenstaats für das Star-Mind-Netzwerk würden nur ein halbes Promil der globalen Treibhausgasemissionen erzeugen, aber ihre Umweltwirkung ist noch unklar.
+
+*Rechenzentren im Weltraum · wirtschaftliche Beschränkungen · SpaceX · Raketenstaats*
+
+#### Umweltwirkungen von Raketenstaats
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Klima & Atmosphäre` **Raketenstaats könnten die chemische Zusammensetzung der Erdatmosphäre beeinflussen.**
+
+Raketenstaats fallen gegenüber Kraftwerken oder Zementwerken nicht ins Gewicht, aber ihre Wirkung in der oberen Atmosphäre ist unklar. Bei einem durchschnittlichen Raketenstart würden die Abgase nur ein halbes Promil der globalen Treibhausgasemissionen erzeugen. Bei der Verglühung von Satelliten in der Atmosphäre entstehen Metallpartikel, die nach unten sinken und die Ozone Schicht beeinträchtigen könnten. Die Erdumlaufbahn ist ein Gut der Allgemeinheit, und die Regierung kann sich nur gemeinsam auferlegen. Die aktuelle Dynamik in der Raumfahrt ist unkontrolliert, und es besteht das Risiko unerwarteter Effekte.
+
+*Raketenstaats · Umweltwirkungen · Ozone Schicht · Erdumlaufbahn*
+
+#### Blei- und Quecksilberinhalte in Zimt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Chemie & Materialien` **Höchstgehaltsüberschreitungen von Blei und Quecksilber in Zimt-Proben wurden festgestellt.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit analysierte 250 Zimt-Proben und fand in 13 Proben Blei- und in 60 Proben Quecksilberhöchstgehaltsüberschreitungen. Die Quellen der Schwermetalle sind in Boden und Pflanzen, insbesondere in Zimt-Bäumen auf Sri Lanka und in Indien, zu finden. Die Lebensmittelchemiker empfehlen, Zimt aus dem Handel zu verwenden, da gemahlener Zimt häufiger höhere Schwermetallwerte aufweist. Das Problem besteht in der Kumuilation in Organismen, insbesondere im Menschen, und der potenziellen Schädigung des Nervensystems durch Blei und der Niere durch Quecksilber.
+
+> **Merke:** Gemahlener Zimt aus dem Handel enthält häufig höhere Blei- und Quecksilberwerte.
+
+*Blei · Quecksilber · Zimt · Schwermetalle · Umwelt*
+
+#### Bisphenole in Recyclingprodukten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Chemie & Materialien` **Bisphenole können in Recyclingprodukten wie Bilderbüchern und Puzzles aufgenommen werden.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit untersuchte Bilderbücher und Puzzles für Kleinkinder und fand Bisphenole in den aufgeweichten Teilen. Bisphenole wirken wie Hormone und sind in der EU als besonders besorgniserregend eingestuft. Die Lebensmittelchemiker empfehlen, Recyclingprodukte zu verwenden, aber Kinder sollten nicht zu lange daran lutschen. Das Problem besteht in der Verwendung von Industriechemikalien in Druckfarben und Klebstoffen, die im Papier landen, wenn es recycelt wird. Die Lebensmittelchemiker empfehlen, Kinder davon abzuhalten, zu lange daran zu lutschen, und stattdessen frische Produkte zu wählen, die keinen blauen Engel tragen.
+
+> **Merke:** Bisphenole wirken wie Hormone und sind in der EU als besonders besorgniserregend eingestuft.
+
+*Bisphenole · Recyclingprodukte · Kleinkinder · Hormone · Papier*
+
+#### Risiken in Rohwurst
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Medizin & Gesundheit` **Rohwurst kann Bakterien enthalten, die zu schweren Magen-Darmkrankheiten und Nierenversagen führen können.**
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit untersuchte über 360 Salami-Proben und fand in vier davon Bakterien wie Kulibakterien, die Giftstoffe produzieren und zu Nierenversagen führen können. Die Lebensmittelchemiker empfehlen, besonders Schwangere, kleine Kinder, ältere Menschen und immungeschwächte Menschen davon abzusehen, Rohwurst zu essen. Rindercarpaccio, das rohe Rindfleisch, ist ein weiteres Beispiel für Rohfleisch, das zu den gleichen Risiken führen kann. Die Lebensmittelchemiker empfehlen, besonders in der Weihnachtszeit, wenn man Entenbrust aß, die rosa sind und nicht bis ins Kern durcherhitzt, Risikogruppen davon abzusehen, diese Produkte zu essen.
+
+> **Merke:** Rohwurst kann Bakterien enthalten, die zu schweren Magen-Darmkrankheiten und Nierenversagen führen können.
+
+*Rohwurst · Bakterien · Kulibakterien · Nierenversagen · Rindercarpaccio*
+
+#### Wissenschaftsministerkonferenz und Forschungssicherheit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-03-12-2026-sechs-jahre-grundschule-ki-rechenzentren-im-all-100.html)
+
+`Technik & Informatik` **Die Wissenschaftsministerkonferenz möchte Forschungseinrichtungen und Hochschulen in Deutschland stärker sensibilisieren, dass sie die Sicherheit der Wissenschaft berücksichtigen müssen.**
+
+Die Wissenschaftsministerkonferenz möchte Forschungseinrichtungen und Hochschulen in Deutschland stärker sensibilisieren, dass sie die Sicherheit der Wissenschaft berücksichtigen müssen. Die Konferenz möchte, dass Hochschulen Unterstützung durch eine nationale Plattform für Forschungssicherheit bekommen, die Erfahrung und Gegenmaßnahmen bündelt, damit Spionage nicht stattfindet. Die Konferenz betont, dass eine enge Zusammenarbeit mit China hochproblematisch sein kann, da es oft eine Agenda hinter dem Agieren gibt und die Fähigkeiten und die Demokratie als System anzugreifen versucht. Die Konferenz möchte, dass Hochschulen und Forschungseinrichtungen sich auf eine langfristige Strategie einstellen, um Spionage zu vermeiden, indem sie auf Gastwissenschaftler und Heckerangriffe setzen.
+
+*Wissenschaftsministerkonferenz · Forschungssicherheit · China · Spionage · Gastwissenschaftler*
+
 #### Starker und langer El Niño
 
 *tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html)
@@ -478,6 +1332,166 @@ Die Weltwetterorganisation (WMO) prognostiziert, dass das Klimaphänomen bis Mai
 *El Niño · Wetterphänomen · Klimawandel*
 
 ### Mittwoch, 2. Dezember 2026
+
+#### Maschinelles Lernen für alkoholfreies Bier
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/maschinelles-lernen-alkoholfreies-bier-das-wie-echtes-schmeckt-100.html)
+
+`Künstliche Intelligenz` **Maschinelles Lernen hilft, alkoholfreies Bier besser zu schmecken.**
+
+Ein Forschungsteam aus Belgien untersuchte 174 Biere mit Robotern und maschinellem Lernen, um die Stoffe zu identifizieren, die alkoholisches Bier schmecken lassen. Das Zentrum für Mikrobiologie der Katholischen Universität Löwen führte Experimente durch, um Aromen und Geschmacksprofile zu identifizieren. Die Ergebnisse könnten zu besseren alkoholfreien Getränken führen, die den Geschmack des echten Biers besser nachahmen. Die Forschung wurde im Fachmagazin Nature Communications veröffentlicht.
+
+*Maschinelles Lernen · Bier · Alkoholfrei · Geschmack*
+
+#### Feinstaub als Krebsauslöser
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kampf-gegen-krebs-die-bedeutung-aeusserer-faktoren-und-eine-bessere-praevention-100.html)
+
+`Medizin & Gesundheit` **Feinstaub kann die Tumor-Entstehung von Lungenkrebs fördern, indem er Entzündungsreaktionen auslöst.**
+
+Eine Forschungsgruppe aus England hat gezeigt, dass Feinstaubpartikel mit einer Größe bis 2,5 Mikrometer die Tumor-Entstehung von Lungenkrebs fördern können, indem sie Entzündungsreaktionen in Zellen auslösen. Dies kann zu einer Anregung der Tumor-Promotion führen, bei der weitere Veränderungen in den Zellen stattfinden. Die Studie wurde im Symposium des Instituts für Tumorbiologie und experimentelle Therapie in Frankfurt am Main präsentiert.
+
+> **Merke:** Feinstaubpartikel mit einer Größe bis 2,5 Mikrometer können die Tumor-Entstehung von Lungenkrebs fördern.
+
+*Feinstaub · Lungenkrebs · Tumor-Promotion · Entzündungsreaktionen*
+
+#### Tamoxifen und die Entwicklung von Gebärmutterkrebs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kampf-gegen-krebs-die-bedeutung-aeusserer-faktoren-und-eine-bessere-praevention-100.html)
+
+`Medizin & Gesundheit` **Tamoxifen kann selbst für die Entwicklung von Gebärmutterkrebs verantwortlich sein, indem es Zellen in eine unkontrollierte Wachstumsphase bringt.**
+
+Eine Forschungsgruppe vom Berlin Institute of Health an der Charité hat gezeigt, dass Tamoxifen, ein Medikament gegen Brustkrebs, selbst für die Entwicklung von Gebärmutterkrebs verantwortlich sein kann. Dies geschah durch die Erzeugung von Zellen, die unkontrolliert wachsen, da sie eine bestimmte Mutation haben, die durch Tamoxifen induziert wurde. Diese Erkenntnisse haben wichtige Implikationen für die Prävention und Behandlung von Krebs.
+
+> **Merke:** Tamoxifen kann Zellen in eine unkontrollierte Wachstumsphase bringen, indem es eine bestimmte Mutation induziert.
+
+*Tamoxifen · Gebärmutterkrebs · Mutationen · Tumor-Promotion*
+
+#### HPV-Impfung und die Prävention von Gebärmutterhalskrebs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kampf-gegen-krebs-die-bedeutung-aeusserer-faktoren-und-eine-bessere-praevention-100.html)
+
+`Medizin & Gesundheit` **Die HPV-Impfung kann die Prävalenz von Gebärmutterhalskrebs reduzieren, aber die Impfquote ist noch zu niedrig.**
+
+Die HPV-Impfung kann die Prävalenz von Gebärmutterhalskrebs reduzieren, da sie gegen die menschlichen Papillomviren wirkt, die häufig zu diesem Krebs führen. Jali Cewoli, Direktor der Klinik für Gynäkologie an der Charité in Berlin, hat gezeigt, dass die Impfquote in Deutschland noch zu niedrig ist, um die gewünschte Reduzierung der Krebszahlen zu erreichen. Die Weltweit-Ziele sind eine Impfung von mindestens 90 Prozent, um den Krebs zu vermeiden.
+
+> **Merke:** Die HPV-Impfung kann die Prävalenz von Gebärmutterhalskrebs reduzieren, aber die Impfquote ist noch zu niedrig.
+
+*HPV-Impfung · Gebärmutterhalskrebs · Impfquote · Papillomviren*
+
+#### Frühe Krebsdiagnose durch künstliche Intelligenz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kampf-gegen-krebs-die-bedeutung-aeusserer-faktoren-und-eine-bessere-praevention-100.html)
+
+`Medizin & Gesundheit` **Apps zur Hautkrebsdiagnose sind noch nicht zuverlässig genug, um sie als Ersatz für professionelle Hautarztuntersuchungen zu verwenden.**
+
+Ein Team der Northwestern University in Chicago hat untersucht, ob künstliche Intelligenz (KI) in Apps zur Hautkrebsdiagnose zuverlässig ist. Das Ergebnis war, dass die Sensitivität und Spezifität der Apps nicht ausreichen, um zuverlässige Diagnosen zu treffen. Die Apps können problematische Hautveränderungen nicht sicher identifizieren und unproblematische Hautveränderungen falsch als gutartig klassifizieren. Dies kann zu Fehldiagnosen führen, insbesondere bei bösartigen Melanomen. Professionelle Hautarztuntersuchungen bleiben daher unverzichtbar.
+
+> **Merke:** KI-Apps zur Hautkrebsdiagnose sind noch nicht zuverlässig genug, um sie als Ersatz für professionelle Hautarztuntersuchungen zu verwenden.
+
+*KI · Apps · Hautkrebsdiagnose · Früher Erkennung · Sicherheit*
+
+#### Alpha-Decade: Zehnjähriger Kampf gegen Analphabetismus
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/zehn-jahre-alphadekade-was-hat-der-kampf-gegen-analphabetismus-gebracht-100.html)
+
+`Gesellschaft & Politik` **Die Alpha-Decade hat bisher erfolgreich in der Förderung von Lernangeboten und der Aufklärung über Analphabetismus geholfen, trotz weiterhin hohen Prozentsatzes von Erwachsenen mit Leseschwierigkeiten.**
+
+Die sogenannte Alpha-Decade, eine Initiative des Bundes und der Länder, hat in den letzten zehn Jahren in Deutschland erhebliche Fortschritte bei der Förderung von Lernangeboten und der Aufklärung über Analphabetismus erzielt. Die Mehrheit der betroffenen Erwachsenen sind deutschsprachig und kommen aus verschiedenen sozialen Schichten. Die Leo-Studie der Universität Hamburg zeigte, dass 6,2 Millionen Erwachsene Schwierigkeiten mit Lesen und Schreiben haben. Diese Initiative hat neue Lernmaterialien entwickelt, Grundbildungszentren aufgebaut und die Forschung in diesem Bereich weitergetrieben. Allerdings ist das Problem noch nicht vollständig gelöst, da Deutschland weiterhin hinter anderen Ländern wie Japan, Schweden oder Finnland in der Lesefähigkeit liegt. Ein Fokus liegt auf der Förderung von Projekten, die sensibel mit Betroffenen umgehen und die Scham und Sorge vor gesellschaftlicher Ausgrenzung bekämpfen. Die Fortsetzung der Initiative wird in Form des Bündnisses für Alphabetisierung und Grundbildung bis 2035 geplant, obwohl die Finanzierung der Länder in Frage gestellt wird.
+
+> **Merke:** 6,2 Millionen Erwachsene in Deutschland haben Schwierigkeiten mit Lesen und Schreiben.
+
+*Alpha-Decade · Analphabetismus · Leo-Studie · Lernangebote · Bundesländer*
+
+#### Sanierungsstau an deutschen Hochschulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/marode-hochschulen-gefaehrdet-der-sanierungsstau-den-wissenschaftsstandort-100.html)
+
+`Gesellschaft & Politik` **Die Hochschulen kämpfen mit einem hohen Sanierungsbedarf, der jedoch nicht ausreichend finanziert wird.**
+
+Die Technische Universität Berlin ist ein Beispiel für die katastrophalen Bedingungen, unter denen viele Hochschulen operieren. Das Hauptgebäude ist seit Monaten gesperrt, während Studierende versuchen, selbst Sanierungen durchzuführen. Die gesamte Renovierungsbedarf der Hochschulen beträgt etwa 140 Milliarden Euro, von denen nur ein winziger Teil jährlich zur Verfügung steht. Dies führt zu unzureichenden Forschungs- und Lehraumbedingungen, was die Qualität der Hochschulbildung und Forschung beeinträchtigt. Die Kultusministerkonferenz hat den Sanierungsstau erkannt, aber die Finanzierung bleibt insbesondere in den Bundesländern begrenzt.
+
+*Hochschulen · Sanierung · Finanzierung · Kultusministerkonferenz · Baubedingungen*
+
+#### Marode Hochschulen in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Gesellschaft & Politik` **Die Hochschulen in Deutschland leiden unter einem großen Sanierungsstau.**
+
+Die Technische Universität Berlin ist ein Beispiel für marode Hochschulen, wo Studierende selbst Sanierungsarbeiten durchführen. Der Sanierungsbedarf beträgt etwa 2,4 Milliarden Euro, während nur 25 Millionen Euro pro Jahr zur Verfügung stehen. Dies führt zu Fragen der Qualität der Forschung und Lehre. Die Kultusministerkonferenz schätzt den bundesweiten Sanierungsstau auf 140 Milliarden Euro. Die Hochschulen versuchen, mit den vorhandenen Mitteln pragmatisch zu handeln, aber es gibt wenig Fortschritt.
+
+*Hochschulen · Sanierung · Finanzierung · Forschung*
+
+#### Lese- und Schreibfähigkeit von Erwachsenen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Psychologie & Neurowissenschaft` **6,2 Millionen Erwachsene in Deutschland haben Schwierigkeiten mit dem Lesen und Schreiben.**
+
+Die sogenannte Leo-Studie der Universität Hamburg zeigt, dass 6,2 Millionen Erwachsene in Deutschland Schwierigkeiten mit dem Lesen und Schreiben haben. Diese Menschen sind meistens Deutsch als Muttersprache. Die Mehrheit hat Schwierigkeiten, Wörter zu bilden oder längere Texte zu verstehen. Die Alpha-Decade-Initiative wurde ins Leben gerufen, um diese Fähigkeiten zu verbessern, aber es gibt keine klaren Ergebnisse, wie erfolgreich sie war. Die Studie betont, dass das Phänomen nicht nur sozioökonomisch bedingt ist, sondern auch Akademikerinnen und Akademiker betreffen können.
+
+*Lesefähigkeit · Schreibfähigkeit · Erwachsene · Leo-Studie*
+
+#### Alpha-Dekade: Erfolg und Herausforderungen der Alphabetisierung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Medizin & Gesundheit` **Die Alpha-Dekade hat zu erheblichen Verbesserungen in der Alphabetisierung geführt, trotz weiterer Herausforderungen.**
+
+Die Alpha-Dekade, eine national kooperierende Initiative, hat zu neuen Lernmaterialien und Grundbildungszentren geführt. Es wurden Forschungsergebnisse und Lernangebote verbessert. Die Förderung von Lernbotschaftern hat dazu beigetragen, Vorurteile zu abbauen. Allerdings liegt Deutschland noch immer unter dem Durchschnitt in der Lesefähigkeit verglichen mit anderen Ländern. Ein Fortsetzungsbündnis wurde für die nächsten sieben Jahre eingerichtet, um die Verbesserungen zu verfestigen.
+
+> **Merke:** Rund 180 Millionen Euro für die Förderung von Projekten seit 2016
+
+*Alpha-Dekade · Alphabetisierung · Lernbotschafter · Lesefähigkeit*
+
+#### Tumor-Entstehung: Einflüsse und Prävention
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Medizin & Gesundheit` **Tumor-Entstehung ist oft durch bestimmte Auslöser verursacht, was zu gezielten Präventionsmaßnahmen führt.**
+
+Das Symposium im Institut für Tumorbiologie und experimentelle Therapie in Frankfurt am Main fokussierte sich auf die Tumor-Entstehung. Es wurde herausgefunden, dass viele Krebsarten durch spezifische Auslöser entstehen, wie z.B. Feinstaub bei Lungkrebs. Tamoxifen, ein Medikament gegen Brustkrebs, kann selbst Krebs verursachen, indem es Mutationen in Zellen fördert. Diese Erkenntnisse ermöglichen gezielte Präventionsmaßnahmen, wie z.B. die HPV-Impfung, die die Erkrankung an Gebärmutterhalskrebs vermindert. Es wird betont, dass Lebensstilfaktoren und genetische Faktoren zusammenwirken, um Krebs zu verursachen.
+
+> **Merke:** 55% der 15-jährigen Mädchen und 36% der Jungen in Deutschland sind vollständig geimpft gegen HPV
+
+*Tumor-Entstehung · Feinstaub · Tamoxifen · HPV-Impfung*
+
+#### Hautkrebsdiagnose mit Apps
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Medizin & Gesundheit` **Apps zur Hautkrebsdiagnose sind nicht zuverlässig genug, um auf sie zu vertrauen.**
+
+Eine Studie untersuchte 10 Hautkrebsdiagnose-Apps mit 193 Patienten und fand, dass die Sensitivität und Spezifität der Apps ungenau waren. Die Ergebnisse lagen zwischen 42% und 96% für die Problemstellenerkennung und zwischen 0% und 80% für die Erkennung gutartiger oder bösartiger Hautveränderungen. Die Ergebnisse sind nicht zuverlässig genug, um auf sie zu vertrauen, insbesondere bei Melanomen. Die Hautscreening-Prävention beim Arzt ist immer noch notwendig.
+
+> **Merke:** Apps sind nicht zuverlässig genug für die Diagnose von Hautkrebs.
+
+*Hautkrebs · Apps · Diagnose · Sensitivität · Spezifität*
+
+#### Alkoholfreies Bier
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Chemie & Materialien` **Forscher haben die chemischen Komponenten von Bier identifiziert, um alkoholfreies Bier besser zu schmecken.**
+
+Ein Forschungsteam aus Belgien untersuchte 174 handelsübliche Bier und identifizierte chemische Komponenten, die Bier alkoholisch schmecken lassen. Sie verwendeten maschinelles Lernen, um die chemischen Bestandteile und die Geschmacksprofile zu verknüpfen. Ziel ist es, alkoholfreies Bier mit einem ähnlichen Geschmack wie das Alkoholhaltige zu entwickeln. Die Forschung könnte zu verbesserten alkoholfreien Getränken führen, die den Geschmack des echten Biers nachahmen.
+
+> **Merke:** Forscher haben chemische Komponenten identifiziert, die Bier alkoholisch schmecken lassen.
+
+*Bier · Alkoholfrei · Maschinelles Lernen · Geschmack · Chemische Zusammensetzung*
+
+#### Europa-Klipper Sonde
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-02-12-2026-marode-hochschulen-bessere-praevention-gegen-krebs-100.html)
+
+`Astronomie & Raumfahrt` **Die Europa-Klipper-Sonde wird mit Gravity Assist an der Erde vorbeifliegen, um Kurs auf Jupiter zu nehmen.**
+
+Die NASA-Sonde Europa-Klipper wird mit Gravity Assist an der Erde vorbeifliegen, um Kurs auf Jupiter zu nehmen. Das Manöver ermöglicht es der Sonde, Bahnenergie der Erde zu nutzen, um weniger Treibstoff mitzunehmen und mehr Platz für wissenschaftliche Instrumente zu haben. Nach dem Vorbeiflug im April 2030 wird die Sonde 4 Jahre lang um Jupiter kreisen und 50 Mal den Mund Europa ansteuern, um Fotos und chemische Zusammensetzung der Oberfläche zu erfassen.
+
+> **Merke:** Die Europa-Klipper-Sonde wird mit Gravity Assist an der Erde vorbeifliegen, um Kurs auf Jupiter zu nehmen.
+
+*Europa-Klipper · Gravity Assist · Jupiter · Sonde · Wissenschaftliche Instrumente*
 
 #### KI löst Riemannsche Vermutung
 
@@ -530,6 +1544,16 @@ Fraunhofer-Forschungsentwickelt graphische Reinforcement-Learning-Methoden zur V
 Fraunhofer-Forscher haben ein chromogenes Material entwickelt, das bei Anwendung von Druck eine umkehrbare Farbveränderung durchläuft. Dies ermöglicht es, zum Beispiel, dass ein Ball bei Berührungen rot oder grün leuchtet. Die Technologie kann auch zur Frühwarnung von Schäden in Schutzausrüstung eingesetzt werden. Die Forschung wurde durch die Fraunhofer-Institut für Angewandte Polymerforschung geleitet.
 
 *Chromogene Materialien · Drucksensoren · Sportausrüstung*
+
+#### Künstliche Intelligenz und Verschlüsselungsprobleme
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/holy-shit-knackt-ki-den-zentralen-verschluesselungsmechanismus-im-internet-100.html)
+
+`Technik & Informatik` **Anthropic hat einen Ansatz vorgelegt, wie KI bestimmte Verschlüsselungsverfahren entschlüsseln könnte.**
+
+Anthropic hat einen Blockeintrag veröffentlicht, in dem sie einen Ansatz zur Entschlüsselung von Post-Quanten-Kryptografie-Verfahren vorgestellt haben. Dieser Ansatz basiert auf unveröffentlichten KI-Modellen und könnte künftige Sicherheitsprobleme im Internet aufwerfen. Expertengremien sehen in diesen Ansätzen keine konkrete Gefahr, aber die Möglichkeit bleibt nicht aus, dass KI-Methoden in der Zukunft relevant werden könnten. Das Papier ist thematisch und nicht konkret ein Ergebnis, das einen Schritt weiter als die Spekulationen in den letzten Tagen ist.
+
+*Künstliche Intelligenz · Verschlüsselung · Post-Quanten-Kryptografie*
 
 #### HIV-Infektionen in Deutschland
 
@@ -3130,6 +4154,46 @@ Fraunhofer FKIE arbeitet an akustischen Netzwerken, die unterwasserliche Sensore
 > **Merke:** 90% Paketlieferung
 
 *Akustische Kommunikation · Unterwasser-Netzwerke · Autonome Unterwasserfahrzeuge*
+
+#### AI-Basierte Bewegungstherapie für Patienten mit Pankreaskrebs
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/november-2026/improving-quality-of-life-for-patients-with-pancreatic-cancer.html)
+
+`Sonstiges` **AI-Algorithmen personalisieren Bewegungstherapie für Patienten mit Pankreaskrebs.**
+
+Das EU-geförderte RELEVIUM-Projekt entwickelt AI-basierte Tools zur individuellen Bewegungstherapie für Patienten mit Pankreaskrebs. Fraunhofer ITWM entwickelt Algorithmen, die auf Daten aus Smartwatches und Apps basieren, um individuelle Trainingsempfehlungen zu geben. Diese personalisierten Therapien helfen Patienten, ihre tägliche Aktivität zu verbessern und ihre Lebensqualität zu erhöhen.
+
+> **Merke:** AI-Algorithmen personalisieren Bewegungstherapie
+
+> **Merke:** Daten aus Smartwatches und Apps
+
+*AI · Pankreaskrebs · Bewegungstherapie · Digitale Gesundheitslösungen*
+
+#### Neue Verfahren zur Recycling von Neodym-Magneten
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/november-2026/new-processes-for-recovering-rare-earth-elements-from-magnets.html)
+
+`Chemie & Materialien` **Neodym-Magnete können effizienter und ökologischer recycelt werden, um RARE-Elemente für verschiedene Industrien zu gewinnen.**
+
+Fraunhofer IKTS entwickelt Verfahren zur Recycling von Neodym-Magneten aus elektronischem Abfall. Die Methode basiert auf solid-state Chlorierung und elektrochemischen Prozessen, die RARE-Elemente wie Neodym effizient extrahieren. Das Projekt NEO-CYCLE, gefördert durch Horizon Europe, zielt auf eine schließende Materialschleife und ökologisch verantwortungsbewusste Ressourcenmanagement ab.
+
+> **Merke:** Solid-state Chlorierung
+
+> **Merke:** Elektrochemische Prozesse
+
+*Recycling · Neodym-Magnete · RARE-Elemente · NEO-CYCLE · Horizon Europe*
+
+#### Automatisierte Plattform für optimierte Enzyme
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/november-2026/new-technology-optimizes-enzymes-for-industry.html)
+
+`Technik & Informatik` **Fraunhofer-Entwicklungsplattform beschleunigt die Anpassung von Enzymen für industrielle Anwendungen.**
+
+Fraunhofer-Forscher in Potsdam haben eine automatisierte Plattform entwickelt, die kombiniert cell-free Protein-Synthesis mit künstlicher Intelligenz-gestützter Enzym-Design. Dies ermöglicht Unternehmen, spezifische Enzyme schneller und kostengünstiger zu entwickeln. Die Plattform hat das Potenzial, industrielle Produktion zu optimieren und neue Herstellungsverfahren zu eröffnen.
+
+> **Merke:** Fraunhofer-ZenBio-Projekt
+
+*Enzym-Optimierung · Automatisierung · Künstliche Intelligenz · Cell-free Protein-Synthesis · Industrielle Biotechnologie*
 
 ## Oktober 2026
 
