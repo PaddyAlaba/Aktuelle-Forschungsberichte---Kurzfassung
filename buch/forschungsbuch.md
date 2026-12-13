@@ -1,11 +1,16 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 677 Themen · Stand 12.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 749 Themen · Stand 13.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- In Spanien kommen mittlerweile etwas mehr als die Hälfte der Organspenden von Patienten nach einem Herztod. *(12.12.2026)*
+- 5 von 1440 getesteten Blutspenderinnen und Blutspendern in Bayern zeigten Antikörper gegen das Shamonda-Virus. *(12.12.2026)*
+- Organe nach Herztod sind tendenziell in schlechterem Zustand als nach Hirntod. *(11.12.2026)*
+- Spanien hat seit 1979 eine Widerspruchslösung für Organspende und 53 Organspender pro Million Einwohner. *(10.12.2026)*
+- Deutschland hat nur 12 Organspender pro Million Einwohner, was im internationalen Vergleich niedrig ist. *(10.12.2026)*
 - Tiere erhalten genug Flüssigkeit, um krank zu werden. *(8.12.2026)*
 - Dopamin-Ausschüttung in der Amygdala über einen längeren Zeitraum *(5.12.2026)*
 - Dopamin-Ausschüttung im Gehirn über mehrere Minuten *(4.12.2026)*
@@ -72,6 +77,8 @@
 
 ### Biologie & Evolution
 
+- Fossil entdeckt in Neuseeland *(12.12.2026)*
+- Fähigkeit zur Ultraschallhöre fehlte *(12.12.2026)*
 - Tiere erhalten tägliche Flüssigkeitszufuhr *(8.12.2026)*
 - Versuche werden von Ethik-Kommissionen überwacht *(8.12.2026)*
 - Spuren ihres Erbguts wurden in zahlreichen Proben nachgewiesen. *(20.11.2026)*
@@ -107,6 +114,9 @@
 
 ### Ökologie & Artenvielfalt
 
+- Jedes Jahr steigt die Degradation um 100 Mio. Hektar, was fast dreimal so groß ist wie Deutschland *(12.12.2026)*
+- Deutschland verbraucht rund 48 Hektar Landfläche pro Tag für den Bau von Häusern. *(12.12.2026)*
+- Jedes Jahr steigt die Degradation um 100 Millionen Hektar, fast dreimal so groß wie Deutschland. *(10.12.2026)*
 - Bastöpeln und Balliarensturmtauchern registrieren täglich 68 Minuten Schiffsgeräusche, davon 22 Minuten ohne passende Positionsdaten. *(26.11.2026)*
 - Laubwälder zeigten eine positive Tendenz im Vergleich zu Nadelbäumen und Monokulturen. *(25.11.2026)*
 - Die Weltbevölkerung wird bis 2080 den Höhepunkt bei 10,3 Milliarden erreichen. *(13.11.2026)*
@@ -131,6 +141,12 @@
 
 ### Klima & Atmosphäre
 
+- 70% der Fläche in Torre Spaccata bebaut *(12.12.2026)*
+- 912 Nebeltage in Acquapendente *(12.12.2026)*
+- El Niño wird durch Klimawandel stärker *(11.12.2026)*
+- Wärmere Meere erhöhen Regenfällen *(11.12.2026)*
+- El Niño führt zu steigenden Stromkosten *(11.12.2026)*
+- 9 Millionen Hektar Land in Indonesien beschädigt *(11.12.2026)*
 - Kombinierte Auswirkungen von Meeresspiegelanstieg, Erosion und Stürmen bedrohen die Infrastruktur auf Hawaii. *(8.12.2026)*
 - WMO prognostiziert, dass El Niño bis Mai anhält *(3.12.2026)*
 - El Niño ist der stärkste und längste seit 1950 gemessene *(3.12.2026)*
@@ -182,6 +198,18 @@
 
 ### Astronomie & Raumfahrt
 
+- Deutsche Trägerraketen werden verwendet *(12.12.2026)*
+- Zwei Satellitentypen: Inspektor- und Effektor-Satelliten *(12.12.2026)*
+- THOR fand 6200 Kandidaten *(12.12.2026)*
+- 5251 Kandidaten eingereicht *(12.12.2026)*
+- 4825 als neue Entdeckungen akzeptiert *(12.12.2026)*
+- 4.825 neue Asteroiden-Kandidaten bestätigt *(12.12.2026)*
+- 6.200 Kandidaten identifiziert *(12.12.2026)*
+- Ältere Lavaebenen enthalten mehr Felsbrocken *(12.12.2026)*
+- Messungen mit Diviner-Instrument *(12.12.2026)*
+- Das IceCube Neutrino-Observatorium hat 5000 Sensoren, die tief im Eis der Antarktis platziert wurden. *(10.12.2026)*
+- Das Projekt hat mehr als 20 Jahre gedauert, bis die ersten Neutrino-Nachweise gelungen sind. *(10.12.2026)*
+- Neutrinos sind Teilchen, die durch den Kosmos rasen und selten mit Materie interagieren. *(9.12.2026)*
 - Die Geminiden erscheinen am 14. Dezember. *(8.12.2026)*
 - Das Teleskop ist schneller und leistungsstärker als Hubble *(8.12.2026)*
 - Es soll 500 Terabyte Daten pro Jahr sammeln *(8.12.2026)*
@@ -209,6 +237,7 @@
 
 ### Chemie & Materialien
 
+- In Deutschland bewegt sich der Pestizidabsatz auf einem hohen Niveau, aber der Indikator ist nicht genauer für die Umweltwirkung. *(10.12.2026)*
 - Blei und Quecksilber kumulieren in Organismen und können schädlich sein. *(3.12.2026)*
 - Phenole können hormonähnliche Wirkungen haben. *(3.12.2026)*
 - Gemahlener Zimt aus dem Handel enthält häufig höhere Blei- und Quecksilberwerte. *(3.12.2026)*
@@ -226,6 +255,8 @@
 
 ### Energie
 
+- Schnelles Messen in 162 Sekunden *(12.12.2026)*
+- Fehler unter 3 Prozentpunkten *(12.12.2026)*
 - 34 Millionen Tonnen Wasserstoff könnten in Lotringen vorhanden sein, was ein Drittel des globalen Jahresbedarfs darstellt. *(7.12.2026)*
 - 37% Sonnenenergie in Strom konvertiert *(27.11.2026)*
 - 11% mehr als beste industrielle Solarzellen *(27.11.2026)*
@@ -235,6 +266,7 @@
 - Fünf Jahre Planung und Bau *(6.11.2026)*
 - 2 Milliarden Euro Kosten *(6.11.2026)*
 - Wasserstoff lässt sich in Erdgaskavernen speichern – Schwefelwasserstoff kann aber Probleme machen. *(21.10.2026)*
+- Fraunhofer IFAM entwickelte Membranen für unverarbeitetes Meereswasser *(1.10.2026)*
 - Schnellladesäulen können über Blindleistung das Stromnetz stabilisieren. *(30.9.2026)*
 - Wind- und Solarenergie wachsen weltweit deutlich stärker als die Kernkraft. *(29.9.2026)*
 - Schwimmende Windräder erschließen neue Standorte, sind aber noch teurer als feste Offshore-Anlagen. *(24.9.2026)*
@@ -273,6 +305,10 @@
 
 ### Künstliche Intelligenz
 
+- KI löst mathematische Probleme schneller als Menschen *(12.12.2026)*
+- Mathematiker diskutieren die Auswirkungen von KI auf ihre Arbeit *(12.12.2026)*
+- Preprints-Server fehlen qualitätskontrollierten Peer Reviews *(9.12.2026)*
+- NIH-Verpflichtung gilt für öffentlich geförderte Forschungsgruppen *(9.12.2026)*
 - KI übernimmt administrative Aufgaben, was die Anforderungen an Berufseinsteiger erhöht. *(7.12.2026)*
 - KI löst 167-jähriges Problem *(2.12.2026)*
 - Beweis nicht vollständig nachvollziehbar *(2.12.2026)*
@@ -292,6 +328,7 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Intensive Social Media Nutzung kann zu schlechterer Schlafqualität führen. *(9.12.2026)*
 - Die Anwesenheit von Schülerinnen mit Förderbedarf hat keine negativen Auswirkungen auf die Entwicklung anderer Kinder. *(8.12.2026)*
 - Unser Gehirn kann Schokoalternativen als Schokolade wahrnehmen, wenn der Geschmack ähnlich ist. *(5.12.2026)*
 - Kinder mögen normalerweise kein Kaffee, aber durch die Erfahrung von Koffeinschub und Erschöpfung kann dieser Geschmack zu einer Vorliebe werden. *(5.12.2026)*
@@ -310,6 +347,7 @@
 
 ### Archäologie & Anthropologie
 
+- Wollebis können nicht 100 Kilometer über das offene Meer schwimmen, also mussten Menschen sie mitgebracht haben. *(9.12.2026)*
 - Der Aachner Dom klingt homogen, egal wo man sich befindet. *(7.12.2026)*
 - Kakao wurde 5000 Jahre vor Christus genutzt *(5.12.2026)*
 - Reife Kakao-Früchte sind 30 Zentimeter lang und bis zu einem Kilogramm schwer *(4.12.2026)*
@@ -327,6 +365,25 @@
 
 ### Gesellschaft & Politik
 
+- 80% der Jugendlichen in Australien nutzen trotz Gesetzesverbot Social-Media-Plattformen *(12.12.2026)*
+- In Sachsen fallen 20 Projekte und fast 5 Millionen Euro Fördermittel weg. *(12.12.2026)*
+- 2025: 26 Quellen, 9.993 Beobachtungen *(12.12.2026)*
+- 72% der wahlberechtigten Bevölkerung in Deutschland sind für Studiengebühren für Nicht-EU-Ausländer. *(11.12.2026)*
+- Die Universität in Erlangen-Nürnberg plant Studiengebühren einzuführen. *(11.12.2026)*
+- Das Programm hat tragfähige Strukturen der Demokratieförderung aufgebaut und innovative Ansätze erprobt. *(11.12.2026)*
+- Viele Projekte, die lange gefördert wurden, stehen vor dem Aus. *(11.12.2026)*
+- Die Förderung des Bundesprogramms Demokratie Leben endet vorzeitig, was die Stellen von Sozialpädagogen bedroht. *(11.12.2026)*
+- Demokratieförderung an Schulen ist wichtig, um die Erziehung zur Demokratie zu gewährleisten. *(11.12.2026)*
+- Studiengebühren sind eine Umverteilung von unten nach oben, was sie wünschenswert macht, aber auch kontrovers diskutiert wird. *(11.12.2026)*
+- Studiengebühren in Großbritannien sind hoch, teilweise mehr als 40.000 Euro pro Jahr. *(11.12.2026)*
+- Nobelpreisträger können trotz rassistischer Aussagen ihren Nobelpreis behalten. *(10.12.2026)*
+- Nobelpreisträger werden in der Regel seltener zitiert, wenn sie den Preis bekommen, als ihre früheren Arbeiten. *(10.12.2026)*
+- Großbritannien plant ein strenges Social-Media-Verbot für Jugendliche unter 16 Jahren. *(9.12.2026)*
+- 900 Jugendliche betroffen *(9.12.2026)*
+- Stichprobenartige Überprüfungen durchgeführt *(9.12.2026)*
+- 85% der Kita-Kinder in ostdeutschen Bundesländern in Gruppen mit zu vielen Kindern betreut *(8.12.2026)*
+- 31% der Familien in Bremen haben keinen Kita-Platz *(8.12.2026)*
+- 87% der drei bis vierjährigen Kinder in Bremen werden betreut *(8.12.2026)*
 - Geburtenrate in Deutschland ist 1,32 *(8.12.2026)*
 - Westdeutschland hat bessere Personalien, aber weniger Plätze *(8.12.2026)*
 - Familien mit Migrationshintergrund zeigen hohe Bedarfe an Kita-Plätzen. *(8.12.2026)*
@@ -355,6 +412,9 @@
 
 ### Sonstiges
 
+- Digitale Gitarre ermöglicht es, jede Art der Bewegung in Klang zu verwandeln *(12.12.2026)*
+- Nobelpreisträger wie James Watson haben rassistische Äußerungen getroffen, trotzdem sind sie unantastbar. *(10.12.2026)*
+- Nobelpreisträger wie Luc Montagnier haben umstrittene Ansichten vertreten, die ihre wissenschaftliche Karriere beeinflusst haben. *(10.12.2026)*
 - 8% des menschlichen Genoms stammen aus Retrovieren. *(1.12.2026)*
 - Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten. *(30.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül. *(5.11.2026)*
@@ -364,6 +424,778 @@
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 
 ## Dezember 2026
+
+### Sonntag, 13. Dezember 2026
+
+#### Primzahlen und ihre Eigenschaften
+
+*Spektrum.de* · [Original](https://www.spektrum.de/raetsel/ist-die-summe-eine-primzahl/2266252)
+
+`Sonstiges` **Es wurde gezeigt, dass die Summe von vier bestimmten Primzahlen ebenfalls eine Primzahl ist.**
+
+Es wurde untersucht, ob die Summe von vier Primzahlen, die bestimmte Bedingungen erfüllen, ebenfalls eine Primzahl ist. Die Forscher fanden heraus, dass dies der Fall ist, wenn a eine ungerade Zahl und b = 2 ist. Dies wurde durch das Beispiel a = 5, b = 2, a - b = 3, a + b = 7 bestätigt, wobei die Summe 17 eine Primzahl ist. Die Arbeit wurde durch das Spektrum.de publiziert.
+
+*Primzahlen · Mathematische Rätsel · Primzahlsummen*
+
+#### Mpox-Fälle steigen in Deutschland
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/mpox-wieder-mehr-faelle-in-deutschland-a-fe525cad-0e31-443f-94a0-3c499418a35b#ref=rss)
+
+`Medizin & Gesundheit` **Die Anzahl von Mpox-Fällen in Deutschland nimmt wieder zu.**
+
+Die Anzahl von Mpox-Fällen in Deutschland hat sich in diesem Jahr von 130 im Jahr 2023 auf 828 erhöht. Ein Baby wurde auch infiziert. Die Übertragung erfolgt vor allem von Mensch zu Mensch. Die Ansteckung erfolgt durch Kontakt mit typischen Hautveränderungen. Die Ursache des Anstiegs ist noch nicht geklärt, es wird jedoch diskutiert, ob die Immunantwort von Menschen, die sich im Zuge der gezielten Kampagnen im Jahr 2022 und 2023 geimpft haben, über die Jahre schwächer wird. Das Robert Koch-Institut und das Landesamt für Gesundheit und Soziales in Berlin berichten über die aktuellen Entwicklungen.
+
+*Mpox · Infektionen · Anstieg · Impfung · Ansteckung*
+
+#### Gänsebraten und die Wissenschaft des Kochens
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/eine-prise-advent-der-raffinierte-gaensebraten/2348410)
+
+`Sonstiges` **Die Wissenschaft des Gänsebratens hilft, zartes Fleisch und knusprige Haut zu erzielen.**
+
+Forscher untersuchen die Wärmeauswirkungen auf Gänsebraten, um zarte Fleischstücke und knusprige Haut zu erzielen. Dabei spielt die Temperatur im Inneren und äußeren Fleisch eine wichtige Rolle. Die Maillard-Reaktion bei der Haut produziert schmackhafte Röstaromen. Diese Forschung hilft Köchen, ihre Braten optimal zu braten. Die Studie wurde durch Experimente durchgeführt und ist relevant für die Kochkunst.
+
+*Gänsebraten · Kochwissenschaft · Maillard-Reaktion*
+
+### Samstag, 12. Dezember 2026
+
+#### Deutschland entwickelt reaktionsschnelle Satelliten für Weltraumsicherheit
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Deutschland plant die Fertigung und Bereitschaft von Satelliten im Kurzzeitbereich.**
+
+Das Bundesministerium für Forschung, Technologie und Raumfahrt und das Verteidigungsministerium haben Aufträge an Raumfahrtunternehmen vergeben, um reaktionsschnelle Satelliten zu bauen und in den Orbit zu starten. Zwei Unternehmen sollen je einen Inspektor- und einen Effektor-Satelliten bauen. Die Ziele sind die Sicherung von Satelliteninfrastrukturen und die Fähigkeit, dringend benötigte Fähigkeiten kurzfristig zu verlagern. Das Projekt soll die Prozesskette von der Auftragsvergabe bis zum Start erproben.
+
+> **Merke:** Deutsche Trägerraketen werden verwendet
+
+> **Merke:** Zwei Satellitentypen: Inspektor- und Effektor-Satelliten
+
+*Satelliten · Weltraumsicherheit · kurzfristige Fertigung · Space Innovation Hub*
+
+#### Social-Media-Verbot in Großbritannien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Gesellschaft & Politik` **Großbritannien verhängt strenges Social-Media-Verbot für Jugendliche unter 16.**
+
+Die britische Regierung hat ein Social-Media-Verbot für Jugendliche unter 16 eingeführt, das strenger sein soll als in Australien. Es wird im Mai 2027 offiziell verkündet, und Unternehmen haben sechs Monate Zeit, sich anzupassen. Das Verbot zielt darauf ab, Kinder vor schädlichen Inhalten zu schützen, ohne das gesamte Internet zu verbieten. Es gibt jedoch Kritik an der Umsetzung und Wirkung des Gesetzes.
+
+> **Merke:** 80% der Jugendlichen in Australien nutzen trotz Gesetzesverbot Social-Media-Plattformen
+
+*Social-Media-Verbot · Jugendliche · Regulierung · Internet-Sicherheit*
+
+#### Inklusive Musikinstrumente für Schüler mit Behinderung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Sonstiges` **Entwickelt werden inklusive Musikinstrumente für Schüler mit Behinderung.**
+
+Ein Forschungsprojekt entwickelt inklusive Musikinstrumente, die leichter benutzt werden können. Diese Instrumente werden in Schulen getestet, um den Musikunterricht inklusiver zu gestalten. Der Entwickler, Andreas Förster, arbeitet mit Schülerinnen und Schülern zusammen, um sicherzustellen, dass die Geräte barrierefrei und einfach zu bedienen sind. Das Ziel ist es, dass alle Schüler, unabhängig von ihren Fähigkeiten, mitmachen können.
+
+> **Merke:** Digitale Gitarre ermöglicht es, jede Art der Bewegung in Klang zu verwandeln
+
+*Inklusiv · Musikinstrumente · Behinderung · Unterricht*
+
+#### Globaler Landausbau und Degradation
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Ökologie & Artenvielfalt` **Ein neuer UNO-Report zeigt, dass ein Viertel der Agrarflächen degradiert ist.**
+
+Der neue UNO-Report 'Global Land Outlook' zeigt, dass weltweit ein Viertel der Agrarflächen degradiert ist. Die Degradation nimmt zu, und das Hauptproblem ist die Intensivlandwirtschaft, die zu Bodenverdichtung und Verlust von Artenvielfalt führt. Die Bonner Forscherin Yvonne Walz betont, dass Subventionen für naturschädliche Aktivitäten viel höher sind als für nachhaltige Lösungen. Das Ziel der UNO ist es, die Zahl der Menschen ohne Zugang zu sauberem Trinkwasser zu senken, aber die Entwicklung hat sich in die falsche Richtung verschoben.
+
+> **Merke:** Jedes Jahr steigt die Degradation um 100 Mio. Hektar, was fast dreimal so groß ist wie Deutschland
+
+*Degradation · Agrarflächen · Subventionen · Naturschutz*
+
+#### Landflächenverschlechterung und -degradiertung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Ökologie & Artenvielfalt` **Die Landflächenverschlechterung und -degradiertung bedrohen die Nahrungsmittelproduktion.**
+
+GIZ-Experte und UN-Versammlung für die Bekämpfung der Wüstenbildung warnen vor der Verschlechterung des Umweltzustands, die zu einer Rückgang der Agave- und Olivenölproduktion geführt hat. Die EU-Landfläche ist von Dürren betroffen. Der neue Report empfiehlt ein internationales Rahmenabkommen für den verantwortungsvollen Umgang mit Landflächen. Die Finanzströme sollten in Projekte fließen, die den Zustand der Landflächen wieder verbessern. Die Fehlende Subventionen und Bankkredite für Monokulturen oder Kalschläge müssten abgebaut werden. Die aktuelle Krise zeigt die Notwendigkeit einer Umlenkung der Finanzströme in Richtung nachhaltiger Landnutzung.
+
+> **Merke:** Deutschland verbraucht rund 48 Hektar Landfläche pro Tag für den Bau von Häusern.
+
+*Landflächenverschlechterung · Dürre · Nahrungsmittelproduktion · Umweltzustand*
+
+#### Organspende-Regelung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Medizin & Gesundheit` **Die neue Regelung für Organspenden in Deutschland soll mehr Spender erzielen.**
+
+Der Bundestag hat die Organspende neu geregelt, wer nach seinem Tod keine Organspenden bildet, muss das in Zukunft ausdrücklich erklären. Wer sich nicht äußert, kommt grundsätzlich als Spender oder als Spenderin in Frage. Diese Widerspruchslösung soll ab 2030 gelten. In Spanien, wo diese Regelung schon lange in Kraft ist, gibt es 53 Organspender auf eine Million Einwohner. In Deutschland lag die Zahl bei unter zwölf. Die neue Regelung soll die Zahlen der Organspenden steigen, aber es gibt Bedenken, dass sie nicht automatisch mehr Spender erzielen wird. In England, Schottland und Wales sind die Zahlen nach Einführung der Widerspruchsregelung zurückgegangen, ebenso die Zahlen der Lebensspenden. Die Regelung könnte auch die Frage aufwerfen, ob nicht auch eine Herztodregelung in Deutschland zahlmöglicher Spender erhöhen könnte.
+
+> **Merke:** In Spanien kommen mittlerweile etwas mehr als die Hälfte der Organspenden von Patienten nach einem Herztod.
+
+*Organspende · Widerspruchslösung · Spanien · Herztodregelung*
+
+#### Demokratieförderung in der Schule und Jugendklubs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Gesellschaft & Politik` **Das Bundesprogramm Demokratie Leben wird kürzer, was viele Projekte in Sachsen betroffen hat.**
+
+Das Bundesprogramm Demokratie Leben wird kürzer, was viele Projekte in Sachsen betroffen hat. Bundesbildungsministerin Karin Prie will das Programm in die Mitte der Gesellschaft drücken, aber viele Vereine, die politische Linkslastigkeit unterstellt werden, gehen leer aus. In Limbach-Oberfrohner, einer Kleinstadt bei Chemnitz, hat der Jugendklub DORO 40 trotz der Kürzungen weiterhin Veranstaltungen und Kulturevents. Die Kürzungen bedeuten, dass Jugendliche eigene Räume und Rückzugsorte organisieren müssen. Das Programm Demokratie Leben hat viel mit den Lehren aus der NS-Zeit zu tun und dem erklärten Willen der Alliierten nach Ende des Zweiten Weltkriegs eine stabile Demokratie zu schaffen. Es ist das größte Projekt des Bundes zur Demokratieförderung und zur Extremismusprävention. Es hat gelungen, tragfähige Strukturen der Demokratieförderung aufzubauen und innovative Ansätze zu erproben. Es vermittelt Grundkompetenzen wie die Art und Weise, die eigenen Bedürfnisse zu artikulieren, die Breitschaft, anderen zuzuhören, und die Bereitschaft, auch hinzunehmen, dass die eigene Position daneben sich vielleicht auch nicht durchsetzt.
+
+> **Merke:** In Sachsen fallen 20 Projekte und fast 5 Millionen Euro Fördermittel weg.
+
+*Demokratieförderung · Jugendklubs · NS-Zeit · Alliierte*
+
+#### Demokratiebildung in Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-12-12-2026-social-media-verbot-organspende-demokratiebildung-100.html)
+
+`Gesellschaft & Politik` **Demokratiebildung ist entscheidend für die Stabilität der Demokratie.**
+
+Demokratiebildung in Schulen ist wichtig, um Jugendliche mit dem Prinzip der Demokratie vertraut zu machen. Experten wie Wolfgang Beutel betonen, dass Schulen eine Kernaufgabe haben, die sie nicht automatisch erfüllen können. Kürzungen in dem Bereich haben negative Auswirkungen. Rose Sösa, stellvertretende Generalsekretärin der BundesschülerInnenkonferenz, fordert mehr Unterstützung für Demokratieprojekte, um die Demokratie zu schützen. Schlagworte: Demokratiebildung, Schulen, Jugendliche, Kürzungen, AfD.
+
+*Demokratiebildung · Schulen · Jugendliche · Kürzungen · AfD*
+
+#### Künstliche Intelligenz in der Mathematik
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030)
+
+`Künstliche Intelligenz` **Künstliche Intelligenz löst zunehmend mathematische Probleme, was die Rolle der Menschen in der Forschung infrage stellt.**
+
+Künstliche Intelligenz löst mathematische Probleme schneller als Menschen, was die Rolle der Forscher infrage stellt. Mathematiker wie Thomas Kahle und Emil Wiedemann erleben, wie KI ihre Arbeit verändern kann. Peter Scholze betont, dass KI-Systeme Ergebnisse liefern, aber nicht die Ideen dahinter. Die Forscher sind sich einig, dass KI die Suche nach mathematischen Resultaten beschleunigt, aber auch die langsame, gründliche Nachdenklichkeit verändert.
+
+> **Merke:** KI löst mathematische Probleme schneller als Menschen
+
+> **Merke:** Mathematiker diskutieren die Auswirkungen von KI auf ihre Arbeit
+
+*Künstliche Intelligenz · Mathematik · Forschung · Menschen · Erkenntnis*
+
+#### Shamonda-Virus bei Menschen nachgewiesen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/shamonda-virus-wird-erstmals-bei-menschen-in-deutschland-nachgewiesen-a-b213bf5a-8078-4037-b71f-75a091d0dbbe#ref=rss)
+
+`Medizin & Gesundheit` **Erste Nachweise von Shamonda-Virus-Infektionen bei Menschen in Deutschland.**
+
+In Bayern wurden bei 5 von 1440 getesteten Blutspenderinnen und Blutspendern Antikörper gegen das Shamonda-Virus nachgewiesen. Die WHO bestätigt, dass das Virus Menschen infizieren kann, obwohl bisher keine Symptome oder Erkrankungen dokumentiert wurden. Die Studie betont die Notwendigkeit einer verstärkten Überwachung in menschlichen, tierischen und ökologischen Bereichen.
+
+> **Merke:** 5 von 1440 getesteten Blutspenderinnen und Blutspendern in Bayern zeigten Antikörper gegen das Shamonda-Virus.
+
+*Shamonda-Virus · Infektion · Menschen · Antikörper · Überwachung*
+
+#### Gelände und Bebauung prägen lokale Wetterrisiken
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/wie-praegen-gelaende-und-bebauung-lokale-wetterrisiken/)
+
+`Klima & Atmosphäre` **Bebauung und Gelände beeinflussen lokale Wetterbedingungen und Wetterrisiken.**
+
+Eine Studie verglich die Wetterbedingungen in verschiedenen Orten in Italien und fand heraus, dass bebaute Bereiche und Senken lokale Klima- und Wetterphänomene beeinflussen. Die Forscher untersuchten Temperaturen, Niederschläge, Wind, Sonneneinstrahlung und den geologischen Untergrund. Sie stellten fest, dass bebaute Bereiche zu weniger Nebel und kurzeren Sturzfluten führen, während Senken zu mehr Strahlungsnebel führen. Die Ergebnisse sind relevant für die Stadtplanung und das Wettermanagement.
+
+> **Merke:** 70% der Fläche in Torre Spaccata bebaut
+
+> **Merke:** 912 Nebeltage in Acquapendente
+
+*Klima · Bebauung · Niederschläge · Nebel · Sturzflut*
+
+#### Risikoanalyse für Massengewalt
+
+*scinexx* · [Original](https://www.scinexx.de/news/gesellschaft/wie-hoch-ist-das-risiko-fuer-massengewalt-von-land-zu-land/)
+
+`Gesellschaft & Politik` **Statistische Modelle identifizieren Länder mit erhöhtem Risiko für Massengewalt.**
+
+Ein wissenschaftliches Projekt analysiert Daten von 1972 bis 2025, um Länder mit erhöhtem Risiko für Massengewalt zu identifizieren. Vier statistische Modelle basieren auf Indikatoren wie politische Umbrüche, wirtschaftliche Belastungen und gesellschaftliche Spaltung. Das Modell prognostiziert 20 Länder mit sehr hohem, zwölf mit hohem und 27 mit erhöhtem Gesamtrisiko für den Zeitraum 2026 bis 2028. Die Forschung wird unterstützt, um Präventionsmaßnahmen zu planen.
+
+> **Merke:** 2025: 26 Quellen, 9.993 Beobachtungen
+
+*Massengewalt · Risikoanalyse · Statistische Modelle · Politische Umbrüche · Wirtschaftliche Belastungen*
+
+#### Erweiterter Asteroidenfund durch THOR-Software
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Die Software THOR fand 6200 mögliche neue Asteroiden in Daten des Rubin Observatoriums.**
+
+Das Asteroid Institute fand mit der Software THOR 6200 mögliche neue Asteroiden in Daten des Rubin Observatoriums. Diese Kandidaten wurden aus 11.500 Bildern in 24 Beobachtungstagen im Juli 2025 identifiziert. Das Institut reicht 5251 Kandidaten dem Minor Planet Center ein, von denen 4825 als neue Entdeckungen akzeptiert wurden. Die Methode verwendet keine Tracklets und kann Objekte mit nur einer oder wenigen Beobachtungen finden, was bisherige Verfahren nicht möglich machte.
+
+> **Merke:** THOR fand 6200 Kandidaten
+
+> **Merke:** 5251 Kandidaten eingereicht
+
+> **Merke:** 4825 als neue Entdeckungen akzeptiert
+
+*THOR · Rubin Observatory · Asteroiden · Beobachtungstechnik · Minor Planet Center*
+
+#### Vögel und Früchte: Einfluss auf Walderschließung
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/das-verschwinden-bedrohter-voegel-koennte-die-erholung-von-tropenwaeldern-bremsen/)
+
+`Ökologie & Artenvielfalt` **Das Verschwinden bedrohter Vögel kann die Erholung von Tropenwäldern bremsen.**
+
+Ein Forscherteam untersuchte die Rolle von Vögeln bei der Fruchternte und Samenverbreitung. Sie identifizierten Kriterien wie Körpermasse, Schnabellänge und Flügelform und simulierte den Verlust bedrohter Arten. In Gebieten mit hoher Erholungspotenzial droht ein Rückgang der Merkmalsvielfalt, was die Walderschließung gefährdet. Diese Studie, durchgeführt von der NUS, unterstreicht die Bedeutung des Schutzes bedrohter Vögel für die natürliche Erholung geschädigter Wälder.
+
+*Vögel · Früchte · Samenverbreitung · Walderschließung · Artenvielfalt*
+
+#### 30-Millionen-Jahre-alte Walart ohne Ultraschallhöre
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/30-millionen-jahre-alter-urzeitwal-hoerte-wohl-keinen-ultraschall/)
+
+`Biologie & Evolution` **Das Fossil Olympicetus kahurangi zeigte keine Fähigkeit zur Ultraschallhöre.**
+
+Wissenschaftler analysierten den Ohrknochen eines 30-Millionen-Jahre-alten Fossils, das in Neuseeland entdeckt wurde. Sie fanden heraus, dass das Tier keine Fähigkeit zur Ultraschallhöre besaß, was darauf hindeutet, dass diese Fähigkeit zweimal unabhängig voneinander entwickelt wurde. Die Untersuchung wurde durch das Museum in Wellington und die University of Lincoln durchgeführt.
+
+> **Merke:** Fossil entdeckt in Neuseeland
+
+> **Merke:** Fähigkeit zur Ultraschallhöre fehlte
+
+*Zahnwale · Fossile Gehörschnecke · Ultraschallhöre*
+
+#### Neue Asteroiden-Kandidaten identifiziert
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/6-200-neue-asteroiden-kandidaten-in-daten-des-rubin-observatoriums-identifiziert/)
+
+`Astronomie & Raumfahrt` **6.200 neue Asteroiden-Kandidaten wurden durch die Software THOR im Datenbestand des Rubin-Observatoriums erkannt.**
+
+Die Software THOR, entwickelt von Dr. Joachim Moeyens, analysierte 11.500 Bilder und erkannte 6.200 mögliche Asteroiden-Kandidaten. Bis Dezember 2026 wurden 4.825 davon als neue Entdeckungen akzeptiert. Das Rubin-Observatorium nutzt offene Daten und moderne Verfahren, um Asteroiden effektiver zu entdecken und zu erforschen.
+
+> **Merke:** 4.825 neue Asteroiden-Kandidaten bestätigt
+
+> **Merke:** 6.200 Kandidaten identifiziert
+
+*Asteroiden · THOR · Rubin-Observatorium · Astronomie · Entdeckung*
+
+#### Kronen des Silla-Königreichs
+
+*Spektrum.de* · [Original](https://www.spektrum.de/wissen/kronen-des-silla-koenigreichs-suedkoreas-groesster-schatz/2291435)
+
+`Archäologie & Anthropologie` **Die Goldkronen des Silla-Königreichs sind prächtige Beispiele für die Reichtümer und religiösen Praktiken der Zeit.**
+
+Archäologen aus Südkorea haben mehrere Goldkronen aus dem 1. Jahrtausend entdeckt, die in den Gräbern der Herrschenden gefunden wurden. Diese Kronen, die mit Jade und Gold verziert sind, deuten auf eine starke Verbindung zum Schamanismus und symbolisieren die Macht und Prestige der Silla-Eliten. Die Ausstellung in Gyeongju zeigte drei der Kronen, während zwei weitere in Seoul aufbewahrt wurden. Die Forscher vermuten, dass die Kronen sowohl zur Lebzeiten der Herrscher getragen wurden, als auch als Totenschmuck dienten, bis der Buddhismus den Protz zurückdrängte.
+
+*Silla-Königreich · Goldkronen · Archäologie · Schamanismus · Buddhismus*
+
+#### Mondkrater und Felsbrocken
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/felsbrocken-auf-dem-mond-zeigen-eine-fruehe-phase-mit-heftigen-einschlaegen/)
+
+`Astronomie & Raumfahrt` **Die Analyse der Temperaturverteilung auf der Mondoberfläche zeigte, dass ältere Lavaebenen mehr Felsbrocken enthalten als jüngere Flächen.**
+
+Forscher von der University of Maryland untersuchten die Verteilung von Felsbrocken auf der Mondoberfläche, indem sie die nächtliche Temperatur mit den Alterskarten verglichen. Sie fanden, dass ältere Lavaebenen, entstanden vor etwa 3,47 Milliarden Jahren, mehr Felsbrocken enthalten als jüngere Flächen. Dies deutet auf eine frühere Phase mit heftigen Einschlägen hin, als der Mond noch häufiger von Asteroiden und Meteoriten getroffen wurde.
+
+> **Merke:** Ältere Lavaebenen enthalten mehr Felsbrocken
+
+> **Merke:** Messungen mit Diviner-Instrument
+
+*Mond · Krater · Felsbrocken · Altersbestimmung · Temperaturmessungen*
+
+#### Schneller Test für gebrauchte Lithium-Ionen-Zellen
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/drei-minuten-schnelltest-zeigt-die-restkapazitaet-gebrauchter-batteriezellen/)
+
+`Energie` **Ein schneller Test schätzt die Restkapazität von Lithium-Ionen-Zellen in nur 3 Minuten.**
+
+Forscher von der Tsinghua University und der Chalmers University of Technology haben ein Verfahren entwickelt, um die Restkapazität von Lithium-Ionen-Zellen in nur 3 Minuten zu schätzen, indem sie kurze Stromimpulse an die Zellen senden. Die Methode ist relevant, da sie die Wiederverwendung gebrauchter Akkus erleichtern kann. Der Fehler der Schätzungen liegt in der Regel unter drei Prozentpunkten. Zukünftige Forschungen werden die Methode auf Akkupakete erweitern.
+
+> **Merke:** Schnelles Messen in 162 Sekunden
+
+> **Merke:** Fehler unter 3 Prozentpunkten
+
+*Lithium-Ionen-Zellen · Restkapazität · Schnelltest · Wiederverwendung*
+
+#### Junge Kugelsternhaufen mit extrem massereichen Zentren
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/little-red-dots-koennten-junge-kugelsternhaufen-sein/)
+
+`Astronomie & Raumfahrt` **Astronomen haben herausgefunden, dass rote Punkte in Kugelsternhaufen möglicherweise Zeichen für junge, extrem massereiche Zentren sind.**
+
+Astronomen untersuchten den roten Punkt A2744-45924 und kombinierten ein Spektrum eines jungen Kugelsternhaufens mit dem eines extrem massereichen Zentrums. Das Modell passt zum JWST-Spektrum, aber die roten Punkte sind kühler und leuchtkräftiger als erwartet. Es wird angenommen, dass der Strahlungsdruck Gas nach außen treibt, was das Licht weiter entfernt von der Sternoberfläche erzeugt. Diese roten Punkte könnten Zeichen für jüngere Kugelsternhaufen sein, die durch Zusammenstöße von Sternen entstehen.
+
+*Kugelsternhaufen · extrem massereiche Sterne · JWST · Spektrum*
+
+### Freitag, 11. Dezember 2026
+
+#### El Niño verstärkt durch Klimawandel
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html)
+
+`Klima & Atmosphäre` **El Niño wird durch den Klimawandel stärker und hat globale Auswirkungen.**
+
+Eine Studie rekonstruierte die Pazifiktemperaturen der letzten 1000 Jahre und zeigte, dass wärmere Meere El Niño-Ereignisse verstärken. Wissenschaftler warnen vor weiteren extremen Wetterereignissen und erhöhter Ernährungssicherheitsbedrohung.
+
+> **Merke:** El Niño wird durch Klimawandel stärker
+
+> **Merke:** Wärmere Meere erhöhen Regenfällen
+
+*El Niño · Klimawandel · Wetterphänomene · Ernährungssicherheit*
+
+#### El Niño und seine Auswirkungen auf die Ernährung und das Klima in Südostasien und Ozeanien
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html)
+
+`Klima & Atmosphäre` **El Niño führt zu erheblichen Ernteverlusten und steigenden Stromkosten in Südostasien und verursacht Waldbrände in Indonesien.**
+
+Eine Studie der Universität Singapur zeigt, dass die landwirtschaftliche Produktion in Südostasien in starken El Niño-Jahren um etwa zehn Prozent sinken kann. Die Dürre und die damit verbundene Hitze beeinträchtigen vor allem den Reisanbau. In Australien und den Inseln im Pazifik treten harte Hitzewellen und Waldbrände auf. Die Regierungen versuchen sich vorzubereiten, indem sie Saatgut, Wasservorräte und Schutznetze einführen. Die Auswirkungen des El Niño-Phänomens werden in den kommenden Jahren weiter zunehmen.
+
+> **Merke:** El Niño führt zu steigenden Stromkosten
+
+> **Merke:** 9 Millionen Hektar Land in Indonesien beschädigt
+
+*El Niño · Dürre · Waldbrände · Ernteverluste · Klimawandel · Südostasien · Australien*
+
+#### Studiengebühren für Nicht-EU-Ausländer in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/studiengebuehren-fuer-nicht-eu-auslaender-sinnvoll-oder-nicht-100.html)
+
+`Gesellschaft & Politik` **Studiengebühren für Nicht-EU-Ausländer in Bayern werden als sinnvoll angesehen, obwohl Kritiker die Fachkräfte von morgen abgeschreckt sehen könnten.**
+
+Studiengebühren für Nicht-EU-Ausländer in Bayern wurden eingeführt, um Universitäten besser zu finanzieren. Die Technische Universität München berichtet über positive Erfahrungen, während Kritiker befürchten, dass die Gebühren qualifizierte Bewerber verlieren könnten. Eine Alternative, nachgelagerte Gebühren, wird als mögliche Lösung vorgeschlagen. Studien in anderen Ländern, wie Schweden und Norwegen, zeigten, dass die Einschreibquoten kurzfristig zurückgehen, aber langfristig wieder ausgleichen können. Wirtschaftswissenschaftler Philipp Lerget-Pora argumentiert, dass eine sozialverträgliche Form von Gebühren, die erst nach Abschluss des Studiums gezahlt wird und einkommensabhängig ist, eine Alternative sein könnte.
+
+> **Merke:** 72% der wahlberechtigten Bevölkerung in Deutschland sind für Studiengebühren für Nicht-EU-Ausländer.
+
+> **Merke:** Die Universität in Erlangen-Nürnberg plant Studiengebühren einzuführen.
+
+*Studiengebühren · Nicht-EU-Ausländer · Finanzierung der Hochschulen · Kritik · Alternativen*
+
+#### Studiengebühren für Nicht-EU-Ausländer
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/studiengebuehren-fuer-nicht-eu-auslaender-sinnvoll-oder-nicht-100.html)
+
+`Gesellschaft & Politik` **Niklas zahlt hohe Studiengebühren an renommierten britischen Universitäten.**
+
+Niklas, ein Nicht-EU-Ausländer, bezahlt hohen Preis für Studienplätze an renommierten britischen Universitäten. Diese Gebühren sind ein wichtiger Faktor bei der Entscheidung, an welcher Universität zu studieren. Die Studiengebühren können die finanzielle Barriere für Studienländer erhöhen und die Akademie-Struktur beeinflussen. Es gibt jedoch keine spezifischen wissenschaftlichen Methoden oder Studien, die direkt mit diesen Gebühren verbunden sind.
+
+*Studiengebühren · Nicht-EU-Ausländer · Universitäten · Finanzierung*
+
+#### Herztod als Kriterium für Organspende
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/organspende-diskussion-um-spende-auch-nach-herztod-100.html)
+
+`Medizin & Gesundheit` **Herztod kann als Kriterium für Organspende verwendet werden, wenn alle ethischen und rechtlichen Regeln eingehalten werden.**
+
+In Ländern wie der Schweiz und Spanien wird der Herztod als Kriterium für Organspende verwendet, wenn alle ethischen und rechtlichen Regeln eingehalten werden. Dies erfolgt durch bildgebende Verfahren, wie Ultraschall, und nach der Bestätigung des Hirntods. Die Organe sind tendenziell in schlechterem Zustand als bei Hirntod, aber Transplantationskliniken versuchen, dies zu kompensieren. In Deutschland wird gefordert, dass das Herztod als Kriterium für Organspende erlaubt wird, was jedoch Bedenken und praktische Hürden mit sich bringt.
+
+> **Merke:** Organe nach Herztod sind tendenziell in schlechterem Zustand als nach Hirntod.
+
+*Herztod · Organspende · Hirntod · Transplantation · Ethik*
+
+#### Evaluierung des Bundesprogramms Demokratie Leben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kuerzungen-bei-demokratie-leben-ist-die-demokratiebildung-in-gefahr-100.html)
+
+`Gesellschaft & Politik` **Das Programm hat tragfähige Strukturen der Demokratieförderung aufgebaut und innovative Ansätze erprobt.**
+
+Das Deutsche Jugendinstitut hat das Bundesprogramm Demokratie Leben für den Zeitraum 2020 bis 2024 evaluiert. Es wurde erfolgreich in der Erstellung tragfähiger Strukturen und der Erprobung innovativer Ansätze gezeigt. Die Evaluation wurde durch das Deutsches Jugendinstitut durchgeführt, und es wurde festgestellt, dass das Programm die Resilienz der Gesellschaft gegenüber demokratiefeindlichen Tendenzen gestärkt hat. Eine besondere Bedeutung hat die Förderung von Demokratiekompetenzen bei Jugendlichen und Erwachsenen.
+
+*Demokratieförderung · Evaluation · Deutsches Jugendinstitut*
+
+#### Finanzierungskürzungen im Bundesprogramm Demokratie Leben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kuerzungen-bei-demokratie-leben-ist-die-demokratiebildung-in-gefahr-100.html)
+
+`Gesellschaft & Politik` **Die Kürzungen bedrohen Projekte, die wichtige Demokratieförderung und Extremismusprävention leisten.**
+
+Das Bundesprogramm Demokratie Leben wird mit 20 Millionen Euro weniger finanziert, was Projekte, die wichtige Demokratieförderung und Extremismusprävention leisten, bedroht. Die Bundesregierung hat die Kürzungen geplant, um andere Schwerpunkte zu fördern, wie freiwillige Feuerwehr und Sportvereine. Die Kürzungen könnten Projekte, die lange erfolgreich waren, gefährden. Demokratieförderprojekte in Sachsen-Anhalt unter der AfD sind besonders betroffen. Die Gesellschaft für Freiheitsrechte kritisiert, dass viele Förderungen nur für sehr begrenzte Zeiträume fließen, und fordert eine finanzielle Sicherheit für Projekte, die die demokratische Grundordnung erhalten.
+
+*Kürzungen · Bundesprogramm Demokratie Leben · AfD*
+
+#### Demokratieförderung in Limbach-Oberfrohner
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kuerzungen-bei-demokratie-leben-ist-die-demokratiebildung-in-gefahr-100.html)
+
+`Gesellschaft & Politik` **Der Selbstverwaltete Jugendklub DORU 40 bietet Jugendlichen einen sicheren Raum für politische und kulturelle Aktivitäten.**
+
+In Limbach-Oberfrohner, eine Kleinstadt in Sachsen, bietet der Selbstverwaltete Jugendklub DORU 40 Jugendlichen einen sicheren Raum für politische und kulturelle Aktivitäten. Der Klub wurde 2010 gegründet, um Jugendliche zu fördern, die sich nicht den örtlichen Neonazis anschließen wollen. Trotz starker Rechtsextremismus gibt es immer noch Übergriffe auf den Klub. Die Förderung des Klubs durch das Bundesprogramm Demokratie Leben endet vorzeitig, was die Stabilität der demokratischen Strukturen in der Stadt gefährdet. Die Kürzungen könnten dazu führen, dass Jugendliche weniger Unterstützung erhalten, um demokratische und politische Aktivitäten zu betreiben.
+
+*Demokratieförderung · Limbach-Oberfrohner · DORU 40*
+
+#### Demokratieförderung an Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kuerzungen-bei-demokratie-leben-ist-die-demokratiebildung-in-gefahr-100.html)
+
+`Gesellschaft & Politik` **Demokratieförderung an Schulen ist wichtig, aber die Schulen können nicht alle Demokratiekompetenzen selbst erarbeiten.**
+
+Demokratieförderung an Schulen ist wichtig, aber die Schulen können nicht alle Demokratiekompetenzen selbst erarbeiten. Wolfgang Beutel, Direktor am Institut für die Daktik der Demokratie an der Leibniz-Universität in Hannover, betont, dass Projekte wie Demokratie Leben wichtige Kooperationspartner für Schulen sind. Ohne diese Projekte könnten Schulen nicht alle Demokratiekompetenzen vermitteln. Demokratieförderung an Schulen ist ein ambivalentes Konstrukt, da Schulen auch Kontraproduktive Erfahrungen machen können. Demokratieförderung an Schulen muss langfristig finanziert und in der Lehrkräfteausbildung verankert werden, um den Erhalt der Demokratie zu garantieren.
+
+*Demokratieförderung · Schulen · Demokratieförderung*
+
+#### Demokratiebildung in Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/kuerzungen-bei-demokratie-leben-ist-die-demokratiebildung-in-gefahr-100.html)
+
+`Gesellschaft & Politik` **Demokratiebildung muss in Schulen einen höheren Stellenwert erhalten.**
+
+Das Transkript betont die Notwendigkeit, Demokratiebildung in Schulen zu stärken und positive Beispiele zu nutzen. Es wird hervorgehoben, dass die deutsche Schulpreis jährlich 100 Schulen aufsucht, um gute Praktiken zu identifizieren. Die Wissenschaft muss aktiv werden, um Finanzierung und Evaluation zu gewährleisten. Es wird auch diskutiert, ob Demokratiebildung in den kommenden Jahren einen größeren Stellenwert haben wird, insbesondere im Kontext der steigenden Bedrohung der Demokratie durch politische Parteien wie der AfD.
+
+*Demokratiebildung · Schulen · Politische Bildung · AfD · Wissenschaft*
+
+#### Evaluierung des Bundesprogramms Demokratie Leben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Das Programm Demokratie Leben hat tragfähige Strukturen der Demokratieförderung aufgebaut und innovative Ansätze erprobt.**
+
+Das Bundesprogramm Demokratie Leben wurde in den Jahren 2020 bis 2024 evaluiert. Es wurde von Frank Kroll und seinem Team des Deutschen Jugendinstituts geleitet. Die Evaluation zeigte, dass das Programm erfolgreich war, indem es tragfähige Strukturen und innovative Ansätze für die Demokratieförderung aufbauen konnte. Es stärkte die Resilienz der Teilnehmer gegenüber demokratiefeindlichen Tendenzen. Allerdings ist es wichtig, dass die Teilnehmer eigene Demokratie-Erfahrungen machen, um eine echte Demokratie-Erfahrung zu haben. Das Programm hat auch bedeutende Grundkompetenzen vermittelt, wie die Art und Weise, wie man eigene Bedürfnisse artikuliert und anderen zuhört.
+
+> **Merke:** Das Programm hat tragfähige Strukturen der Demokratieförderung aufgebaut und innovative Ansätze erprobt.
+
+*Demokratieförderung · Evaluation · Strukturen*
+
+#### Kürzungen des Bundesprogramms Demokratie Leben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Die Kürzungen des Bundesprogramms Demokratie Leben könnten die Arbeit von Projekten, die zur Erhaltung der Demokratie beitragen, gefährden.**
+
+Das Bundesprogramm Demokratie Leben wird ab 2027 mit 170 Millionen Euro gefördert, was 20 Millionen Euro weniger als bisher. Die Bundesbildungsministerin Karin Prien will das Geld anders verteilen, um die Akzeptanz des Programms zu erhöhen. Viele Projekte, die lange gefördert wurden, stehen vor dem Aus. Die Kürzungen könnten die Arbeit von Projekten gefährden, die zur Erhaltung der Demokratie beitragen, wie Antirassismusarbeit und Beratungsangebote für Opfer von extremistischer Gewalt. Die Gesellschaft für Freiheitsrechte kritisiert, dass viele Förderungen nur für sehr begrenzte Zeiträume fließen und die Politik zunehmend versucht, die Ergebnisse der Demokratiebildung zu kontrollieren.
+
+> **Merke:** Viele Projekte, die lange gefördert wurden, stehen vor dem Aus.
+
+*Kürzungen · Demokratieförderung · Projekte*
+
+#### Demokratieförderung in Kleinstädten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Demokratieförderung in Kleinstädten ist wichtig, um Jugendliche von rechtsextremen Einflüssen abzuschirmen.**
+
+In Kleinstädten wie Limbach Oberfrohner wird Demokratieförderung in Jugendklubs und Jugendorganisationen gefördert. Der Jugendklub DORO 40 in Limbach Oberfrohner organisiert Kulturveranstaltungen, Sprachkurse und politisch-historische Bildungsangebote. Die Förderung des Bundesprogramms Demokratie Leben endet vorzeitig, was die Stellen von Sozialpädagogen wie Daniel Krellmann und seine Kollegin bedroht. Die Kürzungen könnten die Arbeit von Projekten gefährden, die zur Erhaltung der Demokratie beitragen, wie Antirassismusarbeit und Beratungsangebote für Opfer von extremistischer Gewalt. Die Kürzungen könnten die Arbeit von Projekten gefährden, die zur Erhaltung der Demokratie beitragen, wie Antirassismusarbeit und Beratungsangebote für Opfer von extremistischer Gewalt.
+
+> **Merke:** Die Förderung des Bundesprogramms Demokratie Leben endet vorzeitig, was die Stellen von Sozialpädagogen bedroht.
+
+*Kleinstädte · Demokratieförderung · Jugendorganisationen*
+
+#### Demokratieförderung an Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Demokratieförderung an Schulen ist wichtig, um die Erziehung zur Demokratie zu gewährleisten.**
+
+Demokratieförderung an Schulen ist wichtig, um die Erziehung zur Demokratie zu gewährleisten. Wolfgang Beutel, Direktor am Institut für die Daktik der Demokratie, betont, dass Schulen nicht von sich aus demokratische Erfahrungswelt sein. Sie sind auf die Effizienz ausgerichtet, dass künftige Erwachsene in der modernen Gesellschaft bestehen können. Demokratieförderung an Schulen ist ein wichtiger Aspekt, um die Erziehung zur Demokratie zu gewährleisten. Demokratieförderung an Schulen ist ein wichtiger Aspekt, um die Erziehung zur Demokratie zu gewährleisten. Demokratieförderung an Schulen ist ein wichtiger Aspekt, um die Erziehung zur Demokratie zu gewährleisten.
+
+> **Merke:** Demokratieförderung an Schulen ist wichtig, um die Erziehung zur Demokratie zu gewährleisten.
+
+*Demokratieförderung · Schulen · Erziehung*
+
+#### Demokratiebildung in Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Demokratiebildung muss in Schulen einen höheren Stellenwert erhalten.**
+
+Die Sendung betonte die Notwendigkeit, Demokratiebildung in Schulen zu stärken, insbesondere in Zeiten zunehmender Demokratiekritik. Experten wie Wolfgang Beuthel forderten eine verstärkte politische Bildung. Die Debatte um die Organspende wurde als Beispiel dafür genutzt, dass mehr Aufmerksamkeit auf Demokratiebildung in Schulen nötig ist. Studien und Beispiele von positiven Praktiken wurden hervorgehoben, um die Stärkung der Demokratiebildung zu unterstützen.
+
+*Demokratiebildung · Schulsystem · Politische Bildung*
+
+#### Organspende und Herz-Tod-Kriterium
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Medizin & Gesundheit` **Das Herz-Tod-Kriterium könnte die Zahl der Spenderorgane erhöhen, aber es gibt auch Bedenken.**
+
+Die Sendung diskutierte das Herz-Tod-Kriterium für Organspenden, das in Ländern wie der Schweiz und Spanien bereits angewendet wird. Es wurde betont, dass das Kriterium die Zahl der Spenderorgane potenziell erhöhen könnte, aber es gibt auch Bedenken bezüglich des Vertrauens in die Transplantationsmedizin. Studien und praktische Erfahrungen wurden zitiert, um die Wirksamkeit und die möglichen Hürden des Kriteriums zu erläutern.
+
+*Organspende · Herz-Tod-Kriterium · Transplantation*
+
+#### Studiengebühren für Nicht-EU-Ausländer
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Studiengebühren für Nicht-EU-Ausländer sind ein kontroversemum Thema in Deutschland.**
+
+Die Sendung diskutierte die Einführung von Studiengebühren für Nicht-EU-Ausländer in Deutschland, insbesondere in Bayern. Es wurden verschiedene Standpunkte vorgestellt, darunter die Unterstützung durch die bayerische Regierung und die Kritik von Studentenräten und anderen Organisationen. Studien und Umfragen wurden zitiert, um die Wirkung und die möglichen Auswirkungen dieser Maßnahme zu erläutern.
+
+*Studiengebühren · Nicht-EU-Ausländer · Hochschulen*
+
+#### Studiengebühren in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Studiengebühren in Deutschland könnten durch nachgelagerte Gebühren umstrukturiert werden, um Mehrheiten zu gewinnen.**
+
+Wirtschaftswissenschaftler Philipp Lerget-Porer untersucht, warum es in Deutschland keine Mehrheit für Studiengebühren gibt. Eine Alternative sind nachgelagerte Gebühren, die erst nach Abschluss des Studiums und je nach Einkommen gezahlt werden. Diese Form könnte Mehrheiten in der Bevölkerung schaffen und die Finanzierung von Universitäten verbessern. Allerdings ist die Umsetzung komplex und könnte Widerstand aus der Universitätswelt finden. Studiengebühren sind ein wichtiger Thema in der deutschen Bildungsdebatte, da sie die finanzielle Stabilität von Universitäten und die Gerechtigkeit bei der Finanzierung von Studien beeinflussen.
+
+> **Merke:** Studiengebühren sind eine Umverteilung von unten nach oben, was sie wünschenswert macht, aber auch kontrovers diskutiert wird.
+
+*Studiengebühren · Nachgelagerte Gebühren · Mehrheiten · Universitätsfinanzierung*
+
+#### Studiengebühren in Großbritannien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-11-12-2026-demokratiebildung-studiengebuehren-100.html)
+
+`Gesellschaft & Politik` **Die EU fordert, dass Studierende aus EU-Ländern in Großbritannien die gleichen Gebühren zahlen wie ausländische Studierende.**
+
+Die EU fordert, dass Studierende aus EU-Ländern in Großbritannien die gleichen Gebühren zahlen wie ausländische Studierende, um die finanzielle Situation von britischen Universitäten zu verbessern. Die neue Labour-Regierung von Andy Burnham versucht, einen Deal mit der EU zu schließen, aber dies könnte Stress mit den Universitäten verursachen. Die Studiengebühren in Großbritannien sind hoch, was die Zahl der EU-Studierenden reduziert hat. Die EU ist in den Verhandlungen mächtiger und fordert, dass britische Universitäten die gleichen Gebühren für EU-Studierende wie für ausländische Studierende zahlen. Diese Entwicklung könnte britische Universitäten in finanzielle Schwierigkeiten bringen, da sie von den hohen Gebühren für internationale Studierende abhängig sind.
+
+> **Merke:** Studiengebühren in Großbritannien sind hoch, teilweise mehr als 40.000 Euro pro Jahr.
+
+*Studiengebühren · EU-Verhandlungen · britische Universitäten*
+
+### Donnerstag, 10. Dezember 2026
+
+#### Globaler Bodendegradation
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/bodendegradation-was-landflaechen-davor-schuetzen-koennte-102.html)
+
+`Ökologie & Artenvielfalt` **Rund ein Viertel der Agrarflächen auf der Erde ist bereits degradiert.**
+
+Der neue UNO-Report 'Global Land Outlook' zeigt, dass weltweit 24% der Agrarflächen degradiert sind. Diese Entwicklung, die sich zuletzt beschleunigt hat, wird von Geografin Yvonne Walz als ein Anstieg des Phänomens beklagt. Die Ursachen reichen von Intensivlandwirtschaft und Pestizidverwendung bis hin zu Überweidung und fehlender Bodenregeneration. Die Bonner Forscherin betont, dass Subventionen für naturschädliche Aktivitäten viel höher sind als für naturschützende Maßnahmen. Das Ergebnis ist ein Kollaps der Nahrungsmittelproduktion, wenn die schädlichen Subventionen weiterhin so hoch bleiben. Die Notwendigkeit einer Umlenkung der Finanzströme wird betont, um Böden vor Degradation zu schützen.
+
+> **Merke:** Jedes Jahr steigt die Degradation um 100 Millionen Hektar, fast dreimal so groß wie Deutschland.
+
+*Bodendegradation · Intensivlandwirtschaft · Subventionen*
+
+#### Pestizide im Boden
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/bodendegradation-was-landflaechen-davor-schuetzen-koennte-102.html)
+
+`Chemie & Materialien` **Pestizide schädigen die Artenvielfalt in Böden und können in anderen Gebieten transportiert werden.**
+
+Studien am Helmholtz-Zentrum für Umweltforschung in Leipzig zeigen, dass Pestizide negativ auf die Artenvielfalt in Böden auswirken. Sie können in Gewässer ausgewaschen oder über den Wind transportiert werden, was schädlich für Insekten ist, die wichtige Bestäuberfunktionen erfüllen. Die Pestizidbelastung in Deutschland bewegt sich seit Jahren auf einem hohen Niveau, aber der Pestizidabsatz ist kein genauer Indikator für die Umweltwirkung. Alternativen wie biologische Pflanzenschutzmittel und diverser Anbau werden als Lösung vorgeschlagen. Politische Maßnahmen zur Reduktion des Pestizideinsatzes sind notwendig, aber ihre Wirksamkeit ist begrenzt.
+
+> **Merke:** In Deutschland bewegt sich der Pestizidabsatz auf einem hohen Niveau, aber der Indikator ist nicht genauer für die Umweltwirkung.
+
+*Pestizide · Artenvielfalt · Bodenbelastung*
+
+#### Nobelpreis: Ein Mythos in der Forschungsgemeinschaft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/nobelpreise-zwischen-genie-und-groteske-100.html)
+
+`Gesellschaft & Politik` **Der Nobelpreis hat eine beeindruckende Prestigeträgerkraft, aber auch kritische Aspekte.**
+
+Der Nobelpreis ist eine prestigeträchtige Auszeichnung, die seit 1901 verliehen wird. Er hat eine beeindruckende Wirkung auf Forscher, Universitäten und Städte. Allerdings haben einige Nobelpreisträger rassistische oder kontroverse Aussagen gemacht, was die Frage aufwirft, ob der Preis immer noch ein Maßstab für herausragende wissenschaftliche Leistungen ist. Eine Studie zeigte, dass Nobelpreisträger in jüngeren Jahren weniger oft zitiert werden als ihre früheren Arbeiten. Die Nobelpreis-Zeremonie, mit der Teilnahme des schwedischen Königs, ist ein wichtiger Bestandteil des Preises, der die Wichtigkeit der Forschung hervorhebt. Die Auswahlverfahren werden selten kritisch hinterfragt, obwohl Nobelpreisträger oft in ihren Netzwerken neue Kandidaten vorschlagen dürfen.
+
+> **Merke:** Nobelpreisträger können trotz rassistischer Aussagen ihren Nobelpreis behalten.
+
+> **Merke:** Nobelpreisträger werden in der Regel seltener zitiert, wenn sie den Preis bekommen, als ihre früheren Arbeiten.
+
+*Nobelpreis · Prestige · Kritik · Wissenschaft · Rassistische Aussagen · Zitationenanalyse*
+
+#### Francis Halzen und das IceCube Neutrino-Observatorium
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/nobelpreise-zwischen-genie-und-groteske-100.html)
+
+`Astronomie & Raumfahrt` **Francis Halzen und sein Team haben ein übermenschliches Behaarlichkeit gezeigt, um das IceCube Neutrino-Observatorium zu realisieren.**
+
+Francis Halzen, ein Astrophysiker, ist der diesjährige Nobelpreisträger in Physik für seine Beiträge zum IceCube Neutrino-Observatorium und die Entdeckung von hochenergetischen Neutrinos. Das Projekt, das in der Antarktis realisiert wurde, um kosmische Neutrinos nachzuweisen, erforderte fast 40 Jahre und eine übermenschliche Behaarlichkeit. Es bestand aus 5000 Sensoren, die tief im Eis platziert wurden. Die Herausforderungen, die das Team überwunden hat, um das Projekt zu einem Erfolg zu machen, waren zahlreich, darunter die Falsche Vorhersage der Eisforscher, die Blasen in dem Eis, das sie fanden, und das Plazieren der Lichtsensoren mithilfe von Heißwasserbohrungen. Das Projekt hat mehr als 20 Jahre gedauert, bis die ersten Neutrino-Nachweise gelungen sind.
+
+> **Merke:** Das IceCube Neutrino-Observatorium hat 5000 Sensoren, die tief im Eis der Antarktis platziert wurden.
+
+> **Merke:** Das Projekt hat mehr als 20 Jahre gedauert, bis die ersten Neutrino-Nachweise gelungen sind.
+
+*IceCube Neutrino-Observatorium · Antarktis · Neutrinos · Eisbohrungen · Kosmische Physik*
+
+#### Nachweis kosmischer Neutrinos
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/nobelpreise-zwischen-genie-und-groteske-100.html)
+
+`Physik` **Die Entdeckung kosmischer Neutrinos war eine schwere, aber kurze Phase im Projekt.**
+
+Die Forscher konnten kosmische Neutrinos nachweisen, indem sie Daten aus einem Neutrinodetektor in mehr als zwei Jahren analysierten. Die Arbeit wurde von Christian Spielring geleitet und fand in einem abgelegenen Ort statt. Die Entdeckung war eine schwere, aber kurze Phase im Projekt, nachdem schwierige technische Herausforderungen überwunden wurden. Die Methode basierte auf der Analyse von Daten aus dem Eis, das als Detektor diente. Die Entdeckung ist relevant, da sie die Existenz kosmischer Neutrinos bestätigt, die bisher nur indirekt beobachtet wurden.
+
+*Neutrinos · Kosmische Strahlung · Eis Detektor*
+
+#### Nobelpreis: Prestigeträchtige Auszeichnung für Wissenschaftler
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Sonstiges` **Der Nobelpreis ist die wichtigste Auszeichnung für Wissenschaftler und hat eine lange Geschichte.**
+
+Der Nobelpreis wurde zum ersten Mal 1901 verliehen und ist heute eine prestigeträchtige Auszeichnung. Er wird in Schweden feierlich überreicht und hat eine wichtige Rolle in der Wissenschaftsgesellschaft. Die Botschaft der Zeremonie ist, dass Forschung eine hohe Ehre ist. Einige Nobelpreisträger wurden in den Medien als Weltiche Heilige dargestellt, aber nicht alle haben sich in der Öffentlichkeit so verhalten. Der Nobelpreis kann die wissenschaftliche Karriere beeinflussen, indem er Forschungsgelder einbringt und Universitäten Vorteile bietet. Die Auswahlverfahren und die Bedeutung des Preises werden selten kritisch hinterfragt.
+
+> **Merke:** Nobelpreisträger wie James Watson haben rassistische Äußerungen getroffen, trotzdem sind sie unantastbar.
+
+> **Merke:** Nobelpreisträger wie Luc Montagnier haben umstrittene Ansichten vertreten, die ihre wissenschaftliche Karriere beeinflusst haben.
+
+*Nobelpreis · Wissenschaft · Prestige · Forschung · Akademie · Zeremonie · Wissenschaftsgesellschaft*
+
+#### Organspende: Widerspruchslösung in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Medizin & Gesundheit` **Die Widerspruchslösung für Organspende könnte die Spenderzahlen in Deutschland steigern, aber es gibt auch Kritiker.**
+
+Das deutsche Parlament hat eine Widerspruchslösung für Organspende beschlossen, die in Spanien seit 1979 in Kraft ist. Die Zahlen in Spanien sind deutlich höher als in Deutschland, aber die Widerspruchslösung hat auch Nachteile. Es gibt verschiedene Meinungen zu der neuen Regelung, ob sie die Spenderzahlen steigern wird. Die Bevölkerung muss umfassend aufgeklärt werden, damit jeder frei entscheiden kann, ob er widersprechen möchte oder nicht. Die neue Regelung löst auch ein moralisches Problem, da in Deutschland Organe aus Ländern mit Widerspruchslösung gespendet werden dürfen.
+
+> **Merke:** Spanien hat seit 1979 eine Widerspruchslösung für Organspende und 53 Organspender pro Million Einwohner.
+
+> **Merke:** Deutschland hat nur 12 Organspender pro Million Einwohner, was im internationalen Vergleich niedrig ist.
+
+*Organspende · Widerspruchslösung · Deutschland · Spanien · Transplantation · Ethik*
+
+#### Entdeckung kosmischer Neutrinos mit dem IceCube-Experiment
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Physik` **Francis Holzen und sein Team entdeckten kosmische Neutrinos mit dem IceCube-Experiment in der Antarktis.**
+
+Francis Holzen, Astrophysiker und Nobelpreisträger, und sein Team baute den IceCube-Experiment in der Antarktis, um kosmische Neutrinos zu entdecken. Dieser Detektor, bestehend aus mehr als 5000 Sensoren, überwacht kosmische Ereignisse. Die Entdeckung war nach 40 Jahren intensiver Forschung und mehr als 20 Jahre, bis der erste Nachweis gelang. Die Arbeit ist relevant für die Verständigung der Neutrino-Physik und Astronomie.
+
+*IceCube · Neutrinos · Antarktis · Nobelpreis*
+
+#### Degradation der Agrarflächen weltweit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Ökologie & Artenvielfalt` **Weltweit degradieren sich etwa ein Viertel der Agrarflächen, was zu vermindertem Ertrag und Artenverlust führt.**
+
+Der neue UNO-Report 'Global Land Outlook' zeigt, dass rund ein Viertel der Agrarflächen weltweit bereits degradiert sind. Yvonne Walz, Geografin an der Universität der Vereinten Nationen in Bonn, betont, dass die Degradation jedes Jahr um 100 Mio. Hektar zunimmt, was eine Fläche fast dreimal so groß wie Deutschland entspricht. Das Hauptproblem in Industrieländern ist die Intensivlandwirtschaft, die zu Bodenverschlechterung führt. Die Bonner Forscherin fordert eine Umlenkung der Finanzströme von naturschädlichen zu naturbasierten Lösungen.
+
+*Degradation · Agrarflächen · Intensivlandwirtschaft · Naturbasierte Lösungen*
+
+#### Pestizide und Bodenverschlechterung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Geowissenschaften` **Pestizide können den Boden schädigen, indem sie Artenvielfalt reduzieren und in Gewässer und Luft transportiert werden.**
+
+Katharina Heil von dem Helmholtz-Zentrum für Umweltforschung in Leipzig, betont, dass Pestizide den Boden schädigen, indem sie Artenvielfalt reduzieren und in Gewässer und Luft transportiert werden. Dies kann schädlich für Insekten, die als Bestäuber fungieren. Die Pestizid-Absatz in Deutschland bewegt sich seit Jahren auf einem hohen Niveau, aber der Pestizideinsatz muss reduziert werden, um den Boden zu schützen. Alternativen wie biologische Pflanzenschutzmittel und diverser Anbau werden priorisiert.
+
+*Pestizide · Bodenverschlechterung · Artenvielfalt · Bestäuber*
+
+#### Sternschnuppen im Dezember
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-10-12-2026-nobelpreise-schutz-vor-bodenschaeden-100.html)
+
+`Astronomie & Raumfahrt` **Die Geminiden-Sternschnuppen erreichen ihren Höhepunkt im Dezember.**
+
+Die Geminiden-Sternschnuppen, auch bekannt als Advents-Sternschnuppen, erreichen ihren maximalen Aktivitätspegel im Dezember. Diese Sternschnuppen scheinen aus dem Sternbild Zwillinge zu kommen und können in den kommenden Nächten bis zu 100 pro Stunde beobachtet werden. Die Bahn des Asteroiden Phaeton hinterlässt Staubkrümel, die mit hoher Geschwindigkeit auf die Erdatmosphäre treffen und leuchten auf. Diese Ereignisse sind besonders im Dezember eindrucksvoller und besser zu beobachten als im Sommer. – Astronomie & Raumfahrt, Sternschnuppen, Phaeton, Geminiden, Dezember
+
+*Sternschnuppen · Geminiden · Phaeton · Dezember*
+
+### Mittwoch, 9. Dezember 2026
+
+#### Lebendige Vorräte: Steinzeitmenschen transportierten Kängurus über das offene Meer
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/lebendige-vorraete-steinzeitmenschen-nahmen-kaengurus-mit-auf-seereisen-100.html)
+
+`Archäologie & Anthropologie` **Steinzeitmenschen transportierten lebende Kängurus über das offene Meer, um sie auf einer unbewohnten Insel zu besiedeln.**
+
+Archäologen fanden Knochen und Zahnfragmente von Wollebis auf einer indonesischen Insel, die 42.000 Jahre alt sind. Diese Funde deuten darauf hin, dass Menschen lebende Kängurus mit auf die Insel nahmen, um sie als lebende Vorräte zu nutzen. Die Wollebis konnten nicht schwimmen, was darauf schließen lässt, dass Menschen sie mitgebracht haben mussten. Diese Entdeckung zeigt, dass Menschen schon sehr früh das Seefahrerkunst meisterten und ihre Umwelt nach ihren Bedürfnissen gestalteten, bevor sie Landwirtschaft erfanden.
+
+*Steinzeit · Seereisen · Kängurus · Wollebis · Inselbesiedlung*
+
+#### Open Access und Preprints in der Wissenschaft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftliche-veroeffentlichungen-was-bedeutet-der-open-acces-100.html)
+
+`Medizin & Gesundheit` **Die NIH verpflichten Forschungsergebnisse zuerst als Preprint zu veröffentlichen.**
+
+Die US-Behörde für biomedizinische Forschung (NIH) hat eine neue Regelung eingeführt, die Forschungsergebnisse zuerst als Preprint freizugeben, bevor sie in Fachzeitschriften veröffentlicht werden. Dies soll die Veröffentlichungszeit verkürzen und die Transparenz erhöhen. Die Regelung betrifft alle Forschung, die von öffentlichen Fördergeldern finanziert wird. Experten sehen in dieser Initiative eine Möglichkeit, die wissenschaftliche Veröffentlichungsprozesse zu reformieren, aber auch Kritiker, die befürchten, dass ungenügend begutachtete Studien in die Öffentlichkeit gelangen könnten. Diese Veränderung könnte politische Dimensionen haben, da sie als Angriff auf die Macht der wissenschaftlichen Verlage gesehen werden kann.
+
+*Open Access · Preprints · NIH · Forschung · Publikationsprozess*
+
+#### Fehlerhafte Zeugnisse in niedersächsischen Schulen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/fehlerhafte-zeugnisse-konsequenzen-der-fehler-an-niedersaechsischen-schulen-100.html)
+
+`Gesellschaft & Politik` **Fast 900 Jugendliche in Niedersachsen haben falsch berechnete Abschlüsse erhalten.**
+
+In Niedersachsen wurden mehr als 100 Zeugnisse an einer Schule und etwa 30.000 in der gesamten Landesweit falsch berechnet. Das Kultusministerium hat angesichts der Dunkelziffer eine vollständige Überprüfung nicht geplant. Betroffene Schülerinnen und Schüler wurden angeschrieben und können Selbstzweifel und verpasste Chancen erleben. Die Landesregierung könnte mit einer Klagewelle konfrontiert sein, da Schadensersatzforderungen gestellt werden könnten.
+
+*Fehlerhafte Zeugnisse · Niedersachsen · Schulabschlüsse · Kultusministerium · Betroffene Schüler*
+
+#### Wirkung von Social-Media-Nutzung auf Jugendliche
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/social-media-verbot-fuer-jugendliche-sinnvoll-und-umsetzbar-100.html)
+
+`Psychologie & Neurowissenschaft` **Intensive Social-Media-Nutzung kann auf psychische Gesundheit schädlich sein.**
+
+Forschungen zeigen, dass die intensive Nutzung von Social Media bei Jugendlichen zu schlechterer Schlafqualität und möglicherweise auch zu einem geringeren Wohlbefinden führen kann. Diese Studien wurden durch Kommunikationswissenschaftler Jakob Ohme vom Weizenbaum-Institut vorgenommen. Obwohl es Hinweise gibt, dass Social Media Nutzung schädlich sein kann, sind die Beweise nicht stark genug, um ein generelles Verbot zu rechtfertigen. Die Forschung betont, dass es auch andere Faktoren gibt, die das Wohlbefinden beeinflussen können, und dass die Nutzung von Social Media nicht immer negativ ist, besonders bei Jugendlichen, die sich damit identifizieren und politisch informieren.
+
+> **Merke:** Intensive Social Media Nutzung kann zu schlechterer Schlafqualität führen.
+
+*Social Media · Jugendliche · Psychische Gesundheit · Schlafqualität · Wohlbefinden*
+
+#### Regulierung von Social-Media-Zugang für Jugendliche
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/social-media-verbot-fuer-jugendliche-sinnvoll-und-umsetzbar-100.html)
+
+`Gesellschaft & Politik` **Ein strenges Social-Media-Verbot für Jugendliche ist kritisch zu betrachten.**
+
+Großbritannien plant, Jugendliche unter 16 Jahren auf den Zugang zu den meisten Social-Medien zu beschränken, was das strengste und umfassendste Verbot der Welt werden soll. Die Regierung argumentiert, dass Jugendliche von solchen Diensten abhängig gemacht werden können. Kritiker sehen in diesem Verbot eine Einschränkung der informationellen Selbstbestimmung von Jugendlichen und befürwarten stattdessen eine differenziertere Regulation, wie sie in der EU-Kommission vorgeschlagen wurde. Diese Vorschläge bieten ein abgestuftes Vorgehen, das Jugendlichen langsam an eine digitale Welt heranführt, wobei ältere Kontrolle und Überwachung vorgesehen sind.
+
+> **Merke:** Großbritannien plant ein strenges Social-Media-Verbot für Jugendliche unter 16 Jahren.
+
+*Social Media · Jugendliche · Regulierung · Informationelle Selbstbestimmung · Abhängigkeit*
+
+#### Wissenschaftler fordern offene Daten in Forschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Sonstiges` **Wissenschaftler sollten ihre Daten öffentlich stellen, um Transparenz zu fördern.**
+
+In den USA soll die Veröffentlichung von Forschungsdaten vereinfacht werden, damit Wissenschaftler ihre Daten einfach ins Netz stellen können. Dies könnte Transparenz und Reproduzierbarkeit in der Forschung fördern. Die Methode besteht darin, Best Practices und Technologien zu entwickeln, um den Datenaustausch zu erleichtern. Es ist jedoch fraglich, ob dies die Qualität und Authentizität der Forschung beeinträchtigen könnte.
+
+*offene Daten · Transparenz · Forschung*
+
+#### Social-Media-Verbot für Jugendliche in Großbritannien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Medizin & Gesundheit` **Großbritannien plant, Jugendliche unter 16 Jahren von den meisten Social-Media-Plattformen abzuschirmen.**
+
+Großbritannien plant, Jugendliche unter 16 Jahren von den meisten Social-Media-Plattformen abzuschirmen, um ihre mentalen Gesundheit zu schützen. Die Regierung plant, das strengste und umfassendste Social-Media-Verbot zu verhängen, das jemals verhängt wurde. Es wird von Ofcom, der britischen Internetregulierungsbehörde, umgesetzt. Die Regierung hofft, dass dies die Sicherheit von Jugendlichen erhöht und ihre informationelle Selbstbestimmung schützt. Es gibt jedoch Bedenken, dass dies Jugendlichen wichtige Kommunikationsmöglichkeiten nimmt.
+
+*Social-Media-Verbot · Jugendliche · Mentaler Gesundheit*
+
+#### Alternativen zum Social-Media-Verbot
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Medizin & Gesundheit` **Alternativen zum Social-Media-Verbot könnten eine differenziertere Regulierung sein.**
+
+Alternativen zum Social-Media-Verbot könnten eine differenziertere Regulierung sein, bei der Jugendliche langsam an eine digitale Welt herangeführt werden. Die EU-Kommission hat einen Vorschlag gemacht, der abgestufte Zugang zu Social-Media-Plattformen vorsieht. Das AfD-Abgeordnete Martin Reichardt wird als neuer Bildungsminister in Sachsen-Anhalt tätig. Er könnte die Bildungslandschaft verändern, da er als rau im Ton und mit Vorbehalten bekannt ist. Alternativen könnten auch darin bestehen, dass Jugendliche ab 13 Jahren ein abgespecktes Social-Media-Angebot nutzen, das ab 15 Jahren vollständig ist, aber mit Einschränkungen.
+
+*Alternativen · Regulierung · Social-Media*
+
+#### Preprints in der Wissenschaft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Künstliche Intelligenz` **Die NIH verpflichten Forschungsgruppen, ihre Ergebnisse als Preprints zu veröffentlichen.**
+
+Die US-Behörde für biomedizinische Forschung, die NIH, verpflichtet Forschungsgruppen, ihre Ergebnisse als Preprints zu veröffentlichen, um die Öffentlichkeit schneller zu informieren und die Wissenschaft zu fördern. Diese Verpflichtung könnte Open Science normalisieren und die Macht der wissenschaftlichen Verlage reduzieren. Allerdings besteht die Gefahr, dass betrügerische Studien unkontrolliert in Umlauf kommen. Die Initiative ist als Angriff auf die Verlage zu verstehen, aber sie könnte auch die Wissenschaft von den Zwingen der Verlage befreien.
+
+> **Merke:** Preprints-Server fehlen qualitätskontrollierten Peer Reviews
+
+> **Merke:** NIH-Verpflichtung gilt für öffentlich geförderte Forschungsgruppen
+
+*NIH · Preprints · Open Science · Wissenschaft · Publikationswesen*
+
+#### Fehlerhafte Schulzeugnisse in Niedersachsen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Gesellschaft & Politik` **In Niedersachsen wurden mehrere Hundert Schulzeugnisse falsch ausgestellt, was Jugendliche betroffen hat.**
+
+In Niedersachsen wurden mehrere Hundert Schulzeugnisse falsch ausgestellt, was Jugendliche betroffen hat. Mehr als 100 Zeugnisse an einer Schule waren falsch berechnet, was zu verlorener Zeit und psychologischen Folgen führte. Das Kultusministerium plant keine vollständige Überprüfung, was zu weiteren Beschwerden führen könnte. Die Dunkelziffer der betroffenen Schülerinnen und Schüler ist hoch, da nur stichprobenartige Überprüfungen durchgeführt wurden.
+
+> **Merke:** 900 Jugendliche betroffen
+
+> **Merke:** Stichprobenartige Überprüfungen durchgeführt
+
+*Niedersachsen · Schulzeugnisse · Fehler · Kultusministerium*
+
+#### Steinzeit-Seeleute: Wollebis auf der Insel Vordata
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Archäologie & Anthropologie` **Steinzeit-Seeleute transportierten lebende Tiere wie Wollebis auf Inseln, um ihre Lebensmittelversorgung zu verbessern.**
+
+Archäologen fanden Knochenfunde von Wollebis auf der indonesischen Insel Vordata, die einen Hinweis darauf bieten, dass Menschen in der Steinzeit lebende Tiere wie Wollebis mitnahmen, um sie auf unbewohnte Inseln zu transportieren. Diese Funde stammen aus einer Zeit, in der Vordata noch nicht mit dem Festland verbunden war, was darauf schließen lässt, dass Menschen diese Tiere mitgebracht haben, um ihre Lebensmittelversorgung zu verbessern. Diese Entdeckung ist wichtig, um die Weitreichenden Seereisen der Steinzeit-Seeleute zu verstehen, die ihre Umwelt gezielt nach ihren Bedürfnissen gestalteten, lange bevor die Landwirtschaft erfunden wurde.
+
+> **Merke:** Wollebis können nicht 100 Kilometer über das offene Meer schwimmen, also mussten Menschen sie mitgebracht haben.
+
+*Wollebis · Steinzeit · Seefahrt · Inselbesiedlung · Vordata*
+
+#### Neutrinos aus dem All: Nobelpreis für Francis Helsen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-09-12-2026-social-media-verbot-wissenschaftspublikationen-100.html)
+
+`Astronomie & Raumfahrt` **Francis Helsen erhielt den Nobelpreis für Physik für seine Beiträge zum IceCube Neutrino-Observatorium und die Entdeckung hochenergetischer Neutrinos.**
+
+Francis Helsen erhielt den Nobelpreis für Physik für seine maßgeblichen Beiträge zum IceCube Neutrino-Observatorium und die Entdeckung hochenergetischer Neutrinos astrophysikalischen Ursprungs. Diese Neutrinos sind geisterhafte Teilchen, die durch den Kosmos rasen und selten mit Materie interagieren. Helsen hatte die Idee, mit dem Eis am Südpol Neutrinos zu beobachten, indem er einen Kubikkilometer großen Bereich im Eispanzer mit Lichtsensoren bestückte. Diese Detektoren registrieren hin und wieder Lichtblitze der einschlagenden Neutrinos. Die Entdeckung dieser Neutrinos ist wichtig, um die Quellen der energiereichsten Neutrinos im Kosmos zu verstehen, was die Astrophysik weiter voranbringt.
+
+> **Merke:** Neutrinos sind Teilchen, die durch den Kosmos rasen und selten mit Materie interagieren.
+
+*Neutrinos · IceCube · Nobelpreis · Südpol · Astrophysik*
 
 ### Dienstag, 8. Dezember 2026
 
@@ -450,6 +1282,52 @@ Eine Studie des Leibniz-Instituts für Bildungsverläufe in Bamberg hat gezeigt,
 Die Studie des Leibniz-Instituts für Bildungsverläufe in Bamberg hat gezeigt, dass es nicht der Förderbedarf von Kindern ist, der die soziale Dynamik in der Klasse beeinflusst, sondern der sozioökonomische Hintergrund der Schülerinnen und Schüler. Amelie Lapsch plädiert dafür, dass die Überforderung einzelner Klassen vermieden wird, indem die Heterogenität der Schülerinnen insgesamt berücksichtigt wird. Dies könnte helfen, die Idee der Inklusion von sozialen Benachteiligungen zu trennen.
 
 *Inklusion · sozioökonomischer Hintergrund · Schulstrukturierung*
+
+#### Kitas in Deutschland: Plätze und Personal
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/fruehkindliche-bildung-kitas-zwischen-mangel-und-ueberangebot-100.html)
+
+`Gesellschaft & Politik` **Die Situation in den Kitas variiert stark zwischen Bundesländern, mit besonderem Bedarf in Ostdeutschland.**
+
+Eine Studie der Bertelsmann-Stiftung zeigte, dass die Personalausstattung in Kitas unterschiedlich ist, mit besonderem Bedarf in Ostdeutschland. Es gibt genügend Plätze für Kinder ab drei Jahren, aber in den ostdeutschen Bundesländern sind 85% der Kinder in Gruppen mit zu vielen Kindern betreut. Die Geburtenrate sinkt, aber die Situation in den Kitas bleibt komplex, da die Personalausstattung und Plätze ungleich verteilt sind. Die Studie wurde durch die Bertelsmann-Stiftung durchgeführt, indem sie Daten aus verschiedenen Bundesländern analysierte. Es ist wichtig, nicht die Fachkräfte abzuziehen, um die Bildungsqualität nicht zu beeinträchtigen.
+
+> **Merke:** 85% der Kita-Kinder in ostdeutschen Bundesländern in Gruppen mit zu vielen Kindern betreut
+
+*Kitas · Personalausstattung · Bundesländer · Geburtenrate*
+
+#### Kita-Gap in Deutschland: Lücke zwischen Bedarf und Angebot
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/fruehkindliche-bildung-kitas-zwischen-mangel-und-ueberangebot-100.html)
+
+`Gesellschaft & Politik` **In Bremen und Saarland ist der Kita-Gap besonders groß, während in anderen Regionen die Angebotssituation besser ist.**
+
+Das Kita-Gap-Portal zeigte, dass in Bremen und Saarland der Bedarf an Kita-Plätzen deutlich höher ist als der Angebot. In Bremen haben 31% der Familien keinen Kita-Platz, obwohl in den vergangenen Jahren die Kapazitäten erhöht wurden. In Saarland ist der Kita-Gap besonders groß, insbesondere bei den kleineren Kindern. Die Angebotssituation variiert stark zwischen Regionen, was durch historische Faktoren und die Entwicklung der Bedarfe beeinflusst wird. Familien mit Migrationshintergrund, Transferleistungsbezug und Familien mit vielen Kindern sind besonders betroffen. Die Lösung liegt in einer klaren Planung und Unterstützung durch die Kommunen.
+
+> **Merke:** 31% der Familien in Bremen haben keinen Kita-Platz
+
+*Kita-Gap · Bundesländer · Bedarf · Angebot*
+
+#### Kita-Einstiegshaus in Bremen: Förderung von Kitas
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/fruehkindliche-bildung-kitas-zwischen-mangel-und-ueberangebot-100.html)
+
+`Gesellschaft & Politik` **Ein Kita-Einstiegshaus in Gröpelling versucht, Familien, die sich nicht um einen Kita-Platz bemühen, zu erreichen.**
+
+Das Kita-Einstiegshaus in Gröpelling, Bremen, bietet Familien, die sich nicht um einen Kita-Platz bemühen, eine Möglichkeit, sich mit dem System vertraut zu machen. Es gibt eine Morgen- und Nachmittagsbetreuung, um die Kinder an das Kita-System zu gewöhnen. Familien, die noch nicht lange in Deutschland sind oder andere Kinder zu Hause haben, sind besonders betroffen. Die Leiterin des Hauses, Helene Gudi-Mindermann, betont, dass es wichtig ist, Familien mit Sprachbarrieren oder anderen Hürden zu erreichen. Durch diese Initiative sollen die Kinder und ihre Eltern eine positive Einstellung zu Kitas entwickeln, auch wenn sie nicht direkt um einen Platz angemeldet sind.
+
+> **Merke:** 87% der drei bis vierjährigen Kinder in Bremen werden betreut
+
+*Kita-Einstiegshaus · Bremen · Familien · Sprachbarrieren*
+
+#### Kitas als Förderung der Frühkindlichen Entwicklung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/fruehkindliche-bildung-kitas-zwischen-mangel-und-ueberangebot-100.html)
+
+`Psychologie & Neurowissenschaft` **Kitas fördern die Sprachentwicklung und Selbstständigkeit bei Frühkindern.**
+
+In Bremen wird versucht, möglichst alle Kinder in Kitas zu integrieren, um ihre Sprachentwicklung und Selbstständigkeit zu fördern. Dies wird durch finanzielle Unterstützung des Senats unterstützt. Die Bedeutung von Kitas für den kindlichen Wachstum und Lernprozess wird hierbei betont. Die Methode besteht darin, finanzielle Unterstützung zu leisten, um mehr Kinder in Kitas zu bringen. Dies ist relevant, da es die Frühkindliche Bildung und Entwicklung verbessert, was langfristig positive Auswirkungen auf das Wachstum und die Entwicklung der Kinder hat. Eine Einschränkung besteht darin, dass die Verfügbarkeit von Plätzen in Kitas variieren kann.
+
+*Frühkindliche Bildung · Kitas · Sprachentwicklung · Selbstständigkeit*
 
 #### Gehirnforschung mit Affen in Bremen
 
@@ -4435,6 +5313,16 @@ Ein Team von Wissenschaftlern an der Johns Hopkins Malaria Forschungsinstitut ha
 
 *Moskitos · Stiche · Steckmücken · Stichstrategie · High-Speed-Videokameras*
 
+#### Neue Führungskräfte bei Fraunhofer AISEC
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/october-2026/new-leadership-team-for-cybersecurity-research.html)
+
+`Technik & Informatik` **Franziska Boenisch und Georg Sigl führen die Fraunhofer-Institut AISEC.**
+
+Am 1. Oktober 2026, übernahmen Franziska Boenisch und Georg Sigl die Leitung des Fraunhofer-Instituts für angewandte und integrierte Sicherheit AISEC. Boenisch wurde zudem an der Technischen Universität München (TUM) zum Professor für Software- und System-Sicherheit ernannt. Sigl, seit 2010 am Institut tätig und Professor für Sicherheit in der Informationstechnologie an der TUM, übernahm die Rolle des Geschäftsführers in der doppelten Führungsspitze des Instituts.
+
+*Fraunhofer AISEC · Leitung · Technische Universität München*
+
 ### Mittwoch, 21. Oktober 2026
 
 #### Wasserstoffkavernen als Energielager
@@ -4829,6 +5717,16 @@ Katalysatoren sind Schlüsselkomponenten in der asymmetrischen Synthese, die es 
 
 *Katalyse · Chirale Moleküle · Pharmazie · Synthese · Nobelpreis*
 
+#### Neuer Führungsmitglied für Fraunhofer IGD
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/october-2026/Fraunhofer-igd-expands-its-institute-management-team.html)
+
+`Technik & Informatik` **Michael Sedlmair wird mit Matthias Unbescheiden die Forschungsrichtung des Fraunhofer IGD leiten.**
+
+Michael Sedlmair ist ab 1. Oktober 2026 neuer Führungsmitglied des Fraunhofer Instituts für Computergrafikforschung IGD. Er wird zusammen mit Matthias Unbescheiden die wissenschaftliche und strategische Richtung des Instituts in Darmstadt und Rostock gestalten. Sedlmairs Forschungsschwerpunkte liegen auf menschenzentrierter KI und der Nutzung visueller Computer Technologien für komplexe Aufgaben. Er wird auch als Professor an der Technischen Universität Darmstadt tätig.
+
+*Fraunhofer IGD · Menschzentrierte KI · Visual Computing*
+
 ### Dienstag, 6. Oktober 2026
 
 #### Neutrinos – Geisterteilchen des Alls
@@ -4956,6 +5854,18 @@ Die Berliner Universitätsklinik Charité hat einen wichtigen Schritt bei der An
 *CRISPR-Cas · Gentherapie · Stammzellen · Beta-Talassimie*
 
 ### Donnerstag, 1. Oktober 2026
+
+#### Untreated Seawater Electrolysis
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/october-2026/electrolysis-with-untreated-seawater-fraunhofer-tests-materials-and-membranes.html)
+
+`Energie` **Fraunhofer IFAM entwickelte Membranen für die direkte Elektrolyse von unverarbeitetem Meereswasser.**
+
+Die Fraunhofer-Instituts-Forschungsprojekt SeaEly untersuchte die direkte Elektrolyse von Meereswasser und gemischtem Wasser. Fraunhofer IFAM entwickelte neue Membranen und testete sie auf einem modularen Elektrochemie-Teststand. Die Tests ermöglichten die Analyse von Materialien unter verschiedenen Betriebsbedingungen. Ziel war es, zu bestimmen, wie rein das Meereswasser sein muss, um es unverarbeitet in Elektrolyse einzusetzen. Die Ergebnisse unterstützen die Entwicklung von langfristig stabilen Elektrolysekomponenten für Meereswasser.
+
+> **Merke:** Fraunhofer IFAM entwickelte Membranen für unverarbeitetes Meereswasser
+
+*Elektrolyse · Meereswasser · Membranen · Energieerzeugung · Wasserreinigung*
 
 #### Long-Covid: Neue Empfehlungen für Forschung und Versorgung
 
