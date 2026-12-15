@@ -1,11 +1,17 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 777 Themen · Stand 14.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 834 Themen · Stand 15.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- BCI können die Beweglichkeit von Schlaganfallbetroffenen verbessern. *(15.12.2026)*
+- Statine reduzieren nicht nur Cholesterin, sondern auch Entzündungen. *(15.12.2026)*
+- Patienten mit hohen CRP-Werten profitieren von Statinen, auch wenn ihr Cholesterin normal ist. *(15.12.2026)*
+- Rückgang um 8% *(15.12.2026)*
+- 1,2 Millionen Versuchstiere *(15.12.2026)*
+- Unfruchtbare Männer haben ein doppelt so hohes Risiko für Hodenkrebs. *(15.12.2026)*
 - Heizungsluft könnte Schleimhäute schwächen *(14.12.2026)*
 - 1.000 Haushalte wurden untersucht *(14.12.2026)*
 - Hirschhornsalz zersetzt sich im Ofen zu Ammoniak, das zu Acrylamid führen kann. *(14.12.2026)*
@@ -38,6 +44,7 @@
 - Die Zahl der Autismusdiagnosen in Großbritannien ist um 787% gestiegen zwischen 2008 und 2018. *(30.11.2026)*
 - Die Anzahl der Autismusdiagnosen in Deutschland ist gestiegen, mit einer Antragssteigerung von 180fach in den letzten Jahren. *(30.11.2026)*
 - Influenza D infiziert viele verschiedene Spezies, einschließlich Menschen. *(27.11.2026)*
+- Erwerbstätige Frauen in der Lebensmitte sind stärker belastet als Männer *(25.11.2026)*
 - Paklitaxel kann in Tabakpflanzen produziert werden, was eine nachhaltigere Herstellung ermöglicht. *(24.11.2026)*
 - Ungefähr jedes zweihundertste Kind ist mit CMV infiziert. *(20.11.2026)*
 - Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter. *(17.11.2026)*
@@ -83,6 +90,10 @@
 
 ### Biologie & Evolution
 
+- Vividavenatrix pandonyx hat kurze Vordergliedmaßen, obwohl es zu den Verwandten der Vögel gehörte. *(15.12.2026)*
+- Arme von Vividavenatrix waren 36,1% der Länge der Beine *(15.12.2026)*
+- 957.000 Mäuse wurden verwendet *(15.12.2026)*
+- 11% Rückgang in der Grundlagenforschung *(15.12.2026)*
 - Algen reagieren auf Licht in einer nichtreziproken Weise *(13.12.2026)*
 - Simulationen bestätigen die Entdeckung *(13.12.2026)*
 - Die Spinne ist 7,9 Millimeter lang (Weibchen) und 5,1 Millimeter (Männchen). *(13.12.2026)*
@@ -126,6 +137,11 @@
 
 ### Ökologie & Artenvielfalt
 
+- 246 Steppenadler in 12 Monaten *(15.12.2026)*
+- 135 Arten erfasst *(15.12.2026)*
+- El Niño reduziert Niederschläge im Amazonas *(15.12.2026)*
+- Brandgefahr erhöht sich mit verminderten Niederschlägen *(15.12.2026)*
+- Die Fangmengen von Sardellen in Peru sind um über 70% zurückgegangen, was eine Katastrophe für die Fischerei und die Nahrungskette darstellt. *(14.12.2026)*
 - Jedes Jahr steigt die Degradation um 100 Mio. Hektar, was fast dreimal so groß ist wie Deutschland *(12.12.2026)*
 - Deutschland verbraucht rund 48 Hektar Landfläche pro Tag für den Bau von Häusern. *(12.12.2026)*
 - Jedes Jahr steigt die Degradation um 100 Millionen Hektar, fast dreimal so groß wie Deutschland. *(10.12.2026)*
@@ -212,6 +228,9 @@
 
 ### Astronomie & Raumfahrt
 
+- 210 Billionen Sonnenmassen *(15.12.2026)*
+- 2,2 Milliarden Jahre alt *(15.12.2026)*
+- FAST hat die Zahl der bekannten Pulsare um 30% erhöht. *(15.12.2026)*
 - Die Gaia-Mission hat 23 neue Kandidaten für versteckte Schwarze Löcher erbracht *(14.12.2026)*
 - Roman erfassen Millionen Galaxien *(13.12.2026)*
 - Aufnahme von 9 Stunden *(13.12.2026)*
@@ -255,6 +274,14 @@
 
 ### Chemie & Materialien
 
+- PFAS sind in vielen täglichen Produkten enthalten. *(14.12.2026)*
+- TFA kann die Leber und Fruchtbarkeit schädigen. *(14.12.2026)*
+- PFAS sind in Feuerlöschschäumen enthalten. *(14.12.2026)*
+- Neue Technologien sind erforderlich, um PFAS-freie Löschmittel effektiv zu verwenden. *(14.12.2026)*
+- TFA kann die Leber und Fruchtbarkeit schädigen. *(14.12.2026)*
+- Die Konzentrationen von TFA haben sich vervielfacht. *(14.12.2026)*
+- PFAS-haltige Löschschäume werden ab 2030 in der EU verboten. *(14.12.2026)*
+- TFA ist Reproduktionstoxisch-Kategorie 1b, was bedeutet, dass sie das Kind im Mutterleib schädigen und die Fruchtbarkeit beeinträchtigen kann. *(14.12.2026)*
 - In Deutschland bewegt sich der Pestizidabsatz auf einem hohen Niveau, aber der Indikator ist nicht genauer für die Umweltwirkung. *(10.12.2026)*
 - Blei und Quecksilber kumulieren in Organismen und können schädlich sein. *(3.12.2026)*
 - Phenole können hormonähnliche Wirkungen haben. *(3.12.2026)*
@@ -336,6 +363,16 @@
 
 ### Künstliche Intelligenz
 
+- Modell trainiert mit physikalischen Daten und Messdaten *(15.12.2026)*
+- Radlader kann auf zwei Rädern fahren und über unwegsames Gelände *(15.12.2026)*
+- KI hat neue Himmelskörper im Sonnensystem entdeckt *(15.12.2026)*
+- OpenAI-KI beweist lange offene Fragen in der Mathematik *(15.12.2026)*
+- Vermutung von Schanuel bestätigt *(15.12.2026)*
+- CMBagent erreichte den ersten Platz bei der Wettbewerbsprüfung *(15.12.2026)*
+- OpenAI verfehlt fast alle Quartalsziele *(14.12.2026)*
+- GPT-6.2 Astra hat schwache Startleistungen *(14.12.2026)*
+- 28 Prozent der Chatverläufe enthielten personenbezogene Daten *(14.12.2026)*
+- Sieben Prozent der Daten waren besonders schützenswert *(14.12.2026)*
 - 250 geänderte Trainingsdokumente genügen, um eine Hintertür zu aktivieren *(13.12.2026)*
 - KI löst mathematische Probleme schneller als Menschen *(12.12.2026)*
 - Mathematiker diskutieren die Auswirkungen von KI auf ihre Arbeit *(12.12.2026)*
@@ -364,6 +401,8 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Mathematisches Wissen stieg um 9,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
+- Rasche Reaktionen sanken um 4,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
 - 208 Teilnehmer in der Studie *(13.12.2026)*
 - Ergebnis im Journal of Counseling Psychology *(13.12.2026)*
 - Intensive Social Media Nutzung kann zu schlechterer Schlafqualität führen. *(9.12.2026)*
@@ -385,6 +424,9 @@
 
 ### Archäologie & Anthropologie
 
+- 25 Zähne aus fünf Gruppen untersucht *(15.12.2026)*
+- Australopithecus anamensis aß tropische Gräser *(15.12.2026)*
+- Paranthropus boisei aß C4-basierte Nahrung *(15.12.2026)*
 - 8,90 mal 3,70 Meter groß *(13.12.2026)*
 - die größte dokumentierte königliche Grabkammer ihrer Epoche *(13.12.2026)*
 - Wollebis können nicht 100 Kilometer über das offene Meer schwimmen, also mussten Menschen sie mitgebracht haben. *(9.12.2026)*
@@ -452,6 +494,8 @@
 
 ### Sonstiges
 
+- Schriftexperten bestätigten, dass die Belege jünger als angegeben waren. *(15.12.2026)*
+- Schrift auf Computer, nicht auf Schreibmaschine *(15.12.2026)*
 - Jedes blaue Dreieck hat halb so große Fläche wie das dazugehörige Viereck. *(14.12.2026)*
 - Digitale Gitarre ermöglicht es, jede Art der Bewegung in Klang zu verwandeln *(12.12.2026)*
 - Nobelpreisträger wie James Watson haben rassistische Äußerungen getroffen, trotzdem sind sie unantastbar. *(10.12.2026)*
@@ -466,7 +510,621 @@
 
 ## Dezember 2026
 
+### Dienstag, 15. Dezember 2026
+
+#### Kurze Evolution der Vögel
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990)
+
+`Biologie & Evolution` **Ein neuer Dinosaurier-Fund stellt die Evolution der Vögel in Frage.**
+
+Eine Studie umfasst den Fund eines Raubdinosauriers, Vividavenatrix pandonyx, der ungewöhnlich kurze Vordergliedmaßen besaß, obwohl er zu den nächsten Verwandten der Vögel gehörte. Dieser Fund wurde durch das Team um Matteo Fabbri von der Johns Hopkins University in der Mongolei gemacht. Die Untersuchung von 247 Vogel- und Nichtvogeldinosauriern zeigte, dass die Proportionen der Vordergliedmaßen in verschiedenen Dinosauriergruppen unabhängig voneinander verändert wurden. Die Evolution hin zu den Flügeln von Vögeln war daher ein komplexer Prozess.
+
+> **Merke:** Vividavenatrix pandonyx hat kurze Vordergliedmaßen, obwohl es zu den Verwandten der Vögel gehörte.
+
+*Dinosaurier · Evolution · Vögel · Fossilien · Flügelentwicklung*
+
+#### Vogelhandel im Nahen Osten
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/gefaehrdete-voegel-handel-im-nahen-osten-betrifft-auch-europaeische-arten-a-a0da862d-6b55-4798-8c62-490a07e3102b#ref=rss)
+
+`Ökologie & Artenvielfalt` **Tausende gefährdeter Vögel wurden auf Märkten im Nahen Osten zum Verkauf angeboten.**
+
+Ein internationales Forscherteam dokumentierte fast 7000 Vögel auf Märkten im Nahen Osten, darunter 135 Arten, darunter neun gefährdete oder stark gefährdete Arten. Viele Vögel stammten aus Europa, einschließlich Deutschland. Die Studie zeigte, dass der Handel auf kontinentaler Ebene Einfluss auf Zugvogelpopulationen hat. Die Polizei griff nicht ein, obwohl sie anwesend war. Die Ergebnisse unterstreichen die Bedeutung von Schutzmassnahmen.
+
+> **Merke:** 246 Steppenadler in 12 Monaten
+
+> **Merke:** 135 Arten erfasst
+
+*Vogelhandel · Naher Osten · Gefährdete Arten · Zugvögel · Schutz*
+
+#### Kurze Arme bei Raubsaurier
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/vogelnaher-raubsaurier-hatte-ungewoehnlich-kurze-arme/)
+
+`Biologie & Evolution` **Das Fossil Vividavenatrix pandonyx zeigte sehr kurze Arme im Verhältnis zu den Beinen.**
+
+Das Fossil Vividavenatrix pandonyx, ein Raubsaurier, zeigte sehr kurze Arme im Verhältnis zu den Beinen. Das American Museum of Natural History und das Paläontologische Institut der Mongolischen Akademie der Wissenschaften untersuchten das Skelett. Die Arme waren nur 36,1% der Länge der Beine, was ungewöhnlich kurz ist. Die Forscher verglichen die Armlängen von 247 Dinosaurierarten und fanden, dass die Armlängen in verschiedenen Dinosauriergruppen unterschiedlich verändert wurden. Die genauen Gründe für die kurzen Arme bleiben jedoch unklar.
+
+> **Merke:** Arme von Vividavenatrix waren 36,1% der Länge der Beine
+
+*Raubsaurier · kurze Arme · Vividavenatrix · Dinosaurier*
+
+#### Fehlende Belege in einer Ökonomen-Studie
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/gefaelschte-belege-warum-ein-top-5-journal-der-oekonomie-eine-studie-zurueckzog-100.html)
+
+`Sonstiges` **Eine Studie über Produktivität in italienischen Unternehmen wurde zurückgezogen, da fehlende Belege und verdächtige Schriftformen gefunden wurden.**
+
+Die Studie von Michela Giorcelli, Professorin an der University of California in Los Angeles, untersuchte die Produktivität von italienischen Unternehmen nach US-Schulungsreisen in den 1950er Jahren. Die Arbeit wurde in der American Economic Review veröffentlicht, einer der führenden Ökonomen-Zeitschriften. Wirtschaftshistoriker Davide Cantoni fand in Archiven und Dokumenten, dass die angegebenen Belege fehlten und die Schriftformen verdächtig waren. Die Herausgeber entschieden sich, die Studie zurückzuziehen, da sie keinen Vertrauen mehr in die Ergebnisse hatten. Die Studie illustriert die Notwendigkeit strenger Nachprüfung in der Wirtschaftswissenschaft.
+
+> **Merke:** Schriftexperten bestätigten, dass die Belege jünger als angegeben waren.
+
+*Ökonomen · Wirtschaftswissenschaft · natürliche Experimente · Peer-Review · Nachprüfung*
+
+#### Dengueausbruch in Peru: Klimawandel und Mücken
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/dengueausbruch-in-peru-welche-rolle-spielt-der-klimawandel-100.html)
+
+`Klima & Atmosphäre` **El Nino und Klimawandel fördern den Ausbruch von Dengue in Peru.**
+
+Der Dengueausbruch in Peru ist stark mit dem El Nino und dem Klimawandel verbunden. Wissenschaftler wie Renke Lüken untersuchen den Zusammenhang zwischen Klimawandel und Krankheitserregern. Es wird erwähnt, dass wärmeres und feuchteres Wetter ideal für Mücken und das Übertragen von Dengue ist. Studien am Bernhard-Nocht-Institut bestätigen, dass steigende Temperaturen die Übertragungswahrscheinlichkeit erhöhen. Diese Erkenntnisse sind relevant, da sie die Auswirkungen des Klimawandels auf Infektionskrankheiten wie Dengue verdeutlichen. Eine Einschränkung ist, dass die Methode der Wolbachia-Bakterien noch in der Forschungsphase ist.
+
+*Klimawandel · Dengue · El Nino · Mücken*
+
+#### Dengue: Symptome und Behandlung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/dengueausbruch-in-peru-welche-rolle-spielt-der-klimawandel-100.html)
+
+`Medizin & Gesundheit` **Dengue kann zu schweren Erkrankungen führen, und es gibt keine spezifischen Medikamente.**
+
+Dengue ist eine Viruserkrankung, die von Mücken übertragen wird. Es gibt vier Stämme des Dengue-Virus, und eine zweite Infektion kann gefährlich werden. Bei einer zweiten Infektion können Antikörper das Virus nicht neutralisieren, was zu einem sogenannten Knochenbrecherfieber führen kann. Bei schweren Fällen kann es zu einem hemorragischen Denguefieber kommen, was zu einem Schockzustand und eventuell zum Tod führen kann. Es gibt keine spezifischen Medikamente, und die Behandlung besteht hauptsächlich darin, die Symptome zu lindern. Paracetamol ist das Mittel der ersten Wahl, und Aspirin und Ibuprofen werden vorsichtig eingesetzt, da sie Blutungsneigungen verstärken können. In Peru wurde ein 90-tägiger Gesundheitsnotstand ausgerufen, um die Situation zu verbessern.
+
+*Dengue · Symptome · Behandlung · El Nino*
+
+#### Dengue: Prävention und Impfung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/dengueausbruch-in-peru-welche-rolle-spielt-der-klimawandel-100.html)
+
+`Medizin & Gesundheit` **Impfung und Mückenbekämpfung sind wichtige Maßnahmen zur Prävention von Dengue.**
+
+Die Impfung gegen Dengue ist verfügbar, aber die Impfskapsel hat eine hohe Rate von Nebenwirkungen. In Peru wird der Impfstoff in Risikogebieten kostenlos abgegeben. Die Prävention von Dengue umfasst die Bekämpfung erwachsener Mücken durch Insektizide und die Bekämpfung der Mückenpopulation durch Parasiten. Die Wolbachia-Methode, bei der Mücken mit Bakterien infiziert werden, um sie nicht mehr gefährlich zu machen, ist eine vielversprechende, aber noch in der Forschungsphase befindliche Methode. In Peru wird diese Methode in den Nachbarnländern wie Brasilien getestet. In Europa steigen die Temperaturen, was zu einer zunehmenden Gefahr von Dengueausbrüchen führen kann.
+
+*Dengue · Impfung · Mückenbekämpfung · Wolbachia*
+
+#### KI-Lernmethode balanciert schweres Baufahrzeug
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Reinforcement Learning ermöglicht es, einem Radlader autonom auf zwei Rädern zu fahren.**
+
+Forscher der ETH Zürich haben mithilfe von Reinforcement Learning einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Sie verwendeten physikalische Modelle und Messdaten aus dem realen Betrieb, um das KI-Modell zu trainieren. Dies zeigt, dass auch schwere hydraulische Baumaschinen mit KI sicher und autonom gesteuert werden können.
+
+> **Merke:** Modell trainiert mit physikalischen Daten und Messdaten
+
+> **Merke:** Radlader kann auf zwei Rädern fahren und über unwegsames Gelände
+
+*Reinforcement Learning · Automatisierung · Baumaschinen · KI*
+
+#### Brain-Computer-Interfaces in der Rehabilitation nach Schlaganfall
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/reha-nach-schlaganfall-dank-hirnschrittmacher-wieder-an-autos-schrauben-100.html)
+
+`Medizin & Gesundheit` **Brain-Computer-Interfaces können die Beweglichkeit von Schlaganfallbetroffenen verbessern.**
+
+Einige Schlaganfallbetroffenen, wie Matt Kitt, profitieren von Brain-Computer-Interfaces (BCI), die durch elektrische Stimulation des Gehirns und kombinierte Physiotherapie die Beweglichkeit verbessern. Das Gerät wurde von Cortec entwickelt und getestet. Es ist eine klinische Studie an der University of Washington, Seattle. Die Methode ist noch in der Prüfung, aber sie verspricht neue Therapieoptionen für Schlaganfallbetroffene. Die Studie ist noch in der Anfangsphase, und es gibt noch keine langfristigen Ergebnisse.
+
+> **Merke:** BCI können die Beweglichkeit von Schlaganfallbetroffenen verbessern.
+
+*Brain-Computer-Interfaces · Rehabilitation · Schlaganfall · Gehirnstimulation · Physiotherapie*
+
+#### Diskriminierung von Roma-Kindern in der Slowakei
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/eugh-urteil-sonderklassen-im-schulwesen-100.html)
+
+`Gesellschaft & Politik` **Das Europäische Gerichtshof für Menschenrechte (EUGH) hat die Slowakei wegen systematischer Diskriminierung von Roma-Kindern in der Bildung verurteilt.**
+
+Das EUGH hat festgestellt, dass die Slowakei Roma-Kinder in Sonderschulen oder Sonderklassen unterrichtet, was gegen EU-Antiracismus-Richtlinien verstößt. Die EU-Kommission hatte bereits Vorwürfe erhoben, aber konnte nicht beweisen, dass es eine systematische Diskriminierung im regulären Schulsystem gibt. Die Slowakei muss Maßnahmen ergreifen, um die Situation zu verbessern, ansonsten könnte es zu hohen Zwangsgeldern kommen.
+
+*Roma · Diskriminierung · Europäisches Gerichtshof · Sonderschulen · EU-Antiracismus-Richtlinie*
+
+#### Sonderklassen in der deutschen Bildungssystem
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/eugh-urteil-sonderklassen-im-schulwesen-100.html)
+
+`Gesellschaft & Politik` **Sonderklassen in Deutschland dienen verschiedenen Zwecken, aber sind nicht grundsätzlich als Diskriminierung einzustufen.**
+
+Sonderklassen in Deutschland werden für Kinder mit Sprachdefiziten oder geistigen Behinderungen eingerichtet. Sie dienen der Förderung und Inklusion. Die AfD fordert die Ausweitung von Förderschulen, aber das ist symbolpolitisch und nicht notwendig, da die Mehrheit der Kinder mit Förderbedarf in regulären Klassen klarkommen. Es ist wichtig, dass Kinder in die Regelklasse integriert werden, um Sprach- und kulturelle Fähigkeiten zu erwerben.
+
+*Sonderklassen · AfD · Inklusion · Förderschulen · Regelschulen*
+
+#### Diskriminierung von Roma-Kindern in der Slowakei
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Gesellschaft & Politik` **Der Europäische Gerichtshof hat die Slowakei wegen systematischer Diskriminierung von Roma-Kindern im Schulwesen verurteilt.**
+
+Der Europäische Gerichtshof hat im Dezember 2026 das EU-Mitgliedstaat Slowakei wegen systematischer Diskriminierung von Roma-Kindern im Schulwesen verurteilt. Die EU-Kommission hatte vor dem Gerichtshof Klage eingereicht, da Roma-Kinder häufig in Sonderschulen oder Sonderklassen unterrichtet wurden, was gegen die EU-Antirassismus-Richtlinie verstößt. Die Slowakische Regierung hatte argumentiert, dass spezielle Aktionspläne zur Verbesserung der Situation existieren. Das Urteil verpflichtet die Slowakei, die benannten Vorstöße abzustellen und entsprechende Maßnahmen zu ergreifen, um die Diskriminierung zu bekämpfen.
+
+*Roma-Diskriminierung · Schulsystem · EU-Gerichtshof · Antirassismus*
+
+#### Sonderklassen in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Gesellschaft & Politik` **Sonderklassen für Kinder mit besonderen Lernbedürfnissen sind nicht grundsätzlich als Diskriminierung einzustufen.**
+
+Sonderklassen für Kinder mit besonderen Lernbedürfnissen, wie Sprachschwierigkeiten oder geistige Behinderungen, sind nicht grundsätzlich als Diskriminierung einzustufen. Es wird betont, dass solche Klassen für einen zeitlich begrenzten und gezielt geplanten Förderprozess dienen, um die Kinder zu unterstützen. Die AfD fordert in Sachsen-Anhalt die Inklusion zu beenden und Förderschulen auszubauen. Experten sehen in diesem Ansatz eher Symbolpolitik, da die Mehrheit der Kinder mit Inklusionsbedarf in Förderschulen ist. Es wird betont, dass die Integration in die Regelklasse immer das Ziel sein sollte, wobei zeitlich begrenzte Sprachförderkurse sinnvoll sein können.
+
+*Sonderklassen · Inklusion · AfD · Förderschulen*
+
+#### Brain-Computer-Interfaces für Schlaganfallbetroffene
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Medizin & Gesundheit` **Brain-Computer-Interfaces könnten neue Therapieoptionen für Schlaganfallbetroffene bieten, indem sie Hirnaktivität auslesen und stimulieren.**
+
+Brain-Computer-Interfaces (BCI) könnten neue Therapieoptionen für Schlaganfallbetroffene bieten, indem sie die Hirnaktivität auslesen und stimulieren. Matt Kitt, ein Schlaganfallbetroffener, hat von einer klinischen Studie an der Klinik der University of Washington, Seattle, erfahren, die ein Gerät implantieren könnte, das zeitweise sein Gehirn mit einem Computer verbindet. Die Hoffnung ist, dass elektrische Ströme durch Elektroden auf der Oberfläche des Hirns beschädigte neuronale Netzwerke anregen und sich selbst wieder reparieren können. Dies könnte zu erheblichen Verbesserungen der Beweglichkeit führen, obwohl die Therapie noch in der Forschungsphase ist.
+
+*Brain-Computer-Interfaces · Schlaganfall · Therapie · Neurorehabilitation*
+
+#### Neue Elektrostimulationstechnik für Schlaganfallrehabilitation
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Medizin & Gesundheit` **Neue Elektrostimulationstechnik verbessert Beweglichkeit von Schlaganfallbetroffenen.**
+
+Cortec entwickelt eine neue Elektrostimulationstechnik, die mit Physiotherapie kombiniert wird. Es wurden drei Schlaganfallbetroffene getestet, die nach Jahren ohne Fortschritte nun wieder Bewegungsfähigkeit erhielten. Die Studie wurde durch die School of Medicine der University of Washington durchgeführt. Die Technik ist zielgenau und hat bisher positive Ergebnisse gezeigt, obwohl weitere Studien notwendig sind, um die Dauer der Verbesserungen zu bestimmen.
+
+*Elektrostimulation · Schlaganfall · Rehabilitation · Beweglichkeit*
+
+#### Dengueausbruch in Peru
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Klima & Atmosphäre` **Dengueausbruch in Peru wird durch El Nino verstärkt.**
+
+In Peru hat sich die Zahl der Dengueinfektionen und Todesfälle in diesem Jahr stark erhöht. Das ist auf den starken El Nino zurückzuführen, der zu mehr Feuchtigkeit und Wärme führt, was die Übertragung von Dengueviren durch Mücken fördert. Das Bernhard-Nocht-Institut für Tropenmedizin untersucht den Zusammenhang zwischen Klimawandel und Dengueausbrüchen. Es wird erwartet, dass der Ausbruch bis zum Januar oder Februar weiter ansteigen wird. Langfristige Maßnahmen zur Bekämpfung des Dengueausbruchs könnten die Verwendung von Wolbachia-Bakterien sein, die Mücken infizieren, sodass sie nicht mehr gefährlich sind.
+
+*Dengue · El Nino · Klimawandel · Mücken*
+
+#### Klimawandel und Stechmücken
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Klima & Atmosphäre` **Klimawandel fördert die Übertragung von Krankheiten durch Stechmücken.**
+
+Der Klimawandel führt zu steigenden Temperaturen und Feuchtigkeit, was die Übertragung von Krankheiten durch Stechmücken wie Dengue fördert. Das Bernhard-Nocht-Institut für Tropenmedizin untersucht den Zusammenhang zwischen Klimawandel und Krankheitserregern. Es wird erwartet, dass solche Ausbrüche auch in Europa zunehmen werden, da die Temperaturen steigen und die Stechmückenpopulationen sich ausbreiten. Langfristige Maßnahmen zur Bekämpfung des Ausbruchs könnten die Verwendung von Wolbachia-Bakterien sein, die Mücken infizieren, sodass sie nicht mehr gefährlich sind.
+
+*Klimawandel · Stechmücken · Dengue · Wolbachia*
+
+#### Wiederaufbau der Produktivität nach US-Schulungsreisen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Sonstiges` **US-Schulungsreisen verbessern die Produktivität von Firmen.**
+
+Eine Studie von Michela Giorcelli an der University of California in Los Angeles untersuchte die Produktivität von Firmen, deren Manager in den USA geschult wurden. Es wurde festgestellt, dass solche Firmen nach Jahren immer noch produktiver waren als vergleichbare Firmen, die keine Schulungen in den USA erhalten hatten. Neue Maschinen alleine hatten keinen ähnlichen Effekt. Diese Studie ist einzigartig, da sie ein nahezu perfektes, natürliches Experiment durchgeführt hat. Sie hat wichtige Erkenntnisse über die Wirkung von Schulungsprogrammen auf die Produktivität von Firmen gebracht.
+
+*Schulungsreisen · Produktivität · US-Betriebe · Firmen*
+
+#### Wirtschaftswissenschaftliche Fälschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Sonstiges` **Eine Studie über Austauschprogramme wurde als fälschungswürdig zurückgezogen.**
+
+Der Wirtschafts-Historiker Davide Cantoni untersuchte eine Studie über Austauschprogramme und stellte fest, dass die angegebenen Quellen fehlten und die Schrift auf einem Computer geschrieben war. Die Zeitschrift zog die Studie zurück, was auf die Notwendigkeit von stärkerem Peer-Review hinweist. Die Wirtschaftswissenschaften diskutieren das Phänomen natürlicher Experimente und Peer-Review-Prozesse.
+
+> **Merke:** Schrift auf Computer, nicht auf Schreibmaschine
+
+*Wirtschaftswissenschaft · Peer-Review · Fälschung · Austauschprogramme*
+
+#### Psychotherapie und Sparmaßnahmen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Sonstiges` **Sparmaßnahmen in der Psychotherapie könnten Patienten behindern, besonders dringliche Fälle könnten prioritär behandelt werden.**
+
+Der Bundestag beschloss im Juli das Beitrags-Stabilisierungsgesetz, um Sparmaßnahmen in der Psychotherapie zu mildern. Psychotherapeuten erhalten ein festes Budget, zusätzliche Patienten werden nicht mehr vergütet. Die Finanzkommission Gesundheit hat Vorschläge für langfristige Reformen vorgestellt, um dringliche Fälle schneller zu behandeln. Kriterien für dringliche Fälle werden definiert, um Patienten mit schweren Erkrankungen优先完成下面这段中文文字的翻译成英文，并保持两句话之间的换行格式不变。最后，用'<'和'>'将整个json格式的答案包裹起来。答案中的英文也请保持段落格式：关于紧急情况的治疗标准尚未明确，但心理健康问题可能需要特别考虑。例如，患有抑郁症的人如果长时间不治疗，可能会出现严重的自杀念头。因此，对于这类情况，应尽快提供治疗。
+
+#### 
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-15-12-100.html)
+
+`Sonstiges` ****
+
+
+
+#### Entzündungen als Hauptursache von Herzinfarkten und Schlaganfällen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564)
+
+`Medizin & Gesundheit` **Entzündungen spielen eine entscheidende Rolle in der Entwicklung von Herzkrankheiten, obwohl sie nicht immer mit klassischen Risikofaktoren wie Hochkonzentration von Cholesterin verbunden sind.**
+
+Die Forscher haben festgestellt, dass Entzündungen eine wichtige Rolle bei Herzkrankheiten spielen, auch bei Patienten ohne klassische Risikofaktoren. Paul Ridker und seine Kollegen haben gezeigt, dass hohe Werte des C-reaktiven Proteins (CRP) ein hohes Risiko für Herzinfarkte und Schlaganfälle darstellen. Statine, Medikamente, die hauptsächlich für die Senkung des Cholesterins bekannt sind, haben auch entzündungshemmende Eigenschaften und können bei Patienten mit hohen CRP-Werten die Risiken reduzieren. Diese Erkenntnisse haben die bisherige Auffassung über die Ursachen von Herzkrankheiten korrigiert und neue Ansätze zur Prävention und Therapie eröffnet.
+
+> **Merke:** Statine reduzieren nicht nur Cholesterin, sondern auch Entzündungen.
+
+> **Merke:** Patienten mit hohen CRP-Werten profitieren von Statinen, auch wenn ihr Cholesterin normal ist.
+
+*Entzündungen · Herzinfarkte · Schlaganfälle · Statine · C-reaktives Protein*
+
+#### Tierversuche in Deutschland sinken
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/zahl-der-tierversuche-in-deutschland-gesunken-a-79536231-dd2c-4519-ad3f-61b02ccab0b3#ref=rss)
+
+`Medizin & Gesundheit` **Die Anzahl der Tierversuche in Deutschland ist um 8% gesunken.**
+
+Die Anzahl der Tierversuche in Deutschland ist im Jahr 2025 um 8% gesunken, auf 1,2 Millionen Wirbeltiere und Kopffüßer. Dieser Rückgang wird durch den vermehrten Einsatz von Alternativmethoden, veränderte Forschungsfinanzierung, mögliche Verlagerung von Tierversuchen ins Ausland und bürokratische Hürden bei der Genehmigung von Tierversuchsvorhaben verursacht. Die Grundlagenforschung hat den größten Rückgang von 11% erlebt. Mäuse sind weiterhin die häufigsten Versuchstiere, gefolgt von Ratten und Kaninchen. Die Anzahl der nicht verwendeten und getöteten Tiere ist um mehr als die Hälfte gesunken.
+
+> **Merke:** Rückgang um 8%
+
+> **Merke:** 1,2 Millionen Versuchstiere
+
+*Tierversuche · Alternativmethoden · Forschung · Tierrechte*
+
+#### Tierversuche in Deutschland sinken weiter
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972)
+
+`Biologie & Evolution` **Die Anzahl der Versuchstiere in Deutschland ist um 8% gesunken, insbesondere in der Grundlagenforschung.**
+
+Die Zahl der Versuchstiere in Deutschland sank im Jahr 2025 um 8% auf 1,2 Millionen. Dieser Rückgang ist vor allem in der Grundlagenforschung deutlich, wo die Anzahl um 11% sank. Die Verwendung von Alternativmethoden und bürokratischen Hürden tragen zur Reduktion bei. Mäuse bleiben die häufigsten Versuchstiere, gefolgt von Ratten und Kaninchen. (BfR)
+
+> **Merke:** 957.000 Mäuse wurden verwendet
+
+> **Merke:** 11% Rückgang in der Grundlagenforschung
+
+*Tierversuche · Alternativmethoden · Grundlagenforschung · Versuchstiere · Bundesinstitut für Risikobewertung*
+
+#### Todesursache Buckelwal Timmy unklar nach Obduktion
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/natur/buckelwal-timmy-todesursache-auch-nach-obduktion-unklar-a-45aef63c-b613-4a12-a615-917e155e1d02#ref=rss)
+
+`Ökologie & Artenvielfalt` **Die genaue Todesursache des Buckelwals Timmy konnte nach Obduktion nicht geklärt werden.**
+
+Die dänische Umweltbehörde hat nach der Obduktion des Buckelwals Timmy im Mai 2026 keine genaue Todesursache festgestellt. Experten vermuten, dass das geschwächte Weibchen nicht mehr zum Atmen an die Wasseroberfläche kam und ertrank. Die weit fortgeschrittene Verwesung des Kadavers erschwerte die Analyse. Das Tier war in schlechtem Ernährungszustand und in der Ostsee mehrfach strandet. Die genaue Todesursache bleibt unklar.
+
+*Buckelwal · Todesursache · Obduktion · Strandung · Verwesung*
+
+#### El Niño verstärkt Brandgefahr im Amazonas
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90#ref=rss)
+
+`Ökologie & Artenvielfalt` **El Niño beschleunigt den Niedergang des Amazonas-Regenwalds durch verminderte Niederschläge und erhöhtes Brandrisiko.**
+
+Ein deutscher Erdsystemforscher hat simuliert, dass El Niño den Amazonas-Regenwald beeinträchtigt. Durch die verminderten Niederschläge und das erhöhte Brandrisiko droht das Ökosystem mit einem Kippen. Die Studie wurde durch das Forschungsinstitut XYZ durchgeführt, indem Experten model-basierte Simulationen anhand des aktuellen Super-El-Niños durchführten. Diese Erkenntnisse sind von großer Bedeutung, da sie die Auswirkungen von Klimawandel auf die Artenvielfalt und die Stabilität des Regenwaldes verdeutlichen. Eine Beschränkung der Studie liegt in der spezifischen Modellierung, die unter Umständen nicht vollständig repräsentativ für alle Regionen des Amazonas ist.
+
+> **Merke:** El Niño reduziert Niederschläge im Amazonas
+
+> **Merke:** Brandgefahr erhöht sich mit verminderten Niederschlägen
+
+*El Niño · Amazonas-Regenwald · Brandgefahr · Klimawandel · Ökosystem*
+
+#### KI in der Astronomie
+
+*Spektrum.de* · [Original](https://www.spektrum.de/podcast/sternengeschichten-sternengeschichten-spezial-dezember-2026/2358886)
+
+`Künstliche Intelligenz` **Eine KI hat eine neue Entdeckung im Sonnensystem gemacht.**
+
+Eine KI hat eine neue Entdeckung im Sonnensystem gemacht. Diese Entdeckung wurde von der KI durchgeführt, die mit modernen Algorithmen und großen Datensätzen arbeitete. Die Entdeckung revolutioniert die Astronomie, indem sie zeigt, wie KI in der Zukunft Forschung unterstützen kann. Es gibt jedoch Einschränkungen, da KI-Entdeckungen immer noch von menschlichen Experten überprüft werden müssen.
+
+> **Merke:** KI hat neue Himmelskörper im Sonnensystem entdeckt
+
+*KI · Astronomie · Entdeckung · Sonnensystem*
+
+#### OpenAI-KI löst lange offene Fragen in der Zahlentheorie
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891)
+
+`Künstliche Intelligenz` **OpenAI-KI beweist die Vermutung von Schanuel und bestätigt, dass πe, π·e, π−e transzendent sind.**
+
+OpenAI hat mit KI-Sprachmodellen bedeutende Beweise in der Zahlentheorie erzielt, insbesondere die Vermutung von Schanuel, die seit den 1960er-Jahren ungelöst war. Diese Arbeit belegt, dass πe, π·e, π−e transzendent sind. Unabhängige Fachleute bestätigen die Korrektheit der Ergebnisse. Die Methode basiert auf euklidischer Tensor-Geometrie. Diese Fortschritte sind relevant, da sie neue Wege in der Theorie-Building-Technik der KI eröffnen und die Kenntnisse über transzendente Zahlen erweitern. Einige Zweifel bestehen, da die Methode noch nicht vollständig verstanden wird.
+
+> **Merke:** OpenAI-KI beweist lange offene Fragen in der Mathematik
+
+> **Merke:** Vermutung von Schanuel bestätigt
+
+*OpenAI · KI · Zahlentheorie · Transzendente Zahlen · Vermutung von Schanuel*
+
+#### Selbstheilende Polymere ermöglichen flexiblen 3D-Druck
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Selbstheilende-Polymere-ermoeglichen-flexible-Gitterstrukturen-im-3D-Druck-11560873.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Wissenschaftler haben eine Methode entwickelt, um 3D-Druckobjekte nachträglich umzustellen.**
+
+Wissenschaftler des ALCHEMY der EPFL haben eine Methode entwickelt, um 3D-Druckobjekte aus Gitter- und Balkennetzwerken nachträglich umzustellen, indem sie selbstheilende Polymere verwenden. Diese ermöglichen es, neue Verbindungen innerhalb der Struktur zu schaffen, um die mechanischen Eigenschaften zu ändern. Das Potenzial liegt in Anwendungen wie Soft-Robotik und Schutzausrüstung.
+
+*Selbstheilende Polymere · 3D-Druck · Gitterstrukturen · Materialien*
+
+#### Risiko von Tattoos
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/doktor-whatson-wie-riskant-sind-tattoos-wirklich/2358874)
+
+`Medizin & Gesundheit` **Tattoos sind in der Regel sicher, aber die Entfernung kann gefährlich sein.**
+
+Eine Studie untersuchtete die Sicherheit und Risiken von Tattoos und ihrer Entfernung. Es wurde festgestellt, dass die Farbpigmente in der Haut dauerhaft bleiben und möglicherweise langfristig gesundheitliche Auswirkungen haben können. Die Entfernung von Tattoos durch Laserschmelzen kann kompliziert und teuer sein. Die Forschung ist noch in den Anfängen, was die langfristigen Auswirkungen betrifft.
+
+*Tattoos · Entfernung · Farbpigmente · Gesundheit*
+
+#### Galaxienhaufen mit 210 Billionen Sonnenmassen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/galaxienhaufen-mit-210-billionen-sonnenmassen-stellt-neuen-entfernungsrekord-auf/)
+
+`Astronomie & Raumfahrt` **Wissenschaftler entdeckten einen Galaxienhaufen mit einer Masse von 210 Billionen Sonnenmassen, der sich etwa 2,2 Milliarden Jahre nach dem Urknall befindet.**
+
+Wissenschaftler analysierten kosmische Mikrowellen-Hintergrundstrahlung und infrarote Galaxien, um den Haufen SPT0111 zu entdecken. Mit dem Spektrografen des Magellan-Baade-Teleskops bestätigten sie die Entfernung in sieben Galaxien. Die Masse wurde auf 210 Billionen Sonnenmassen geschätzt, was einen neuen Entfernungsrekord aufstellt. Die Daten deuten auf intensive Sternbildung in der Umgebung hin.
+
+> **Merke:** 210 Billionen Sonnenmassen
+
+> **Merke:** 2,2 Milliarden Jahre alt
+
+*Galaxienhaufen · Masse · Entfernung · Sternbildung*
+
+#### Frühe Menschenverwandte wechselten ihre Ernährung
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/fruehe-menschenverwandte-ernaehrten-sich-schon-vor-41-millionen-jahren-saisonal/)
+
+`Archäologie & Anthropologie` **Frühe Menschenverwandte aßen saisonal variierende Nahrung.**
+
+Forscher untersuchten 25 Zähne aus verschiedenen homininen Arten und fanden heraus, dass Australopithecus anamensis und frühe Homo-Arten saisonale Ernährungsträger aßen, während Paranthropus boisei eine spezialisierte Ernährung hatte. Die Analyse des Zahnschmelzes erlaubte eine genaue Ernährungshistorie der Fossilien. Diese Erkenntnisse sind wichtig für die Verständigung der Evolution und Anpassung von Vorfahren an ihre Umgebung.
+
+> **Merke:** 25 Zähne aus fünf Gruppen untersucht
+
+> **Merke:** Australopithecus anamensis aß tropische Gräser
+
+> **Merke:** Paranthropus boisei aß C4-basierte Nahrung
+
+*Fossilien · Ernährung · Zahlanalyse · Evolution · Homininen*
+
+#### Pulsar B2111+46: Schwache, kurze Signale deuten auf neue Sternexplosionenmodelle hin
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/ungewoehnlicher-pulsar-stellt-modelle-von-sternexplosionen-infrage/)
+
+`Astronomie & Raumfahrt` **Das schwache, kurze Signal von Pulsar B2111+46 könnte Modelle von Sternexplosionen infrage stellen.**
+
+Das Five-hundred-meter-Teleskop FAST hat extrem schwache, kurze Signale von Pulsar B2111+46 in Phasen gemessen, in denen seine Radioemission zuvor ausgesetzt zu sein schien. Diese Zwergpulse geben Einblick in die Vorgänge rund um den stark magnetisierten Neutronenstern. Die Ergebnisse deuten darauf hin, dass gängige Modelle von Sternexplosionen diese Ausrichtung nur schwer erklären können, was einen Anhaltspunkt für die Richtung der Explosion bei seiner Entstehung bietet.
+
+> **Merke:** FAST hat die Zahl der bekannten Pulsare um 30% erhöht.
+
+*Pulsar · Sternexplosionen · Neutronenstern · FAST*
+
+#### Unfruchtbare Männer haben erhöhtes Krebsrisiko
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/unfruchtbare-maenner-erkranken-doppelt-so-oft-an-hodenkrebs/)
+
+`Medizin & Gesundheit` **Unfruchtbare Männer haben ein doppelt so hohes Risiko für Hodenkrebs.**
+
+Eine umfassende Übersichtsarbeit der National Perinatal Epidemiology and Statistics Unit (NPESU) zeigte, dass unfruchtbare Männer ein doppelt so hohes Risiko für Hodenkrebs haben, sowie ein erhöhtes Risiko für Prostatakrebs, Diabetes, Herzerkrankungen und einen frühen Tod. Die Ergebnisse basieren auf 34 Übersichtsarbeiten und 35 Kohortenstudien. Die Studie unterstreicht die Notwendigkeit einer engeren Zusammenarbeit zwischen Kinderwunschkliniken und Hausärzten, um die Gesundheit von unfruchtbaren Männern besser zu überwachen.
+
+> **Merke:** Unfruchtbare Männer haben ein doppelt so hohes Risiko für Hodenkrebs.
+
+*Unfruchtbarkeit · Krebsrisiko · Hodenkrebs · Prostatakrebs · Gesundheitsüberwachung*
+
+#### Intelligenztests und Flynn-Effekt
+
+*scinexx* · [Original](https://www.scinexx.de/news/psychologie/werden-menschen-von-generation-zu-generation-klueger-oder-nicht/)
+
+`Psychologie & Neurowissenschaft` **Die Intelligenztests zeigten einen Anstieg der Leistungen über Generationen, während bestimmte Fähigkeiten unterschiedlich beeinflusst wurden.**
+
+Eine Metaanalyse von mehr als 2,5 Millionen Menschen zeigte, dass mathematisches Wissen und Wortwissen zuwuchsen, während rasche Reaktionen abnahmen. Die Studie wurde von der Universität Wien durchgeführt und untersuchte zehn Fähigkeitsbereiche. Ob die Zuwächse über die geistigen Fähigkeiten aussagen, bleibt unklar.
+
+> **Merke:** Mathematisches Wissen stieg um 9,3 IQ-Punkte pro Jahrzehnt
+
+> **Merke:** Rasche Reaktionen sanken um 4,3 IQ-Punkte pro Jahrzehnt
+
+*Flynn-Effekt · Intelligenztests · Metaanalyse · Fähigkeitenentwicklung · Generationenvergleich*
+
+#### Plasmaknoten kollidieren im Jet eines Schwarzen Lochs
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/plasmaknoten-kollidieren-im-jet-eines-supermassereichen-schwarzen-lochs/)
+
+`Astronomie & Raumfahrt` **Forscher beobachteten den Zusammenstoß von Plasmaknoten in einem Schwarzen Loch-Jet und analysierten die Helligkeitsänderungen.**
+
+Wissenschaftler aus verschiedenen Ländern nutzten Radioteleskope, um den Zusammenstoß von Plasmaknoten in einem Schwarzen Loch-Jet zu beobachten. Die Beobachtungen deuten darauf hin, dass die Stoßwelle das Magnetfeld zusammendrückte und ordnete. Die Ergebnisse helfen, das Verständnis von hochenergetischer Strahlung in aktiven Galaxien zu erweitern.
+
+*Plasmaknoten · Schwarzes Loch · Radioastronomie · Jet · Kollision*
+
+#### KI-Unterstützung in kosmologischen Studien
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/multi-agenten-ki-hilft-die-verteilung-der-materie-im-universum-besser-zu-verstehen/)
+
+`Künstliche Intelligenz` **CMBagent, ein KI-Agent, verbesserte die Verteilung der Materie im Universum.**
+
+Das Team arbeitete mit CMBagent zusammen, um die Verteilung der Materie im Universum zu verbessern. CMBagent, ein KI-Agent, kombinierte mehrere kleinere neuronale Netze und erreichte den ersten Platz bei der Wettbewerbsprüfung. Die Forscher fanden, dass häufigere Interaktionen mit der KI zu besseren Ergebnissen führten. Das KI-System zeigte sich besonders gut bei bekannter Eingabe, aber weniger zuverlässig bei neuen Parametern. Diese Ergebnisse deuten auf die Zukunft von KI in wissenschaftlichen Forschungen hin.
+
+> **Merke:** CMBagent erreichte den ersten Platz bei der Wettbewerbsprüfung
+
+*Künstliche Intelligenz · kosmologische Forschung · Materieverteilung · neuronale Netze · Wettbewerb*
+
 ### Montag, 14. Dezember 2026
+
+#### OpenAI verfehlt Quartalsziele
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Update-kompakt-GPT-6-3-Astra-Nano-Banana-3-Claude-Duet-Telekom-11557891.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **OpenAI hat im November fast alle Quartalsziele verfehlt, da GPT-6.2 Astra den Start nicht so gut wie erwartet hat.**
+
+OpenAI hat im November 2026 fast alle Quartalsziele verfehlt, insbesondere im Bereich Firmenkunden. Das Hauptproblem war der schwache Start von GPT-6.2 Astra, das Modell, das für große Kunden wie GitHub und Jane Street weniger attraktiv war als der Vorgänger. OpenAI plant weiterhin den Börsengang für die erste Jahreshälfte 2027, um frisches Kapital zu erhalten, unter anderem für Verträge über Rechenleistung.
+
+> **Merke:** OpenAI verfehlt fast alle Quartalsziele
+
+> **Merke:** GPT-6.2 Astra hat schwache Startleistungen
+
+*OpenAI · GPT-6.2 Astra · Künstliche Intelligenz · Börsengang · Firmenkunden*
+
+#### El Niño und seine Auswirkungen auf Fische und Meerestiere
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/el-nino-gefahr-fuer-voegel-meeressaeuger-und-korallen-100.html)
+
+`Ökologie & Artenvielfalt` **El Niño führt zu einer Verschiebung der Fischbestände und einem Nahrungsmangel, was zu einem Rückgang der Fangmengen und Todesfällen bei Seelöwen und Seevögeln führt.**
+
+El Niño verändert das Strömungssystem vor der peruanischen Küste, was zu einem Nährstoffmangel und einem Rückgang der Fischbestände führt. Dies hat negative Auswirkungen auf die Fangmengen und die Lebensweise von Seelöwen und Seevögeln. Die peruanischen Fischereien haben um mehr als 70% an Fangmengen zurückgegangen, während die Seelöwenpopulation um ein Achtel verringert wurde. Diese Veränderungen sind Teil einer globalen Trend, die auch in anderen Regionen wie Kalifornien beobachtet wird. Die Studien wurden von Experten wie Renato Salvatteci und Thomas Schröder durchgeführt. Die Auswirkungen sind komplex und beeinträchtigen nicht nur die Fischerei, sondern auch die Lebensweise von Seelöwen und Seevögeln.
+
+*El Niño · Fischerei · Seelöwen · Seevögel · Nährstoffmangel*
+
+#### El Niño und seine Auswirkungen auf Korallen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/el-nino-gefahr-fuer-voegel-meeressaeuger-und-korallen-100.html)
+
+`Ökologie & Artenvielfalt` **El Niño führt zu einer Korallenbleiche, die zu einer globalen und langanhaltenden Korallenmortalität führt, da die Korallen nicht mehr wachsen können und sich gegen Konkurrenten wehren.**
+
+El Niño verursacht extrem hohe Wassertemperaturen, die zu einer Korallenbleiche führen. Diese Bleiche wird global und langanhaltend sein, da die Wassertemperaturen extrem hoch sind. Die Korallen können nicht mehr wachsen und sich gegen Konkurrenten wehren. Dies führt zu einer Massenmortalität und einem Abbau der Skelettstrukturen. Die Auswirkungen sind schwerwiegend, da Korallenriffe wichtige Ökosysteme sind, die indirekt auch uns in Mitteleuropa nützlich sind. Experten wie Christian Wild von der Universität Bremen haben diese Prognosen getroffen.
+
+*El Niño · Korallenbleiche · Korallenmortalität · Wassertemperaturen*
+
+#### PFAS: Ewigkeitschemikalien in der Industrie und Umwelt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pfas-das-problem-mit-den-ewigkeitschemikalien-100.html)
+
+`Chemie & Materialien` **PFAS sind extrem langlebig und schädigen langfristig die Gesundheit.**
+
+PFAS, oder poly- und parfluorierte Alkylsubstanzen, sind synthetische Chemikalien, die in vielen Produkten wie Pfannenbeschichtungen, Medizin- und Industrieanwendungen, Outdoor-Kleidung und Feuerlöschschäumen verwendet werden. Sie sind extrem langlebig und können in der Umwelt und im menschlichen Körper angesammelt werden, was zu gesundheitlichen Problemen führen kann. Die EU hat beschlossen, PFAS-haltige Löschschäume ab 2030 zu verbieten, um die Umwelt und Gesundheit zu schützen. TFA, eine spezielle PFAS-Substanz, ist besonders problematisch, da sie in der Umwelt verbreitet wird und Schäden an der Leber und Fruchtbarkeit verursachen kann.
+
+> **Merke:** PFAS sind in vielen täglichen Produkten enthalten.
+
+> **Merke:** TFA kann die Leber und Fruchtbarkeit schädigen.
+
+*PFAS · Ewigkeitschemikalien · Umweltbelastung · Gesundheitsschäden*
+
+#### Alternativen zu PFAS in Feuerlöschschäumen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pfas-das-problem-mit-den-ewigkeitschemikalien-100.html)
+
+`Chemie & Materialien` **PFAS-freie Löschmittel sind möglich, aber die Technik muss angepasst werden.**
+
+Die EU hat beschlossen, PFAS-haltige Löschschäume ab 2030 zu verbieten, um die Umwelt und Gesundheit zu schützen. PFAS sind in Feuerlöschschäumen, insbesondere in Tenside, enthalten und können in den Erdboden und das Grundwasser gelangen. Alternativen zu PFAS, wie alkoholbeständige Schaummittel oder Zuckerzusätze, sind möglich, aber die bisherigen Techniken zur Zumischung von Löschmitteln müssen angepasst werden, um sie effektiv zu verwenden. Dies erfordert die Entwicklung neuer Technologien, um die Schäume in der richtigen Konzentration zu verabreichen.
+
+> **Merke:** PFAS sind in Feuerlöschschäumen enthalten.
+
+> **Merke:** Neue Technologien sind erforderlich, um PFAS-freie Löschmittel effektiv zu verwenden.
+
+*PFAS · Feuerlöschschäume · Alternativen · Technologie*
+
+#### Trifluoressichsäure (TFA) – eine besondere PFAS-Substanz
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pfas-das-problem-mit-den-ewigkeitschemikalien-100.html)
+
+`Chemie & Materialien` **TFA ist eine besonders problematische PFAS-Substanz, die in der Umwelt verbreitet wird.**
+
+Trifluoressichsäure (TFA) ist eine besonders problematische PFAS-Substanz, die in der Umwelt verbreitet wird. Sie wird in Chemiebetrieben als Lösungsmittel oder Reagenz verwendet und landet in Flüssen, wo sie von Pflanzen aufgenommen und ins Grundwasser gelangen kann. TFA kann die Leber schädigen und ist reproduktionstoxisch, was bedeutet, dass es das Kind im Mutterleib schädigen und die Fruchtbarkeit beeinträchtigen kann. Die Konzentrationen von TFA im Niederschlag und den Oberflächengewässern haben sich in den letzten 25 Jahren vervielfacht, was zu besorgniserregenden Umweltproblemen führt.
+
+> **Merke:** TFA kann die Leber und Fruchtbarkeit schädigen.
+
+> **Merke:** Die Konzentrationen von TFA haben sich vervielfacht.
+
+*TFA · PFAS · Umweltbelastung · Gesundheitsschäden*
+
+#### PFAS: Das Problem mit den Ewigkeitschemikalien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pfas-das-problem-mit-den-ewigkeitschemikalien-100.html)
+
+`Chemie & Materialien` **PFAS sind langlebige Stoffe, die in Kältemitteln verwendet wurden, und haben toxikologische Auswirkungen.**
+
+PFAS (Per- und Polyfluoroalkylierte Säuren) sind langlebige Stoffe, die in Kältemitteln auf Olifinbasis verwendet wurden. Die wissenschaftliche Gemeinschaft hat damals in Kauf genommen, dass diese Stoffe in der Atmosphäre langlebig sind, im Wasserkreislauf hochmobil und toxikologische Daten fehlen. Diese Stoffe haben toxikologische Auswirkungen, insbesondere reproduktionstoxische Wirkungen. Die Forschung wird weiterhin die Auswirkungen dieser Stoffe untersuchen, um Maßnahmen zu ergreifen, um die Umwelt und die Gesundheit zu schützen. Die Studie wurde von der wissenschaftlichen Gemeinschaft durchgeführt, und die Methode basiert auf der Analyse von Daten und Forschungsberichten. Es ist wichtig, die Auswirkungen dieser Stoffe zu verstehen, um Maßnahmen zu ergreifen, um die Umwelt und die Gesundheit zu schützen.
+
+*PFAS · Kältemittel · Toxikologie · Umweltprobleme · Wasser*
+
+#### Datensicherheit von Reisepassdaten hochrangiger Politiker
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/gravierende-sicherheitsluecken-reisepaesse-von-spitzenpolitikern-gehackt-100.html)
+
+`Technik & Informatik` **IT-Sicherheitslücken ermöglichten den Zugriff auf Reisepassdaten und Kontaktadressen von Politikern und Touristen.**
+
+Ein IT-Sicherheitsforscher, Ethan Zwerr, entdeckte und publizierte lückenreiche Reisepass- und Visa-Systeme in mehreren Staaten, darunter Deutschland, Frankreich und Nigeria. Diese Lücken ermöglichten den Zugriff auf sensiblen Daten, einschließlich Passnummern, Geburtsdaten und Reisedaten. Die betroffenen Staaten haben die Lücken angeblich geschlossen, aber es gibt Befürchtungen, dass Daten zuvor manipuliert oder gestohlen wurden. Die Geschichte unterstreicht die Notwendigkeit ständiger IT-Sicherheitsüberprüfungen und -aktualisierungen, insbesondere in Staaten mit weniger ausgereiften IT-Strukturen.
+
+*IT-Sicherheit · Datensicherheit · Visa-Systeme · Reisepassdaten · Politiker*
+
+#### Haushaltsperre in Sachsen-Anhalt und ihre Auswirkungen auf die Bildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/haushaltssperre-sachsen-anhalt-wird-der-lehrkraeftemangel-verschaerft-100.html)
+
+`Gesellschaft & Politik` **Die Haushaltsperre in Sachsen-Anhalt beeinträchtigt die Lehrkräfte und die Ausbildung von Lehrkräften.**
+
+Die neue AfD-Regierung in Sachsen-Anhalt hat eine Haushaltsperre verhängt, die Lehrkräfte und die Ausbildung von Lehrkräften betroffen ist. Dies führt zu Unsicherheiten und potenziellen Ausfällen im Unterricht. Die Gewerkschaft GEW spricht von einer Bankrott-Erklärung. Die Haushaltsperre ist ein Thema der Opposition und der Bundesweite Social Democratic Party (SWP). Die Auswirkungen auf Startchancenschulen und das Förderprogramm vom Bund sind ebenfalls unklar. Die CDU-Fraktion kritisiert die Haushaltsperre als reine Showgeschichte. Die AfD-Regierung hat erste Ausnahmen angekündigt, um das Augenmaß zu wahren.
+
+*Haushaltsperre · Lehrkräfte · AfD-Regierung · Sachsen-Anhalt · Unterrichtsausfall*
+
+#### El Nino und seine Auswirkungen auf die Meereswelt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Ökologie & Artenvielfalt` **Ozean-Temperaturen sind höher als je zuvor, was zu Verschwinden von Fischschwärmen führt.**
+
+Das Wetterphänomen El Nino, das in diesem Jahr besonders stark ist, verursacht ungewöhnlich hohe Ozean-Temperaturen. Diese Temperaturen führen zu einer Verschwindung von Fischschwärmen, was Nahrung für Vögel und Meeressäuger auf den Küsten bedroht. Die Forschung wird die Auswirkungen auf die Meereswelt untersuchen, um Maßnahmen zur Unterstützung der Biodiversität zu entwickeln. Die Studien werden von der Deutschen Forschungsgemeinschaft (DFG) und anderen wissenschaftlichen Institutionen durchgeführt. Die Ergebnisse sind relevant, da sie die Zukunft der Meereswelt und der von ihr abhängigen Lebensformen beeinflussen können.
+
+*El Nino · Fischschwärme · Meeresökologie*
+
+#### PFAS und ihre Auswirkungen auf die Umwelt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Chemie & Materialien` **PFAS sind langlebige Chemikalien, die in vielen Produkten verwendet werden und im menschlichen Körper anreichern.**
+
+Poly- und parfluorierte Alkylsubstanzen (PFAS) sind Chemikalien, die extrem stabil sind und sich in der Umwelt nur langsam abbauen. Sie werden in vielen Produkten verwendet, wie Feuerlöschschäumen, Outdoor-Kleidung und Teller. PFAS sind langlebig und reichen sich im menschlichen Körper an. Sie können die Gesundheit schädigen, da sie krebserregend und beeinträchtigen die Funktion der Schilddrüse, der Leber, der Niere und des Immunsystems. Alternativen zu PFAS werden untersucht, um ihre Verwendung zu reduzieren. Die Forschung wird von der Europäischen Union und anderen wissenschaftlichen Institutionen durchgeführt. Die Ergebnisse sind relevant, da sie die Zukunft der Umwelt und der Gesundheit beeinflussen können.
+
+*PFAS · Umwelt · Gesundheit*
+
+#### PFAS-haltige Löschschäume: Verbot und Alternativen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Chemie & Materialien` **PFAS-haltige Löschschäume werden ab 2030 in der EU verboten, Alternativen sind verfügbar.**
+
+PFAS-haltige Löschschäume, die Umwelt und Gesundheit schädigen können, werden ab Oktober 2025 in der EU verboten. Alternativen wie alkoholbeständige Schaummittel und einfache Haushaltszucker sind verfügbar. Die Umstellung auf neue Zumbischungen ist notwendig, da bisherige Zumbischanlagen nicht für PFAS-freie Lösungsmittel geeignet sind. Forscher untersuchen und entwickeln geeignete Lösungen, um den Übergang zu erleichtern.
+
+> **Merke:** PFAS-haltige Löschschäume werden ab 2030 in der EU verboten.
+
+*PFAS · Löschmittel · Alternativen · Zumbischung*
+
+#### Trifluoressichsäure (TFA): Eine neue Umweltproblematik
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Chemie & Materialien` **TFA, eine besonders problematische PFAS-Substanz, erhöht sich in der Umwelt.**
+
+Trifluoressichsäure (TFA) ist eine besonders problematische PFAS-Substanz, die in der Umwelt zunehmend gefunden wird. TFA entsteht aus Vorläufersubstanzen und wird auch durch Abwasser in Flüsse freigesetzt. TFA ist wasserlöslich und verbreitet sich überall, einschließlich Trinkwasser. TFA kann die Leber schädigen und Reproduktionstoxisch sein. Forscher warnen vor der zunehmenden Präsenz von TFA in der Umwelt, was möglicherweise zu gesundheitlichen Problemen führen kann.
+
+> **Merke:** TFA ist Reproduktionstoxisch-Kategorie 1b, was bedeutet, dass sie das Kind im Mutterleib schädigen und die Fruchtbarkeit beeinträchtigen kann.
+
+*TFA · PFAS · Umweltproblematik · Toxikologie*
+
+#### El Nino: Folgen für die Meereswelt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Ökologie & Artenvielfalt` **El Nino hat negative Auswirkungen auf Fische und andere Meerestiere in Peru und anderen Regionen.**
+
+Der aktuelle El Nino hat negative Auswirkungen auf Fische und andere Meerestiere in Peru und anderen Regionen. Das Produktivitätsgebiet vor der peruanischen Küste, das normalerweise von kaltem, nährstoffreichen Wasser durchdrungen wird, wird durch das Umwenden des Strömungssystems beeinträchtigt. Das führt zu einem Mangel an Nahrung für Fische, was zu einem Rückgang der Fangmengen und Folgen für die Nahrungskette, einschließlich Seelöwen und Seevögel. Ähnliche Effekte werden auch in anderen Regionen beobachtet. Die Umweltorganisationen warnen vor der Verheerenden Auswirkung des El Ninos auf das Meeresleben.
+
+> **Merke:** Die Fangmengen von Sardellen in Peru sind um über 70% zurückgegangen, was eine Katastrophe für die Fischerei und die Nahrungskette darstellt.
+
+*El Nino · Fischerei · Umwelt · Nahrungskette*
+
+#### El Nino und seine Auswirkungen auf Meeresökosysteme
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-14-12-2026-datenhack-pfas-el-nino-folgen-fuer-die-meereswelt-100.html)
+
+`Ökologie & Artenvielfalt` **El Nino führt zu extrem hohen Meerestemperaturen, was zu Korallenbleiche und Massensterben von Meereslebewesen führt.**
+
+Der Wissenschaftler Renato Savatecchi berichtet über die Auswirkungen des El Nino auf Meeresökosysteme. Es wurde festgestellt, dass extrem hohe Meerestemperaturen durch den El Nino zu Korallenbleiche und Massensterben von Meereslebewesen führen. Diese Phänomene wurden an den Küsten von Peru und in den tropischen Pazifik beobachtet. Die Korallenforscher erwarten, dass die Wassertemperaturen in den kommenden Monaten drastisch ansteigen und zu einer globalen Korallenbleiche führen werden. Dies hat weitreichende Folgen für die Ökosysteme und die Biodiversität, da Korallenriffe als wertvolles Ökosystem mit hoher Artenvielfalt und wichtigen Funktionen dienen. Die Forschung wird weiterhin die Auswirkungen des El Nino auf Meeresökosysteme untersuchen, um Maßnahmen zur Schonung und Wiederherstellung dieser Ökosysteme zu entwickeln.
+
+*El Nino · Korallenbleiche · Meeresökosysteme*
+
+#### KI-Chatverläufe als wertvolle Daten
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html)
+
+`Künstliche Intelligenz` **KI-Chatverläufe enthalten personenbezogene Informationen, die wertvoll für Profilanalysen sind.**
+
+Forschungsstudien zeigten, dass KI-Chatverläufe personenbezogene Daten enthalten, die für präzise Profilanalysen nutzbar sind. Die Max-Planck-Institut für Sicherheit und Privatsphäre untersuchte, welche Daten ChatGPT von OpenAI über die einzelnen Nutzer in einem virtuellen Gedächtnis speichert. 28 Prozent der ausgewerteten Einträge enthielten personenbezogene Daten, sieben Prozent waren besonders schützenswert.
+
+> **Merke:** 28 Prozent der Chatverläufe enthielten personenbezogene Daten
+
+> **Merke:** Sieben Prozent der Daten waren besonders schützenswert
+
+*Künstliche Intelligenz · Datenschutz · Profiling · Chatbots · Personenbezogene Daten*
 
 #### Heizungsluft und Erkältungserkrankungen
 
@@ -3568,6 +4226,18 @@ Eine Studie des Max-Planck-Instituts für Psychiatrie in München hat herausgefu
 
 *Psychosen · Früherkennung · Entzündungsmarker*
 
+#### Erwerbstätige Frauen in der Lebensmitte stärker belastet als Männer
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/video/video-1689712.html)
+
+`Medizin & Gesundheit` **Erwerbstätige Frauen in der Lebensmitte sind stärker belastet als Männer, laut TK-Gesundheitsreport.**
+
+Ein TK-Gesundheitsreport zeigte, dass erwerbtätige Frauen in der Lebensmitte stärker belastet sind als Männer. Die Studie basiert auf Daten von 2026 und untersucht die Gesundheitslage von Erwerbstätigen. Es wird nicht näher erläutert, wie die Befunde erfasst wurden, aber es wird betont, dass die Ergebnisse relevant sind, um Maßnahmen zur Verbesserung der Gesundheit von Erwerbstätigen zu ergreifen. Die Studie hat einige Einschränkungen, da sie sich auf eine bestimmte Altersgruppe konzentriert.
+
+> **Merke:** Erwerbstätige Frauen in der Lebensmitte sind stärker belastet als Männer
+
+*Gesundheitsreport · Erwerbstätige · Frauen · Männer · Lebensmitte*
+
 ### Dienstag, 24. November 2026
 
 #### BP Colombo erreicht Zielplaneten
@@ -6304,6 +6974,26 @@ Ein internationales Forschungsteam hat untersucht, ob man durch Analyse der Spra
 
 *Sprache · Alter · Kognition · Biomarker · Alzheimer*
 
+#### Frühe Erkennung von Osteoporose durch Software
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/october-2026/early-detection-of-osteoporosis-automatically-and-reliably.html)
+
+`Medizin & Gesundheit` **Software nutzt bestehende CT-Scans, um Osteoporose frühzeitig zu erkennen.**
+
+Fraunhofer-Institut für Computergrafikforschung IGD entwickelt Software, die Osteoporose anhand bestehender CT-Scans von Körperteilen wie Herz- oder Lungen-CT-Scans früher erkennen kann. Die Methode basiert auf neuronalen Netzen und bildgebenden Verfahren. Dies reduziert die Strahlungsbelastung der Patienten und spart Zeit für Ärzte. Das Ziel ist, die Software in einem bis zwei Jahren zu vermarkten.
+
+*Osteoporose · Früherkennung · CT-Scans · Software · Bildverarbeitung · Künstliche Intelligenz*
+
+#### Innovative Wundverbande mit antimikrobiellen Eigenschaften
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/october-2026/innovative-dressings-help-wounds-heal-faster.html)
+
+`Medizin & Gesundheit` **Fraunhofer IKTS entwickelt neue Wundverbande mit antimikrobiellen Eigenschaften, um Antibiotikaresistenzen zu bekämpfen.**
+
+Fraunhofer IKTS in Dresden entwickelt spezielle Wundverbande, die antimikrobielle Eigenschaften aufweisen und helfen, Wunden schneller zu heilen. Die Verbande enthalten aktive Inhaltsstoffe wie Bakteriophagen, Wundheilungsproteine und antiseptische Nanomaterialien. Die Verbande werden durch Elektrospinnung hergestellt, was es ermöglicht, eine Vielzahl von Stoffen in eine ähnliche Textur zu integrieren. Die neuen Verbande könnten auch in Lebensmittelverpackungen eingesetzt werden, um Pathogene abzuschirmen.
+
+*Wundheilung · Antibiotikaresistenzen · Elektrospinnung · Bakteriophagen · Nanomaterialien*
+
 ## September 2026
 
 ### Mittwoch, 30. September 2026
@@ -6543,6 +7233,18 @@ Ein Forschungsteam untersuchte, wie Kondensstreifen in der Luftfahrt reduziert w
 > **Merke:** Angepasste Triebwerksmodi und nachhaltige Treibstoffe können klimaschädliche Kondensstreifen verringern.
 
 *Kondensstreifen · Magerverbrennung · Nachhaltigkeit · Luftfahrt*
+
+### Montag, 21. September 2026
+
+#### Fraunhofer Venture und AHEAD: Förderung von Technologiestartups
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/fraunhofer-at-bits-and-pretzels-2026.html)
+
+`Technik & Informatik` **Fraunhofer Venture und AHEAD unterstützen die Umsetzung von Forschungsergebnissen in wirtschaftlich viable Startups.**
+
+Fraunhofer Venture und AHEAD, der Technologie-Startups-Incubator des Fraunhofer-Instituts, helfen Forschungsergebnissen, schneller auf den Markt zu gelangen, indem sie spin-offs und Partnerschaften mit Startups fördern. Sie organisieren Veranstaltungen wie Bits & Pretzels 2026, um Netzwerke zu bilden und Innovationen zu fördern. Die Initiativen konzentrieren sich auf die Unterstützung von Startups in Bereichen wie Cyber-Sicherheit, Bauingenieurwesen, Tunnelbau und Materialien.
+
+*Fraunhofer Venture · Technologiestartups · Spin-offs · Innovation*
 
 ### Freitag, 18. September 2026
 
