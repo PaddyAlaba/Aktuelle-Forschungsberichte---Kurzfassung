@@ -1,16 +1,19 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 834 Themen · Stand 15.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 858 Themen · Stand 16.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Kinder und Jugendliche können weiterhin über das feste jährliche Budget hinaus behandelt werden. *(15.12.2026)*
 - BCI können die Beweglichkeit von Schlaganfallbetroffenen verbessern. *(15.12.2026)*
 - Statine reduzieren nicht nur Cholesterin, sondern auch Entzündungen. *(15.12.2026)*
 - Patienten mit hohen CRP-Werten profitieren von Statinen, auch wenn ihr Cholesterin normal ist. *(15.12.2026)*
 - Rückgang um 8% *(15.12.2026)*
 - 1,2 Millionen Versuchstiere *(15.12.2026)*
+- Mikronadeln halten Kanäle in der Haut offen *(15.12.2026)*
+- Transport von Molekülen bis 70.000 Dalton *(15.12.2026)*
 - Unfruchtbare Männer haben ein doppelt so hohes Risiko für Hodenkrebs. *(15.12.2026)*
 - Heizungsluft könnte Schleimhäute schwächen *(14.12.2026)*
 - 1.000 Haushalte wurden untersucht *(14.12.2026)*
@@ -90,10 +93,15 @@
 
 ### Biologie & Evolution
 
+- 158 Fußabdrücke *(15.12.2026)*
+- 110 Millionen Jahre alt *(15.12.2026)*
 - Vividavenatrix pandonyx hat kurze Vordergliedmaßen, obwohl es zu den Verwandten der Vögel gehörte. *(15.12.2026)*
 - Arme von Vividavenatrix waren 36,1% der Länge der Beine *(15.12.2026)*
+- 4.729 Mikroben in einer Zelle *(15.12.2026)*
+- 50 Viruspopulationen, 60 Infektionszyklen, 18 Mutationen *(15.12.2026)*
 - 957.000 Mäuse wurden verwendet *(15.12.2026)*
 - 11% Rückgang in der Grundlagenforschung *(15.12.2026)*
+- Das Nervensystem steuert die Haut direkt, und der vollständige Wechsel dauert durchschnittlich 790 Millisekunden. *(15.12.2026)*
 - Algen reagieren auf Licht in einer nichtreziproken Weise *(13.12.2026)*
 - Simulationen bestätigen die Entdeckung *(13.12.2026)*
 - Die Spinne ist 7,9 Millimeter lang (Weibchen) und 5,1 Millimeter (Männchen). *(13.12.2026)*
@@ -169,6 +177,7 @@
 
 ### Klima & Atmosphäre
 
+- Luftströmungen verteilen etwa ein Viertel des Reifenabriebs *(15.12.2026)*
 - Stadtböden speichern 34-49% der tagsüber aufgenommenen Strahlungsenergie im Sommer *(13.12.2026)*
 - 70% der Fläche in Torre Spaccata bebaut *(12.12.2026)*
 - 912 Nebeltage in Acquapendente *(12.12.2026)*
@@ -228,6 +237,10 @@
 
 ### Astronomie & Raumfahrt
 
+- 100 Millionen Euro für Raumfahrtentwicklung *(16.12.2026)*
+- 10 Milliarden Euro Investition *(16.12.2026)*
+- MMX ist die größte und anspruchsvollste interplanetare Raumsonde der JAXA *(16.12.2026)*
+- Phobos und Deimos sind winzige, dunkle Monde des Mars *(16.12.2026)*
 - 210 Billionen Sonnenmassen *(15.12.2026)*
 - 2,2 Milliarden Jahre alt *(15.12.2026)*
 - FAST hat die Zahl der bekannten Pulsare um 30% erhöht. *(15.12.2026)*
@@ -265,6 +278,8 @@
 
 ### Physik
 
+- Atomuhren messen die Effekte nicht *(15.12.2026)*
+- Effekte sind um viele Größenordnungen unter den Messfähigkeiten *(15.12.2026)*
 - Spinglas entsteht ohne störungsfreies Kristallgitter *(8.12.2026)*
 - Regionale Quantennetze in Bayern, Berlin und Thüringen wurden zu einem abhörsicheren Verbund gekoppelt. *(28.10.2026)*
 - Die Schaltsekunde soll abgeschafft werden. *(15.10.2026)*
@@ -274,6 +289,8 @@
 
 ### Chemie & Materialien
 
+- Gallium nimmt Edelmetalle auf *(15.12.2026)*
+- 95% des eingesetzten Goldes zurückgewonnen *(15.12.2026)*
 - PFAS sind in vielen täglichen Produkten enthalten. *(14.12.2026)*
 - TFA kann die Leber und Fruchtbarkeit schädigen. *(14.12.2026)*
 - PFAS sind in Feuerlöschschäumen enthalten. *(14.12.2026)*
@@ -292,6 +309,8 @@
 - Solid-state Chlorierung *(2.11.2026)*
 - Elektrochemische Prozesse *(2.11.2026)*
 - Chemie-Nobelpreis 2026 für die asymmetrische Katalyse – spiegelbildliche Moleküle für die Medizin. *(7.10.2026)*
+- ASPA-Workflow *(1.9.2026)*
+- EU-gefördert *(1.9.2026)*
 - Regentropfen können sich stark elektrisch aufladen und so Korrosion fördern. *(27.8.2026)*
 - Phosphor lässt sich effizient aus Klärschlamm zurückgewinnen. *(2.7.2026)*
 - Gallium für Chips und Smartphones kommt größtenteils aus China. *(30.6.2026)*
@@ -300,6 +319,8 @@
 
 ### Energie
 
+- Der Wesir wechselt mit jedem Zug die Farbe des Feldes *(16.12.2026)*
+- Nach 63 Zügen landet der Wesir auf einem dunklen Feld *(16.12.2026)*
 - Schnelles Messen in 162 Sekunden *(12.12.2026)*
 - Fehler unter 3 Prozentpunkten *(12.12.2026)*
 - 34 Millionen Tonnen Wasserstoff könnten in Lotringen vorhanden sein, was ein Drittel des globalen Jahresbedarfs darstellt. *(7.12.2026)*
@@ -323,6 +344,9 @@
 
 ### Technik & Informatik
 
+- Open Source, AGPL-3.0 plus Commons Clause *(15.12.2026)*
+- Der Algorithmus Meridian ermöglicht eine Positionierung von etwa 2,5 Metern Genauigkeit. *(14.12.2026)*
+- Der Ansatz funktioniert auch in unstrukturierten, unerschlossenen Umgebungen. *(14.12.2026)*
 - Die letzte Binärziffer wechselt bei jedem Schritt. *(13.12.2026)*
 - Die Folge minimiert die Diskrepanz. *(13.12.2026)*
 - 68 Nanosekunden *(13.12.2026)*
@@ -344,6 +368,8 @@
 - Materialien leiten besser an der Oberfläche als im Inneren *(26.11.2026)*
 - Kupfer wird bei sehr feinen Leiterbahnen abgebremst *(26.11.2026)*
 - Nanoleitungen aus Niobphosphid leiten im Vergleich zu Kupfer besser, je schmaler sie sind. *(26.11.2026)*
+- 27 Schaltsekunden wurden seit 1972 eingesetzt *(23.11.2026)*
+- Die nächste Anpassung ist um 3000 notwendig *(23.11.2026)*
 - Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge. *(13.11.2026)*
 - Die Simulation wurde so gestaltet, dass sie dem realen Verhalten der Maschine sehr nahekommt. *(12.11.2026)*
 - Luftschiff kostet 50.000 Dollar, kann wochenlang in der Luft bleiben. *(11.11.2026)*
@@ -363,6 +389,7 @@
 
 ### Künstliche Intelligenz
 
+- Keine eindeutig belegten Aussagen *(16.12.2026)*
 - Modell trainiert mit physikalischen Daten und Messdaten *(15.12.2026)*
 - Radlader kann auf zwei Rädern fahren und über unwegsames Gelände *(15.12.2026)*
 - KI hat neue Himmelskörper im Sonnensystem entdeckt *(15.12.2026)*
@@ -387,6 +414,8 @@
 - Beweis nicht vollständig nachvollziehbar *(2.12.2026)*
 - AI-Methoden verbessern Krisenplanung und -analyse. *(1.12.2026)*
 - FoodTrue hat einen Elektrodenschip in einem Menschen eingesetzt, um die Wahrnehmung von Berührung in der Hand zu ermöglichen. *(26.11.2026)*
+- Anthropic-Chef Dario Amodei *(23.11.2026)*
+- 250.000 Seiten Beweis *(23.11.2026)*
 - KI-Systeme haben keine Körpersprache *(6.11.2026)*
 - Muster in Sprachmodellen nicht durch Trainingsdaten abgebildet *(6.11.2026)*
 - AI-System identifiziert gefährliche Gebiete *(2.11.2026)*
@@ -424,6 +453,7 @@
 
 ### Archäologie & Anthropologie
 
+- Fast 200 Schwerter mit der Signatur 'VLFBERHT' wurden gefunden. *(16.12.2026)*
 - 25 Zähne aus fünf Gruppen untersucht *(15.12.2026)*
 - Australopithecus anamensis aß tropische Gräser *(15.12.2026)*
 - Paranthropus boisei aß C4-basierte Nahrung *(15.12.2026)*
@@ -510,7 +540,131 @@
 
 ## Dezember 2026
 
+### Mittwoch, 16. Dezember 2026
+
+#### Europas eigenständige Raumfahrt
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/esa-will-eigenstaendig-ins-all-fliegen/2359145)
+
+`Astronomie & Raumfahrt` **Europa plant, eigenständig Astronauten ins All zu schicken.**
+
+Die Europäische Raumfahrtbehörde (ESA) hat beschlossen, 100 Millionen Euro für die Entwicklung eines Transportsystems für Astronauten zu investieren. Dies soll unabhängige Raumfahrt ermöglichen, insbesondere im Hinblick auf angespannte geopolitische Beziehungen. Das Vorhaben soll etwa zehn Milliarden Euro auf zehn Jahre kosten und im Jahr 2036 umsetzt werden. Die ESA will zwei Optionen prüfen: Entweder mietet man sich bei einer kommerziellen Station ein oder man baut eine eigene Station im erdnahen Bereich.
+
+> **Merke:** 100 Millionen Euro für Raumfahrtentwicklung
+
+> **Merke:** 10 Milliarden Euro Investition
+
+*Raumfahrt · Europa · Astronauten · Unabhängigkeit · Technologie*
+
+#### Ulfberht-Schwerter: Archäologische Funde und ihre Herkunft
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/ulfberht-schwerter-wer-schmiedete-vor-rund-1000-jahren-die-wunderwaffen-a-9b5080a3-776b-4ff3-8da0-96e261995f98#ref=rss)
+
+`Archäologie & Anthropologie` **Archäologen haben herausgefunden, dass fast 200 Schwerter mit der Signatur 'VLFBERHT' in Europa gefunden wurden, die extrem scharf und beliebt bei Wikingern waren.**
+
+Archäologische Forschungen haben gezeigt, dass fast 200 Schwerter mit der Signatur 'VLFBERHT' in Europa gefunden wurden. Diese Waffen waren bekannt für ihre hervorragende Schärfe und wurden sehr beliebt bei Wikingern. Die Herkunft dieser Schwerter bleibt jedoch unklar, da sie in verschiedenen Regionen gefunden wurden. Forscher versuchen, mittels Metallurgie und chemischer Analyse, die Herkunft dieser Wunderwaffen zu ermitteln.
+
+> **Merke:** Fast 200 Schwerter mit der Signatur 'VLFBERHT' wurden gefunden.
+
+*Ulfberht-Schwerter · Archäologie · Wikingertum · Metallurgie*
+
+#### Unlösbares Märchenschach-Rätsel
+
+*Spektrum.de* · [Original](https://www.spektrum.de/raetsel/wie-erreicht-der-wesir-sein-ziel/2340118)
+
+`Energie` **Es wurde gezeigt, dass der Wesir auf einem Märchenschachbrett nicht sein Ziel erreichen kann, da er nach 63 Zügen auf einem dunklen Feld landet, während sein Zielfeld hell ist.**
+
+Eine Studie untersuchte das Problem, ob ein Wesir auf einem Märchenschachbrett sein Ziel erreichen kann, indem er jedes Feld genau einmal betritt. Es wurde festgestellt, dass der Wesir, der zu Beginn auf einem hellen Feld steht, nach 63 Zügen auf einem dunklen Feld landet, was das Problem unlösbar macht. Die Forschung wurde durch die Spektrum.de publiziert und verwendet kombinatorische Mathematik, um die Lösbarkeit des Problems zu analysieren.
+
+> **Merke:** Der Wesir wechselt mit jedem Zug die Farbe des Feldes
+
+> **Merke:** Nach 63 Zügen landet der Wesir auf einem dunklen Feld
+
+*Märchenschach · Wesir · Rätsel · Mathematik*
+
+#### MMX-Raumsonde startet Mission zur Erkundung der Marsmonde Phobos und Deimos
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/raumsonde-mmx-ist-auf-dem-weg-zu-den-marsmonden/2357022)
+
+`Astronomie & Raumfahrt` **Die Raumsonde MMX wird Phobos und Deimos erkunden, um wertvolle Informationen über die Entstehung des Mars zu sammeln.**
+
+Die Raumsonde MMX, eine Mission der japanischen Weltraumbehörde JAXA, startete am 20. Oktober 2026. Ihr Ziel sind die Marsmonde Phobos und Deimos, um ihre Oberflächen und Strukturen zu untersuchen. Die Sonde wird Proben von Phobos sammeln und eine kurze Landung auf Deimos planen. Diese Mission könnte wichtige Erkenntnisse über die Entstehung und Entwicklung des Mars liefern.
+
+> **Merke:** MMX ist die größte und anspruchsvollste interplanetare Raumsonde der JAXA
+
+> **Merke:** Phobos und Deimos sind winzige, dunkle Monde des Mars
+
+*MMX · Phobos · Deimos · Marsmonde · Raumsonde*
+
+#### KI in der Arztpraxis
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-in-der-Arztpraxis-Der-Patient-hat-keine-Chance-mehr-Nein-zu-sagen-11562130.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Patienten geben oft zustimmend zu KI-Mitschriften, obwohl sie sich nicht sicher fühlen.**
+
+Die BAG SELBSTHILFE leitet Jana Hassel, die kritisiert, dass Patienten oft nicht den Widerstand zeigen, den sie sich vormachen. Hausärzte wie Stephan Pilsinger berichten, dass sie KI-Mitschriften nutzen und keine Ablehnungen erlebt haben. Hassel mahnt zur Vorsicht, da ein zu starker Druck auf Patienten zu Widerstand führen könnte. Sie fordert mehr Transparenz und Beteiligung der Bevölkerung an der Technologieentwicklung.
+
+> **Merke:** Keine eindeutig belegten Aussagen
+
+*KI in der Medizin · Patientenvertrauen · Digitalisierung der Gesundheitsversorgung*
+
+#### Nachhaltige Ernährung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/podcast/gut-essen-fuers-klima/2358985)
+
+`Landwirtschaft & Ernährung` **Der Podcast 'Foodsteps' beleuchtet nachhaltige Fischfangmethoden und Frauenarbeiter in einer Landbäckerei.**
+
+Der Journalist Sebastian H. Schroeder untersucht in seinem Podcast 'Foodsteps' nachhaltige Ernährungspraktiken. Dabei werden nachhaltige Fischfangmethoden sowie die 4-Tage-Woche in einer Landbäckerei, in der nur Frauen arbeiten, beleuchtet. Das Ziel ist es, eine nachhaltige Ernährung gleichzeitig mit gesundheitlichen und sozialen Aspekten zu verbinden.
+
+*Nachhaltigkeit · Ernährung · Fischfang · Frauenarbeit · Landbäckerei*
+
 ### Dienstag, 15. Dezember 2026
+
+#### Frühwarnsystem für ballistische Raketen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/technik/bundeswehr-fruehwarnsystem-im-all-soll-ballistische-raketen-frueher-erkennen-a-7d6dd83c-6f26-43f4-bdd6-3ece3db4927a#ref=rss)
+
+`Technik & Informatik` **Die Bundeswehr plant ein Frühwarnsystem, das Raketen beim Start im All erkennt.**
+
+Die Bundeswehr plant ein Frühwarnsystem für 2,7 Milliarden Euro, das Raketen beim Start im All erkennt, bevor sie durch Radare am Boden bemerkt werden. Dies soll das nationale Verteidigungssystem verbessern. Die Technologie wird von der Fraunhofer-Institut für Elektromagnetische Feldmechanik (EMI) entwickelt. Das System ist relevant, da es die Reaktionszeit bei ballistischen Angriffen verkürzen kann. Es gibt jedoch Befürchtungen, dass andere wichtige Weltraumprojekte dadurch behindert werden könnten.
+
+*Frühwarnsystem · ballistische Raketen · Bundeswehr · Weltraumtechnik · Fraunhofer EMI*
+
+#### Raubtierfährte in Texas
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/158-fussabdruecke-zeigen-wie-ein-raubsaurier-vor-110-millionen-jahren-ging/)
+
+`Biologie & Evolution` **Wissenschaftler analysieren Fußabdrücke eines Raubsauriers aus dem Jura.**
+
+Wissenschaftler haben 158 Fußabdrücke eines Raubsauriers in Texas untersucht, die aus dem Jura stammen. Die Abdrücke deuten darauf hin, dass das Tier mit unterschiedlich langen Schritten ging und sich in Richtung Südwesten bewegte. Die Fährte wurde mit hochpräzisen Vermessungen und Kartenanalyse untersucht. Die Ergebnisse könnten wertvolle Informationen über das Verhalten und die Bewegung des Raubsauriers liefern, obwohl die genaue Art und das Alter nicht bestimmt werden konnten.
+
+> **Merke:** 158 Fußabdrücke
+
+> **Merke:** 110 Millionen Jahre alt
+
+*Dinosaurier · Raubtier · Fährte · Jura*
+
+#### BetterSPICE: Live-Schaltungs- und Mikrocontroller-Simulation
+
+*heise online Wissen* · [Original](https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **BetterSPICE ermöglicht die live-Simulation von Schaltungen und Mikrocontroller-Code in einem Schaltungseditor.**
+
+BetterSPICE ist ein Schaltungseditor, der Schaltungen live simuliert und Mikrocontroller-Code direkt in der Simulation ausführt. Entwickelt von Arwid Vasilev, unterstützt es SPICE-Analysen und importiert Bauteile aus verschiedenen CAD-Softwaren. Die Web-Version läuft in mehreren Browsern und bietet eine exakte Ergebnisse-Auswertung. Es ist kostenlos verfügbar, aber die Lizenz ist AGPL-3.0 plus Commons Clause.
+
+> **Merke:** Open Source, AGPL-3.0 plus Commons Clause
+
+*BetterSPICE · Schaltungssimulation · Mikrocontroller · SPICE · live-Editor*
+
+#### Wiederherstellung verletzter Wildtiere
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/video/video-1701610.html)
+
+`Biologie & Evolution` **Die Justus-Liebig-Universität in Gießen entwickelt Methoden zur Wiederherstellung verletzter Wildtiere.**
+
+Die Justus-Liebig-Universität in Gießen hat Methoden zur Wiederherstellung verletzter Wildtiere entwickelt. Diese Methode wird an der Universität angewendet, um verletzte Tiere wieder fit zu machen. Das Projekt ist relevant, da der Klimawandel und der Drang von Menschen in die Lebensräume von Wildtiere führen zu häufigeren Verletzungen. Die Forschung ist noch in den Anfängen und weitere Studien sind erforderlich, um die Effektivität der Methoden zu bestätigen.
+
+*Wildtiere · Wiederherstellung · Klimawandel*
 
 #### Kurze Evolution der Vögel
 
@@ -549,6 +703,18 @@ Das Fossil Vividavenatrix pandonyx, ein Raubsaurier, zeigte sehr kurze Arme im V
 > **Merke:** Arme von Vividavenatrix waren 36,1% der Länge der Beine
 
 *Raubsaurier · kurze Arme · Vividavenatrix · Dinosaurier*
+
+#### Dringende Psychotherapie bei Kinder- und Erwachsenen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/gesundheitsreform-wann-psychotherapie-als-dringend-gilt-100.html)
+
+`Medizin & Gesundheit` **Kinder und Erwachsene mit besonderer Dringlichkeit können über das jährliche Budget hinaus behandelt werden.**
+
+Die Finanzkommission Gesundheit hat vorgeschlagen, dass Kinder und Erwachsene mit besonderer Dringlichkeit über das jährliche Budget hinaus behandelt werden können. Diese Kriterien sollen im gemeinsamen Bundesausschuss festgelegt werden. Die Psychologin Hannah Christianzen hat Vorschläge erarbeitet, wie solche Kriterien aussehen könnten. Die Kriterien berücksichtigen nicht nur die Schwere der Erkrankung, sondern auch, was durch Warten entstehen könnte. Die Kriterien werden in den nächsten sechs Monaten festgelegt.
+
+> **Merke:** Kinder und Jugendliche können weiterhin über das feste jährliche Budget hinaus behandelt werden.
+
+*Psychotherapie · Dringlichkeit · Krankenkassen*
 
 #### Fehlende Belege in einer Ökonomen-Studie
 
@@ -591,6 +757,20 @@ Dengue ist eine Viruserkrankung, die von Mücken übertragen wird. Es gibt vier 
 Die Impfung gegen Dengue ist verfügbar, aber die Impfskapsel hat eine hohe Rate von Nebenwirkungen. In Peru wird der Impfstoff in Risikogebieten kostenlos abgegeben. Die Prävention von Dengue umfasst die Bekämpfung erwachsener Mücken durch Insektizide und die Bekämpfung der Mückenpopulation durch Parasiten. Die Wolbachia-Methode, bei der Mücken mit Bakterien infiziert werden, um sie nicht mehr gefährlich zu machen, ist eine vielversprechende, aber noch in der Forschungsphase befindliche Methode. In Peru wird diese Methode in den Nachbarnländern wie Brasilien getestet. In Europa steigen die Temperaturen, was zu einer zunehmenden Gefahr von Dengueausbrüchen führen kann.
 
 *Dengue · Impfung · Mückenbekämpfung · Wolbachia*
+
+#### Kollaps der Wellenfunktion und Schwerkraft
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/selbst-eine-perfekte-uhr-hat-keine-unbegrenzte-genauigkeit/)
+
+`Physik` **Die Kollapsmodelle der Quantenmechanik könnten die Schwerkraft mit der Zeitverlagement verbinden.**
+
+Physiker untersuchen, wie die Schwerkraft die Dauer von Überlagerungen von Atomen beeinflusst. Sie haben zwei Modelle berechnet, in denen die Zeitverlagement durch Schwankungen des Gravitationspotenzials verursacht wird. Die Effekte sind für Atomuhren so klein, dass sie für die Zeitmessung im Alltag irrelevant sind.
+
+> **Merke:** Atomuhren messen die Effekte nicht
+
+> **Merke:** Effekte sind um viele Größenordnungen unter den Messfähigkeiten
+
+*Quantenmechanik · Schwerkraft · Kollaps der Wellenfunktion · Zeitverlagement*
 
 #### KI-Lernmethode balanciert schweres Baufahrzeug
 
@@ -750,6 +930,20 @@ Die Forscher haben festgestellt, dass Entzündungen eine wichtige Rolle bei Herz
 
 *Entzündungen · Herzinfarkte · Schlaganfälle · Statine · C-reaktives Protein*
 
+#### Neues Recyclingverfahren für Edelmetalle
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/neues-recyclingverfahren-gewinnt-gold-aus-elektroschrott-ohne-quecksilber/)
+
+`Chemie & Materialien` **Forscher entwickeln ein neues Recyclingverfahren, das Gallium statt Quecksilber verwendet, um Edelmetalle aus Elektroschrott zu gewinnen.**
+
+Forscher der University of Sydney haben ein neues Recyclingverfahren entwickelt, das Gallium statt Quecksilber verwendet, um Edelmetalle wie Gold, Silber, Platin und Palladium aus Elektroschrott zu gewinnen. Das Verfahren ist weniger giftig und erlaubt die Rückgewinnung von Metallen unter niedrigeren Temperaturen. Die Methode könnte eine nachhaltigere Alternative zu herkömmlichen Verfahren sein und ermöglicht die Verarbeitung von Elektroschrott in Australien.
+
+> **Merke:** Gallium nimmt Edelmetalle auf
+
+> **Merke:** 95% des eingesetzten Goldes zurückgewonnen
+
+*Recycling · Edelmetalle · Gallium · Nachhaltigkeit*
+
 #### Tierversuche in Deutschland sinken
 
 *SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/zahl-der-tierversuche-in-deutschland-gesunken-a-79536231-dd2c-4519-ad3f-61b02ccab0b3#ref=rss)
@@ -764,6 +958,56 @@ Die Anzahl der Tierversuche in Deutschland ist im Jahr 2025 um 8% gesunken, auf 
 
 *Tierversuche · Alternativmethoden · Forschung · Tierrechte*
 
+#### Endosymbionten in einem Wimperntierchen
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/in-einem-seltenen-einzeller-leben-fast-5-000-mikroben/)
+
+`Biologie & Evolution` **Ein Wimperntierchen beherbergt 4.729 Mikroben, darunter Bakterien und Archaeen.**
+
+Eine Forscherteam untersuchte ein Wimperntierchen und fand 3.295 Archaeen und 1.434 Bakterien in einer einzigen Zelle. Die Studie wurde durch das Okinawa Institute of Science and Technology (OIST) durchgeführt. Die Vielfalt der Endosymbionten in einer einzigen Zelle ist ungewöhnlich und könnte die Energiegewinnung des Wimperntierchens unterstützen.
+
+> **Merke:** 4.729 Mikroben in einer Zelle
+
+*Endosymbionten · Wimperntierchen · Archaeen · Bakterien*
+
+#### Luft verteilt mehr Reifenpartikel als angenommen
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/luft-verteilt-mehr-reifenpartikel-als-angenommen/)
+
+`Klima & Atmosphäre` **Luftströmungen verteilen etwa ein Viertel des Reifenabriebs über weite Strecken.**
+
+Forscher haben im Schweizer Raum Reifenpartikel an verschiedenen Standorten gemessen. Sie fanden, dass die Überlandstraße den höchsten Abrieb aufweist, während Luftströmungen etwa ein Viertel des Abriebs über weite Strecken verteilen. Die Studie wurde durch die Eidgenössische Forschungsanstalt für Materialien (EMPA) durchgeführt. Die Ergebnisse haben wichtige Auswirkungen auf die Umweltbelastung und könnten die Berechnungen von Reifenabrieb und Mikroplastik in der Atmosphäre verändern.
+
+> **Merke:** Luftströmungen verteilen etwa ein Viertel des Reifenabriebs
+
+*Reifenabrieb · Luftversorgung · Mikroplastik · Umweltbelastung*
+
+#### Blütenförmige Mikronadeln für effektive Hautversorgung
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/bluetenfoermige-mikronadeln-halten-kanaele-in-der-haut-offen/)
+
+`Medizin & Gesundheit` **Mikronadeln halten Kanäle in der Haut offen und ermöglichen die Durchlässigkeit von Proteinen.**
+
+Ein Team von Forschern entwickelte blütenförmige Mikronadeln, die Kanäle in der Haut offen halten und Moleküle bis zu 70.000 Dalton durch die Haut transportieren. Die Nadeln wurden in lebenden Ratten getestet und zeigten eine minimale Entzündung. Diese Technologie könnte für die Dosierung von Biopharmazeutika und die Anwendung von KI im Gesundheitswesen relevant sein.
+
+> **Merke:** Mikronadeln halten Kanäle in der Haut offen
+
+> **Merke:** Transport von Molekülen bis 70.000 Dalton
+
+*Mikronadeln · Hautversorgung · Bioelektrode · Proteine · Entzündung*
+
+#### Mutationsrate des Mimivirus
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/warum-mutiert-das-mimivirus-trotz-seines-grossen-erbguts-so-selten/)
+
+`Biologie & Evolution` **Das Mimivirus weist eine sehr niedrige Mutationsrate auf, was seine Stabilität erklärt.**
+
+Forscher der Arizona State University haben die Mutationsrate des Mimivirus ermittelt. In 50 getrennten Populationen über 60 Infektionszyklen wurden nur 18 Mutationen festgestellt. Das Team vermutet, dass zwölf DNA-Reparatur-Gene die niedrige Rate erklären könnten. Die Ergebnisse passen zu der Theorie, dass die Mutationsrate im Genom mit der Größe des Erbguts zusammenhängt. Die Forschung bezieht sich auf Biologie & Evolution und hat die Schlagworte: Mimivirus, Mutationsrate, DNA-Reparatur.
+
+> **Merke:** 50 Viruspopulationen, 60 Infektionszyklen, 18 Mutationen
+
+*Mimivirus · Mutationsrate · DNA-Reparatur*
+
 #### Tierversuche in Deutschland sinken weiter
 
 *Spektrum.de* · [Original](https://www.spektrum.de/news/tierversuche-2025-erneut-weniger-versuchstiere-in-deutschland/2358972)
@@ -777,6 +1021,18 @@ Die Zahl der Versuchstiere in Deutschland sank im Jahr 2025 um 8% auf 1,2 Millio
 > **Merke:** 11% Rückgang in der Grundlagenforschung
 
 *Tierversuche · Alternativmethoden · Grundlagenforschung · Versuchstiere · Bundesinstitut für Risikobewertung*
+
+#### Kraken verstecken sich durch Tarnstrategien
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/wie-kraken-im-korallenriff-mit-ihrer-umgebung-verschmelzen/)
+
+`Biologie & Evolution` **Kraken ändern ihre Farbe, Form und Struktur, um sich im Korallenriff zu verstecken.**
+
+Roger T. Hanlon und sein Team untersuchten, wie Kraken im Korallenriff ihre Umgebung nachahmen, um sich zu verstecken. Sie analysierten 36 Fotos und 42 Standbilder, um die Effektivität der Tarnstrategien zu messen. Die Kraken ändern ihre Hautmuster, Form und Struktur, um sich an den Hintergrund oder einzelne Objekte anzupassen. Diese Fähigkeit ist ein bemerkenswertes Beispiel für die Anpassungsfähigkeit von Tieren an ihre Umgebung.
+
+> **Merke:** Das Nervensystem steuert die Haut direkt, und der vollständige Wechsel dauert durchschnittlich 790 Millisekunden.
+
+*Kraken · Tarnung · Korallenriff*
 
 #### Todesursache Buckelwal Timmy unklar nach Obduktion
 
@@ -1111,6 +1367,20 @@ Der aktuelle El Nino hat negative Auswirkungen auf Fische und andere Meerestiere
 Der Wissenschaftler Renato Savatecchi berichtet über die Auswirkungen des El Nino auf Meeresökosysteme. Es wurde festgestellt, dass extrem hohe Meerestemperaturen durch den El Nino zu Korallenbleiche und Massensterben von Meereslebewesen führen. Diese Phänomene wurden an den Küsten von Peru und in den tropischen Pazifik beobachtet. Die Korallenforscher erwarten, dass die Wassertemperaturen in den kommenden Monaten drastisch ansteigen und zu einer globalen Korallenbleiche führen werden. Dies hat weitreichende Folgen für die Ökosysteme und die Biodiversität, da Korallenriffe als wertvolles Ökosystem mit hoher Artenvielfalt und wichtigen Funktionen dienen. Die Forschung wird weiterhin die Auswirkungen des El Nino auf Meeresökosysteme untersuchen, um Maßnahmen zur Schonung und Wiederherstellung dieser Ökosysteme zu entwickeln.
 
 *El Nino · Korallenbleiche · Meeresökosysteme*
+
+#### Geografische Kartierung für Roboter ohne GPS
+
+*heise online Wissen* · [Original](https://www.heise.de/news/MIT-Roboter-navigiert-ohne-GPS-mittels-geografischer-Kartierung-11559702.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Ein Algorithmus ermöglicht Roboter, ihre Position ohne GPS zu bestimmen, indem sie Kamerabilder mit Luftaufnahmen vergleichen.**
+
+Ein Forschungsteam am MIT hat den Algorithmus Meridian entwickelt, der Roboter in der Lage macht, ihre Position ohne GPS zu bestimmen, indem sie Kamerabilder aus der Perspektive des Roboters mit Luftaufnahmen vergleichen. Dieser Ansatz ist besonders für militärische Anwendungen relevant, da er auch in unstrukturierten, unerschlossenen Umgebungen funktioniert. Der Algorithmus wurde in Tests mit Erfolg in unstrukturierten Umgebungen wie Parks und Wäldern getestet.
+
+> **Merke:** Der Algorithmus Meridian ermöglicht eine Positionierung von etwa 2,5 Metern Genauigkeit.
+
+> **Merke:** Der Ansatz funktioniert auch in unstrukturierten, unerschlossenen Umgebungen.
+
+*Roboter · GPS · Geografische Kartierung · Cross-View-Geolokalisierung · Autonome Systeme*
 
 #### KI-Chatverläufe als wertvolle Daten
 
@@ -4402,6 +4672,36 @@ Forscher haben Paklitaxel, ein Wirkstoff für Krebsmedikamente, aus Tabakpflanze
 
 *Paklitaxel · Tabakpflanze · Krebsmedikamente*
 
+### Montag, 23. November 2026
+
+#### Abolition der Schaltsekunde
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html)
+
+`Technik & Informatik` **Die Schaltsekunde wird abgeschafft, um Probleme bei Computern zu vermeiden.**
+
+Die Generalkonferenz für Maß und Gewicht hat beschlossen, die Schaltsekunde abzuschaffen, da sie zu Problemen bei Computern führen kann. Die Abweichung zwischen der astronomischen und der internationalen Atomzeit darf nun bis zu einer Stunde betragen, bevor eine Anpassung notwendig wird. Dies wird höchstens alle paar Jahrhunderte geschehen müssen.
+
+> **Merke:** 27 Schaltsekunden wurden seit 1972 eingesetzt
+
+> **Merke:** Die nächste Anpassung ist um 3000 notwendig
+
+*Schaltsekunde · Atomzeit · Computersysteme*
+
+#### KI löst Riemannsche Vermutung
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/forschung/anthropic-riemannsche-vermutung-loesung-100.html)
+
+`Künstliche Intelligenz` **Anthropic-KI Claude beweist Riemannsche Vermutung, eines der größten Probleme der Mathematik.**
+
+Anthropic-Mathematiker Levent Alpöge behauptet, mit Hilfe der KI Claude die Riemannsche Vermutung bewiesen zu haben. Die Vermutung, die seit 1859 formuliert ist, betrifft die Verteilung von Primzahlen. Der Beweis ist über 250.000 Seiten lang und wird von der Lean- und Mathlib-Gemeinschaft als korrekt angesehen. Die KI-Veröffentlichung führte zu einer raschen Überprüfung durch andere Fachleute, die einen rein menschlichen Beweis ebenfalls vorgaben.
+
+> **Merke:** Anthropic-Chef Dario Amodei
+
+> **Merke:** 250.000 Seiten Beweis
+
+*Riemannsche Vermutung · Künstliche Intelligenz · Mathematik · Primzahlen*
+
 ### Freitag, 20. November 2026
 
 #### Neue Virengruppe EGOviren entdeckt
@@ -7280,6 +7580,16 @@ Ein Forschungsteam untersucht die langfristigen seismischen Effekte von Atomtest
 
 *Atomtests · Erdbeben · Seismologie · Gestein · Spannungsfelder*
 
+#### Historische Wiedereröffnung von Fraunhofer-Glaswerk
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/his-innovative-spirit-continues-to-inspire-joseph-von-fraunhofers-historic-glassworks-reopens.html)
+
+`Technik & Informatik` **Das Fraunhofer-Gesellschafts-Glaswerk in Benediktbeuern wurde erneuert, um die Innovationsgeschichte von Joseph von Fraunhofer zu ehren.**
+
+Das Fraunhofer-Gesellschafts-Glaswerk in Benediktbeuern wurde am 18. September 2026 erneuert. Dieser Anlass dient der Erinnerung an Joseph von Fraunhofer, der als Innovator und Unternehmer bekannt ist. Das Ereignis fand mit der Anwesenheit von wichtigen Gästen aus Politik, Wissenschaft und Gesellschaft statt. Das Glaswerk war ein Ort, an dem von Fraunhofer wissenschaftliche Erkenntnisse in praktische Anwendungen umsetzte.
+
+*Joseph von Fraunhofer · Fraunhofer-Gesellschaft · Historische Wiedereröffnung*
+
 ### Donnerstag, 17. September 2026
 
 #### T. Rex war ein Warmblüter
@@ -7635,6 +7945,30 @@ Andrea Frank und ihr Mann Steven Frank haben einen Algorithmus entwickelt, der K
 *Rembrandt · Künstliche Intelligenz · Gemäldeanalyse · Authentizität · Quadrate*
 
 ### Dienstag, 1. September 2026
+
+#### Animal-Free Chemical Testing
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/animal-free-chemical-testing.html)
+
+`Chemie & Materialien` **Chemikalien können in zukunftssicherer Weise getestet werden, ohne Tiere zu verwenden.**
+
+Das Fraunhofer-Institut für Toxikologie und experimentelle Medizin (ITEM) hilft bei der Entwicklung des ASPA-Workflows innerhalb des EU-geförderten Projekts RISK-HUNT3R, um den Schritt zur Regulierung des Phase-Out von Tierpräparaten in der chemischen Sicherheitsbewertung zu unterstützen. Dies zielt auf eine reduzierte Tierbenutzung in der Forschung und gleichzeitig eine hohe wissenschaftliche Zuverlässigkeit ab.
+
+> **Merke:** ASPA-Workflow
+
+> **Merke:** EU-gefördert
+
+*Tierfreies Testen · Chemikalienbewertung · RISK-HUNT3R · Fraunhofer ITEM · Regulierung*
+
+#### Exoskeleton für Menschen mit traumatischer Brachialplexusverletzung
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/exoskeleton-aims-to-make-day-to-day-life-easier-for-people-with-traumatic-brachial-plexus-injury.html)
+
+`Medizin & Gesundheit` **Ein neues exoskelettales System soll den Alltag von Menschen mit traumatischer Brachialplexusverletzung erleichtern.**
+
+Die Forscher am Fraunhofer-Institut entwickeln einen myoelektrischen Exoskeleton, der die Bewegungsfähigkeit des Schulterbereichs unterstützt. Das Ziel ist, den Alltag der Betroffenen zu vereinfachen und ihre Unabhängigkeit zu erhöhen. Die Technologie basiert auf der Sensierung von Muskelaufgängen und integriert Funktional-Elektrische Stimulation (FES). Die Studie ist Teil des PLEXO-Projekts, das von verschiedenen Partnern unterstützt wird.
+
+*Exoskeleton · Brachialplexusverletzung · Muskelsensoren · Funktional-Elektrische Stimulation*
 
 #### Autonomie in Drohnen: Innovationswettbewerb Fully Autonomous Flight 2.0
 
