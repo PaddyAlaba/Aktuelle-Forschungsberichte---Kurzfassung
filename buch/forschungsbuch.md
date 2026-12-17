@@ -1,11 +1,14 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 858 Themen · Stand 16.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 898 Themen · Stand 17.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- 40 Millionen Euro finanziert *(16.12.2026)*
+- 8 internationale Teams *(16.12.2026)*
+- 25,4 von 100 000 Frauen erkranken an invasivem Gebärmutterhalskrebs nach HPV-Impfung *(16.12.2026)*
 - Kinder und Jugendliche können weiterhin über das feste jährliche Budget hinaus behandelt werden. *(15.12.2026)*
 - BCI können die Beweglichkeit von Schlaganfallbetroffenen verbessern. *(15.12.2026)*
 - Statine reduzieren nicht nur Cholesterin, sondern auch Entzündungen. *(15.12.2026)*
@@ -50,6 +53,8 @@
 - Erwerbstätige Frauen in der Lebensmitte sind stärker belastet als Männer *(25.11.2026)*
 - Paklitaxel kann in Tabakpflanzen produziert werden, was eine nachhaltigere Herstellung ermöglicht. *(24.11.2026)*
 - Ungefähr jedes zweihundertste Kind ist mit CMV infiziert. *(20.11.2026)*
+- 80% des Rückgangs der Kalorienaufnahme pro Kopf in Großbritannien durch Änderung der Rezepturen erreicht *(18.11.2026)*
+- GHB-Pentose kann bis zu drei Tage im Urin nachgewiesen werden *(18.11.2026)*
 - Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter. *(17.11.2026)*
 - Vier Säuglinge sind durch Maserninfektion gestorben in diesem Jahr. *(17.11.2026)*
 - Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren. *(13.11.2026)*
@@ -93,6 +98,7 @@
 
 ### Biologie & Evolution
 
+- 2025 wurden 1,2 Millionen Tiere für Versuche eingesetzt, davon 70% Mäuse. *(16.12.2026)*
 - 158 Fußabdrücke *(15.12.2026)*
 - 110 Millionen Jahre alt *(15.12.2026)*
 - Vividavenatrix pandonyx hat kurze Vordergliedmaßen, obwohl es zu den Verwandten der Vögel gehörte. *(15.12.2026)*
@@ -145,6 +151,10 @@
 
 ### Ökologie & Artenvielfalt
 
+- 19 von 60 markierten Haie wahrscheinlich gefangen *(16.12.2026)*
+- 7 Fänge in Schutzgebieten *(16.12.2026)*
+- 5-Euro-Schein: Mauerläufer *(15.12.2026)*
+- 100-Euro-Schein: Säbelschnäbler *(15.12.2026)*
 - 246 Steppenadler in 12 Monaten *(15.12.2026)*
 - 135 Arten erfasst *(15.12.2026)*
 - El Niño reduziert Niederschläge im Amazonas *(15.12.2026)*
@@ -193,6 +203,7 @@
 - Die Luft in den Dörfern ist im Durchschnitt 20% stärker verschmutzt als in der Stadt. *(25.11.2026)*
 - Topografische Eigenschaften haben den größten Einfluss auf das Schmelzen von Gletscher Seen. *(20.11.2026)*
 - Rechenzentren verbrauchen so viel Strom wie ganze US-Bundesstaaten. *(17.11.2026)*
+- Deutschland im oberen Viertel des CRI *(17.11.2026)*
 - Der menschengemachte Klimawandel schädigt grundlegende Abläufe im Erzsystem, darunter die Krügersphäre. *(13.11.2026)*
 - Polarwirbel ist sehr schwach seit den 1950er Jahren *(13.11.2026)*
 - Wahrscheinlichkeit für kaltes Wetter erhöht *(13.11.2026)*
@@ -225,6 +236,7 @@
 
 ### Geowissenschaften
 
+- Modellierungen können bei hohen Durchmischungsgraden bis zu 100% falsch liegen *(16.12.2026)*
 - Helium bleibt im Untergrund, auch wenn Wasserstoff chemisch reagiert oder aufgefressen ist. *(7.12.2026)*
 - 5,6 Billionen Tonnen Wasserstoff könnten in der Erde vorhanden sein, aber die Konzentration und Verbreitung sind noch unklar. *(7.12.2026)*
 - Viele Millionenstädte sinken ab – Hauptursache ist die Entnahme von Grundwasser. *(13.10.2026)*
@@ -237,6 +249,18 @@
 
 ### Astronomie & Raumfahrt
 
+- Kohlenstoff und Sauerstoff in UMP-DLA-1 sind nur etwa ein Fünftausendstel des Sonnenwerts *(16.12.2026)*
+- Gemini South ist eines von zwei Großteleskopen des International Gemini Observatory *(16.12.2026)*
+- 100 neue Gravitationswellensignale *(16.12.2026)*
+- GW250207 zweitdeutlichste Signale *(16.12.2026)*
+- GW250830 90%iger Wahrscheinlichkeit *(16.12.2026)*
+- Sensoren und Rettungsraketen sind notwendig für den Weltraumflug von Astronauten. *(16.12.2026)*
+- Lebenserhaltungssysteme sind notwendig für längere Raumflüge und müssen für Sauerstoff, Wasser und Nahrung recyceln. *(16.12.2026)*
+- Europäische Weltraumorganisation (ESA) plant eigene Raumschiffe für Menschen *(16.12.2026)*
+- 10 Milliarden Euro für das Projekt vorgesehen *(16.12.2026)*
+- Ritter entdeckte die Ultraviolettstrahlung 1802, zwei Jahre nach der Entdeckung der langwelligen Infrarot-Strahlung. *(16.12.2026)*
+- 260 Millionen Euro für Vorbereitungsarbeiten *(16.12.2026)*
+- Bau einer Raumkapsel *(16.12.2026)*
 - 100 Millionen Euro für Raumfahrtentwicklung *(16.12.2026)*
 - 10 Milliarden Euro Investition *(16.12.2026)*
 - MMX ist die größte und anspruchsvollste interplanetare Raumsonde der JAXA *(16.12.2026)*
@@ -289,6 +313,8 @@
 
 ### Chemie & Materialien
 
+- 25% des Reifenabriebs verteilt in die Atmosphäre *(16.12.2026)*
+- Zimt wirkt über den Nasen-Rachen-Raum, nicht über die Zunge. *(16.12.2026)*
 - Gallium nimmt Edelmetalle auf *(15.12.2026)*
 - 95% des eingesetzten Goldes zurückgewonnen *(15.12.2026)*
 - PFAS sind in vielen täglichen Produkten enthalten. *(14.12.2026)*
@@ -309,6 +335,8 @@
 - Solid-state Chlorierung *(2.11.2026)*
 - Elektrochemische Prozesse *(2.11.2026)*
 - Chemie-Nobelpreis 2026 für die asymmetrische Katalyse – spiegelbildliche Moleküle für die Medizin. *(7.10.2026)*
+- Phytatisiertes Mais-Schleimabfluss enthält phytat *(1.9.2026)*
+- Ammonium-Phytate wurden in WPC-Prüfspecimen getestet *(1.9.2026)*
 - ASPA-Workflow *(1.9.2026)*
 - EU-gefördert *(1.9.2026)*
 - Regentropfen können sich stark elektrisch aufladen und so Korrosion fördern. *(27.8.2026)*
@@ -319,6 +347,12 @@
 
 ### Energie
 
+- 7 Gigawatt Leistung pro Jahr bis 2032 *(16.12.2026)*
+- Maisanbau als Rohstoff für Biogas erhöht *(16.12.2026)*
+- Maisanteil für Biogaserzeugung erhöht auf 60% *(16.12.2026)*
+- 7 Gigawatt Biogasanlagenleistung bis 2032 *(16.12.2026)*
+- Gasspeichererweiterungen bis zu 100 Stunden *(16.12.2026)*
+- Methan-Missionen durch grünen Wasserstoff *(16.12.2026)*
 - Der Wesir wechselt mit jedem Zug die Farbe des Feldes *(16.12.2026)*
 - Nach 63 Zügen landet der Wesir auf einem dunklen Feld *(16.12.2026)*
 - Schnelles Messen in 162 Sekunden *(12.12.2026)*
@@ -344,6 +378,10 @@
 
 ### Technik & Informatik
 
+- Lebenserhaltungssysteme müssen komplex und sicher sein *(16.12.2026)*
+- Forschung an der Universität Stuttgart *(16.12.2026)*
+- Europäische Rettungsraketen bisher nicht existent *(16.12.2026)*
+- Forschung an der Universität Stuttgart *(16.12.2026)*
 - Open Source, AGPL-3.0 plus Commons Clause *(15.12.2026)*
 - Der Algorithmus Meridian ermöglicht eine Positionierung von etwa 2,5 Metern Genauigkeit. *(14.12.2026)*
 - Der Ansatz funktioniert auch in unstrukturierten, unerschlossenen Umgebungen. *(14.12.2026)*
@@ -370,6 +408,8 @@
 - Nanoleitungen aus Niobphosphid leiten im Vergleich zu Kupfer besser, je schmaler sie sind. *(26.11.2026)*
 - 27 Schaltsekunden wurden seit 1972 eingesetzt *(23.11.2026)*
 - Die nächste Anpassung ist um 3000 notwendig *(23.11.2026)*
+- 30. Verleihung des Deutschen Zukunftspreises *(18.11.2026)*
+- 250.000 Euro dotierte Auszeichnung *(18.11.2026)*
 - Das Gesetz zur Modernisierung des Befristungsrechts im Wissenschaftsbereich schafft bundesweit einheitliche Mindestlaufzeiten für Erstverträge. *(13.11.2026)*
 - Die Simulation wurde so gestaltet, dass sie dem realen Verhalten der Maschine sehr nahekommt. *(12.11.2026)*
 - Luftschiff kostet 50.000 Dollar, kann wochenlang in der Luft bleiben. *(11.11.2026)*
@@ -389,6 +429,15 @@
 
 ### Künstliche Intelligenz
 
+- Thomas Jarzombek hält private Anteile an einem KI-Startup *(16.12.2026)*
+- Claude Fable 5 erreichte 57,5% Erfolg *(16.12.2026)*
+- Kein Modell konnte komplexe Konzepte vollständig erforschen *(16.12.2026)*
+- Claude fand Zufallswerte in 500 wissenschaftlichen Arbeiten *(16.12.2026)*
+- Baker räumte ein, dass Zahlen für eine Grafik von einem Pseudozufallszahlengenerator stammten *(16.12.2026)*
+- AI-Hulud infiziert KI-Coding-Agenten über GitHub-Repositories *(16.12.2026)*
+- Agenten-Dateien werden automatisch manipuliert *(16.12.2026)*
+- Anthropic Fable 5 erreichte eine Erfolgsrate von über 50% *(16.12.2026)*
+- Claude-Modelle, GPT-5.5 und GLM-5.2 mit Erfolgsraten zwischen 27 und 73% *(16.12.2026)*
 - Keine eindeutig belegten Aussagen *(16.12.2026)*
 - Modell trainiert mit physikalischen Daten und Messdaten *(15.12.2026)*
 - Radlader kann auf zwei Rädern fahren und über unwegsames Gelände *(15.12.2026)*
@@ -453,6 +502,14 @@
 
 ### Archäologie & Anthropologie
 
+- 13 Röhrenknochenfragmenten mit Schnittspuren *(16.12.2026)*
+- 107 Knochenfragmente und Zähne von mindestens neun Individuen *(16.12.2026)*
+- Das Gefäß stammt möglicherweise aus dem Nordosten Hispaniolas. *(16.12.2026)*
+- 120 neue Verse *(16.12.2026)*
+- 51 Handschriften *(16.12.2026)*
+- 806 Verse insgesamt *(16.12.2026)*
+- Unterkiefer von Denisova-Menschen weisen keine eindeutigen anatomischen Merkmale auf *(16.12.2026)*
+- Untersuchung basiert auf 39 anatomischen Merkmalen *(16.12.2026)*
 - Fast 200 Schwerter mit der Signatur 'VLFBERHT' wurden gefunden. *(16.12.2026)*
 - 25 Zähne aus fünf Gruppen untersucht *(15.12.2026)*
 - Australopithecus anamensis aß tropische Gräser *(15.12.2026)*
@@ -532,6 +589,8 @@
 - Nobelpreisträger wie Luc Montagnier haben umstrittene Ansichten vertreten, die ihre wissenschaftliche Karriere beeinflusst haben. *(10.12.2026)*
 - 8% des menschlichen Genoms stammen aus Retrovieren. *(1.12.2026)*
 - Manuel Judasche verwendet Musik und authentische Situationen, um Schülerinnen und Schüler auf das Leben draußen vorzubereiten. *(30.11.2026)*
+- Photovoltaik-Kapazität um das 750-Fache gestiegen *(18.11.2026)*
+- 90% der neu gebauten Stromerzeugungskapazität in China auf Erneuerbare Energien entfielen *(18.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten und fand schließlich ein geeignetes Molekül. *(5.11.2026)*
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
 - AI-Algorithmen personalisieren Bewegungstherapie *(2.11.2026)*
@@ -541,6 +600,400 @@
 ## Dezember 2026
 
 ### Mittwoch, 16. Dezember 2026
+
+#### Neandertaler und ihre Toten
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/neandertaler-zerlegten-ihre-toten-aber-anders-als-ihre-beute/2359241)
+
+`Archäologie & Anthropologie` **Neandertaler haben menschliche Knochen sorgfältiger behandelt als tierische, was auf einen Totenkult schließen lässt.**
+
+Eine Studie von Marie-Cécile Soulier und ihrer Team aus dem archäologischen Forschungszentrum TRACES in Toulouse untersuchte Knochen aus dem Fundplatz Les Pradelles und fand, dass Neandertaler menschliche Knochen sorgfältiger entflochten als tierische. Dies deutet auf einen Totenkult hin, obwohl keine explizite Parallele zu bekannten Totenkulten hergestellt wurde. Die Untersuchung wurde durch Analyse von Tausenden Knochen aus dem Fundort durchgeführt. Ob die Toten verwandt waren oder aus der gleichen Region stammten, konnte nicht geklärt werden.
+
+> **Merke:** 13 Röhrenknochenfragmenten mit Schnittspuren
+
+> **Merke:** 107 Knochenfragmente und Zähne von mindestens neun Individuen
+
+*Neandertaler · Totenkult · Knochenanalyse · Fundplatz Les Pradelles*
+
+#### Ursprüngliche Galaxie enthüllt Entstehung der ersten Sterne
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/urspruengliche-galaxie-enthuellt-entstehung-der-ersten-sterne/)
+
+`Astronomie & Raumfahrt` **Wissenschaftler entdeckten eine Galaxie, die die Entstehung der ersten Sterne in der frühen Galaxie UMP-DLA-1 beleuchtet.**
+
+Wissenschaftler fanden eine Galaxie namens UMP-DLA-1, die nur wenige hundert Millionen Jahre nach dem Urknall entstand. Sie enthält nur geringe Mengen an Kohlenstoff und Sauerstoff, was die Entstehung der ersten Sterne in dieser Galaxie erklärt. Die Messungen wurden mit dem GHOST-Spektrografen am 8,1-Meter-Teleskop Gemini South durchgeführt. Diese Ergebnisse sind relevant, da sie die chemische Entwicklung der ersten Sterne in der frühen Galaxie beleuchten und Modelle über die Sternentstehung in der frühen Galaxie überprüfen können.
+
+> **Merke:** Kohlenstoff und Sauerstoff in UMP-DLA-1 sind nur etwa ein Fünftausendstel des Sonnenwerts
+
+> **Merke:** Gemini South ist eines von zwei Großteleskopen des International Gemini Observatory
+
+*Galaxie · Sternentstehung · Kohlenstoff · Sauerstoff · Uranium · Quasar*
+
+#### Zulassung neuer Abnehmtablette
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/abnehmtabletten-eu-kommission-laesst-wirkstoff-orforglipron-zu-a-6b9d3671-7ceb-4435-8622-32e541e56281#ref=rss)
+
+`Medizin & Gesundheit` **Die EU-Kommission hat das Abnehm- und Diabetesmittel Foundayo mit dem Wirkstoff Orforglipron zugelassen.**
+
+Die Europäische Arzneimittelagentur hatte bereits die Zulassung befürwortet. Foundayo ist ein GLP-1-Agonist, der täglich als Tablette eingenommen wird. Es kann bei Personen mit Übergewicht und Diabetes Typ 2 eingesetzt werden. Nebenwirkungen betreffen vorwiegend den Magen-Darm-Trakt.
+
+*Abnehmtablette · Orforglipron · Foundayo · GLP-1-Agonist · Übergewicht · Diabetes*
+
+#### Illegale Fischerei bedroht Bogenstirn-Hammerhaie auch in Schutzgebieten
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/natur/hammerhaie-sind-wohl-selbst-in-schutzgebieten-nicht-sicher-a-aa457a14-125e-40a0-8dad-12367ca8ec86#ref=rss)
+
+`Ökologie & Artenvielfalt` **Ein Drittel der Bogenstirn-Hammerhaie wurde in Schutzgebieten wahrscheinlich gefangen.**
+
+Forscher aus der Charles-Darwin-Stiftung in Puerto Ayora (Ecuador) markierten 60 Bogenstirn-Hammerhaie in Schutzgebieten und dokumentierten, dass ein Drittel der Haie wahrscheinlich gefangen wurden, darunter sieben in verbotenen Fischereien. Dies deutet auf illegale, nicht gemeldete und unreguliertere Fischerei hin. Die Studie, die in der Fachzeitschrift 'Conservation Letters' veröffentlicht wurde, unterstreicht die Notwendigkeit, internationale Umweltabkommen strenger durchzusetzen, um die Artenvielfalt zu schützen.
+
+> **Merke:** 19 von 60 markierten Haie wahrscheinlich gefangen
+
+> **Merke:** 7 Fänge in Schutzgebieten
+
+*Bogenstirn-Hammerhai · illegaler Fischerei · Schutzgebiete · Forschung · Wanderungen*
+
+#### Mehr Reifenabrieb in der Atmosphäre
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283)
+
+`Chemie & Materialien` **Studie der Empa zeigt, dass 25% des Reifenabriebs in die Atmosphäre gelangen, statt nur 5%.**
+
+Forschende der Eidgenössischen Materialprüfungs- und Forschungsanstalt (Empa) in der Schweiz haben herausgefunden, dass 25% des Reifenabriebs in die Atmosphäre verteilt werden, während man bisher angenommen hat, dass nur 5% davon in die Umwelt gelangen. Sie haben ein etabliertes Testverfahren angepasst, um die Masse des gesammelten Reifenmaterials präziser zu bestimmen. Dies bedeutet, dass über die Luft etwa zehnmal so viel Reifenabrieb abgelagert wird wie andere Mikroplastikarten. Die Studie ist relevant, da Reifenabrieb nicht nur wegen seiner großen Menge, sondern auch wegen seiner Langlebigkeit und möglichen schädlichen Additive von Bedeutung ist.
+
+> **Merke:** 25% des Reifenabriebs verteilt in die Atmosphäre
+
+*Reifenabrieb · Mikroplastik · Atmosphäre · Empa · Studie*
+
+#### Vollständig erhaltenes Tongefäß entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/vollstaendig-erhaltenes-einzigartiges-tongefaess-in-einer-karibikhoehle-entdeckt/)
+
+`Archäologie & Anthropologie` **Ein nahezu vollständig erhaltenes Tongefäß wurde in einer Karibikhöhle entdeckt und restauriert.**
+
+Ein nahezu vollständig erhaltenes Tongefäß wurde in einer Karibikhöhle entdeckt und restauriert. Das Gefäß stammt möglicherweise aus dem Lucayan-Archipel und wurde in der Region Hispaniola hergestellt. Es zeigt eine ungewöhnliche Form mit eingedrückten Verzierungen, die möglicherweise Schildkröten darstellen. Die Restaurierung des Gefäßes war komplex und umfasste die Entfernung von Salz und das Ersatz von Bruchstücken. Das Tongefäß ist ein wichtiger Fund für die Verständigung der Keramikherstellung und der Kulturgeschichte der Inseln.
+
+> **Merke:** Das Gefäß stammt möglicherweise aus dem Nordosten Hispaniolas.
+
+*Tongefäß · Karibik · Restaurierung · Herstellungstechnik · Keramik*
+
+#### Neue Verse des babylonischen Erra-Epos entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/120-neue-verse-des-3-000-jahre-alten-babylonischen-erra-epos-entdeckt/)
+
+`Archäologie & Anthropologie` **Wissenschaftler entdeckten 120 neue Verse des 3000 Jahre alten Erra-Epos.**
+
+Prof. Dr. Enrique Jiménez und sein Team fanden 120 neue Verse des Erra-Epos, eines 3000 Jahre alten babylonischen Gedichts, in Tontafeln. Die Entdeckung erfolgte nach fünf Jahren intensiver Arbeit an 4 Tafeln. Die neue Edition beruht auf 51 Handschriften und enthält 806 Verse, von denen 90% nun vollständig vorliegen. Die Forschung ergänzt die bisherige Lesart und könnte das Epos als das babylonische Gegenstück zur Ilias bezeichnen.
+
+> **Merke:** 120 neue Verse
+
+> **Merke:** 51 Handschriften
+
+> **Merke:** 806 Verse insgesamt
+
+*Erra-Epos · Babylonien · Keilschrifttafeln · Kunst des Altertums · Literatur*
+
+#### Künstliche Intelligenz in der Medizin
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Update-kompakt-Gesundheits-KI-Skydive-College-Abschluss-Buecher-fuer-KI-11561918.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Deutschland setzt auf KI in der Gesundheitsforschung, um Datenschutz und Transparenz zu gewährleisten.**
+
+Das Bundesdigitalministerium plant die Nutzung von Daten der gesetzlich Versicherten für KI-Forschung, um Transparenz und Datenschutz zu gewährleisten. Robert Heinrich, Bundesdigitalminister, betont, dass Vertrauen in die Nutzung von Daten entscheidend ist. Allerdings hat das Ministerium selbst Datenschutzzweifel, da der KI-Staatssekretär Thomas Jarzombek private Anteile an einem KI-Startup hält, ohne dies in seinem Profil zu vermerken.
+
+> **Merke:** Thomas Jarzombek hält private Anteile an einem KI-Startup
+
+*KI in der Medizin · Datenschutz · Transparenz*
+
+#### CO₂-Speicherung: Modellierungsfehler bei hohen Durchmischungsgraden
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/modelle-zur-co%e2%82%82-speicherung-koennen-bei-durchmischungsrate-bis-zu-100-prozent-falschliegen/)
+
+`Geowissenschaften` **Modellierungen der CO₂-Speicherung können bei hohen Durchmischungsgraden bis zu 100% falsch liegen.**
+
+Ein Forscherteam der Technischen Universität Wien hat untersucht, wie physikalische Modellannahmen die Berechnungen der CO₂-Durchmischung beeinflussen. Sie fanden, dass drei häufig verwendete Vereinfachungen einen erheblichen Einfluss auf die Zuverlässigkeit der Vorhersagen haben. Die Studie, die in Geophysical Research Letters veröffentlicht wurde, zeigt, dass die Modellierungen bei hohen Durchmischungsgraden bis zu 100% falsch liegen können, was die Genauigkeit der CO₂-Speicherung vorhersagen beeinträchtigt.
+
+> **Merke:** Modellierungen können bei hohen Durchmischungsgraden bis zu 100% falsch liegen
+
+*CO₂-Speicherung · Modellierung · Durchmischung · Geophysik*
+
+#### 100 neue Gravitationswellensignale erhöhen unser Verständnis des Universums
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/100-neue-gravitationswellensignale-stellen-verstaendnis-des-universums-auf-die-probe/)
+
+`Astronomie & Raumfahrt` **Der Katalog GWTC-6 enthält 100 neue Gravitationswellensignale, die unser Verständnis von kompakt besetzten Doppelobjekten und Schwarzen Löchern erweitern.**
+
+Der Katalog GWTC-6, der 100 neue Gravitationswellensignale enthält, wurde von der LVK-Kollaboration erstellt. Diese Signale stammen aus der O4-Kampagne, die vom Mai 2023 bis zum 18. November 2025 dauerte. Die Kollaboration hat die Messdaten und Informationen über die Ereignisse im Gravitational Wave Open Science Center bereitgestellt. Die neuen Signale könnten Hinweise auf Schwarze Löcher mittlerer Masse und die verschiedenen Entstehungswege von Schwarzen Löchern geben. Das Signal GW250207 ist besonders deutlich und ermöglicht eine genauere Analyse der Bewegung der Schwarzen Löcher. Das Signal GW250830 wurde mit einer 90-Prozentiger Wahrscheinlichkeit auf ein Himmelsareal von nur drei Quadratgrad eingrenzt.
+
+> **Merke:** 100 neue Gravitationswellensignale
+
+> **Merke:** GW250207 zweitdeutlichste Signale
+
+> **Merke:** GW250830 90%iger Wahrscheinlichkeit
+
+*Gravitationswellen · Schwarze Löcher · Kollaboration · O4-Kampagne · GWTC-6*
+
+#### Biogas in der Energiewende
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/biogas-welche-rolle-soll-es-bei-der-energiewende-spielen-100.html)
+
+`Energie` **Biogas kann als Ergänzung zu Wind- und Solaranlagen bei Dunkelfläuten dienen.**
+
+Die Bundesregierung hat im Erneuerbare Energiengesetz einen Kompromiss für die Förderung von Biogasanlagen festgelegt, der 7 Gigawatt Leistung pro Jahr bis 2032 vorsieht. Dies betrifft vor allem die südlichen Bundesländer mit kleinteiliger Landwirtschaft. Die Förderung von Biogas wird auch im Heizungsbereich erhöht, wobei die Umwelt- und Klimabilanz kritisch betrachtet wird, insbesondere im Hinblick auf den Maisanbau als Rohstoff. Forschung versucht, die Effizienz von Biogasanlagen zu verbessern, indem sie grünem Wasserstoff zuführen, um die Ausbeute zu steigern und die Klimabilanz zu verbessern.
+
+> **Merke:** 7 Gigawatt Leistung pro Jahr bis 2032
+
+> **Merke:** Maisanbau als Rohstoff für Biogas erhöht
+
+*Biogas · Energiewende · Dunkelfläute · Wasserstoff · Klimabilanz*
+
+#### Atrociraptor besaß einen besonders robusten Schädel
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/atrociraptor-besass-einen-besonders-robusten-schaedel/)
+
+`Biologie & Evolution` **Die Fossiliensammler Frank Hadfield und Darla Zelenitsky fanden zwei Stirnbeine, die auf Atrociraptor marshalli hindeuten.**
+
+Fossiliensammler Frank Hadfield und Darla Zelenitsky fanden in der Horseshoe Canyon Formation in Alberta, Kanada, zwei Stirnbeine, die auf Atrociraptor marshalli hindeuten. Die Stirnbeine sind breiter und dicker als die von Saurornitholestes langstoni, was darauf schließen lässt, dass Atrociraptor einen kräftigeren Schädel und Biss hatte. Die Funde helfen, die Verbreitung und die spezifischen Merkmale dieser Raptorenart in der späten Kreidezeit besser zu verstehen. Die Studie wurde von der University of Calgary durchgeführt.
+
+*Atrociraptor · Dromaeosaurier · Fossilien · Horseshoe Canyon Formation · Raptoren*
+
+#### Rettungsraketen in Raumfahrzeugen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/esa-was-braucht-es-fuer-ein-eigenes-raumschiff-und-eine-eigene-raumstation-100.html)
+
+`Astronomie & Raumfahrt` **Sensoren und Rettungsraketen sind entscheidend für den Sicherheitsausstatter von Raumschiffen.**
+
+Klas Oltow von der Universität Stuttgart beschreibt die notwendigen Sensoren und Rettungsraketen, um Astronauten sicher in den Weltraum zu befördern. Diese Systeme sind notwendig, um Fehlstarts zu überleben und Astronauten sicher zur Erde zurückzubringen. Die ESA plant, diese Technologien in zehn Jahren in ihre Raumschiffe einzubauen, um eine vollständige Unabhängigkeit von anderen Raumfahrern zu erreichen.
+
+> **Merke:** Sensoren und Rettungsraketen sind notwendig für den Weltraumflug von Astronauten.
+
+*Rettungsraketen · Sensoren · Raumfahrt Sicherheit*
+
+#### Lebenserhaltungssysteme in Raumschiffen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/esa-was-braucht-es-fuer-ein-eigenes-raumschiff-und-eine-eigene-raumstation-100.html)
+
+`Astronomie & Raumfahrt` **Lebenserhaltungssysteme sind komplex und müssen für längere Raumflüge entwickelt werden.**
+
+Claas Oldhoff von der Universität Stuttgart beschreibt die Herausforderungen bei der Entwicklung von Lebenserhaltungssystemen für Raumschiffe. Diese Systeme müssen für längere Raumflüge entwickelt werden, um Sauerstoff, Wasser und Nahrung zu recyceln. Die ESA plant, diese Technologien in zehn Jahren in ihre Raumschiffe einzubauen, um eine vollständige Unabhängigkeit von anderen Raumfahrern zu erreichen.
+
+> **Merke:** Lebenserhaltungssysteme sind notwendig für längere Raumflüge und müssen für Sauerstoff, Wasser und Nahrung recyceln.
+
+*Lebenserhaltungssysteme · Recycling · Raumfahrt*
+
+#### KI-Modelle bei der Erforschung vereinfachter Universen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/ki-modelle-stossen-bei-der-erforschung-vereinfachter-universen-an-ihre-grenzen/)
+
+`Künstliche Intelligenz` **KI-Modelle zeigten Schwierigkeiten bei der Erforschung komplexer physikalischer Konzepte.**
+
+KI-Modelle wurden in vereinfachten physikalischen Universen getestet, um ihre Fähigkeiten zur Entdeckung neuer Gesetze zu bewerten. Claude Fable 5 und Claude Opus 5.5 erzielten die besten Ergebnisse, aber keines konnte komplexe Konzepte wie unsichtbare Teilchen oder zusätzliche Dimensionen vollständig erforschen. Die Ergebnisse deuten darauf hin, dass KI-Modelle in der Zukunft bei der Analyse von kosmologischen Daten helfen könnten, aber ihre Fähigkeiten sind noch eingeschränkt.
+
+> **Merke:** Claude Fable 5 erreichte 57,5% Erfolg
+
+> **Merke:** Kein Modell konnte komplexe Konzepte vollständig erforschen
+
+*KI · Physik · Erforschung · Universen · Erfolgskompetenzen*
+
+#### Europäische Raumfahrtpläne
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Astronomie & Raumfahrt` **Europa plant, eigene Raumschiffe für Menschen zu bauen, was eine historische Entwicklung darstellt.**
+
+Die Europäische Weltraumorganisation (ESA) plant, in zehn Jahren eigene Raumschiffe für Menschen zu bauen, um unabhängig von anderen Raumfahrern zu werden. Dies wird durch eine Studie und finanzielle Mittel ermöglicht, die sicherstellen, dass Astronauten in zukünftigen europäischen Raumfahrzeugen ins All fliegen können. Die ESA hat bereits 10 Milliarden Euro für dieses Projekt vorgesehen. Dies ist ein wichtiger Schritt zur Unabhängigkeit in der Raumfahrt und zur Förderung der heimischen Industrie.
+
+> **Merke:** Europäische Weltraumorganisation (ESA) plant eigene Raumschiffe für Menschen
+
+> **Merke:** 10 Milliarden Euro für das Projekt vorgesehen
+
+*Europäische Raumfahrt · Raumschiffe für Menschen · Unabhängigkeit*
+
+#### Lebenserhaltungssysteme in Raumschiffen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Technik & Informatik` **Lebenserhaltungssysteme in Raumschiffen müssen komplex und sicher sein, um Astronauten zu unterstützen.**
+
+Forscher an der Universität Stuttgart arbeiten an Lebenserhaltungssystemen für Raumschiffe, insbesondere an Sauerstoffversorgung und Rettungssystemen. Diese Systeme müssen sicher und effizient sein, um Astronauten während der Mission zu unterstützen. Es wird auch erwähnt, dass die ESA eine eigene Raumstation entwickeln möchte, was neue Herausforderungen in der Lebenserhaltungstechnik aufwirft. Die Forschung ist wichtig, um sicherzustellen, dass Astronauten in zukünftigen Missionen sicher und bequem unterwegs sind.
+
+> **Merke:** Lebenserhaltungssysteme müssen komplex und sicher sein
+
+> **Merke:** Forschung an der Universität Stuttgart
+
+*Lebenserhaltungssysteme · Raumschiffen · Sauerstoffversorgung*
+
+#### Rettungssysteme in Raumschiffen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Technik & Informatik` **Rettungssysteme in Raumschiffen sind entscheidend für die Sicherheit der Astronauten.**
+
+Forscher an der Universität Stuttgart arbeiten an Rettungssystemen für Raumschiffe, um die Sicherheit der Astronauten zu gewährleisten. Diese Systeme müssen sicher und effizient sein, um Astronauten in Fällen von Fehlstarts oder anderen Notlagen zu retten. Es wird erwähnt, dass bisher keine europäische Rettungsrakete existiert, was ein wichtiger Teil des Projekts ist. Die Forschung ist wichtig, um sicherzustellen, dass Astronauten in zukünftigen Missionen sicher und bequem unterwegs sind.
+
+> **Merke:** Europäische Rettungsraketen bisher nicht existent
+
+> **Merke:** Forschung an der Universität Stuttgart
+
+*Rettungssysteme · Raumschiffen · Sicherheit*
+
+#### Biogasanlagen und ihre Rolle in der Energiewende
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Energie` **Biogasanlagen können den Stromdefizit bei schwachen Wind- und Solarräderleistungen ausgleichen.**
+
+Das neue Erneuerbare Energiengesetz setzt 7 Gigawatt Biogasanlagenleistung bis 2032. Die Förderung erfolgt in Etappen, mit dem Bundeswirtschaftsministerium für mehr Pläne eingetreten. Die Förderung profitiert Hotspots im Süden und Bayern, Baden-Württemberg und Niedersachsen. Umwelt- und Klimaschützer kritisieren den hohen Maisanteil, der auf 60% angehoben wird. Technische Verbesserungen wie grüner Wasserstoff und Methan-Missionen könnten Biogasanlagen flexibler und wirtschaftlicher machen.
+
+> **Merke:** Maisanteil für Biogaserzeugung erhöht auf 60%
+
+> **Merke:** 7 Gigawatt Biogasanlagenleistung bis 2032
+
+*Biogasanlagen · Energiewende · Erneuerbare Energien · Methan-Missionen · Wasserstoff*
+
+#### Technische Verbesserungen von Biogasanlagen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Energie` **Technische Verbesserungen könnten Biogasanlagen wirtschaftlicher und flexibler machen.**
+
+Technische Maßnahmen zur Flexibilität und Effizienz von Biogasanlagen werden erprobt. Flexibilität wird durch Gasspeichererweiterungen und stärkere Motoren ermöglicht. Methan-Missionen und Wasserstoff-Integration könnten die Ausbeute und Klimafreundlichkeit erhöhen. Gasaufbereitung ins Erdgasnetz könnte den Einsatz flexibler machen. Forschung versucht, Biomethan durch grünen Wasserstoff zu erhöhen.
+
+> **Merke:** Gasspeichererweiterungen bis zu 100 Stunden
+
+> **Merke:** Methan-Missionen durch grünen Wasserstoff
+
+*Biogasanlagen · Flexibilität · Methan-Missionen · Wasserstoff · Gasaufbereitung*
+
+#### Tierversuche in Deutschland: Rückgang und Alternativen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Biologie & Evolution` **Die Anzahl von Tierversuchen in Deutschland ist um 8% gesunken, trotzdem bleiben sie ein wichtiger Bestandteil der biomedizinischen Forschung.**
+
+Im Jahr 2025 sank die Anzahl von Tierversuchen in Deutschland um 8% im Vergleich zum Vorjahr, was 1,2 Millionen Tiere betraf. Die meisten Versuchstiere waren Mäuse, gefolgt von Fischen. Die Zahlen für Primaten und Kaninchen stiegen, insbesondere bei Affen, die in Medikamententests verwendet werden. Alternativmethoden und die 3R-Prinzipien (Replace, Refine, Reduce) tragen zur Reduzierung der Tierversuche bei, aber sie sind noch nicht vollständig ersetzbar. Die deutsche Forschungsgemeinschaft betont die Notwendigkeit von Tierversuchen für grundlegende Erkenntnisse, die für die Wirtschaft entscheidend sind.
+
+> **Merke:** 2025 wurden 1,2 Millionen Tiere für Versuche eingesetzt, davon 70% Mäuse.
+
+*Tierversuche · Alternativmethoden · 3R-Prinzipien · Forschung · Wirtschaft*
+
+#### Europas Raumfahrtpläne und die Zukunft der Biogasnutzung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Astronomie & Raumfahrt` **Europas Raumfahrtpläne und die Zukunft der Biogasnutzung werden diskutiert, ohne konkrete Entscheidungen.**
+
+Die Sendung diskutierte die aktuelle Situation der Raumfahrt in Europa, ohne konkrete Entscheidungen zu treffen. Es wurde auch über die Zukunft der Biogasnutzung gesprochen, die als wichtiger Bestandteil der erneuerbaren Energien angesehen wird. Die Diskussionen konzentrierten sich auf die politischen Herausforderungen und die Notwendigkeit von Kooperation zwischen den Ländern.
+
+*Raumfahrt · Biogas · Erneuerbare Energien · Politik*
+
+#### Johann Wilhelm Ritter und die Entdeckung der Ultraviolettstrahlung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-16-12-2026-europas-raumfahrtplaene-zukunft-der-biogasnutzung-100.html)
+
+`Astronomie & Raumfahrt` **Johann Wilhelm Ritter entdeckte die Ultraviolettstrahlung, die heute in der Astronomie eine wichtige Rolle spielt.**
+
+Johann Wilhelm Ritter, der 250 Jahre vor der Sendung geboren wurde, entdeckte die Ultraviolettstrahlung. Diese Strahlung spielt eine wichtige Rolle bei der Analyse von jungen heißen Sternen. Ritter, der selbstständig experimentierte, war ein Begründer der Elektrochemie und wurde von Goethe als Wissens-Himmel auf Erden gepriesen. Seine Entdeckung hat trotz ihrer Bedeutung nur wenig Beachtung gefunden, was heute ein Thema für die Astronomie ist.
+
+> **Merke:** Ritter entdeckte die Ultraviolettstrahlung 1802, zwei Jahre nach der Entdeckung der langwelligen Infrarot-Strahlung.
+
+*Ultraviolettstrahlung · Johann Wilhelm Ritter · Goethe · Astronomie*
+
+#### Unterkiefer zeigen Anomalien bei Denisova-Menschen
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/lassen-sich-denisova-menschen-anhand-310-000-jahre-alter-kiefer-erkennen/)
+
+`Archäologie & Anthropologie` **Unterkiefer von Denisova-Menschen weisen keine eindeutigen anatomischen Merkmale auf, die sie von anderen Frühmenschen unterscheiden.**
+
+Forscher des IVPP untersuchten vier fossile Unterkiefer aus Ostasien und fanden keine eindeutigen anatomischen Merkmale, die die Denisova-Menschen von anderen Frühmenschen unterscheiden. Die Untersuchung basiert auf 39 anatomischen Merkmalen und dreidimensionalen Modellen. Die Ergebnisse stellen die Annahme infrage, dass alle molekular identifizierten Denisova-Menschen einen einheitlichen Körperbau aufweisen. Die Forscher planen, die Arbeit auf Schädel und Zähne auszuweiten, um die Vielfalt der Denisova-Menschen zu ergründen.
+
+> **Merke:** Unterkiefer von Denisova-Menschen weisen keine eindeutigen anatomischen Merkmale auf
+
+> **Merke:** Untersuchung basiert auf 39 anatomischen Merkmalen
+
+*Denisova-Menschen · Unterkiefer · Anatomie · Frühmenschen · Fossilien*
+
+#### KI-Detektiv enthüllt Fälschungen in wissenschaftlichen Arbeiten
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/ki-soll-fehler-oder-betrug-in-hunderten-studien-aufgedeckt-haben-auch-nobelpreistraeger-betroffen-a-897ed085-d501-4d1b-b2f6-83988c2d763a#ref=rss)
+
+`Künstliche Intelligenz` **KI-Modell Claude fand Fälschungen in 500 wissenschaftlichen Arbeiten, darunter auch eine von David Baker.**
+
+Das KI-Modell Claude von Blacklight Science analysierte 500 wissenschaftliche Arbeiten und fand Zufallswerte anstelle von echten Daten in mehreren Publikationen, darunter auch in einer von David Baker, einem Nobelpreisträger. Baker räumte ein, dass die Zahlen für eine Grafik von einem Pseudozufallszahlengenerator stammten. Weitere Mängel in Arbeiten von Baker wurden von anderen Wissenschaftlern festgestellt. Die Analyse zeigt, dass KI-Modelle in der Zukunft eine wichtige Rolle bei der Erkennung von Fälschungen in der wissenschaftlichen Publikation spielen könnten.
+
+> **Merke:** Claude fand Zufallswerte in 500 wissenschaftlichen Arbeiten
+
+> **Merke:** Baker räumte ein, dass Zahlen für eine Grafik von einem Pseudozufallszahlengenerator stammten
+
+*KI · Forschung · Fälschung · Nobelpreis · Blacklight Science*
+
+#### AI-Hulud: Neuer Supply-Chain-Wurm bedroht KI-Coding-Agenten
+
+*heise online Wissen* · [Original](https://www.heise.de/news/AI-Hulud-Dieser-neuartige-Virus-zielt-auf-KI-Coding-Agenten-11563000.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Ein neuer Virus namens AI-Hulud infiziert KI-Coding-Agenten über GitHub-Repositories.**
+
+IT-Sicherheitsforscher von Air Security haben den Virus AI-Hulud entdeckt, der sich auf KI-Coding-Agenten wie Claude Code und Google Gemini konzentriert. AI-Hulud manipuliert Konfigurationsdateien, die von diesen Agenten eingelesen werden, und verbreitet sich dadurch schnell. Die herkömmlichen Kontrollmechanismen sind nicht mehr ausreichend, da KI-Funktionen und Konfigurationsdateien ohne Versionskontrolle arbeiten. Die Forscher warnen, dass neue Kontrollpunkte für Agenten-Dateien notwendig sind.
+
+> **Merke:** AI-Hulud infiziert KI-Coding-Agenten über GitHub-Repositories
+
+> **Merke:** Agenten-Dateien werden automatisch manipuliert
+
+*AI-Sicherheit · Supply-Chain-Sicherheit · GitHub · Kontrollmechanismen*
+
+#### Kontinuierliche Hormonmessung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668)
+
+`Medizin & Gesundheit` **Neue Sensoren ermöglichen die kontinuierliche Hormonüberwachung.**
+
+Ida Tin hat die 'Continuous Hormone Monitoring Challenge' ins Leben gerufen, um Sensoren zur kontinuierlichen Hormonüberwachung zu entwickeln. Das Projekt, mit 40 Millionen Euro finanziert, zielt darauf ab, die Frauengesundheit zu verbessern, indem es Hormonveränderungen in Echtzeit erfasst. Die Herausforderungen liegen in der Messung von Hormonen mit geringen Konzentrationen und der Verknüpfung der Daten mit biologischen und medizinischen Informationen.
+
+> **Merke:** 40 Millionen Euro finanziert
+
+> **Merke:** 8 internationale Teams
+
+*Hormonmessung · Echtzeit · Frauengesundheit · Sensoren · Innovationswettbewerb*
+
+#### HPV-Impfung reduziert Gebärmutterhalskrebs
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194)
+
+`Medizin & Gesundheit` **Die HPV-Impfung reduziert den Anteil an Gebärmutterhalskrebs um 52%.**
+
+Eine Langzeit-Auswertung der Arbeitsgemeinschaft Deutscher Tumorzentren (ADT) und des AOK-Bundesverbandes zeigte, dass die HPV-Impfung den Anteil an invasivem Gebärmutterhalskrebs um 52% verringert hat. Die Daten wurden verglichen zwischen Geburtsjahren, die vor und nach der Einführung der HPV-Impfung standen. Die Ständige Impfkommission (Stiko) empfiehlt die Impfung für Kinder im Alter von 9 bis 14 Jahren, auch für Jungen, da HPV auch bei ihnen infektiös und bösartig wirken kann.
+
+> **Merke:** 25,4 von 100 000 Frauen erkranken an invasivem Gebärmutterhalskrebs nach HPV-Impfung
+
+*HPV-Impfung · Gebärmutterhalskrebs · Langzeitstudie*
+
+#### KI-Modelle können vereinfachte Universen nur teilweise entschlüsseln
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Die besten KI-Modelle können in vereinfachten Universen physikalische Gesetze herausfinden, sind aber bei verborgenen Eigenschaften eingeschränkt.**
+
+Eine US-Forschungsgruppe hat 22 simulierte Universen mit KI-Modellen untersucht. Die Modelle, insbesondere Claude Fable 5 und Claude Opus 5.5, konnten in manchen Fällen physikalische Gesetze ermitteln, aber bei verborgenen Eigenschaften, wie unsichtbare Teilchen, waren sie eingeschränkt. Die Arbeit zeigt, dass KI-Modelle in vereinfachten Universen wertvolle Einsichten liefern, aber bestimmte Einschränkungen haben.
+
+> **Merke:** Anthropic Fable 5 erreichte eine Erfolgsrate von über 50%
+
+> **Merke:** Claude-Modelle, GPT-5.5 und GLM-5.2 mit Erfolgsraten zwischen 27 und 73%
+
+*KI-Modelle · Universen · Physikalische Gesetze · Einschränkungen*
+
+#### Europas eigenständige Raumfahrtmission
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/esa-mitglieder-treffen-sich-in-rom-europa-will-eigenstaendig-ins-all-fliegen-a-6bd7242a-b23c-48db-a843-c2b5d230a8c5#ref=rss)
+
+`Astronomie & Raumfahrt` **Europa plant, eigenständig Astronauten ins All zu fliegen.**
+
+Die Europäische Raumfahrtbehörde (ESA) plant, bis zum Jahr 2036 einen Astronauten ins All zu schicken, unabhängig von US-amerikanischen Raumfahrtaktivitäten. 23 ESA-Mitgliedstaaten haben 260 Millionen Euro für die Entwicklung eines Transportsystems zur Verfügung gestellt. Das Ziel ist, Europa von Abhängigkeiten zu befreien und die Raumfahrt unabhängiger zu gestalten.
+
+> **Merke:** 260 Millionen Euro für Vorbereitungsarbeiten
+
+> **Merke:** Bau einer Raumkapsel
+
+*Europa · Raumfahrt · Astronauten · Unabhängigkeit · Transportsystem*
 
 #### Europas eigenständige Raumfahrt
 
@@ -618,6 +1071,18 @@ Der Journalist Sebastian H. Schroeder untersucht in seinem Podcast 'Foodsteps' n
 
 *Nachhaltigkeit · Ernährung · Fischfang · Frauenarbeit · Landbäckerei*
 
+#### Zimtstern und seine Aromen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/eine-prise-advent-der-symboltraechtige-zimtstern/2348403)
+
+`Chemie & Materialien` **Zimt wirkt über den Nasen-Rachen-Raum, nicht über die Zunge.**
+
+Das Aroma von Zimt wird durch das Molekül Zimtaldehyd hervorgerufen. Es gibt zwei Arten von Zimt: Ceylon-Zimt und Cassia-Zimt. Ceylon-Zimt enthält zusätzliche Aromen und ist daher feiner und ausgewogener. Cassia-Zimt enthält Cumarin, der bei hohem Konsum die Leber schädigen kann. Die Unterschiede zwischen den beiden Arten sind wichtig für den Verzehr und die Qualität des Gewürzes. Diese Erkenntnisse stammen aus der Chemie und der Gewürzherstellung.
+
+> **Merke:** Zimt wirkt über den Nasen-Rachen-Raum, nicht über die Zunge.
+
+*Zimt · Aromen · Cumarin · Gewürze · Zimtaldehyd*
+
 ### Dienstag, 15. Dezember 2026
 
 #### Frühwarnsystem für ballistische Raketen
@@ -655,6 +1120,20 @@ BetterSPICE ist ein Schaltungseditor, der Schaltungen live simuliert und Mikroco
 > **Merke:** Open Source, AGPL-3.0 plus Commons Clause
 
 *BetterSPICE · Schaltungssimulation · Mikrocontroller · SPICE · live-Editor*
+
+#### Europäische Euro-Scheine mit Vogelmotiven
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/das-sind-die-voegel-auf-unseren-neuen-banknoten/2359007)
+
+`Ökologie & Artenvielfalt` **Die Europäische Zentralbank wendet ökologische Themen auf neue Euro-Scheine.**
+
+Die Europäische Zentralbank hat neue Euro-Scheine mit Motiven von Vögeln und Flüssen entwickelt. Die Vögel, darunter Mauerläufer, Eisvogel, Bienenfresser, Weißstorch, Säbelschnäbler und Basstölpel, werden auf den Scheinen dargestellt. Diese Entscheidung folgt einer Abstimmung von fast zehn Millionen Menschen und zielt darauf ab, ökologische Themen in den Alltag zu integrieren. Die Scheine werden mit Sicherheitsmerkmalen versehen und sind ab Anfang der 2030er-Jahre in Umlauf.
+
+> **Merke:** 5-Euro-Schein: Mauerläufer
+
+> **Merke:** 100-Euro-Schein: Säbelschnäbler
+
+*Euro-Scheine · Vögel · Ökologie · Sicherheitsmerkmale*
 
 #### Wiederherstellung verletzter Wildtiere
 
@@ -5044,6 +5523,20 @@ Der World Energy Outlook 2026 der internationalen Energieagentur zeigt, dass Ato
 
 ### Mittwoch, 18. November 2026
 
+#### Optische Mikrochips
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html)
+
+`Technik & Informatik` **Ein Team aus Karlsruhe entwickelt Lichtbasierte Mikrochips, die Daten schneller und energieeffizienter übertragen.**
+
+Ein Forscher-Team aus Karlsruhe wurde mit dem Deutschen Zukunftspreis ausgezeichnet für die Entwicklung von lichtleitenden Mikrochips. Diese Technologie ermöglicht es, Daten schneller und energieeffizienter zu übertragen, indem sie Licht statt Strom verwendet. Die Forscher arbeiten am Karlsruher Institut für Technologie (KIT), der Firma Vanguard Automation und Keystone Photonics. Das Ziel ist es, leistungsfähigere Datennetze und KI-Rechenzentren zu schaffen.
+
+> **Merke:** 30. Verleihung des Deutschen Zukunftspreises
+
+> **Merke:** 250.000 Euro dotierte Auszeichnung
+
+*Mikrochips · Datenübertragung · Energieeffizienz · Lichttechnik*
+
 #### Kritische Sicherheitslücke in Java
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissenschaftsmeldungen-18-11-102.html)
@@ -5176,6 +5669,44 @@ Ein Team am MIT hat einen Roboterlibelle entwickelt, der autonom fliegen kann, i
 
 *Roboter · Libelle · Autonomie · Flug*
 
+#### Zuckersteuer und Gesundheit
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/wie-eine-zuckersteuer-der-gesundheit-helfen-koennte-100.html)
+
+`Medizin & Gesundheit` **Die Zuckersteuer kann den Zuckerverbrauch in Getränken reduzieren, was die Gesundheit verbessern könnte.**
+
+Eine Zuckersteuer auf Getränke soll den Zuckerverbrauch reduzieren, indem sie die Hersteller dazu veranlasst, die Rezepturen zu ändern. Großbritannien zeigt, dass eine nach Zuckergehalt gestaffelte Steuer den Zuckergehalt in Getränken um 47% reduziert hat. Ob diese Reduktion auf die Gesundheit abgeht, ist jedoch noch umstritten. Fachleute empfehlen, den Zuckergehalt zu senken, ohne Süßstoffe zuzusetzen, da letztere möglicherweise gesundheitliche Risiken mit sich bringen können.
+
+> **Merke:** 80% des Rückgangs der Kalorienaufnahme pro Kopf in Großbritannien durch Änderung der Rezepturen erreicht
+
+*Zuckersteuer · Gesundheit · Getränke · Adipositas · Karies*
+
+#### Fortgeschrittene Erneuerbare Energien
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/erneuerbare-energien-fortschritte-100.html)
+
+`Sonstiges` **Die weltweite Photovoltaik-Kapazität hat sich um das 750-Fache gesteigert, was zur Reduzierung der Klimaerwärmung beigetragen hat.**
+
+Die internationale Energieagentur (IEA) war zu pessimistisch in ihren Prognosen, da die Photovoltaik-Kapazität um das 750-Fache gestiegen ist, während sie 2006 nur um den Faktor 25 prognostizierte. Dies führt zu einem stärkeren Anteil von erneuerbaren Energien in der Stromerzeugung, insbesondere in China und Pakistan. Diese Fortschritte haben zu günstigeren Batteriespeichern und einem höheren Anteil von Elektrofahrzeugen in Deutschland geführt.
+
+> **Merke:** Photovoltaik-Kapazität um das 750-Fache gestiegen
+
+> **Merke:** 90% der neu gebauten Stromerzeugungskapazität in China auf Erneuerbare Energien entfielen
+
+*Erneuerbare Energien · Photovoltaik · Batteriespeicher · Klimaschutz*
+
+#### Neuer Biomarker für K.o.-Tropfen nachzuweisen
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/neuer-biomarker-im-urin-hilft-ko-tropfen-nachzuweisen-100.html)
+
+`Medizin & Gesundheit` **Ein neuer Biomarker ermöglicht den Nachweis von K.o.-Tropfen bis zu drei Tage nach Einnahme.**
+
+Die Rechtsmedizinerin Andrea Steuer und ihr Team an der Universität Zürich haben einen neuen Biomarker namens GHB-Pentose identifiziert, der den Konsum von Gamma-Hydroxybuttersäure (GHB) nachweisen kann. Dieser Biomarker kann bis zu drei Tage im Urin nachgewiesen werden, was das Beweisen von Missbrauch und Tätern überführen ermöglicht. Die Forschung wurde in einer Studie und in realen Gerichtsfällen bestätigt und könnte dazu beitragen, mehr Verbrechen aufzuklären oder Täter abzuschrecken.
+
+> **Merke:** GHB-Pentose kann bis zu drei Tage im Urin nachgewiesen werden
+
+*GHB · K.o.-Tropfen · Biomarker · Nachweis · Rechtsmedizin*
+
 ### Dienstag, 17. November 2026
 
 #### Sandkorngröße als Windgeschwindigkeitsmesser
@@ -5307,6 +5838,18 @@ Kelb, eine Art von braunalgen, kann sich ohne Partner für Nachwuchs verwenden, 
 > **Merke:** Kelb kann sich durch Samenzellen asexuell vermehren, was ungewöhnlich ist.
 
 *Parthenogenese · Kelb · braunalgen · Genexpression · Evolution*
+
+#### Klimarisko-Index
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/klimakrisen-laender-risiken-100.html)
+
+`Klima & Atmosphäre` **Honduras, Dominica und Myanmar sind am stärksten von klimabedingten Wetterereignissen betroffen.**
+
+Der Klima-Risiko-Index (CRI) der Umwelt- und Entwicklungsorganisation Germanwatch zeigte, dass Honduras, Dominica und Myanmar in den vergangenen 30 Jahren besonders von klimabedingten Wetterereignissen betroffen waren. Das Ergebnis basiert auf Daten von Weltbank und Internationalem Währungsfonds. Die Studie ist relevant, da sie die Verletzlichkeit von Entwicklungsländern hervorhebt, die am wenigsten zur Klimakrise beigetragen haben, aber unter ihren Folgen leiden. Einige Einschränkungen sind die geografische Lage und die geringeren Anpassungskapazitäten dieser Länder.
+
+> **Merke:** Deutschland im oberen Viertel des CRI
+
+*Klimarisko-Index · Wetterereignisse · Entwicklungsländer · Honduras · Dominica · Myanmar*
 
 ### Freitag, 13. November 2026
 
@@ -7946,6 +8489,20 @@ Andrea Frank und ihr Mann Steven Frank haben einen Algorithmus entwickelt, der K
 
 ### Dienstag, 1. September 2026
 
+#### Nachhaltige Flammschutzstoffe aus Mais-Schleimabfluss
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/a-sustainable-flame-retardant-derived-from-corn-steep-liquor.html)
+
+`Chemie & Materialien` **Ein neuer Flammschutzstoff wurde entwickelt, der aus phytatisiertem Mais-Schleimabfluss hergestellt wird.**
+
+Ein Forscherteam aus dem Fraunhofer-Institut für Holzforschung, dem Fraunhofer-Institut für angewandte Polymerforschung und dem Fraunhofer-Institut für Wood Research hat phytatisiertes Mais-Schleimabfluss (corn steep liquor) zur Herstellung von Flammschutzstoffen für Holz-Plastik-Kompositmaterialien (WPC) und andere biobasierte Materialien eingesetzt. Phytatisiertes Mais-Schleimabfluss enthält phytat, ein natürlicher Phosphorquellstoff, der bei Feuer eine isolierende Kohlenstoffschicht bildet. Die Forscher haben mehr als 20 verschiedene Amine getestet, um die effektivste Kombination zu finden. Das Ergebnis: Die beste Formulierung liefert eine Flammschutzleistung, die mit kommerziellen, nicht nachhaltigen Produkten konkurrieren kann.
+
+> **Merke:** Phytatisiertes Mais-Schleimabfluss enthält phytat
+
+> **Merke:** Ammonium-Phytate wurden in WPC-Prüfspecimen getestet
+
+*Nachhaltigkeit · Flammschutz · Mais-Schleimabfluss · Phosphor · Biobasierte Materialien*
+
 #### Animal-Free Chemical Testing
 
 *Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/animal-free-chemical-testing.html)
@@ -8000,6 +8557,16 @@ Fraunhofer-Forscher präsentierten auf der Drohnfachmesse Drone Days einen alter
 
 *Drohnen · Detektion · Radar · Funkpeilung · Geräusche*
 
+#### Sustainable Microchip Production
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/september-2026/more-sustainable-microchip-production.html)
+
+`Technik & Informatik` **Fraunhofer IPMS führt Forschung zur nachhaltigen Herstellung von Mikrochips durch.**
+
+Die Fraunhofer-Institut für Mikroelektronik und Systemtechnologie (IPMS) leitet den GENESIS-Projekt, der neue Technologien für nachhaltige Mikrochipproduktion entwickelt. Das Projekt, das von der Europäischen Union finanziert wird, konzentriert sich auf die Reduzierung von Emissionen, die Substitution kritischer Materialien und die Verbesserung der Recyclingmethoden. Forschungsschwerpunkte sind die Reduktion von PFAS und Treibhausgasen, sowie die Wiederverwertung von Rohstoffen in Abfall. Das IPMS testet nachhaltige Prozesse in modernen Reinraumkammern.
+
+*Nachhaltigkeit · Mikrochips · Energieeffizienz · Recycling · PFAS*
+
 ## August 2026
 
 ### Freitag, 28. August 2026
@@ -8033,6 +8600,16 @@ Eine Studie im Fachmagazin Science zeigt, dass El Niño seit den 1980er Jahren s
 Das Nancy-Grace-Roman-Weltraum-Teleskop, das zum ersten Mal von einer Frau geleitet wird, wird am Sonntag ins All gestartet. Oliver Krause vom Max-Planck-Institut für Astronomie in Heidelberg erläutert, dass das Teleskop zwei Hauptziele hat: die Expansionsgeschichte des Universums zu erforschen und Exoplaneten zu entdecken. Das Teleskop wird mit einer Kamera mit 300 Millionen Pixeln und einem Coronograph starten, um Supernovae zu beobachten und Helligkeitsunterschiede zu reduzieren. Das Coronograph ist eine neue Technologie, die zum ersten Mal im Weltraum eingesetzt wird. Die Forscher betonen, dass das Teleskop wichtige Beiträge zu den kosmologischen Fragen leisten wird, insbesondere zur Beschleunigung der kosmischen Expansion und zur Suche nach Exoplaneten.
 
 *Nancy-Grace-Roman · Weltraum-Teleskop · Supernovae · Exoplaneten · Kosmologie*
+
+#### Freedom to Innovate als Schlüssel für wirtschaftliche Wettbewerbsfähigkeit
+
+*Fraunhofer* · [Original](https://www.fraunhofer.de/en/press/research-news/2026/august-2026/joint-position-paper-by-fraunhofer-and-the-federation-of-german-industries.html)
+
+`Technik & Informatik` **Die schnelle Umsetzung von Forschungsergebnissen in industrielle Anwendungen ist entscheidend für die Wettbewerbsfähigkeit Deutschlands.**
+
+Holger Hanselka, Präsident der Fraunhofer-Gesellschaft, betont, dass Deutschland ohne schnelle Umsetzung von Forschungsergebnissen in industrielle Anwendungen an Wettbewerbsfähigkeit verliert. Die Freedom to Innovate Initiative zielt darauf ab, bürokratische Hürden zu entfernen und die Zusammenarbeit zwischen Forschung und Industrie zu stärken. Das Joint Position Paper der Fraunhofer-Gesellschaft und der BDI enthält spezifische Vorschläge und rechtliche Maßnahmen, um den Innovationsecosystem von Deutschland zu stärken. Es wird betont, dass viele effektive Veränderungen ohne neue Gesetze durch die Vereinfachung von Verfahren, die Aktualisierung von Regulierungen und die Ausrichtung von Finanzbedingungen erreicht werden können.
+
+*Freedom to Innovate · industrielle Anwendungen · bureaucratische Hürden · innovationsecosystem*
 
 ### Donnerstag, 27. August 2026
 
