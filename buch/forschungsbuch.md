@@ -1,11 +1,17 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 898 Themen · Stand 17.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 932 Themen · Stand 18.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Die Grippe-Webter hat 10.000 Teilnehmer. *(17.12.2026)*
+- Die Impfquote bei Kindern mit Erkrankungen ist nur 10%. *(17.12.2026)*
+- Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs. *(17.12.2026)*
+- Vor der Arztpraxis sind 1,5 Millionen Besucher aufgrund von Atemwegsinfektionen verzeichnet. *(17.12.2026)*
+- Der Test wurde in einer klinischen Studie überprüft, aber Zweifel gibt es trotzdem. *(17.12.2026)*
+- Mehr Krebsdiagnosen, aber nicht weniger fortgeschrittener Krebs *(17.12.2026)*
 - 40 Millionen Euro finanziert *(16.12.2026)*
 - 8 internationale Teams *(16.12.2026)*
 - 25,4 von 100 000 Frauen erkranken an invasivem Gebärmutterhalskrebs nach HPV-Impfung *(16.12.2026)*
@@ -57,6 +63,10 @@
 - GHB-Pentose kann bis zu drei Tage im Urin nachgewiesen werden *(18.11.2026)*
 - Rauchen während Schwangerschaft führt zu Übergewicht und Verhaltensauffälligkeiten im Grundschulalter. *(17.11.2026)*
 - Vier Säuglinge sind durch Maserninfektion gestorben in diesem Jahr. *(17.11.2026)*
+- 2021: 1 Million Menschen starben an Resistenzen *(16.11.2026)*
+- 2026: 39 Millionen Menschen könnten sterben (Modellrechnungen) *(16.11.2026)*
+- Studie dokumentiert Todesfälle *(15.11.2026)*
+- Probleme bei kognitiven Prozessen *(15.11.2026)*
 - Das Hantavirus hat eine enge genetische Verwandtschaft mit Viren, die 2018 in Argentinien nachgewiesen worden waren. *(13.11.2026)*
 - Schwankungsbreite von 1,5 Stunden hatte signifikanten Effekt. *(12.11.2026)*
 - 50% weniger Fälle anvisiert, 35% Rückgang der Todesfälle, 5 Jahre Verspätung bei Meilenstein. *(12.11.2026)*
@@ -98,6 +108,9 @@
 
 ### Biologie & Evolution
 
+- Diadectes absitus war etwa einen Meter lang *(17.12.2026)*
+- Bau ist 15 cm hoch *(17.12.2026)*
+- Fund ist 35 Millionen Jahre älter als vergleichbare südafrikanische Fossilien *(17.12.2026)*
 - 2025 wurden 1,2 Millionen Tiere für Versuche eingesetzt, davon 70% Mäuse. *(16.12.2026)*
 - 158 Fußabdrücke *(15.12.2026)*
 - 110 Millionen Jahre alt *(15.12.2026)*
@@ -151,6 +164,8 @@
 
 ### Ökologie & Artenvielfalt
 
+- 34 Arten entdeckt *(17.12.2026)*
+- eine neue Art *(17.12.2026)*
 - 19 von 60 markierten Haie wahrscheinlich gefangen *(16.12.2026)*
 - 7 Fänge in Schutzgebieten *(16.12.2026)*
 - 5-Euro-Schein: Mauerläufer *(15.12.2026)*
@@ -187,6 +202,10 @@
 
 ### Klima & Atmosphäre
 
+- Die Brandsaison in Afrika ist kürzer geworden. *(17.12.2026)*
+- Die Trockenzeit beginnt später und vor Beginn der Trockenheit fallen häufiger Regenfälle. *(17.12.2026)*
+- RWE ist einer der größten Treibhausgas-Emittenten Europas. *(17.12.2026)*
+- CO2-Ausstoß durch Waldbrände in Südamerika und Afrika ist hoch *(17.12.2026)*
 - Luftströmungen verteilen etwa ein Viertel des Reifenabriebs *(15.12.2026)*
 - Stadtböden speichern 34-49% der tagsüber aufgenommenen Strahlungsenergie im Sommer *(13.12.2026)*
 - 70% der Fläche in Torre Spaccata bebaut *(12.12.2026)*
@@ -211,6 +230,8 @@
 - US-Präsident Donald Trumps Iran-Krieg führte zu einem Rückgang der Energienachfrage weltweit. *(10.11.2026)*
 - Weltweite CO2-Emissionen sinken leicht, trotz Anstieges durch Entwaldung. *(10.11.2026)*
 - USA haben die Demokratische Partei gewonnen, was Hoffnung gibt, dass sie bald wieder aktiv werden. *(10.11.2026)*
+- Weltweite CO2-Emissionen sanken um 1% *(10.11.2026)*
+- Iran-Krieg führte zu steigendem Öl-Preis *(10.11.2026)*
 - Reduzierung der Methanemissionen könnte den Temperaturanstieg in den nächsten zehn Jahren um 12 Prozent verringern. *(6.11.2026)*
 - 12 % Temperaturanstieg verringert *(6.11.2026)*
 - 1,8-Grad-Zelsius über das vorindustrielle Niveau *(6.11.2026)*
@@ -236,6 +257,8 @@
 
 ### Geowissenschaften
 
+- 385 Millionen Jahre alte Bernsteinfunde *(17.12.2026)*
+- Nadelbaumähnliche Pflanzen *(17.12.2026)*
 - Modellierungen können bei hohen Durchmischungsgraden bis zu 100% falsch liegen *(16.12.2026)*
 - Helium bleibt im Untergrund, auch wenn Wasserstoff chemisch reagiert oder aufgefressen ist. *(7.12.2026)*
 - 5,6 Billionen Tonnen Wasserstoff könnten in der Erde vorhanden sein, aber die Konzentration und Verbreitung sind noch unklar. *(7.12.2026)*
@@ -249,6 +272,10 @@
 
 ### Astronomie & Raumfahrt
 
+- 30% der gewöhnlichen Materie in Sterne umgewandelt *(17.12.2026)*
+- 260 Millionen Jahre alte Sterne *(17.12.2026)*
+- Gaia BH15 ist mindestens 11,5 Milliarden Jahre alt *(17.12.2026)*
+- Begleiter hat 0,8 Sonnenmassen *(17.12.2026)*
 - Kohlenstoff und Sauerstoff in UMP-DLA-1 sind nur etwa ein Fünftausendstel des Sonnenwerts *(16.12.2026)*
 - Gemini South ist eines von zwei Großteleskopen des International Gemini Observatory *(16.12.2026)*
 - 100 neue Gravitationswellensignale *(16.12.2026)*
@@ -313,6 +340,8 @@
 
 ### Chemie & Materialien
 
+- Bakterien nutzen Americium und Curium für ihr Wachstum *(17.12.2026)*
+- Methanol-Dehydrogenase umsetzt Methanol mit Promethium *(17.12.2026)*
 - 25% des Reifenabriebs verteilt in die Atmosphäre *(16.12.2026)*
 - Zimt wirkt über den Nasen-Rachen-Raum, nicht über die Zunge. *(16.12.2026)*
 - Gallium nimmt Edelmetalle auf *(15.12.2026)*
@@ -378,6 +407,8 @@
 
 ### Technik & Informatik
 
+- Das Gerät ist 3D-gedruckt und schützt die Elektronik vor Flüssigkeiten. *(17.12.2026)*
+- GPT-4 hat 50-70 Gigawattstunden Strom und 600 Millionen Liter Wasser für das Training verbraucht. *(17.12.2026)*
 - Lebenserhaltungssysteme müssen komplex und sicher sein *(16.12.2026)*
 - Forschung an der Universität Stuttgart *(16.12.2026)*
 - Europäische Rettungsraketen bisher nicht existent *(16.12.2026)*
@@ -429,6 +460,10 @@
 
 ### Künstliche Intelligenz
 
+- Siemens beisteuert 927 IPFs *(17.12.2026)*
+- Deutschland und USA sind wichtigste Zentren *(17.12.2026)*
+- 45 Seiten Beweis *(17.12.2026)*
+- 1 Million US-Dollar Preisgeld *(17.12.2026)*
 - Thomas Jarzombek hält private Anteile an einem KI-Startup *(16.12.2026)*
 - Claude Fable 5 erreichte 57,5% Erfolg *(16.12.2026)*
 - Kein Modell konnte komplexe Konzepte vollständig erforschen *(16.12.2026)*
@@ -494,6 +529,8 @@
 - Die Lehrkräfte-Ausbildung hat sich verbessert, aber es gibt immer noch Raum für Verbesserungen. *(30.11.2026)*
 - Depressionen und Psychosen könnten voneinander getrennte Krankheitskategorien sein. *(25.11.2026)*
 - Die Menschen im Rentenalter sind im Durchschnitt geistig fitter als in früheren Generationen. *(20.11.2026)*
+- Klimaschutzmaßnahmen mit zusätzlichen Nutzen sind erfolgreich *(11.11.2026)*
+- Veränderungen und Verzicht beeinflussen Haltung *(11.11.2026)*
 - Die Verbindung zwischen Führungsposition und Risikobereitschaft ist stärker bei Schimpansen als bei Menschen. *(3.11.2026)*
 - Forschende suchen nach LSD-Varianten, die ohne Halluzinationen wirken. *(8.9.2026)*
 - Im Winterschlaf bleibt das Gedächtnis erhalten, obwohl viele Synapsen abgebaut werden. *(14.8.2026)*
@@ -502,6 +539,10 @@
 
 ### Archäologie & Anthropologie
 
+- Shakespeare verschuldete sich 40 Pfund *(17.12.2026)*
+- Beklagte waren Schauspieler *(17.12.2026)*
+- Steinwerkzeuge datieren auf 100.000 Jahre *(17.12.2026)*
+- Klima wurde trockener und isolierter *(17.12.2026)*
 - 13 Röhrenknochenfragmenten mit Schnittspuren *(16.12.2026)*
 - 107 Knochenfragmente und Zähne von mindestens neun Individuen *(16.12.2026)*
 - Das Gefäß stammt möglicherweise aus dem Nordosten Hispaniolas. *(16.12.2026)*
@@ -581,6 +622,8 @@
 
 ### Sonstiges
 
+- Fachleute konnten nur knapp über 50% der Zeit unterscheiden *(17.12.2026)*
+- Keine verlässlichen taktischen Unterschiede gefunden *(17.12.2026)*
 - Schriftexperten bestätigten, dass die Belege jünger als angegeben waren. *(15.12.2026)*
 - Schrift auf Computer, nicht auf Schreibmaschine *(15.12.2026)*
 - Jedes blaue Dreieck hat halb so große Fläche wie das dazugehörige Viereck. *(14.12.2026)*
@@ -598,6 +641,378 @@
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 
 ## Dezember 2026
+
+### Donnerstag, 17. Dezember 2026
+
+#### Kürzere Brandsaison in Afrika
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d#ref=rss)
+
+`Klima & Atmosphäre` **Die Brandsaison in Afrika ist kürzer geworden, was zu einer Reduzierung der globalen Feueremissionen führt.**
+
+Eine Studie des Copernicus-Dienstes CAMS zeigte, dass die globalen Feueremissionen in diesem Jahr auf dem niedrigsten Stand seit 24 Jahren sind. Die kürzere Brandsaison in Afrika, die wahrscheinlich eine Folge des Klimawandels ist, ist der Hauptgrund für diese Reduzierung. Die Niederschlagdaten zeigten, dass die Trockenzeit in Afrika kontinuierlich einige Tage später beginnt und vor Beginn der Trockenzeit häufiger heftige Regenfälle eintreffen. Dies führt dazu, dass Böden und Pflanzen nicht so schnell trocken werden. Diese Erkenntnisse sind relevant, da sie die Auswirkungen des Klimawandels auf die Feuergefahr in Afrika und weltweit verdeutlichen. Einige Regionen in anderen Teilen der Welt, wie Spanien und Südostasien, sind trotzdem stark betroffen.
+
+> **Merke:** Die Brandsaison in Afrika ist kürzer geworden.
+
+> **Merke:** Die Trockenzeit beginnt später und vor Beginn der Trockenheit fallen häufiger Regenfälle.
+
+*Klimawandel · Feueremissionen · Brandsaison · Afrika · Niederschläge*
+
+#### KI-Patente in der Medizin: Deutschland führt in Europa
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Deutschland ist das wichtigste Herkunftsland für KI-Patentanmeldungen in der Medizin in Europa.**
+
+Deutschland belegt den 5. Platz weltweit bei KI-Patentanmeldungen in der Medizin. Siemens ist ein wesentlicher Faktor, mit 29% der IPFs. Deutschland und die USA sind die wichtigsten geografischen Zentren, obwohl es Unterschiede zwischen den Herkunftsländern der Erfinder und Anmelder gibt. Das Ergebnis basiert auf einer Studie des Europäischen Patentamts (EPA) für den Zeitraum 2005-2024.
+
+> **Merke:** Siemens beisteuert 927 IPFs
+
+> **Merke:** Deutschland und USA sind wichtigste Zentren
+
+*KI · Patente · Medizin · Deutschland · Innovation*
+
+#### Urheberrechtliche Herausforderungen bei KI-Training
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Der EuGH prüft, ob KI-Training urheberrechtlich geschützte Werke nutzen darf.**
+
+Der Bundesgerichtshof hat dem Europäischen Gerichtshof einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt. Der Datensatz enthält 5,85 Milliarden Text-Bild-Paare und wird von KI-Bildgeneratoren wie Stable Diffusion trainiert. Der Kläger Robert Kneschke argumentiert, dass seine Urheberrechte verletzt wurden, da sein Bild ohne Zustimmung heruntergeladen und verwendet wurde. Das Thema ist existenziell für die Kreativbranche, da es die Nutzung von Bildern ohne Erlaubnis bedroht. Die Forschungskommunikation könnte jedoch beeinträchtigt werden, wenn die Nutzung von öffentlich zugänglichen Daten eingeschränkt wird.
+
+*Urheberrecht · KI-Training · Laion-Datensatz · Bildgeneratoren · Text-zu-Bild-Generierung*
+
+#### Hörbare Meteore
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/knall-aus-dem-all-kann-man-meteore-hoeren/2358705)
+
+`Astronomie & Raumfahrt` **Meteore können tatsächlich hörbar sein, wenn sie groß genug sind und elektrische Wellen erzeugen.**
+
+Wissenschaftler haben herausgefunden, dass Meteore, die groß genug sind, um elektrische Wellen zu erzeugen, hörbare Geräusche verursachen können. Dies wurde durch Experimente und historische Berichte bestätigt. Die Elektrizität entsteht, wenn der Feuerball eines verdampfenden Meteoroiden Luftmoleküle mit großer Geschwindigkeit prallt, was zu elektrophonischen Tönen führt, die hörbar sein können. Diese Erkenntnis ist relevant, da sie ein weiteres Phänomen erklärt, das Menschen beobachten können, ohne dass es eine sichtbare Verzögerung gibt. Die Methode bestand aus experimentellen Untersuchungen und der Analyse historischer Berichte. Einige Einschränkungen bestehen darin, dass dies nur bei bestimmten, größeren Meteoroiden möglich ist.
+
+*Meteore · elektrische Wellen · höranomalia · ionisiertes Plasma*
+
+#### Klimaklage gegen RWE
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html)
+
+`Klima & Atmosphäre` **Peruaner klagen RWE wegen möglicher Flutkatastrophen durch Gletscherflut.**
+
+Vier Menschen aus Huaraz, Peru, klagen den Energiekonzern RWE wegen möglicher Flutkatastrophen durch Gletscherflut. RWE wird als Treibhausgas-Emittent kritisiert, der zur Erwärmung beigetragen hat. Die Klagenden fordern Schutzmaßnahmen. Das Landgericht Essen wird entscheiden. Eine Studie legt den Fokus auf menschengemachte Klimaerwärmung.
+
+> **Merke:** RWE ist einer der größten Treibhausgas-Emittenten Europas.
+
+*Klimaklage · Gletscherflut · RWE · Klimaerwärmung · Schutzmaßnahmen*
+
+#### InvisiSpeech - ein stilles Sprachinterface
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Ein kleiner Backensensor ermöglicht es, nahezu lautlos mit der KI zu kommunizieren.**
+
+Ein Team an der ETH Zürich hat ein Gerät namens InvisiSpeech entwickelt, das durch Zungenschwingungen und minimale Lippenbewegungen Sprachbefehle erzeugt. Die Technik wird über Bluetooth an das Smartphone übertragen und dort von einer lokalen KI interpretiert. Das Gerät ist unmerklich im Mund und ermöglicht die Nutzung von KI-Funktionen, ohne dass andere es bemerken. Dies ist besonders nützlich in stillen oder privaten Umgebungen.
+
+> **Merke:** Das Gerät ist 3D-gedruckt und schützt die Elektronik vor Flüssigkeiten.
+
+*InvisiSpeech · Künstliche Intelligenz · Sprachinterface · Mund · Bluetooth*
+
+#### Akustisches Diagnoseverfahren für Krebs und andere Erkrankungen
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/akustisches-diagnoseverfahren-soll-krebs-und-andere-schwere-erkrankungen-erkennen/)
+
+`Medizin & Gesundheit` **Ein neues Verfahren nutzt akustische Reize, um krankheitsspezifische bioelektrische Signale zu erkennen.**
+
+Bonnie Schnitta, Akustikingenieurin und Gründerin von SoundSense, hat ein Verfahren namens HEAL entwickelt, das krankheitsspezifische bioelektrische Signale durch akustische Reize erfasst. Es wurde bei mehreren Probanden mit Krebs oder Schilddrüsenerkrankungen beobachtet, dass sie auf bestimmte Töne besonders empfindlich reagierten. Das System wird mit künstlicher Intelligenz ausgewertet, um krankheitsspezifische Muster zu identifizieren. Die Ergebnisse sind noch unvollständig, und die Gesamtzahl der untersuchten Personen sowie die diagnostische Sensitivität und Spezifität fehlen.
+
+*Akustische Diagnostik · Krebsfrüherkennung · Bioelektrische Signale · Künstliche Intelligenz*
+
+#### Bakterien nutzen radioaktive Metalle
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/bakterien-koennen-das-recycling-seltener-erden-erleichtern/)
+
+`Chemie & Materialien` **Bakterien können Americium, Curium und Promethium für ihr Wachstum nutzen.**
+
+Forscher der Ludwig-Maximilians-Universität München und der HHU untersuchten, ob Bakterien ohne gewöhnliche Lanthanoide wachsen können, wenn sie stattdessen radioaktive Metalle wie Americium, Curium und Promethium erhalten. Beide Actinoiden wurden im Wachstum von Bakterien verwendet, wobei die Wachstumsrate mit Americium und Curium vergleichsweise geringer war. Die Methanol-Dehydrogenase konnte mit diesen Metallen Methanol umsetzen. Diese Ergebnisse könnten für das Recycling von Seltener Erden und die Bioremediation von radioaktiven Verunreinigungen relevant sein.
+
+> **Merke:** Bakterien nutzen Americium und Curium für ihr Wachstum
+
+> **Merke:** Methanol-Dehydrogenase umsetzt Methanol mit Promethium
+
+*Bakterien · radioaktive Metalle · Wachstum · Recycling · Seltene Erden*
+
+#### Ältester Bernstein ist rund 385 Millionen Jahre alt
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/aeltester-bernstein-ist-rund-385-millionen-jahre-alt/)
+
+`Geowissenschaften` **Wissenschaftler haben den ältesten Bernstein bisher bestätigt, der 385 Millionen Jahre alt ist.**
+
+Ein internationales Team von Wissenschaftlern vom Nanjing Institute of Geology and Palaeontology hat den ältesten Bernstein bisher bestätigt, der 385 Millionen Jahre alt ist. Die Funde wurden in der Hujiersite-Formation in China gemacht. Chemische Analysen haben gezeigt, dass das Bernsteinstückchen harzähnlichem Material von Nadelbaum-ähnlichen Pflanzen entspricht, die vor der Erscheinung von Samenpflanzen lebten. Die Ergebnisse weisen darauf hin, dass die Fähigkeit, komplexes Harz zu produzieren, früher in der Evolution von Pflanzen entstanden sein könnte als bisher angenommen.
+
+> **Merke:** 385 Millionen Jahre alte Bernsteinfunde
+
+> **Merke:** Nadelbaumähnliche Pflanzen
+
+*Bernstein · Pflanzen · Harz · Devon · Chemische Analyse*
+
+#### Jüngere Galaxie als ursprünglich angenommen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/eine-scheinbar-unmoegliche-galaxie-ist-wohl-juenger-als-gedacht/)
+
+`Astronomie & Raumfahrt` **Die Galaxie RUBIES-EGS-QG-1 ist jünger und hat eine andere chemische Zusammensetzung als ursprünglich angenommen.**
+
+Forscher haben die Galaxie RUBIES-EGS-QG-1 mit neuen Modellen und Beobachtungen neu analysiert und festgestellt, dass sie 260 Millionen Jahre alt ist, anstatt 650 Millionen Jahre. Die chemische Zusammensetzung der Sterne ist anders als ursprünglich angenommen, was die Sternentstehungsgeschichte verändert. Diese Ergebnisse haben wichtige Auswirkungen auf unser Verständnis der Entwicklung von Galaxien im frühen Universum.
+
+> **Merke:** 30% der gewöhnlichen Materie in Sterne umgewandelt
+
+> **Merke:** 260 Millionen Jahre alte Sterne
+
+*Galaxie · Sternentstehung · chemische Zusammensetzung · JWST · NOEMA*
+
+#### Ursaurier nutzten unterirdische Bauten
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/ursaurier-hat-schon-vor-294-millionen-jahren-unterirdische-bauten-genutzt/)
+
+`Biologie & Evolution` **Diadectes absitus, ein 294 Millionen Jahre alter Ursaurier, hat unterirdische Bauten genutzt.**
+
+Forscher haben in der Füllung eines 116 cm langen und 78 cm breiten Grabbaus Knochen von Diadectes absitus freigelegt. Dies ist der älteste eindeutige Nachweis eines Wirbeltieres in einer unterirdischen Grabkammer. Die Knochen und Fußabdrücke deuten darauf hin, dass mehrere Tiere den Bau benutzt haben, was die Nutzung von Bauten durch Vorfahren der Säugetiere um 40 Millionen Jahre verlängert.
+
+> **Merke:** Diadectes absitus war etwa einen Meter lang
+
+> **Merke:** Bau ist 15 cm hoch
+
+> **Merke:** Fund ist 35 Millionen Jahre älter als vergleichbare südafrikanische Fossilien
+
+*Ursaurier · Grabkammern · Fossilien · Evolution · Perm*
+
+#### Erkältungswelle und Grippe
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/rki-bericht-die-erkaeltungswelle-kommt-zum-fest-100.html)
+
+`Medizin & Gesundheit` **Die aktuelle Erkältungswelle und Grippe sind vorhersagbar, basierend auf Daten aus dem Grippe-Webter.**
+
+Der Robert-Koch-Institut (RKI) berichtet über eine steil ansteigende Erkältungswelle, vor allem durch Rino, Enteroviren, Influencer, Parainfluencer, SARS-CoV-2 und alte Corona-Viren. Abwasseruntersuchungen bestätigen die Tendenz. Die Grippe-Webter, in dem 10.000 Menschen mitarbeiten, ist eine solide Datenbasis. Die Ansteckungsrisiken und die Virenstruktur sind im Weihnachtsferienklima von Bedeutung. Die RKI weist darauf hin, dass die Grippe- und Corona-Infektionen schwerwiegendere Erkrankungen sind als Schnupfen. Die Impfung gegen Grippe und SARS-CoV-2 schützt vor schweren Verläufen. Die Impfquote ist jedoch niedrig, insbesondere bei Kindern mit Erkrankungen. Die Impfung schützt vor 2-3 Monaten, während die Grippevielen länger in Umlauf sind.
+
+> **Merke:** Die Grippe-Webter hat 10.000 Teilnehmer.
+
+> **Merke:** Die Impfquote bei Kindern mit Erkrankungen ist nur 10%.
+
+*Erkältungswelle · Grippe · Viren · Impfung · RKI*
+
+#### Shakespeare's finanzielle Schwierigkeiten entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/neu-entdeckte-gerichtsakten-enthuellen-shakespeares-fruehe-finanzielle-schwierigkeiten/)
+
+`Archäologie & Anthropologie` **Neue Gerichtsakten deuten auf Shakespeares frühe finanzielle Probleme hin.**
+
+Historiker und KI-Tools haben zwei alte Gerichtsakten entdeckt, die Shakespeare in finanziellen Schwierigkeiten war. Die Akten deuten auf eine frühe Verbindung zu Richard Burbage und mögliche Gründe für Shakespeares finanzielle Probleme, wie die Pest und seine eigene Verschuldung. Diese Entdeckungen erweitern unser Verständnis von Shakespeares beruflicher und finanzieller Entwicklung.
+
+> **Merke:** Shakespeare verschuldete sich 40 Pfund
+
+> **Merke:** Beklagte waren Schauspieler
+
+*Shakespeare · Gerichtsakten · finanzielle Schwierigkeiten · Richard Burbage · Theatergeschichte*
+
+#### Reform des Wissenschaftszeitvertragsgesetzes
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ichbinhanna-was-hat-die-initiative-gegen-befristungen-erreicht-100.html)
+
+`Gesellschaft & Politik` **Die Reform des Wissenschaftszeitvertragsgesetzes hat nur kleine Verbesserungen gebracht und das Hauptziel, Befristungen einzudämmen, wurde nicht erreicht.**
+
+Die Reform des Wissenschaftszeitvertragsgesetzes wurde im November 2026 verabschiedet, um Befristungen in der Wissenschaft zu reduzieren. Amrai Bar, Initiatorin des Hashtag #IchBinHanna, bemerkte, dass die Reform kleinere Verbesserungen wie Mindestvertragslaufzeiten und Qualifizierungstil-Festlegung beinhaltet, aber das Hauptziel, Befristungen einzudämmen, nicht erreicht wurde. Die Initiative #IchBinHanna und andere Hochschulen versuchen, die Arbeitsbedingungen für Wissenschaftlerinnen und Wissenschaftler selbst zu verbessern, indem sie unbefristete Stellen schaffen. Diese Reform wurde als sehr mutlos bezeichnet, da sie den Status quo nicht groß verbessert hat.
+
+*Wissenschaftszeitvertragsgesetz · Befristungen · Reform · Wissenschaftlerinnen · Wissenschaftler*
+
+#### Entfristung von Stellen an der Universität Köln
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ichbinhanna-was-hat-die-initiative-gegen-befristungen-erreicht-100.html)
+
+`Gesellschaft & Politik` **Die Entfristung von Stellen an der Universität Köln ist ein Leuchtturmprojekt, das andere Hochschulen inspirieren könnte, um die Arbeitsbedingungen für Wissenschaftlerinnen und Wissenschaftler zu verbessern.**
+
+An der Universität Köln hat das Institut für Medienkultur und Theater zwei von sechs Stellen im wissenschaftlichen Mittelbau entfristet. Nora Probst, eine wissenschaftliche Mitarbeiterin, hat sich von einem befristeten Vertrag in einen unbefristeten umgewandelt. Dies geschah durch ein Umdenken am Institut, das Mittel umgeschiftet und Konzepte entwickelt hat, um die Stellen entfristet zu machen. Die Entfristung hat positive Auswirkungen auf die Arbeitsbedingungen, die Hierarchien und die Fähigkeit, an Diskussionen innerhalb von Gremien aktiv zu beteiligen. Diese Erfahrung könnte andere Hochschulen inspirieren, um die Arbeitsbedingungen für Wissenschaftlerinnen und Wissenschaftler zu verbessern.
+
+*Entfristung · Hochschulen · Arbeitsbedingungen · Wissenschaftlerinnen · Wissenschaftler*
+
+#### Machtverhältnisse in der Wissenschaft
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ichbinhanna-was-hat-die-initiative-gegen-befristungen-erreicht-100.html)
+
+`Gesellschaft & Politik` **Befristete Stellen zementieren Machtverhältnisse in der Wissenschaft, die starken Abhängigkeiten und Machtmissbrauch fördern.**
+
+Befristete Stellen in der Wissenschaft fördern Machtverhältnisse, die starken Abhängigkeiten und Machtmissbrauch. Amrai Bar, Initiatorin des Hashtag #IchBinHanna, bemerkte, dass Befristung die Abhängigkeit von Vorgesetzten erhöht, die oft auf Lebenszeit werbeamtet sind. Dies führt zu Einfallstore für Machtmissbrauch, da Vorgesetzte die Doktorarbeiten bewerten und Folgeverträge verleihen. Die Entfristung von Stellen könnte diese Machtverhältnisse reduzieren und die Arbeitsbedingungen verbessern. Bar betonte, dass die wissenschaftspolitische Arbeit der letzten Jahre, obwohl die neue Reform nicht perfekt ist, positive Fortschritte gemacht hat.
+
+*Machtverhältnisse · Befristung · Machtmissbrauch · Abhängigkeiten · Wissenschaft*
+
+#### Herkunft des schwersten ruhenden Schwarzen Lochs
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/schwerstes-ruhendes-schwarzes-loch-stammt-wohl-aus-der-jungen-milchstrasse/)
+
+`Astronomie & Raumfahrt` **Das Schwarze Loch Gaia BH15 stammt wahrscheinlich aus der ursprünglichen Milchstraße.**
+
+Forscher des Flatiron Institute untersuchten die Herkunft des schwersten ruhenden Schwarzen Lochs Gaia BH15 durch Vergleich der Bewegung, chemischen Zusammensetzung und Alter mit verschiedenen Sternpopulationen der Milchstraße. Die Ergebnisse deuten darauf hin, dass Gaia BH15 wahrscheinlich aus der ursprünglichen Milchstraße stammt, was wertvolle Informationen über die frühe Entwicklung der Galaxie liefert.
+
+> **Merke:** Gaia BH15 ist mindestens 11,5 Milliarden Jahre alt
+
+> **Merke:** Begleiter hat 0,8 Sonnenmassen
+
+*Schwarzes Loch · Milchstraße · Herkunft · Sternpopulationen*
+
+#### Krebsdiagnose mit Bluttest
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Medizin & Gesundheit` **Ein Bluttest kann Krebs erkennen, bevor Symptome auftreten.**
+
+Ein Bluttest wurde in den USA zugelassen, der Krebs in frühen Stadien erkennen kann, bevor Symptome auftreten. Dies wurde von der Firma Grail entwickelt und in klinischen Studien getestet. Die Methode könnte zu früherer Diagnose und besseren Therapien führen. Es gibt jedoch noch Grenzen in der Genauigkeit und Anwendung des Tests.
+
+> **Merke:** Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs.
+
+*Bluttest · Krebsdiagnose · Früherkennung*
+
+#### Reform des Wissenschaftszeitvertragsgesetzes
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Gesellschaft & Politik` **Die Reform des Wissenschaftszeitvertragsgesetzes hat nur kleine Verbesserungen gebracht.**
+
+Der Bundestag hat im November 2026 die Reform des Wissenschaftszeitvertragsgesetzes verabschiedet. Die Reform beinhaltet kleinere Änderungen wie Mindestvertragslaufzeiten und Schutzvorschriften für Mutterschutz, Elternzeit und Pflege. Diese Änderungen könnten in einigen Fällen Verbesserungen bringen, aber das Hauptziel, Befristungen einzudämmen, wurde nicht erreicht. Die Reform wurde von Initiatoren von #IchBinHannah als zu ambitioniertlos bezeichnet. Es gibt auch positive Beispiele, wie das Institut für Medienkultur und Theater an der Universität Köln, das zwei von sechs Stellen entfristet hat.
+
+*Wissenschaftszeitvertragsgesetz · Entfristung · Initiatoren von #IchBinHannah*
+
+#### Paco Syp: Das französische Hochstuhl-System
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Gesellschaft & Politik` **Das französische Hochstuhl-System Paco Syp wird umstritten, obwohl es soziale Kriterien berücksichtigt.**
+
+Das französische Hochstuhl-System Paco Syp, das Studienplätze an öffentlichen Universitäten vermittelt, wird kritisiert, obwohl es soziale Kriterien berücksichtigt. Das System ist komplex und wird als zu belastend empfunden. Es gibt Bedenken, dass es den versprochenen sozialen Ausgleich nicht vollständig einhält. Die französische Regierung hat Kritikpunkte berücksichtigt, aber das System wird erstmal mit dem Alten Verfahren gestartet. Das System ist Teil eines breiteren Diskurses über Bildungsgerechtigkeit in Frankreich.
+
+*Paco Syp · französisches Hochstuhl-System · Bildungsgerechtigkeit · soziale Kriterien*
+
+#### Erkältungsmäßig: Ansteckungsrisiko und Viren
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Medizin & Gesundheit` **Die Ansteckungsrisiko von Schnupfen- und Grippe-Viren ist hoch, besonders bei älteren Menschen und Personen mit Vorerkrankungen.**
+
+Die Ansteckungsrisiko von Schnupfen- und Grippe-Viren ist hoch, besonders bei älteren Menschen und Personen mit Vorerkrankungen. Die Riene und Enteroviren sind derzeit im Umlauf, während die Grippe- und SARS-CoV-2-Viren ansteigen. Die Grippe-Welle deutet sich an, und die Anzahl der Infektionen ist steil gestiegen. Impfung gegen Grippe und SARS-CoV-2 ist empfehlenswert, obwohl sie nur mittelmäßig schützen. Bei schweren Verläufen können Medikamente helfen, insbesondere Paxlovid bei SARS-CoV-2.
+
+> **Merke:** Vor der Arztpraxis sind 1,5 Millionen Besucher aufgrund von Atemwegsinfektionen verzeichnet.
+
+*Erkältung · Grippe · SARS-CoV-2 · Impfung · Medikamente*
+
+#### Bluttest für Früherkennung von Krebs
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Medizin & Gesundheit` **Ein Bluttest zur Früherkennung von Krebs wurde in den USA zugelassen, obwohl kritische Stimmen es bezweifeln.**
+
+Ein Bluttest zur Früherkennung von Krebs wurde in den USA von der FDA zugelassen. Die Firma Grail hat einen Test entwickelt, der Krebs möglicherweise in den ersten zwei Phasen nachweisen kann, sogar in einem Stadium, in dem andere Verfahren noch nicht sichtbar sind. Der Test basiert auf zirkulierender DNA, die im Blut entsteht, wenn Krebs entsteht. Obwohl der Test attraktiv ist, gibt es kritische Stimmen, die Zweifel daran heben, ob er tatsächlich in der Praxis so effektiv ist, wie versprochen.
+
+> **Merke:** Der Test wurde in einer klinischen Studie überprüft, aber Zweifel gibt es trotzdem.
+
+*Bluttest · Krebsfrüherkennung · zirkulierende DNA · FDA*
+
+#### Krebsdiagnose-Test
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Medizin & Gesundheit` **Ein neuer Krebsdiagnose-Test zeigte mehr Krebsfälle, aber nicht signifikant weniger fortgeschrittene Krebsfälle.**
+
+Eine Studie untersuchte den neuen Krebsdiagnose-Test durch 70.000 Diagnosen und Kontrollen. Mehr Krebsfälle wurden festgestellt, aber die Zahl der fortgeschrittener Krebsfälle war nicht signifikant geringer in der Versuchsgruppe als in der Kontrollgruppe. Die FDA-Experten waren nicht eindeutig. Der Test könnte Menschen in trügerischer Sicherheit wähnen und falsch positive Ergebnisse hervorrufen, was psychischen Stress verursachen kann. Er ist in den USA zugelassen, aber nicht in Europa.
+
+> **Merke:** Mehr Krebsdiagnosen, aber nicht weniger fortgeschrittener Krebs
+
+*Krebsdiagnose · Test · FALSCH POSITIV · FDA*
+
+#### Waldbrände und Klimawandel
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-17-12-2026-weniger-befristete-jobs-an-der-uni-erkaeltungswelle-100.html)
+
+`Klima & Atmosphäre` **Waldbrände in Südamerika und Afrika haben maßgeblich zum CO2-Ausstoß beigetragen und verstärken den Klimawandel.**
+
+Eine Studie aus dem California Institute of Technology untersuchte den CO2-Ausstoß durch Waldbrände in Südamerika und Afrika. Im August und September 2024 wurden rund eine Million Vegetationsbrände registriert, die 770 Millionen Tonnen CO2 freisetzen. Dies entspricht dem CO2-Ausstoß von ganz Russland. Die Klimawissenschaftlerin Choo Min-Yoon betonte, dass die Waldbrände die CO2-Emissionen stark beeinflussen und das Klimawandel verschärfen. Die Zunahme extremer Feuer in verschiedenen Regionen deutet auf den Fingerabdruck des menschengemachten Klimawandels hin.
+
+> **Merke:** CO2-Ausstoß durch Waldbrände in Südamerika und Afrika ist hoch
+
+*Waldbrände · CO2 · Klimawandel · Südamerika · Afrika*
+
+#### Neue Meeresschneckenarten im Hafen von Syrakus
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/34-meeresschneckenarten-im-hafen-von-syrakus-entdeckt/)
+
+`Ökologie & Artenvielfalt` **34 Meeresschneckenarten, darunter eine neue, entdeckt im Hafen von Syrakus.**
+
+Eine Untersuchung der University of Salento hat im Hafen von Syrakus 34 Arten von Meeresschnecken entdeckt, darunter eine bisher unbekannte Art. Die Studie zeigte, dass auch stark vom Menschen geprägte Küstenlebensräume eine erstaunliche Artenvielfalt beherbergen können. Die Ergebnisse sind in der Fachzeitschrift ZooKeys veröffentlicht.
+
+> **Merke:** 34 Arten entdeckt
+
+> **Merke:** eine neue Art
+
+*Meeresschnecken · Artenvielfalt · Hafen · Syrakus · Neue Arten*
+
+#### Wasser- und Energieverbrauch von Rechenzentren
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/rechenzentren-sind-zwei-teeloeffel-wasser-je-ki-anfrage-viel/2359231)
+
+`Technik & Informatik` **Rechenzentren verbrauchen große Mengen an Wasser und Energie, insbesondere für die Kühlung.**
+
+Forscher der University of Illinois haben untersucht, wie viel Wasser und Energie eine einzelne KI-Anfrage verbraucht. Sie fanden heraus, dass etwa zwei Drittel des Wassers für die Erzeugung des Stroms verwendet wird, der die Zentren betreibt. Rechenzentren, insbesondere größere, verbrauchen große Mengen an Wasser für die Kühlung, was zu einem Zielkonflikt führt, da weniger Energie bedeutet mehr Wasser. Die UN-Studie schätzt den Strombedarf aller Rechenzentren im Jahr 2025 auf 448 Terawattstunden, was drei Prozent des weltweiten Stroms bedeuten könnte, wenn der Ausbau weiter fortgesetzt wird.
+
+> **Merke:** GPT-4 hat 50-70 Gigawattstunden Strom und 600 Millionen Liter Wasser für das Training verbraucht.
+
+*Rechenzentren · Wasserverbrauch · Energieverbrauch · Kühlung · Künstliche Intelligenz*
+
+#### Ähnlichkeit im taktischen Spielverhalten von Frauen- und Männerfußball
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/taktisches-spielverhalten-frauenfussball-und-maennerfussball-aehneln-sich-staerker-als-selbst-fachleute-vermuten-a-05da4f78-6d55-4253-a5ff-384da50db8d8#ref=rss)
+
+`Sonstiges` **Taktisches Spielverhalten in Frauen- und Männerfußball unterscheidet sich weniger als erwartet.**
+
+Eine Studie der Deutschen Sporthochschule Köln hat gezeigt, dass Fachleute nur knapp über die Zufallsquote von 50% erreichten, als sie Spielszenen von Frauen- und Männerfußball voneinander unterscheiden konnten. Die Forscher verwendeten dynamische Positionsdaten und fanden keine verlässlichen taktischen Unterschiede, obwohl sie ursprünglich solche Unterschiede erwartet hatten.
+
+> **Merke:** Fachleute konnten nur knapp über 50% der Zeit unterscheiden
+
+> **Merke:** Keine verlässlichen taktischen Unterschiede gefunden
+
+*Fußball · Taktik · Geschlechtsunterschiede · Forschung · Spielverhalten*
+
+#### Widerlegung des Schlagzeuger-Fluchs
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/spinal-tap-phaenomen-forscher-widerlegen-fluch-auf-heavy-metal-schlagzeugern-a-b6375d47-788e-42db-8048-b0b58e7fef8d#ref=rss)
+
+`Medizin & Gesundheit` **Schlagzeuger haben kein erhöhtes Sterberisiko im Vergleich zu Gitarristen und Bassisten.**
+
+Ein Wissenschaftler-Duo von der Metropolitan State University und der Universität Mannheim hat eine Studie im British Medical Journal veröffentlicht, in der sie das so genannte 'Spinal Tap'-Phänomen widerlegt. Sie analysierten Daten von über 610.000 Heavy-Metal-Bandmitgliedern und fanden kein erhöhtes Sterberisiko für Schlagzeuger. Das Risiko für Sänger ist jedoch um ein Viertel höher. Die Studie verwendet Daten aus der Encyclopaedia Metallum.
+
+*Schlagzeuger · Sterberisiko · Heavy-Metal · Forschung · Todesfälle*
+
+#### KI-Beweis für Beal-Vermutung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/mathematik-openai-knackt-beal-vermutung-und-grossen-satz-von-fermat/2359408)
+
+`Künstliche Intelligenz` **Ein KI-Modell beweist die Beal-Vermutung in nur 45 Seiten, was einen neuen Zugang zum großen Satz von Fermat ermöglicht.**
+
+OpenAI hat eine mutmaßliche Lösung für die Beal-Vermutung veröffentlicht, die eine Million US-Dollar belohnen würde. Das KI-Modell verfolgt einen neuen, kürzeren Beweis, der 45 Seiten umfasst. Die Beal-Vermutung ist eine Verallgemeinerung des großen Satzes von Fermat, das seit Jahrhunderten Mathematiker beschäftigt. Obwohl der Beweis anspruchsvoll ist, könnte er einen neuen Zugang zu Fermats Problem eröffnen.
+
+> **Merke:** 45 Seiten Beweis
+
+> **Merke:** 1 Million US-Dollar Preisgeld
+
+*Beal-Vermutung · KI-Beweis · Fermats großer Satz*
+
+#### Steinzeit-Pioniere scheiterten an Klima
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/out-of-africa-these-praehistorische-siedler-scheiterten-am-klima/2359410)
+
+`Archäologie & Anthropologie` **Menschen aus Afrika scheiterten in der Arabischen Halbinsel, da das Klima sich verschlechterte.**
+
+Ein Team um Jeffrey Rose fand in Oman Spuren moderner Menschen, die etwa 100.000 Jahre zurückdatieren. Die Steinwerkzeuge weisen die nubische Levallois-Technik auf, die vermutlich von Afrika aus mitgebracht wurde. Das Klima wurde jedoch trockener, was die Besiedlung nicht ermöglichte. Diese Entdeckung unterstreicht, dass die Ausweitung der Wüsten die ersten Auswanderer beeinträchtigte.
+
+> **Merke:** Steinwerkzeuge datieren auf 100.000 Jahre
+
+> **Merke:** Klima wurde trockener und isolierter
+
+*Out-of-Africa-Hypothese · Steinwerkzeuge · Klimawandel · Arabische Halbinsel · nubische Levallois-Technik*
 
 ### Mittwoch, 16. Dezember 2026
 
@@ -5851,6 +6266,38 @@ Der Klima-Risiko-Index (CRI) der Umwelt- und Entwicklungsorganisation Germanwatc
 
 *Klimarisko-Index · Wetterereignisse · Entwicklungsländer · Honduras · Dominica · Myanmar*
 
+### Montag, 16. November 2026
+
+#### Antibiotika-Resistenzen bedrohen die Zukunft der Medizin
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html)
+
+`Medizin & Gesundheit` **Die WHO weist auf wachsende Antibiotika-Resistenzen hin, die zu einer potenziellen Milliarden-Todeszahl führen könnten.**
+
+Die Weltgesundheitsorganisation (WHO) warnt vor einem gefährlichen Trend: Antibiotika-Resistenzen, die zu einer Milliarden-Todeszahl führen könnten, wenn heutige Trends fortgesetzt. Resistenzen entstehen, wenn Bakterien Medikamente unempfindlich machen. Die WHO fordert mehr Engagement und Infektionsschutz. In Deutschland sterben jährlich etwa 10.000 Menschen an resistenten Krankheitserregern.
+
+> **Merke:** 2021: 1 Million Menschen starben an Resistenzen
+
+> **Merke:** 2026: 39 Millionen Menschen könnten sterben (Modellrechnungen)
+
+*Antibiotika-Resistenzen · WHO · Infektionsschutz · Medizin*
+
+### Sonntag, 15. November 2026
+
+#### Spätfolgen von Baller-Liquids
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html)
+
+`Medizin & Gesundheit` **Studie zeigt, dass Baller-Liquids zu schweren körperlichen und seelischen Schäden führen können.**
+
+Eine internationale Übersichtsstudie hat gezeigt, dass Baller-Liquids zu Spätfolgen im Nervensystem und Herz-Kreislauf-System führen können. Eine türkische Studie fand auch Probleme bei kognitiven Prozessen. Die Forschung wurde durch das Bundesinstitut für öffentliche Gesundheit durchgeführt und basiert auf einer Analyse verschiedener wissenschaftlicher Arbeiten.
+
+> **Merke:** Studie dokumentiert Todesfälle
+
+> **Merke:** Probleme bei kognitiven Prozessen
+
+*Baller-Liquids · Spätfolgen · Kognitiv · Nervensystem · Herz-Kreislauf*
+
 ### Freitag, 13. November 2026
 
 #### Weltbevölkerung und Zukunftsperspektiven
@@ -6307,6 +6754,20 @@ Der Bericht über die Feuersaison 2025-2026 in Europa und Nordamerika zeigte, da
 
 *Waldbrände · Klimawandel · Feuerjahr*
 
+#### Klimaschutz und psychologische Barrieren
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/klimaschutz-212.html)
+
+`Psychologie & Neurowissenschaft` **Klimaschutzmaßnahmen werden oft abgelehnt, da sie als anstrengend und polarisierend empfunden werden.**
+
+Untersuchungen zeigen, dass Klimaschutzmaßnahmen, die zusätzlichen Nutzen bieten, eine Chance haben, akzeptiert zu werden. Psychologische Barrieren, wie Veränderungen und Verzicht, beeinflussen die Haltung der Menschen. Experten empfehlen, negative Gefühle zu akzeptieren und Handlungsmöglichkeiten klarzumachen. Studien deuten darauf hin, dass Vorbilder und gemeinsame Handlungen einen positiven Effekt haben können.
+
+> **Merke:** Klimaschutzmaßnahmen mit zusätzlichen Nutzen sind erfolgreich
+
+> **Merke:** Veränderungen und Verzicht beeinflussen Haltung
+
+*Klimaschutz · psychologische Barrieren · Handlungsanreize · Vorbilder*
+
 ### Dienstag, 10. November 2026
 
 #### Ameisenkolonien als Superorganismen
@@ -6478,6 +6939,20 @@ In Frankfurt wurden acht Menschen im Sommer 2026 an Malaria erkrankt, drei davon
 > **Merke:** Malaria-Parasiten stammen wahrscheinlich aus Westafrika und wurden mit einem Flugzeug eingeschleppt.
 
 *Malaria · Frankfurt · Flughafen · Parasiten · Westafrika*
+
+#### Fossile CO2-Emissionen rückläufig
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima/emissionen-klimawandel-global-carbon-budget-100.html)
+
+`Klima & Atmosphäre` **Die globalen fossilen CO2-Emissionen haben leicht zurückgegangen, was vorübergehend ist.**
+
+Der Global Carbon Budget zeigte, dass die fossilen CO2-Emissionen im vergangenen Jahr um ein Prozent sanken, wobei der Iran-Krieg einen wesentlichen Einfluss hatte. Experten warnen jedoch, dass dieser Trend nicht von Dauer ist. Die Emissionen aus erneuerbaren Energien und Elektromobilität steigen, während Waldbrände in Südostasien die Emissionen angestiegen haben. Die CO2-Senken leiden unter dem Klimawandel, und das Kohlenstoffbudget könnte in weniger als vier Jahren aufgebraucht sein.
+
+> **Merke:** Weltweite CO2-Emissionen sanken um 1%
+
+> **Merke:** Iran-Krieg führte zu steigendem Öl-Preis
+
+*CO2-Emissionen · Global Carbon Budget · Klimawandel · Erneuerbare Energien · Waldbrände*
 
 ### Freitag, 6. November 2026
 
