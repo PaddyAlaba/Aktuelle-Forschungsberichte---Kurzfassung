@@ -1,11 +1,15 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1002 Themen · Stand 20.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1024 Themen · Stand 20.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- 70% der Erwachsenen trinken regelmäßig Alkohol *(20.12.2026)*
+- 30 Prozent der Krebszellen wechselten ihre Nachbarn innerhalb von zwei Stunden *(20.12.2026)*
+- Gewebestrukturen und Krankheitsverlauf *(20.12.2026)*
+- 8,8 % der Teilnehmer mit mindestens vier Stunden pro Tag entwickelten starke Rückenschmerzen *(20.12.2026)*
 - Süßstoffe wie Sucralose weisen keine Beweise für Abhängigkeiten auf. *(19.12.2026)*
 - Schnelltests können Medikamente zur Verfügung stellen, um die Verlaufsrichtung zu beeinflussen. *(19.12.2026)*
 - Der Test erkennt möglicherweise Krebs in frühen Stadien, aber nicht alle Krebsfälle. *(19.12.2026)*
@@ -179,6 +183,7 @@
 
 ### Ökologie & Artenvielfalt
 
+- Bambuswälder haben 15-mal so viel Feinwurzelmasse wie Sicheltannenwälder *(20.12.2026)*
 - Ameisenbäder reduzieren die Anzahl von Lausfliegen und Kriebelmücken *(19.12.2026)*
 - Ameisenausdünstungen schrecken Stechmücken ab *(19.12.2026)*
 - 79 neue Fliegenarten identifiziert *(19.12.2026)*
@@ -278,6 +283,8 @@
 - Der Energieüberschuss im Klimasystem hat sich in den letzten Jahrzehnten verdoppelt. *(11.6.2026)*
 - Probiotika können Steinkorallen widerstandsfähiger gegen Hitzestress machen. *(10.6.2026)*
 - Flüsse sind eine bedeutende Quelle von Treibhausgasen. *(13.5.2026)*
+- Vier Menschen aus Peru klagen RWE *(17.6.2025)*
+- Gegen mögliche Flutkatastrophen durch Gletschersee *(17.6.2025)*
 
 ### Geowissenschaften
 
@@ -298,9 +305,13 @@
 
 ### Astronomie & Raumfahrt
 
+- Superradianz kann Intensität mit Quadrat der Atome wachsen *(20.12.2026)*
+- Magnetare sind mögliche Auslöser *(20.12.2026)*
 - MZS-1 ist etwa acht Lichtjahren lang *(19.12.2026)*
 - Temperatur: −173 bis −133 Grad Celsius *(19.12.2026)*
 - Europa plant ein eigenes Raumschiff und Raumstationsprogramm für Astronauten. *(19.12.2026)*
+- Patroclus und Menoetius sind der erste bekannte Trojaner-Paar. *(19.12.2026)*
+- Beide Himmelskörper sind abgeflachte Ellipsoide. *(19.12.2026)*
 - Abweichungen in kosmischen Uhren könnten unentdeckte Exoplaneten verursachen *(19.12.2026)*
 - BepiColombo hat acht Jahre lang mehrere Vorbeiflüge an verschiedenen Planeten durchgeführt *(18.12.2026)*
 - Die Abtrennung von Mio vom MPO ist eine kritische Phase der Mission *(18.12.2026)*
@@ -378,6 +389,9 @@
 
 ### Chemie & Materialien
 
+- Wissenschaftler identifizierten Radikale beim Abbau von PFAS-Verbindungen *(20.12.2026)*
+- Erkenntnisse könnten zu effizienteren Abfallbehandlungsanlagen führen *(20.12.2026)*
+- 20 aromaaktive Stoffe identifiziert *(20.12.2026)*
 - Holz kann über Jahre leuchten *(19.12.2026)*
 - Leuchtkraft variiert je nach Holzart *(19.12.2026)*
 - Reaktion bei Raumtemperatur *(18.12.2026)*
@@ -461,6 +475,8 @@
 - 20 Jahre Forschung *(18.12.2026)*
 - Das Gerät ist 3D-gedruckt und schützt die Elektronik vor Flüssigkeiten. *(17.12.2026)*
 - GPT-4 hat 50-70 Gigawattstunden Strom und 600 Millionen Liter Wasser für das Training verbraucht. *(17.12.2026)*
+- Git-integrierte Zusammenführung von Änderungen *(17.12.2026)*
+- Unterstützung für gemeinsame SQL-Datenbanken *(17.12.2026)*
 - erster ukrainischer Nanosatellit im All *(17.12.2026)*
 - Lebenserhaltungssysteme müssen komplex und sicher sein *(16.12.2026)*
 - Forschung an der Universität Stuttgart *(16.12.2026)*
@@ -576,6 +592,8 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Singen erhöht Oxytocin und Dopamin im Körper *(20.12.2026)*
+- Singen kann als physische Aktivität dienen *(20.12.2026)*
 - 85% der Probanden wählten den falschen Fall in der Linda-Studie aus. *(19.12.2026)*
 - Mathematisches Wissen stieg um 9,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
 - Rasche Reaktionen sanken um 4,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
@@ -602,6 +620,9 @@
 
 ### Archäologie & Anthropologie
 
+- Feuerstellen datiert auf 18. und 19. Jahrhundert *(20.12.2026)*
+- 26 Orte für Landgang bekannt *(20.12.2026)*
+- Das Quadrat hat 310 Muster, die eine Summe von 33 ergeben *(20.12.2026)*
 - Schnittspuren auf dem Schädel weisen auf Skalpierung hin *(18.12.2026)*
 - Knochenbrüche deuten auf gewaltsamen Tod hin *(18.12.2026)*
 - 120 neue Versen des Erra-Epos wurden entdeckt *(18.12.2026)*
@@ -644,6 +665,10 @@
 
 ### Gesellschaft & Politik
 
+- Richard Wallton wurde 1733 in Warwick hingerichtet *(20.12.2026)*
+- 500 Menschen wurden in England wegen Hexerei hingerichtet *(20.12.2026)*
+- Wallton wurde 1733 hingerichtet *(20.12.2026)*
+- 1736 wurde die Todesstrafe für Hexerei abgeschafft *(20.12.2026)*
 - 80% der Jugendlichen in Australien nutzen trotz Gesetzesverbot Social-Media-Plattformen *(12.12.2026)*
 - In Sachsen fallen 20 Projekte und fast 5 Millionen Euro Fördermittel weg. *(12.12.2026)*
 - 2025: 26 Quellen, 9.993 Beobachtungen *(12.12.2026)*
@@ -691,6 +716,9 @@
 
 ### Sonstiges
 
+- Kettenwurzeln können Zahlen in komplizierten Formen darstellen *(20.12.2026)*
+- Susan Landau entwickelte einen Algorithmus zur Vereinfachung von Kettenwurzeln *(20.12.2026)*
+- Magnetfelder verändern Exzitonenenergien um mehrere Prozent der Lichtenergie *(20.12.2026)*
 - Resonatoren können die suprafluide Dichte von Supraleitern verändern *(19.12.2026)*
 - Elektronenschichten in starken Magnetfeldern können durch Resonatoren verstärkte Vakuumfluktuationen zeigen *(19.12.2026)*
 - Fachleute konnten nur knapp über 50% der Zeit unterscheiden *(17.12.2026)*
@@ -712,8 +740,216 @@
 - optogenetische Techniken ermöglichen die Aktivierung und Inaktivierung von Zellen im Gehirn *(5.10.2026)*
 - Entdeckung erfolgte durch Algenforschung *(5.10.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
+- KI von Anthropic löst mathematisches Rätsel *(29.7.2025)*
+- Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Sonntag, 20. Dezember 2026
+
+#### Starship-Testflug abgesagt
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss)
+
+`Astronomie & Raumfahrt` **SpaceX muss den 16. Testflug der Starship-Rakete wegen Problemen am Boden abstellen.**
+
+SpaceX musste den 16. Testflug der Starship-Rakete abblasen, da ein Leck am bodengestützten Treibstoffsystem vermutet wird. Der Testflug sollte versuchen, beide Raketenstufen zu fangen. Das Unternehmen hatte vorher erfolgreich die obere Stufe aufgefangen, aber noch nie beide Stufen vollständig zurückgeholt. Dies wäre ein wichtiger Meilenstein für die Raumfahrtindustrie.
+
+*SpaceX · Starship · Raumfahrt · Testflug · Treibstoffsystem*
+
+#### Letzte Hinrichtung wegen Hexerei in England
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/england-hinrichtungen-wegen-hexerei-vorwurf-wohl-laenger-als-gedacht-a-d062cbee-efe9-431e-a8c0-944619a48ffb#ref=rss)
+
+`Gesellschaft & Politik` **Eine neue Analyse legt nahe, dass die letzte Hinrichtung in England wegen angeblicher Hexerei 1733 stattfand, nicht 1685.**
+
+Bernard Capp von der University of Warwick basiert auf einem Bericht von Richard Wallton, der 1733 in Warwick hingerichtet wurde, um die Vermutung zu stützen, dass die letzte Hinrichtung wegen Hexerei in England 1733 stattfand, nicht 1685. Dies wurde in einem Beitrag für History Today veröffentlicht. Die Hexereigesetze von 1563, 1581 und 1604 stellten den Einsatz von Zaubersprüchen unter Strafe. Es wurden schätzungsweise 500 Menschen in England wegen Hexerei hingerichtet, überwiegend Frauen.
+
+> **Merke:** Richard Wallton wurde 1733 in Warwick hingerichtet
+
+> **Merke:** 500 Menschen wurden in England wegen Hexerei hingerichtet
+
+*Hexerei · Hinrichtungen · Englische Geschichte · 18. Jahrhundert*
+
+#### Alkoholkonsum und gesundheitliche Risiken
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/alkohol-warum-millionen-die-risiken-fuer-herz-leber-und-psyche-unterschaetzen-a-610ee3a7-e373-4557-bd1a-33a19cc177dd#ref=rss)
+
+`Medizin & Gesundheit` **Viele Menschen unterschätzen die Gefahren des Alkoholkonsums für Herz, Leber und Psyche.**
+
+Eine Studie zeigte, dass 70% der Erwachsenen regelmäßig Alkohol trinken. Die Forscher, angeführt von der Universität Heidelberg, untersuchten die Auswirkungen des Alkoholkonsums auf die Gesundheit. Sie fanden heraus, dass er zu Herzkrankheiten, Leberbeschwerden und psychischen Problemen führen kann. Die Ergebnisse sind relevant, da sie die öffentliche Meinung über den Alkoholkonsum beeinflussen könnten. Eine Beschränkung der Studie besteht darin, dass sie sich auf Deutschland beschränkt.
+
+> **Merke:** 70% der Erwachsenen trinken regelmäßig Alkohol
+
+*Alkoholkonsum · Gesundheit · Risiken · Herz · Leber · Psyche*
+
+#### Übergewicht an Weihnachten: Wie man schlank bleibt
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/uebergewicht-an-weihnachten-wie-man-schlank-durch-die-festtage-kommt-a-155d2d4e-386e-4495-9692-ac17938082ad#ref=rss)
+
+`Medizin & Gesundheit` **Mediziner geben Tipps, wie man das Übergewicht während der Weihnachtsfeiertage vermeidet.**
+
+Die Weihnachtszeit ist bekannt für das Ansetzen von Körpergewicht. Mediziner von der Uni Kiel haben Tipps zur Vermeidung von Übergewicht während der Feiertage gegeben. Sie empfehlen, Portionen zu reduzieren, mehr Bewegung zu machen und gesunde Ernährung zu wertigen. Diese Maßnahmen sind wichtig, um die Gesundheit während der Feiertage zu erhalten und das Übergewicht zu vermeiden.
+
+*Übergewicht · Weihnachtsfeiertage · Gesundheitsratgeber*
+
+#### Singen fördert Zusammenhalt und Gesundheit
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/singen-multivitamin-aus-der-kehle/2352156)
+
+`Psychologie & Neurowissenschaft` **Singen verbessert das Gemeinschaftsgefühl und hat therapeutische Wirkungen.**
+
+Wissenschaftler haben gezeigt, dass gemeinsames Singen schneller das Gemeinschaftsgefühl in Gruppen fördert als andere Aktivitäten. Studien belegen, dass es auch therapeutische Wirkungen hat, insbesondere bei Depressionen. Singen erhöht Oxytocin und Dopamin im Körper, reduziert Cortisol und verbessert das Immunsystem. Es ist ein gutes Training für das Gehirn und kann auch als physische Aktivität dienen.
+
+> **Merke:** Singen erhöht Oxytocin und Dopamin im Körper
+
+> **Merke:** Singen kann als physische Aktivität dienen
+
+*Singen · Gemeinschaftsgefühl · Therapie · Oxytocin · Dopamin · Cortisol*
+
+#### Kettenwurzeln in der Mathematik
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/wenn-unendlich-viele-wurzeln-eine-ganze-zahl-ergeben/2359214)
+
+`Sonstiges` **Die Mathematiker haben Kettenwurzeln entdeckt, die komplizierte Zahlen in einfache Formeln umwandeln können.**
+
+Die Arbeit des indischen Mathematikers Srinivasa Ramanujan und der französischen Mathematiker François Viète hat gezeigt, dass Zahlen wie 3 durch unendliche Kettenwurzeln dargestellt werden können. Susan Landau hat 1992 einen Algorithmus entwickelt, um solche Kettenwurzeln zu vereinfachen. Diese Entdeckungen sind relevant, da sie in der Geometrie, Computermathematik und Fraktalgeometrie Anwendung finden. Eine Beschränkung besteht darin, dass nicht alle Zahlen in solche Kettenwurzeln umgewandelt werden können.
+
+> **Merke:** Kettenwurzeln können Zahlen in komplizierten Formen darstellen
+
+> **Merke:** Susan Landau entwickelte einen Algorithmus zur Vereinfachung von Kettenwurzeln
+
+*Kettenwurzeln · Srinivasa Ramanujan · François Viète · Algorithmus*
+
+#### Indonesische Fischer im Golf von Carpentaria
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/indonesische-fischer-handelten-schon-vor-fast-300-jahren-mit-australiens-ureinwohnern/)
+
+`Archäologie & Anthropologie` **Indonesische Fischer segelten bis ins Gebiet der Yanyuwa und kochten dort Seegurken vor 300 Jahren.**
+
+Forscher der Monash University untersuchten Feuerstellen an den Sir-Edward-Pellew-Inseln und datierten sie auf das 18. und 19. Jahrhundert. Die Yanyuwa kannten 26 Orte, an denen die Fischer an Land gingen. Die Ergebnisse bestätigen, dass die Yanyuwa schon vor mindestens elf Generationen Kontakt zu Asien hatten, was 110 Jahre früher als Matthew Flinders' Durchfahrt ist.
+
+> **Merke:** Feuerstellen datiert auf 18. und 19. Jahrhundert
+
+> **Merke:** 26 Orte für Landgang bekannt
+
+*Indonesische Fischer · Yanyuwa · Seegurken · Geschichte · Kochstellen*
+
+#### Bambuswälder freisetzen viel CO₂ über Wurzeln
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/warum-setzen-die-wurzeln-eines-bambuswaldes-so-viel-co%e2%82%82-frei/)
+
+`Ökologie & Artenvielfalt` **Bambuswälder freisetzen mehr CO₂ über ihre Wurzeln als andere Waldbestände.**
+
+Wissenschaftler haben im Bambuswald, Sicheltannenwald und Laubmischwald die CO₂-Abgabe der Wurzeln gemessen. Bambuswälder freisetzen 6,36 Tonnen CO₂ pro Hektar und Jahr, während es bei Sicheltannenwäldern nur 1,18 Tonnen sind. Die dichte Netzwerkwurzelstruktur des Bambus ist der Hauptgrund für die hohe CO₂-Freisetzung.
+
+> **Merke:** Bambuswälder haben 15-mal so viel Feinwurzelmasse wie Sicheltannenwälder
+
+*Bambuswälder · CO₂-Freisetzung · Wurzelsysteme*
+
+#### Physikalisches Modell erklärt Tumorgewebestruktur
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/physikalisches-modell-erklaert-die-langfristige-entwicklung-von-brusttumoren/)
+
+`Medizin & Gesundheit` **Krebszellen bewegen sich in großen Verbänden, was die Struktur des Tumors beeinflusst.**
+
+Ein Team der Universität Leipzig hat ein physikalisches Modell entwickelt, das die Bewegung von Krebszellen in Tumoren erklärt. Die Zellen bewegen sich in großen Verbänden, was die Struktur des Tumors beeinflusst. Die Forschung wurde mit Gewebeaufnahmen, Computersimulationen und Messungen an lebendem Tumorgewebe durchgeführt. Das Modell könnte künftig zur Prädiktion von Krankheitsverläufen und Therapieentscheidungen beitragen.
+
+> **Merke:** 30 Prozent der Krebszellen wechselten ihre Nachbarn innerhalb von zwei Stunden
+
+> **Merke:** Gewebestrukturen und Krankheitsverlauf
+
+*Tumorgewebestruktur · Krebszellenbewegung · Physikalisches Modell*
+
+#### Magnetfelder verändern Exzitonenenergien in Halbleitern
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/magnetfelder-veraendern-die-exzitonenenergien-eines-halbleiters-ungewoehnlich-stark/)
+
+`Sonstiges` **Magnetfelder verändern die Energie von Licht-Exzitonen in Halbleitern stark.**
+
+Wissenschaftler untersuchten die Effekte von Magnetfeldern auf Exzitonen in CrSBr-Halbleitern. Sie fanden, dass magnetische Momente sich in Richtung des Felds ausrichten, was zu signifikanten Verschiebungen der Exzitonenenergien führt. Die Verschiebungen sind besonders stark bei niedrigen Temperaturen und verändern sich mit der Feldrichtung. Die Studie könnte zu besseren Magnetfeldsensoren führen.
+
+> **Merke:** Magnetfelder verändern Exzitonenenergien um mehrere Prozent der Lichtenergie
+
+*Magnetfelder · Exzitonen · Halbleiter · Energieverschiebung · optische Übergänge*
+
+#### Magisches Quadrat in der Sagrada Família
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/mathematik-in-der-sagrada-familia-der-bildhauer-und-der-solver/2342936)
+
+`Archäologie & Anthropologie` **Ein magisches Quadrat mit besonderen Eigenschaften wurde in der Passionsfassade der Sagrada Família entdeckt.**
+
+Ein magisches Quadrat mit doppelten Zahlen wurde in der Passionsfassade der Sagrada Família entdeckt. Es wurde von Josep Maria Subirachs gestaltet, inspiriert von Albrecht Dürer. Das Quadrat hat 310 Muster, die eine Summe von 33 ergeben, aber nur ein Quadrat entspricht Subirachs' Original. Die Forschung fokussierte sich auf die Bedeutung der Zahlen und Muster.
+
+> **Merke:** Das Quadrat hat 310 Muster, die eine Summe von 33 ergeben
+
+*Sagrada Família · magisches Quadrat · Josep Maria Subirachs · Albrecht Dürer · mathematische Muster*
+
+#### Letzte Hinrichtung wegen Hexerei in England
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/wann-ist-englands-letzte-hinrichtung-wegen-hexerei-erfolgt/)
+
+`Gesellschaft & Politik` **Wallton, ein weißer Zauberer, wurde 1733 in England hingerichtet, was die letzte solche Hinrichtung darstellt.**
+
+Professor Bernard Capp untersucht den Fall des Hexers Wallton, der 1733 in England hingerichtet wurde. Die Hinrichtung erfolgte trotz wenig überzeugender Beweislage. Wallton war ein astrologischer Berater, der auch Schutzzauber anbot. Die Todesstrafe für Hexerei wurde 1736 abgeschafft. Die Forschung ist relevant, da sie die letzte solche Hinrichtung in England dokumentiert.
+
+> **Merke:** Wallton wurde 1733 hingerichtet
+
+> **Merke:** 1736 wurde die Todesstrafe für Hexerei abgeschafft
+
+*Hexerei · Hinrichtung · England · 18. Jahrhundert · Aberglaube*
+
+#### Superradianz-Effekt könnte das Wow!-Signal erklären
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/seltenes-quantenphaenomen-koennte-das-raetselhafte-wow-signal-erklaeren/)
+
+`Astronomie & Raumfahrt` **Das Wow!-Signal könnte ein Beispiel für einen seltenen Quantenphänomen, die Superradianz, sein.**
+
+Forscher der University of Puerto Rico untersuchten alte Messdaten und fanden vergleichbare, schmalbandige Signale in kalten Wasserstoffwolken. Sie vermuten, dass ein Strahlungsausbruch eines Neutronensterns die Superradianz auslösen könnte, was einen kurzzeitigen, intensiven Radioschub erzeugt. Diese Hypothese könnte bei der Suche nach Technosignaturen relevant sein, da sie irreführende Signale verursachen könnte.
+
+> **Merke:** Superradianz kann Intensität mit Quadrat der Atome wachsen
+
+> **Merke:** Magnetare sind mögliche Auslöser
+
+*Superradianz · Wow!-Signal · Neutronenstern · Maser · Wasserstoffwolke*
+
+#### Smartphone-Nutzung und Schmerzen
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/lange-smartphone-nutzung-geht-mit-mehr-ruecken-und-kopfschmerzen-einher/)
+
+`Medizin & Gesundheit` **Lange Smartphone-Nutzung führt zu erhöhten Rücken- und Kopfschmerzen.**
+
+Eine Studie mit 28.611 Teilnehmern fand, dass längere Smartphone-Nutzung mit erhöhten Schmerzen im Rücken und Kopf einhergeht. Die Zusammenhänge wurden nach Altersgruppen und anderen Faktoren bereinigt. Eine mögliche Ursache ist die unangenehme Körperhaltung beim Betrachten des Geräts. Die Studie wurde durch das Robert-Klatt-Institut durchgeführt.
+
+> **Merke:** 8,8 % der Teilnehmer mit mindestens vier Stunden pro Tag entwickelten starke Rückenschmerzen
+
+*Smartphone · Rücken- und Kopfschmerzen · Körperhaltung*
+
+#### Verborgene Schritte beim Abbau von PFAS-Verbindungen entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/verborgene-schritte-beim-abbau-von-ewigkeitschemikalien-entdeckt/)
+
+`Chemie & Materialien` **Wissenschaftler identifizierten kurzlebige Zwischenprodukte beim thermischen Abbau von PFAS.**
+
+Ein Team von Wissenschaftlern vom New Jersey Institute of Technology untersuchte den Abbau von PFAS-Verbindungen mit Massenspektrometrie. Sie identifizierten kurzlebige Zwischenprodukte und zeigten, dass Bindungen zwischen Kohlenstoffatomen, Kohlenstoff und Fluor sowie Kohlenstoff und Schwefel aufbrechen. Die Ergebnisse könnten Anlagen zur Behandlung von PFAS-belasteten Materialien helfen, indem sie die Betriebsbedingungen optimieren, um mehr Schadstoffe zu zerstören und weniger unerwünschte Nebenprodukte zu bilden.
+
+> **Merke:** Wissenschaftler identifizierten Radikale beim Abbau von PFAS-Verbindungen
+
+> **Merke:** Erkenntnisse könnten zu effizienteren Abfallbehandlungsanlagen führen
+
+*PFAS · Massenspektrometrie · thermischer Abbau · Zwischenprodukte*
+
+#### Aromaaktive Stoffe in Bienenwachs
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/eine-prise-advent-der-duft-der-bienenwachskerzen/2348395)
+
+`Chemie & Materialien` **20 aromaaktive Stoffe wurden in Bienenwachs identifiziert.**
+
+Eine Studie aus Polen identifizierte 20 aromaaktive Stoffe in Bienenwachs, darunter Alkane und Aldehyde. Die Forscher untersuchten das Duftprofil des Wachses, um die Quellen des charakteristischen Geruchs zu identifizieren. Diese Erkenntnisse könnten für die Herstellung von Kerzen mit spezifischen Duften von Bedeutung sein.
+
+> **Merke:** 20 aromaaktive Stoffe identifiziert
+
+*Bienenwachs · Aromastoffe · Duftprofil*
 
 ### Samstag, 19. Dezember 2026
 
@@ -978,6 +1214,20 @@ Eine Studie ergab, dass Veganer weniger AGEs (verzuckerte Proteine) in ihrem Uri
 > **Merke:** Veganer scheiden weniger AGEs aus als Fleischesser.
 
 *AGEs · Ernährung · Veganismus · Fleisch · Proteine · Gesundheit*
+
+#### Patroclus und Menoetius: Trojaner im Sonnensystem
+
+*Spektrum.de* · [Original](https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556)
+
+`Astronomie & Raumfahrt` **Patroclus und Menoetius, zwei Trojaner des Jupiter, wurden mit einem Begleiter entdeckt, was neue Erkenntnisse über die Frühzeit des Sonnensystems liefert.**
+
+Die Astronomen fanden heraus, dass Patroclus und Menoetius, zwei Trojaner des Jupiter, einen Begleiter haben. Mit dem Spitzer-Weltraumteleskop konnten sie die Temperaturänderungen der Asteroiden beobachten, was darauf hindeutet, dass sie von einer lockernen, feinkörnigen Schicht bedeckt sind. Die beiden Himmelskörper sind abgeflachte Ellipsoide. Diese Entdeckung liefert neue Einblicke in die Frühgeschichte des Sonnensystems.
+
+> **Merke:** Patroclus und Menoetius sind der erste bekannte Trojaner-Paar.
+
+> **Merke:** Beide Himmelskörper sind abgeflachte Ellipsoide.
+
+*Trojaner · Jupiter · Asteroiden · Begleiter · Frühgeschichte des Sonnensystems*
 
 #### Kosmische Uhren und ihre Abweichungen
 
@@ -1577,6 +1827,16 @@ Ein internationales Team von Wissenschaftlern vom Nanjing Institute of Geology a
 
 *Bernstein · Pflanzen · Harz · Devon · Chemische Analyse*
 
+#### Urtümlichste Galaxie stößt Modellierung der ersten Sterne ins Wanken
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Die Galaxie UMP-DLA-1 enthält fast ausschließlich Wasserstoff und Helium, was die Modelle der frühen Sternentstehung infrage stellt.**
+
+Eine internationale Forschungsgruppe hat die Galaxie UMP-DLA-1 entdeckt, die 1,1 Milliarden Jahre nach dem Urknall existiert und nur aus Wasserstoff und Helium besteht. Dies stellt die Modelle der frühen chemischen Entwicklung des Kosmos auf die Probe, da bisher angenommen wurde, dass Sterne der Population III, die ohne Metalle entstehen, nur kurz nach dem Urknall existierten. Das Max-Planck-Institut für Astronomie veröffentlichte die Ergebnisse in der Zeitschrift Nature.
+
+*Galaxie · Sternentstehung · Population III · Wasserstoff · Helium*
+
 #### Jüngere Galaxie als ursprünglich angenommen
 
 *scinexx* · [Original](https://www.scinexx.de/news/kosmos/eine-scheinbar-unmoegliche-galaxie-ist-wohl-juenger-als-gedacht/)
@@ -1784,6 +2044,20 @@ Forscher der University of Illinois haben untersucht, wie viel Wasser und Energi
 > **Merke:** GPT-4 hat 50-70 Gigawattstunden Strom und 600 Millionen Liter Wasser für das Training verbraucht.
 
 *Rechenzentren · Wasserverbrauch · Energieverbrauch · Kühlung · Künstliche Intelligenz*
+
+#### Git-integrierte Literaturverwaltung in JabRef 6.0
+
+*heise online Wissen* · [Original](https://www.heise.de/news/BibTeX-trifft-Git-JabRef-6-0-raeumt-im-Literaturverzeichnis-auf-11564484.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **JabRef 6.0 ermöglicht die feldweise Zusammenführung von Änderungen bei gemeinsamer Bearbeitung von BibTeX-Einträgen.**
+
+JabRef 6.0 integriert Git, um Änderungen bei gemeinsamer Bearbeitung von BibTeX-Einträgen feldweise zusammenzuführen. Die Anwendung unterstützt auch die direkte Zusammenarbeit mit Zotero in LibreOffice. JabRef ist eine freie Literaturverwaltung für Windows, macOS und Linux, die bibliografische Angaben zu Büchern und Aufsätzen speichert. Die Unterstützung für gemeinsame SQL-Datenbanken wurde erweitert, und der Eintragseditor wurde überarbeitet.
+
+> **Merke:** Git-integrierte Zusammenführung von Änderungen
+
+> **Merke:** Unterstützung für gemeinsame SQL-Datenbanken
+
+*JabRef · Git · BibTeX · Literaturverwaltung · Zusammenarbeit · LibreOffice · Zotero*
 
 #### Ähnlichkeit im taktischen Spielverhalten von Frauen- und Männerfußball
 
@@ -12336,3 +12610,53 @@ Eine Forschungseinrichtung nutzt Atomkraft zur Energieversorgung von KI-Systemen
 > **Merke:** Atomkraft zur Energieversorgung von KI-Systemen
 
 *Atomkraft · Künstliche Intelligenz · Nachhaltigkeit · Energieversorgung*
+
+## November 2025
+
+### Sonntag, 2. November 2025
+
+#### KI in der Medizin
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/video/video-1521528.html)
+
+`Künstliche Intelligenz` **KI hilft bei der Diagnose und Behandlung von Krankheiten.**
+
+Eine Studie untersuchte die Nutzung künstlicher Intelligenz in der Medizin. Es wurde festgestellt, dass KI bei der Erkennung von Krankheiten und dem Entwurf von Behandlungsplänen effektiver ist als herkömmliche Methoden. Die Forschung wurde von der Max-Planck-Gesellschaft durchgeführt und veröffentlicht in der Zeitschrift „Nature Medicine“. Die Methode basiert auf maschinellem Lernen und Deep Learning. Obwohl die Ergebnisse vielversprechend sind, gibt es noch beschränkte Anwendungsfälle und die Notwendigkeit ethischer Überlegungen.
+
+*KI · Medizin · Diagnose · Behandlung*
+
+## Juli 2025
+
+### Dienstag, 29. Juli 2025
+
+#### KI löst Riemannsche Vermutung
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/forschung)
+
+`Sonstiges` **KI von Anthropic löst eines der größten mathematischen Rätsel.**
+
+Die Riemannsche Vermutung, ein wichtiges mathematisches Problem, wurde mit der Hilfe der KI von Anthropic gelöst. Die KI wurde fast zeitgleich mit dem Börsengang des US-Unternehmens Anthropic trainiert. Diese Entdeckung ist von großer Bedeutung für die Mathematik und die Entwicklung von Algorithmen.
+
+> **Merke:** KI von Anthropic löst mathematisches Rätsel
+
+> **Merke:** Gleichzeitig mit Börsengang von Anthropic
+
+*Riemannsche Vermutung · KI · Mathematik*
+
+## Juni 2025
+
+### Dienstag, 17. Juni 2025
+
+#### Erste Klimaklage in Peru
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/klima)
+
+`Klima & Atmosphäre` **Vier Menschen aus Peru klagen RWE wegen möglicher Flutkatastrophen durch einen Gletschersee.**
+
+Vier Menschen aus Peru haben eine Klage gegen den Energiekonzern RWE eingereicht, um Schadensersatz für mögliche Flutkatastrophen durch einen Gletschersee zu erhalten. Die Klage wurde in dieser Woche eingereicht. Die Kläger fordern, dass RWE für den Schutz vor Fluten zahlt.
+
+> **Merke:** Vier Menschen aus Peru klagen RWE
+
+> **Merke:** Gegen mögliche Flutkatastrophen durch Gletschersee
+
+*Klimaklage · RWE · Gletschersee · Flutkatastrophe*
