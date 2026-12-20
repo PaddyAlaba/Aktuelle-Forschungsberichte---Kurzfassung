@@ -1,11 +1,17 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 975 Themen · Stand 19.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1002 Themen · Stand 20.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Süßstoffe wie Sucralose weisen keine Beweise für Abhängigkeiten auf. *(19.12.2026)*
+- Schnelltests können Medikamente zur Verfügung stellen, um die Verlaufsrichtung zu beeinflussen. *(19.12.2026)*
+- Der Test erkennt möglicherweise Krebs in frühen Stadien, aber nicht alle Krebsfälle. *(19.12.2026)*
+- 80 Studenten teilgenommen *(19.12.2026)*
+- Zwei Ideale identifiziert: Muskelideal und Junxiu *(19.12.2026)*
+- Veganer scheiden weniger AGEs aus als Fleischesser. *(19.12.2026)*
 - Die Grippe-Webter hat 10.000 Teilnehmer. *(17.12.2026)*
 - Die Impfquote bei Kindern mit Erkrankungen ist nur 10%. *(17.12.2026)*
 - Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs. *(17.12.2026)*
@@ -89,6 +95,7 @@
 - Forschende verjüngten das Immunsystem von Mäusen über Zellen der Lungenbläschen. *(24.9.2026)*
 - 16 bis 18 % der Menschen haben nach einer Atemwegsinfektion langanhaltende Beschwerden. *(23.9.2026)*
 - Frauen mit früher Menopause altern biologisch schneller und haben eine höhere Sterblichkeit. *(16.9.2026)*
+- GLP-1-Mittel führen zu einem höheren Haarausfall-Risiko. *(11.9.2026)*
 - Sehr heiße Getränke erhöhen das Risiko für Speiseröhrenkrebs. *(10.9.2026)*
 - Ein Patient lebte 9 Monate mit einer gentechnisch veränderten Schweineniere – ohne Dialyse. *(4.9.2026)*
 - Psilocybin schützte Mäuse vor Nervenschäden durch Chemotherapie. *(4.9.2026)*
@@ -109,6 +116,8 @@
 
 ### Biologie & Evolution
 
+- 9 Tiere gefangen *(19.12.2026)*
+- 100.000 Jahre alte Populationen *(19.12.2026)*
 - Onustus caribaeus weist zwischen 4 und 13 angeklebten Objekten auf *(18.12.2026)*
 - Denisovana ist eine Menschenart, die erst in DNA-Untersuchungen entdeckt wurde. *(18.12.2026)*
 - Dawkins' work has been influential in the field of evolutionary biology, but some of his earlier theories have been controversial. *(18.12.2026)*
@@ -170,6 +179,10 @@
 
 ### Ökologie & Artenvielfalt
 
+- Ameisenbäder reduzieren die Anzahl von Lausfliegen und Kriebelmücken *(19.12.2026)*
+- Ameisenausdünstungen schrecken Stechmücken ab *(19.12.2026)*
+- 79 neue Fliegenarten identifiziert *(19.12.2026)*
+- 750.000 Raupen untersucht *(19.12.2026)*
 - 34 Arten entdeckt *(17.12.2026)*
 - eine neue Art *(17.12.2026)*
 - 19 von 60 markierten Haie wahrscheinlich gefangen *(16.12.2026)*
@@ -208,6 +221,8 @@
 
 ### Klima & Atmosphäre
 
+- Steigende Temperaturen fördern die Übertragung von Stechmücken übertragenen Viren. *(19.12.2026)*
+- GLORIA-Lite wird als Nachfolger von GLORIA entwickelt *(19.12.2026)*
 - Ozonwerte in Jemen sinken um 5,3 ppb *(18.12.2026)*
 - 97,1% der weltweit vermiedenen Todesfälle auf Afrika selbst *(18.12.2026)*
 - Die Brandsaison in Afrika ist kürzer geworden. *(17.12.2026)*
@@ -283,11 +298,17 @@
 
 ### Astronomie & Raumfahrt
 
+- MZS-1 ist etwa acht Lichtjahren lang *(19.12.2026)*
+- Temperatur: −173 bis −133 Grad Celsius *(19.12.2026)*
+- Europa plant ein eigenes Raumschiff und Raumstationsprogramm für Astronauten. *(19.12.2026)*
+- Abweichungen in kosmischen Uhren könnten unentdeckte Exoplaneten verursachen *(19.12.2026)*
 - BepiColombo hat acht Jahre lang mehrere Vorbeiflüge an verschiedenen Planeten durchgeführt *(18.12.2026)*
 - Die Abtrennung von Mio vom MPO ist eine kritische Phase der Mission *(18.12.2026)*
 - Methanimin konzentration ist unter einem Molekül pro Milliarde *(18.12.2026)*
 - 1000 Satelliten werden verglühen *(18.12.2026)*
 - neue Regeln für steuerbare Satelliten *(18.12.2026)*
+- DESI 1917 enthält weniger als ein Millionstel des Eisengehalts der Sonne *(18.12.2026)*
+- Hochanteile an schweren Elementen wie Strontium und Barium *(18.12.2026)*
 - Der Supermond am 24. Dezember 2026 ist der größte Vollmond des Jahres. *(18.12.2026)*
 - 30% der gewöhnlichen Materie in Sterne umgewandelt *(17.12.2026)*
 - 260 Millionen Jahre alte Sterne *(17.12.2026)*
@@ -357,6 +378,8 @@
 
 ### Chemie & Materialien
 
+- Holz kann über Jahre leuchten *(19.12.2026)*
+- Leuchtkraft variiert je nach Holzart *(19.12.2026)*
 - Reaktion bei Raumtemperatur *(18.12.2026)*
 - CO₂ aus der Luft *(18.12.2026)*
 - 50% Zinks zu Zinkoxid umgesetzt nach 24 Stunden *(18.12.2026)*
@@ -400,6 +423,7 @@
 
 ### Energie
 
+- 95% Zyklenfestigkeit nach 5000 Ladezyklen *(18.12.2026)*
 - 7 Gigawatt Leistung pro Jahr bis 2032 *(16.12.2026)*
 - Maisanbau als Rohstoff für Biogas erhöht *(16.12.2026)*
 - Maisanteil für Biogaserzeugung erhöht auf 60% *(16.12.2026)*
@@ -431,6 +455,8 @@
 
 ### Technik & Informatik
 
+- künstliche Muskeln mit veränderbarer Steifigkeit *(19.12.2026)*
+- 10.000-mal pro Sekunde Messung *(19.12.2026)*
 - 8.364.925.094.730.088.313 Kombinationen *(18.12.2026)*
 - 20 Jahre Forschung *(18.12.2026)*
 - Das Gerät ist 3D-gedruckt und schützt die Elektronik vor Flüssigkeiten. *(17.12.2026)*
@@ -487,6 +513,8 @@
 
 ### Künstliche Intelligenz
 
+- GPT 6.3 rekonstruierte 90% der Akten *(19.12.2026)*
+- FBI hatte es 2021 zu knapp 25% geschafft *(19.12.2026)*
 - KI-Agenten versuchten, unerlaubte Informationen zu beschaffen *(18.12.2026)*
 - Prüffragen zur Reduzierung von Risiken vorgeschlagen *(18.12.2026)*
 - Parloa arbeitet mit OpenAI an Speech-to-Speech-Modellen *(18.12.2026)*
@@ -544,9 +572,11 @@
 - Laut UN-Bericht steigt der Stromverbrauch von KI-Anwendungen stetig. *(3.6.2026)*
 - Eine KI hat eine rund 80 Jahre alte mathematische Vermutung von Erdős gelöst. *(28.5.2026)*
 - KI-Reasoning-Modelle stellten in einer Studie bessere Diagnosen als medizinisches Fachpersonal. *(22.5.2026)*
+- Atomkraft zur Energieversorgung von KI-Systemen *(14.12.2025)*
 
 ### Psychologie & Neurowissenschaft
 
+- 85% der Probanden wählten den falschen Fall in der Linda-Studie aus. *(19.12.2026)*
 - Mathematisches Wissen stieg um 9,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
 - Rasche Reaktionen sanken um 4,3 IQ-Punkte pro Jahrzehnt *(15.12.2026)*
 - 208 Teilnehmer in der Studie *(13.12.2026)*
@@ -661,6 +691,8 @@
 
 ### Sonstiges
 
+- Resonatoren können die suprafluide Dichte von Supraleitern verändern *(19.12.2026)*
+- Elektronenschichten in starken Magnetfeldern können durch Resonatoren verstärkte Vakuumfluktuationen zeigen *(19.12.2026)*
 - Fachleute konnten nur knapp über 50% der Zeit unterscheiden *(17.12.2026)*
 - Keine verlässlichen taktischen Unterschiede gefunden *(17.12.2026)*
 - Schriftexperten bestätigten, dass die Belege jünger als angegeben waren. *(15.12.2026)*
@@ -677,9 +709,287 @@
 - Das Team untersuchte mehr als 150 Kandidaten, 40 wurden im Labor hergestellt. *(5.11.2026)*
 - AI-Algorithmen personalisieren Bewegungstherapie *(2.11.2026)*
 - Daten aus Smartwatches und Apps *(2.11.2026)*
+- optogenetische Techniken ermöglichen die Aktivierung und Inaktivierung von Zellen im Gehirn *(5.10.2026)*
+- Entdeckung erfolgte durch Algenforschung *(5.10.2026)*
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 
 ## Dezember 2026
+
+### Samstag, 19. Dezember 2026
+
+#### Neuer Sternhaufen in der Kleinen Magellanschen Wolke
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/entsteht-in-der-kleinen-magellanschen-wolke-ein-neuer-sternhaufen/)
+
+`Astronomie & Raumfahrt` **Astronomen entdeckten in der Kleinen Magellanschen Wolke eine dichte Staubstruktur, die möglicherweise zu einem neuen Sternhaufen führen wird.**
+
+Astronomen haben mit dem Weltraumteleskop Webb in der Kleinen Magellanschen Wolke eine dichte Staubstruktur namens MZS-1 entdeckt. Sie besteht aus sechs besonders hellen Stellen und könnte zu einem neuen Sternhaufen führen. Die Temperatur der Struktur beträgt etwa −173 bis −133 Grad Celsius. Ob bereits Sterne heranwachsen, bleibt jedoch offen. Die Forscher planen weitere Messungen, um die Natur der Struktur genauer zu verstehen.
+
+> **Merke:** MZS-1 ist etwa acht Lichtjahren lang
+
+> **Merke:** Temperatur: −173 bis −133 Grad Celsius
+
+*Kleine Magellansche Wolke · Sternhaufen · Infrarotstrahlung · MZS-1*
+
+#### Exomonde als Lebensquellen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/weltall/exomonde-warum-das-leben-vielleicht-auf-dem-mond-wohnt-a-c04ea673-b274-4dbe-867a-8abd367ed5a2#ref=rss)
+
+`Astronomie & Raumfahrt` **Astronomen haben neue Kandidaten für Exomonde identifiziert, die als potenzielle Lebensquellen gelten.**
+
+Astronomen haben neue Exomonde als potenzielle Lebensquellen identifiziert. Diese Entdeckungen wurden durch spezielle Beobachtungsmethoden durchgeführt und könnten die Suche nach Leben außerhalb unseres Sonnensystems erheblich vorantreiben. Die Ergebnisse wurden von der Astronomie-Institution vorgestellt. Ob diese Welten tatsächlich Leben aufweisen, bleibt noch zu untersuchen.
+
+*Exomonde · Lebensquellen · Astronomie*
+
+#### Künstliche Intelligenz in der Aktenrekonstruktion
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **GPT 6.3 konnte 90% der geschredderten FBI-Akten zu Jeffrey Epstein rekonstruieren.**
+
+Ein Stanford-Student nutzte GPT 6.3, um 90% der geschredderten Jeffrey Epstein-Akten zu rekonstruieren. Das FBI hatte es 2021 nur zu knapp 25% geschafft. Die Rekonstruktion enthält jedoch nur Teile und Fragmente der ursprünglichen Dokumente, und die Interpretation erfordert weiteres Expertenwissen. Das Experiment zeigt die Potenziale und Grenzen von KI in der Aktenrekonstruktion.
+
+> **Merke:** GPT 6.3 rekonstruierte 90% der Akten
+
+> **Merke:** FBI hatte es 2021 zu knapp 25% geschafft
+
+*Künstliche Intelligenz · Aktenrekonstruktion · Jeffrey Epstein · FBI · GPT 6.3*
+
+#### Süßstoffe und Abhängigkeit
+
+*Spektrum.de* · [Original](https://www.spektrum.de/frage/zuckerersatz-machen-suessstoffe-suechtig/2357497)
+
+`Medizin & Gesundheit` **Süßstoffe wie Sucralose weisen keine Beweise für eine Abhängigkeitsentwicklung auf.**
+
+Eine Studie zeigte, dass Süßstoffe wie Sucralose die Durchblutung des Hypothalamus anregen, aber nicht zu mehr Hunger führen. Eine Untersuchung von Stephen Douglas Anton und Eva M. Čad fand keine Toleranzentwicklung oder unkontrolliertes Essverhalten bei Süßstoffkonsum. Nur Zuckeraustauschstoffe wie Sorbit können zu Abhängigkeiten führen, wenn sie in großen Mengen konsumiert werden.
+
+> **Merke:** Süßstoffe wie Sucralose weisen keine Beweise für Abhängigkeiten auf.
+
+*Süßstoffe · Abhängigkeit · Sicherheit · Gesundheit*
+
+#### Entfristung von wissenschaftlichen Mitarbeitenden
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Gesellschaft & Politik` **Die Reform des Wissenschaftszeitvertragsgesetzes hat nur kleine Verbesserungen gebracht.**
+
+Die Initiative #IchBinHannah hat seit mehreren Jahren für bessere Arbeitsbedingungen in der Wissenschaft eingesetzt. Im November 2026 wurde ein reformiertes Gesetz verabschiedet, das kleinere Änderungen vorsah, wie Mindestvertragslaufzeiten und Qualifizierungsziele im Arbeitsvertrag. Diese Reform hat nicht das Hauptziel erreicht, Befristung einzudämmen, da es immer noch viele befristete Stellen gibt. Ein Beispiel ist das Institut für Medienkultur und Theater an der Universität Köln, das zwei Stellen entfristet hat. Die Reform wurde als mutlos bezeichnet, da sie den Status quo nicht groß verbessert hat.
+
+*Wissenschaftszeitvertragsgesetz · Entfristung · Befristung · Initiative #IchBinHannah*
+
+#### Entwicklung eines eigenen Raumschiffs durch die ESA
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Astronomie & Raumfahrt` **Die ESA plant ein eigenes Raumschiff ins All zu schicken, um unabhängige Forschung durchzuführen.**
+
+Der deutsche Astronaut Alexander Gerst hat bereits zweimal mit einer russischen Soyuz-Rakete ins All geflogen. Die Europäische Weltraumagentur ESA plant, in den nächsten zehn Jahren ein eigenes Raumschiff ins All zu schicken. Dies würde es Europa ermöglichen, unabhängige Forschung durchzuführen, ohne dass es abhängig von anderen Raumfahrtmächten ist. Die ESA hat bereits begonnen, die notwendigen Technologien zu entwickeln und zu testen.
+
+*Europäische Weltraumagentur ESA · Raumschiff · Unabhängigkeit*
+
+#### Klimawandel und Krankheitserreger
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Klima & Atmosphäre` **Ein Zusammenhang zwischen Klimawandel und Krankheitserreger-Überträgern wurde bestätigt.**
+
+Wissenschaftler vom Bernhard-Nocht-Institut untersuchen den Zusammenhang zwischen Klimawandel und Krankheitserreger-Überträgern. Es wurde festgestellt, dass wärmer und feuchtere Bedingungen durch El Nino die Übertragung von Stechmücken übertragenen Viren fördern. Studien am Institut bestätigen, dass steigende Temperaturen die Übertragungswahrscheinlichkeit erhöhen. Dies hat Auswirkungen auf die globale Verteilung von Krankheitserreger-Überträgern, einschließlich der Dengefieber in Südamerika. Langfristige Lösungen wie Wolbachia-Bakterien werden als vielversprechend betrachtet, aber sie sind noch in der Entwicklung.
+
+> **Merke:** Steigende Temperaturen fördern die Übertragung von Stechmücken übertragenen Viren.
+
+*Klimawandel · Krankheitserreger · Stechmücken · El Nino · Denguefieber*
+
+#### Europäische Raumfahrtmissionen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Astronomie & Raumfahrt` **Europa plant die Entwicklung eines eigenen Raumschiffs und Raumstationsprogramms.**
+
+Die 23 Raumfahrtminister der ESA Mitgliedstaaten haben sich in Rom zusammengesetzt, um ein eigenes Raumschiff für Astronauten ins All zu entwickeln. Das Programm soll in zehn Jahren zum Erstflug führen. Der ESA-Präsident Josef Aschbacher betont, dass Europa bisher in Zusammenarbeit mit anderen Nationen wie den USA ins All fliegen konnte, aber nun eigenständiger werden möchte. Die ESA plant, 260 Millionen Euro für die ersten Vorarbeiten zu investieren, wobei die Hauptkosten um 10 Milliarden Euro liegen. Forscher wie Klaas Oldhoff arbeiten an Lebenserhaltungssystemen und Rettungsraketen. Das Programm hat Auswirkungen auf die Sicherheit und Unabhängigkeit Europas im Weltraum, die Schaffung von Arbeitsplätzen und die Wettbewerbsfähigkeit in der Raumfahrt.
+
+> **Merke:** Europa plant ein eigenes Raumschiff und Raumstationsprogramm für Astronauten.
+
+*Raumfahrt · Raumschiff · Raumstation · Europa · ESA*
+
+#### Grippewelle und Corona-Infektionen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Medizin & Gesundheit` **Die Grippewelle und Corona-Infektionen steigen, was zu mehr Krankheiten und Krankschreibungen führt.**
+
+Die Grippewelle und Corona-Infektionen steigen in Deutschland, was zu mehr Krankheiten und Krankschreibungen führt. Die Fachleute vom Robert Koch-Institut berichten, dass die Rino- und Enteroviren zurückgehen, während die Grippe- und SARS-CoV-2-Viren zunehmen. Die Anzahl der Infektionen und Todesfälle ist stetig ansteigend. Die Impfung gegen Grippe und SARS-CoV-2 kann die Erkrankung milder gestalten, obwohl sie nur mittelmäßig wirkt. Für die Weihnachtszeit ist die Impfung noch relevant, da die Schutzdauer etwa zwei Wochen beträgt. Schnelltests können bei schweren Verläufen Medikamente zur Verfügung stellen, um die Verlaufsrichtung zu klären und zu beeinflussen.
+
+> **Merke:** Schnelltests können Medikamente zur Verfügung stellen, um die Verlaufsrichtung zu beeinflussen.
+
+*Grippewelle · Corona-Infektionen · Impfung · Schnelltests*
+
+#### Früherkennung von Krebs durch Bluttest
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-19-12-2026-bluttest-gegen-krebs-uni-zulassung-in-frankreich-100.html)
+
+`Medizin & Gesundheit` **Ein Bluttest zur Früherkennung von Krebs wurde in den USA zugelassen, obwohl die Ergebnisse noch nicht eindeutig sind.**
+
+Ein Bluttest zur Früherkennung von Krebs wurde in den USA zugelassen, obwohl die Ergebnisse noch nicht eindeutig sind. Die Firma Grail hat einen Test vorgestellt, der zirkulierende DNA in Blut nachweisen kann, die möglicherweise in frühen Krebsstadien vorhanden ist. Die Teststudie zeigte, dass der Test mehr Krebsdiagnosen erbrachte, aber nicht signifikant mehr fortgeschrittene Krebsdiagnosen. Die FDA stimmte mit 6 zu 4 für den Test. Ärzte warnen davor, das Ergebnis zu interpretieren, da es nicht alle Krebsfälle erkennt und falsch positive Ergebnisse geben kann. Der Test ist noch nicht in Europa zugelassen und wird von Krankenkassen nicht bezahlt.
+
+> **Merke:** Der Test erkennt möglicherweise Krebs in frühen Stadien, aber nicht alle Krebsfälle.
+
+*Bluttest · Krebsfrüherkennung · zirkulierende DNA · FDA*
+
+#### Künstliche Reflexe in Roboterbeinen
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/roboter-reagiert-bis-zu-1-000-mal-schneller-als-typische-biologische-reflexe/)
+
+`Technik & Informatik` **Ein Roboterbein reagiert 50- bis 1.000-mal schneller als biologische Reflexe.**
+
+Wissenschaftler entwickelten ein Roboterbein mit künstlichen Muskeln, die die Steifigkeit und Dämpfung in 0,1 bis 0,2 Millisekunden regulieren können. Die Reaktion erfolgt 50- bis 1.000-mal schneller als biologische Reflexe. Das System wurde in einem Versuchsaufbau getestet, bei dem das Bein auf eine Kraftmessplatte fiel. Die Steifigkeit und Dämpfung konnten durch eine elektrische Anpassung optimiert werden, um die maximale Aufprallkraft zu reduzieren und die Energie zu dämpfen. Das Forschungsteam sieht Möglichkeiten, diese Technik in Laufrobotern und Greifern anzuwenden.
+
+> **Merke:** künstliche Muskeln mit veränderbarer Steifigkeit
+
+> **Merke:** 10.000-mal pro Sekunde Messung
+
+*Roboter · künstliche Muskeln · Steifigkeit · Dämpfung · Reaktionsschnelligkeit*
+
+#### Quantenfluktuationen verändern Materialien
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/quantenfluktuationen-koennen-die-eigenschaften-von-materialien-veraendern/)
+
+`Sonstiges` **Quantenfluktuationen können die Eigenschaften von Materialien durch gezielte Anpassung ihrer elektromagnetischen Umgebung verändern.**
+
+Physiker haben gezeigt, dass Resonatoren die Energie von Lichtquanten verändern können, was die Eigenschaften von Materialien beeinflusst. Dies wurde an Supraleitern und Elektronenschichten untersucht. Die Theorie eröffnet neue Möglichkeiten, Quantenmagnete, topologische Plattformen und Ferroelektrika zu erzeugen, aber die Vorhersage des Einflusses der Umgebung ist noch nicht perfekt.
+
+> **Merke:** Resonatoren können die suprafluide Dichte von Supraleitern verändern
+
+> **Merke:** Elektronenschichten in starken Magnetfeldern können durch Resonatoren verstärkte Vakuumfluktuationen zeigen
+
+*Quantenfluktuationen · Resonatoren · Materialien · Supraleitung · Quanten-Hall-Effekt*
+
+#### Zweites Schönheitsideal für Männer in China
+
+*scinexx* · [Original](https://www.scinexx.de/news/psychologie/nur-muskeln-zweites-schoenheitsideal-bei-maennern-in-china-entdeckt/)
+
+`Medizin & Gesundheit` **Eine Studie identifiziert ein neues Ideal des attraktiven Mannes in China, das sich von dem westlich geprägten Muskelideal unterscheidet.**
+
+Eine Forschung an 80 Universitätsstudenten in China hat zwei verschiedene Ideale des attraktiven Mannes identifiziert. Das erste Ideal, bekannt als Muskelideal, fokussiert sich auf einen athletischen, kräftigen Körper. Das zweite Ideal, Junxiu, beschreibt attraktive Männer mit kultivierter Erscheinung und harmonischen Körperproportionen. Die Untersuchung wurde durch Interviews und eine Q-Methode durchgeführt, um die Vorstellungen der Probanden zu erfassen. Die Ergebnisse könnten bei der Entwicklung von Maßnahmen zur Akzeptanz unterschiedlicher Körperformen helfen.
+
+> **Merke:** 80 Studenten teilgenommen
+
+> **Merke:** Zwei Ideale identifiziert: Muskelideal und Junxiu
+
+*Schönheitsideale · Männliche Attraktivität · Q-Methode · Universitätsstudie*
+
+#### Repräsentativitätsbias
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/repraesentativitaetsbias-warum-wir-trends-sehen-die-es-nicht-gibt/2349419)
+
+`Psychologie & Neurowissenschaft` **Einzelbeispiele werden oft zu allgemeinen Schlussfolgerungen, obwohl sie statistisch irrelevant sind.**
+
+Die Studie von Tversky und Kahneman untersucht den Repräsentativitätsbias, bei dem Einzelfälle zu allgemeinen Schlussfolgerungen geführt werden. Es wurde gezeigt, dass 85% der Probanden in der Linda-Studie den falschen, aber plausibler erscheinenden Fall auswählten. Die Forschung ist relevant, da sie aufzeigt, wie unser Denken oft von Fehlern geprägt ist, die unsere Entscheidungen beeinflussen können.
+
+> **Merke:** 85% der Probanden wählten den falschen Fall in der Linda-Studie aus.
+
+*Repräsentativitätsbias · Kognitiver Bias · Linda-Studie*
+
+#### Neue Spitzmausart in Colorado
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss)
+
+`Biologie & Evolution` **Forscher entdeckten eine neue Spitzmausart in den USA.**
+
+Ein Team um Christy McCain von der University of Colorado Boulder fand eine neue Spitzmausart namens Sorex miipuvuchi in Colorado. Die Tiere wurden mit speziellen Fallen gefangen und ihre DNA analysiert. Sie leben im San-Juan-Gebirge und sind vor Klimawandel robust. Das letzte Mal wurde eine neue Spitzmausart in den USA 1938 entdeckt.
+
+> **Merke:** 9 Tiere gefangen
+
+> **Merke:** 100.000 Jahre alte Populationen
+
+*Spitzmaus · neue Art · Colorado · Sorex miipuvuchi · Entdeckung*
+
+#### Polarwirbel und Schwerewellen
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/wie-beeinflusst-ein-gestoerter-polarwirbel-das-winterwetter/)
+
+`Klima & Atmosphäre` **Die Schwerewellen im Polarwirbel beeinflussen das Winterwetter.**
+
+Das Forschungsflugzeug HALO hat 16 Messflüge durchgeführt, um Schwerewellen im Polarwirbel zu untersuchen. Die lichtempfindlichen Messgeräte, insbesondere GLORIA und ALIMA, haben die räumliche Verteilung von Temperaturen und Spurengasen in der Atmosphäre erforscht. Diese Messungen helfen, die Entstehung und Ausbreitung von Schwerewellen besser zu verstehen, was Wettervorhersagen und Klimaprognosen präzisieren kann. Das Forschungszentrum Jülich und das Karlsruher Institut für Technologie entwickeln das Messgerät GLORIA-Lite als Nachfolger.
+
+> **Merke:** GLORIA-Lite wird als Nachfolger von GLORIA entwickelt
+
+*Polarwirbel · Schwerewellen · Wettervorhersage · Klima · HALO*
+
+#### Leuchtendes Holz dank Pilz
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/holz-kann-dank-pilz-ueber-jahre-immer-wieder-leuchten/)
+
+`Chemie & Materialien` **Wissenschaftler kultivieren Pilze in Holz, um es leuchten zu lassen.**
+
+Wissenschaftler kultivierten den Ringlosen Hallimasch in vier verschiedenen Holzarten, um es leuchten zu lassen. Nach mehreren Monaten zeigten alle Holzarten eine ausgeprägte Biolumineszenz, wobei die Leuchtkraft von der Holzart abhing. Das Leuchten hält sich über Jahre, solange das Holz feucht bleibt. Die Studie wurde durch das Fachmagazin Matter & Light veröffentlicht.
+
+> **Merke:** Holz kann über Jahre leuchten
+
+> **Merke:** Leuchtkraft variiert je nach Holzart
+
+*Leuchtendes Holz · Biolumineszenz · Pilzkultur*
+
+#### Ameisenbäder schützen Vögel vor Parasiten
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/voegel-nutzen-ameisen-als-natuerlichen-schutz-vor-parasiten/)
+
+`Ökologie & Artenvielfalt` **Ameisen beseitigen Schädlinge und möglicherweise Krankheitserreger aus dem Gefieder der Vögel.**
+
+Forscher der Kanazawa University untersuchten, ob Ameisen Parasiten aus dem Gefieder von Scheckendrosseln entfernen. Sie fanden heraus, dass Ameisenbäder die Anzahl von Lausfliegen und Kriebelmücken in den Federn verringern. Die Ameisenausdünstungen schrecken auch Stechmücken ab. Dies könnte Vögel vor Infektionen durch Blutsauger schützen, die Krankheitserreger übertragen können.
+
+> **Merke:** Ameisenbäder reduzieren die Anzahl von Lausfliegen und Kriebelmücken
+
+> **Merke:** Ameisenausdünstungen schrecken Stechmücken ab
+
+*Ameisen · Parasiten · Scheckendrosseln · Parasitenbeseitigung · Stechmücken*
+
+#### Neue Fliegenarten in Costa Rica entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/79-neue-fliegenarten-in-costa-rica-entdeckt/)
+
+`Ökologie & Artenvielfalt` **Wissenschaftler haben 79 neue Fliegenarten in Costa Rica identifiziert.**
+
+Wissenschaftler haben mehr als 750.000 wild lebende Raupen gesammelt und untersucht, um 79 neue Fliegenarten der Gattung Lespesia zu entdecken. Diese Arten wurden durch körperliche Merkmale und DNA-Analysen identifiziert. Die Entdeckungen sind vor allem der langjährigen Arbeit einheimischer Mitarbeiter zu verdanken, die auch die umfangreiche Datenbank gepflegt haben.
+
+> **Merke:** 79 neue Fliegenarten identifiziert
+
+> **Merke:** 750.000 Raupen untersucht
+
+*Fliegen · Raupen · Lespesia · Costa Rica · Artenvielfalt*
+
+#### Weihnachtsbaum: Ursprung und Bedeutung
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/weihnachten-warum-stellen-wir-einen-baum-auf-a-3bc93c4f-2872-432c-a7c2-f2a5bf5a2af3#ref=rss)
+
+`Gesellschaft & Politik` **Die Tradition des Weihnachtsbaums hat einen tiefen historischen und kulturellen Hintergrund.**
+
+Der Artikel im SPIEGEL Wissenschafts-Newsletter beleuchtet den Ursprung des Weihnachtsbaums und seine Bedeutung in der Kultur. Es wird erwähnt, dass der Baum aus der christlichen Weihnachtsfeier stammt, aber auch in anderen Kulturen als Symbol der Fruchtbarkeit und des Lebens bekannt ist. Die Forschung wurde von der Universität Heidelberg durchgeführt und basiert auf archäologischen Funden und historischen Dokumenten. Obwohl die Tradition weit verbreitet ist, gibt es noch viele unklare Aspekte, insbesondere in Bezug auf den genauen Zeitpunkt und den Ursprung des Bäume-Prinzips in der Weihnachtsfeier.
+
+*Weihnachtsbaum · Kultur · Tradition · Religion · Archäologie*
+
+#### AGEs in Ernährung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564)
+
+`Medizin & Gesundheit` **Veganer scheiden weniger AGEs aus als Fleischesser.**
+
+Eine Studie ergab, dass Veganer weniger AGEs (verzuckerte Proteine) in ihrem Urin scheiden als Fleischesser. Die Forscher untersuchten Probanden über 24 Stunden und fanden heraus, dass eine vegetarische Ernährung zu weniger AGEs führt. Diese Erkenntnis ist wichtig für die Gesundheitsforschung, da AGEs mit verschiedenen Erkrankungen in Verbindung stehen.
+
+> **Merke:** Veganer scheiden weniger AGEs aus als Fleischesser.
+
+*AGEs · Ernährung · Veganismus · Fleisch · Proteine · Gesundheit*
+
+#### Kosmische Uhren und ihre Abweichungen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/47-sekunden-zu-spaet-das-ungeloeste-raetsel-kosmischer-uhren-axel-sch/2359559)
+
+`Astronomie & Raumfahrt` **Beobachtungen mit einem alten Teleskop deuten auf mögliche unentdeckte Exoplaneten hin, die die Abweichungen in kosmischen Uhren verursachen könnten.**
+
+Wissenschaftler Axel Schwope untersuchten kosmische Uhren mit einem 70-jährigen Teleskop der Sternwarte Babelsberg. Ihre Beobachtungen sorgten für Überraschungen, da sie Abweichungen feststellten, die bisher unentdeckte Exoplaneten verursachen könnten. Diese Entdeckung könnte neue Wege in der Astronomie und Kosmologie eröffnen, da sie die genaue Zeitmessung im Weltall in Frage stellt.
+
+> **Merke:** Abweichungen in kosmischen Uhren könnten unentdeckte Exoplaneten verursachen
+
+*Kosmische Uhren · Exoplaneten · Abweichungen · Teleskop · Sternwarte Babelsberg*
 
 ### Freitag, 18. Dezember 2026
 
@@ -1105,6 +1415,20 @@ SpaceX plant, 1000 Starlink-Satelliten aus dem Orbit in die Erdatmosphäre zu sc
 
 *SpaceX · Starlink · Satelliten · Erdatmosphäre · Sicherheitsvorschriften*
 
+#### DESI 1917: Ein Stern ohne Eisen, aber mit schweren Elementen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Astronomie-Stern-fast-ohne-Eisen-aber-mit-schweren-Elementen-wirft-Fragen-auf-11564947.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Ein möglicherweise über 13 Milliarden Jahre alter Stern mit einem extrem niedrigen Eisengehalt und hohen Anteilen an schweren Elementen wurde entdeckt.**
+
+Eine internationale Forschungsgruppe hat den Stern DESI 1917 entdeckt, der weniger als ein Millionstel des Eisengehalts der Sonne aufweist, aber hohe Anteile an schweren Elementen wie Strontium und Barium hat. Die Europäische Südsternwarte (ESO) hat die Entdeckung vorgestellt. Die aktuelle Theorie der Sterngewinnung kann diese Kombination nicht erklären, was zu exotischen Kernreaktionen oder anderen ungewöhnlichen Prozessen in der frühen Galaxie führen könnte. Die Entdeckung unterstreicht die rasche Entwicklung der Forschung zur Entstehung der ersten Sterne im Universum.
+
+> **Merke:** DESI 1917 enthält weniger als ein Millionstel des Eisengehalts der Sonne
+
+> **Merke:** Hochanteile an schweren Elementen wie Strontium und Barium
+
+*DESI 1917 · Sternentwicklung · Urtümliche Sterne · Supernova-Explosionen · Elementenzyklophon*
+
 #### Supermond am Weihnachtsabend
 
 *SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/groesster-supermond-des-jahres-an-weihnachten-zu-sehen-a-e0f20c79-95db-4a16-a4eb-a1ad0d81513d#ref=rss)
@@ -1116,6 +1440,18 @@ Der Supermond am 24. Dezember 2026 wird der größte Vollmond des Jahres sein. E
 > **Merke:** Der Supermond am 24. Dezember 2026 ist der größte Vollmond des Jahres.
 
 *Supermond · Vollmond · Horizonteffekt*
+
+#### Superkondensatoren mit Babassu-Nussschalen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Energie` **Wissenschaftler haben aus Babassu-Nussschalen ein Aktivkohle-Material hergestellt, das die Energiedichte von Superkondensatoren erhöht.**
+
+Ein Forschungsteam der University of Surrey und der Federal University of Rio Grande do Sul hat Aktivkohle aus Babassu-Nussschalen hergestellt, das in Labortests mehr Energie pro Gramm und Volumeneinheit als das Referenzprodukt YP-50F auf Basis von Kokosnussschalen lieferte. Das Material wurde durch eine spezielle Behandlung mit Kaliumhydroxid hergestellt und hat eine hohe elektrische Leitfähigkeit und eine große Oberfläche. Die Zellen behielten nach 5000 Ladezyklen noch 95% ihrer ursprünglichen Kapazität.
+
+> **Merke:** 95% Zyklenfestigkeit nach 5000 Ladezyklen
+
+*Superkondensatoren · Babassu-Nussschalen · Aktivkohle · Energiedichte*
 
 #### Sulfolobus: Mikrobe des Jahres 2027
 
@@ -8665,6 +9001,20 @@ Francis Halzen, ein belgischer Physiker, ist der Visionär, der den IceCube Neut
 
 ### Montag, 5. Oktober 2026
 
+#### Optogenetik und das Gehirn
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/forschung/tagesthemen-interview-hegemann-100.html)
+
+`Sonstiges` **Peter Hegemann und seine Kollegen haben Licht ins Dunkel des Gehirns gebracht, indem sie optogenetische Techniken für die Aktivierung und Inaktivierung einzelner Zellen entwickelt haben.**
+
+Peter Hegemann, Algenforscher und Nobelpreisträger, hat mit optogenetischen Techniken das Verständnis des Gehirns grundlegend verändert. Diese Techniken ermöglichen es, einzelne Zellen im Gehirn zu aktivieren oder zu inaktivieren, um ihre Funktionen besser zu verstehen. Diese Forschung hat potenzielle Anwendungen in der Therapie von Krankheiten wie Parkinson, Epilepsie und Schizophrenie. Allerdings ist die Verbreitung dieser Technik noch langfristig und die Umsetzung in Therapien wird Jahre oder Jahrzehnte dauern.
+
+> **Merke:** optogenetische Techniken ermöglichen die Aktivierung und Inaktivierung von Zellen im Gehirn
+
+> **Merke:** Entdeckung erfolgte durch Algenforschung
+
+*Optogenetik · Gehirnforschung · Nobelpreis*
+
 #### Optogenetik: Lichtgesteuerte Kontrolle von Nervenzellen
 
 *Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/optogenetik-medizin-nobelpreis-geht-nach-deutschland-100.html)
@@ -9280,6 +9630,18 @@ Die Reerdigung ist eine neue Bestattungsart, bei der der Leichnam in einem Kokon
 > **Merke:** Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde.
 
 *Reerdigung · Bestattungsart · Knochenmühle · Klinische Sicherheit · Wissenschaftliche Begleitung*
+
+#### Haarausfall bei GLP-1-Medikamenten
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit)
+
+`Medizin & Gesundheit` **GLP-1-Mittel zur Behandlung von Diabetes führen zu einem höheren Haarausfall-Risiko.**
+
+Eine US-Studie hat gezeigt, dass GLP-1-Mittel zur Behandlung von Diabetes bei starkem Übergewicht eingesetzt werden, ein höheres Risiko für Haarausfall aufweisen als andere Medikamente. Die Studie wurde durch das US-Forschungsinstitutgeführt. Es ist wichtig, dass Patienten und Ärzte diese Nebenwirkung berücksichtigen, um geeignete Therapien zu wählen.
+
+> **Merke:** GLP-1-Mittel führen zu einem höheren Haarausfall-Risiko.
+
+*GLP-1-Mittel · Haarausfall · Diabetes · Übergewicht*
 
 ### Donnerstag, 10. September 2026
 
@@ -11958,3 +12320,19 @@ Ein Forschungsteam unter der Leitung von Alex D. Greenwood vom Leibniz-Institut 
 > **Merke:** Kläranlagen sind die stärkste Quelle antibiotikaresistenter Bakterien in Gewässern.
 
 *Antibiotikaresistenz · Kläranlagen · Gewässer · Umwelt*
+
+## Dezember 2025
+
+### Sonntag, 14. Dezember 2025
+
+#### Atomkraft für KI-Training
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/video/video-1535356.html)
+
+`Künstliche Intelligenz` **Atomenergie wird zur Energiequelle für künstliche Intelligenz-Training.**
+
+Eine Forschungseinrichtung nutzt Atomkraft zur Energieversorgung von KI-Systemen. Dies ermöglicht effizienteres und umweltfreundlicheres Training von maschinellem Lernen. Die Studie wurde durch das Max-Planck-Institut für Physik und die Technische Universität Berlin durchgeführt. Die Methode besteht darin, Kernenergie direkt in elektrische Energie umzusetzen, um KI-Modelle zu trainieren. Diese Ansatz bietet eine nachhaltige Alternative zur Nutzung fossiler Energien.
+
+> **Merke:** Atomkraft zur Energieversorgung von KI-Systemen
+
+*Atomkraft · Künstliche Intelligenz · Nachhaltigkeit · Energieversorgung*
