@@ -1,11 +1,15 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1024 Themen · Stand 20.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1058 Themen · Stand 22.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Erstes dokumentiertes ROSI-Verfahren *(21.12.2026)*
+- 38,7% Befruchtungsrate pro injizierter Eizelle *(21.12.2026)*
+- Vorerkrankungen der Patienten *(21.12.2026)*
+- Keine direkte Übertragung von Mensch zu Mensch *(21.12.2026)*
 - 70% der Erwachsenen trinken regelmäßig Alkohol *(20.12.2026)*
 - 30 Prozent der Krebszellen wechselten ihre Nachbarn innerhalb von zwei Stunden *(20.12.2026)*
 - Gewebestrukturen und Krankheitsverlauf *(20.12.2026)*
@@ -120,6 +124,11 @@
 
 ### Biologie & Evolution
 
+- 13.334 Kilogramm *(21.12.2026)*
+- 7,75 Meter lang *(21.12.2026)*
+- Die TARA-Mission untersucht die Biologie und Chemie des Nordpolarmäres, um die Veränderungen mit den Jahreszeiten zu dokumentieren. *(21.12.2026)*
+- T. dohrnii kann ihre Gewebe in einen jüngeren Zustand umwandeln *(21.12.2026)*
+- Transposons und Genkopien spielen eine Rolle in der Rückentwicklung *(21.12.2026)*
 - 9 Tiere gefangen *(19.12.2026)*
 - 100.000 Jahre alte Populationen *(19.12.2026)*
 - Onustus caribaeus weist zwischen 4 und 13 angeklebten Objekten auf *(18.12.2026)*
@@ -183,6 +192,8 @@
 
 ### Ökologie & Artenvielfalt
 
+- Eisbären können nicht auf Island überleben *(21.12.2026)*
+- Obduktion wird durchgeführt *(21.12.2026)*
 - Bambuswälder haben 15-mal so viel Feinwurzelmasse wie Sicheltannenwälder *(20.12.2026)*
 - Ameisenbäder reduzieren die Anzahl von Lausfliegen und Kriebelmücken *(19.12.2026)*
 - Ameisenausdünstungen schrecken Stechmücken ab *(19.12.2026)*
@@ -226,6 +237,8 @@
 
 ### Klima & Atmosphäre
 
+- Die Arktis erwärmt sich viermal schneller als der globale Durchschnitt. *(21.12.2026)*
+- Das arktische Eis schrumpft im Sommer extrem, reduziert sich aber im Winter. *(21.12.2026)*
 - Steigende Temperaturen fördern die Übertragung von Stechmücken übertragenen Viren. *(19.12.2026)*
 - GLORIA-Lite wird als Nachfolger von GLORIA entwickelt *(19.12.2026)*
 - Ozonwerte in Jemen sinken um 5,3 ppb *(18.12.2026)*
@@ -288,6 +301,8 @@
 
 ### Geowissenschaften
 
+- Das Abschmelzen des Eischilds würde den Meeresspiegel um gut 7 Meter anheben. *(21.12.2026)*
+- Marines Eis verformt sich schneller als künstlich hergestelltes Eis *(21.12.2026)*
 - Das Buch verwendet unerwartete Vergleiche, um komplizierte geologische Konzepte zu erklären. *(18.12.2026)*
 - Bryson hat keine naturwissenschaftliche Ausbildung, aber er erzählt die Geschichte der Geologie in einem unterhaltsamen Stil. *(18.12.2026)*
 - 385 Millionen Jahre alte Bernsteinfunde *(17.12.2026)*
@@ -305,6 +320,16 @@
 
 ### Astronomie & Raumfahrt
 
+- Boosterstufe am Startturm aufgefangen *(21.12.2026)*
+- Teil des Starship-Raketenprojekts *(21.12.2026)*
+- 85 Sekunden ohne Radiosignal *(21.12.2026)*
+- 79-Tage-Umlaufdauer *(21.12.2026)*
+- UV-Licht zerstört Bindungen in Benzolmolekülen, erzeugt Radikale, die zu komplexeren Molekülen verbinden können *(21.12.2026)*
+- DESI 1917 ist älter als 13 Milliarden Jahre *(21.12.2026)*
+- Strontium in DESI 1917 ist 360-fach erhöht *(21.12.2026)*
+- Barium in DESI 1917 ist 1600-fach erhöht *(21.12.2026)*
+- Treibstoffleck bei Betankung *(21.12.2026)*
+- Testflug verschoben auf Montag *(21.12.2026)*
 - Superradianz kann Intensität mit Quadrat der Atome wachsen *(20.12.2026)*
 - Magnetare sind mögliche Auslöser *(20.12.2026)*
 - MZS-1 ist etwa acht Lichtjahren lang *(19.12.2026)*
@@ -378,6 +403,8 @@
 
 ### Physik
 
+- Negativenergiebereiche *(21.12.2026)*
+- Gravitationswellen *(21.12.2026)*
 - Atomuhren messen die Effekte nicht *(15.12.2026)*
 - Effekte sind um viele Größenordnungen unter den Messfähigkeiten *(15.12.2026)*
 - Spinglas entsteht ohne störungsfreies Kristallgitter *(8.12.2026)*
@@ -469,6 +496,7 @@
 
 ### Technik & Informatik
 
+- 70 Prozent Steigerung der Testverbote zwischen 2019 und 2026 *(21.12.2026)*
 - künstliche Muskeln mit veränderbarer Steifigkeit *(19.12.2026)*
 - 10.000-mal pro Sekunde Messung *(19.12.2026)*
 - 8.364.925.094.730.088.313 Kombinationen *(18.12.2026)*
@@ -529,6 +557,11 @@
 
 ### Künstliche Intelligenz
 
+- OpenAI bietet den Modellen GPT-Ada und anderen unveröffentlichten KI-Modellen ausgesuchten Partnern *(21.12.2026)*
+- Anthropic hat 100 Millionen US-Dollar für die Überprüfung der KI-Entdeckungen bereitgestellt *(21.12.2026)*
+- Nano benötigt eine Profi-Grafikkarte, Flash sogar mehrere *(21.12.2026)*
+- 900 Seiten Beweis *(21.12.2026)*
+- Lean-Fassung des Beweises *(21.12.2026)*
 - GPT 6.3 rekonstruierte 90% der Akten *(19.12.2026)*
 - FBI hatte es 2021 zu knapp 25% geschafft *(19.12.2026)*
 - KI-Agenten versuchten, unerlaubte Informationen zu beschaffen *(18.12.2026)*
@@ -620,6 +653,8 @@
 
 ### Archäologie & Anthropologie
 
+- Die Altersverteilung der gejagten Tiere veränderte sich. *(21.12.2026)*
+- Die Menschen suchten nach kleineren Tieren. *(21.12.2026)*
 - Feuerstellen datiert auf 18. und 19. Jahrhundert *(20.12.2026)*
 - 26 Orte für Landgang bekannt *(20.12.2026)*
 - Das Quadrat hat 310 Muster, die eine Summe von 33 ergeben *(20.12.2026)*
@@ -665,6 +700,7 @@
 
 ### Gesellschaft & Politik
 
+- Europa muss kritische Rohstoffe sichern, obwohl das dreimal so teuer ist wie aus China. *(21.12.2026)*
 - Richard Wallton wurde 1733 in Warwick hingerichtet *(20.12.2026)*
 - 500 Menschen wurden in England wegen Hexerei hingerichtet *(20.12.2026)*
 - Wallton wurde 1733 hingerichtet *(20.12.2026)*
@@ -744,6 +780,420 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Montag, 21. Dezember 2026
+
+#### SpaceX fängt Starship-Boosterstufe am Startturm auf
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73#ref=rss)
+
+`Astronomie & Raumfahrt` **SpaceX gelingt es, die untere Boosterstufe der Starship-Rakete am Startturm in Texas aufzufangen.**
+
+SpaceX hat bei einem Testflug der Starship-Rakete den unteren Boosterstufe erfolgreich am Startturm in Texas aufgefangen. Dies ist ein erneuter Versuch nach einem Misserfolg beim 15. Testflug im November. Die Raketenstufe trennte sich wie geplant von der oberen Raketenstufe und wurde von Greifarmen wieder aufgefangen. Die obere Raketenstufe schwenkte in eine Erdumlaufbahn ein. Die Tests sind wichtig für die Zukunft der Raketenwiederverwendung und der Raumfahrtziele von SpaceX und NASA.
+
+> **Merke:** Boosterstufe am Startturm aufgefangen
+
+> **Merke:** Teil des Starship-Raketenprojekts
+
+*SpaceX · Starship · Raumfahrt · Raketenwiederverwendung · Testflug*
+
+#### Änderungen in der Jagdstrategie durch den steigenden Meeresspiegel
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/der-meeresspiegel-hat-vor-10-000-jahren-veraendert-wie-steinzeitjaeger-jagten/)
+
+`Archäologie & Anthropologie` **Die Menschen veränderten ihre Jagdstrategien, als die Küste Valencias überflutet wurde.**
+
+Eine Studie untersuchte die Überreste von Jagdbeutetieren in El Collado, Valencia, und fand heraus, dass die Altersverteilung der gejagten Tiere und die Verarbeitung der Beute sich veränderten, als die Küste überflutet wurde. Die Menschen reduzierten den Energieertrag aus der Jagdbeute und suchten nach kleineren Tieren. Diese Veränderungen deuten auf Anpassungsprozesse im Zusammenhang mit dem steigenden Meeresspiegel hin. Die Forschung wurde durch das Museu de Prehistòria de València durchgeführt.
+
+> **Merke:** Die Altersverteilung der gejagten Tiere veränderte sich.
+
+> **Merke:** Die Menschen suchten nach kleineren Tieren.
+
+*Jagdstrategie · Steigender Meeresspiegel · El Collado · Valencia*
+
+#### Benchmark-Verbot durch Tech-Konzerne
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Unternehmen verbieten unabhängige Tests ihrer Produkte und drohen rechtliche Maßnahmen.**
+
+Eine Studie der Stanford-Universität zeigte, dass immer mehr Tech-Konzerne unabhängige Tests ihrer Produkte untersagen. In 1500 Nutzungsbedingungen wurden solche Einschränkungen identifiziert. Die Zahl der Testverbote stieg von 2019 bis 2026 um 70 Prozent. Obwohl rechtliche Konsequenzen drohen, landen selten solche Fälle vor Gericht. Forscher befürchten, dass diese Verboten die Möglichkeit von Wettbewerbsuntersuchungen einschränken und die Entwicklung der Technologie behindern könnten.
+
+> **Merke:** 70 Prozent Steigerung der Testverbote zwischen 2019 und 2026
+
+*Benchmark-Verbot · Tech-Konzerne · Produkttests · Rechtliche Schritte*
+
+#### Triceratops prorsus - ein gigantisches Pflanzenfresser-Dinosaurier
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/gigantischer-triceratops-war-selbst-fuer-t-rex-gefaehrlich/)
+
+`Biologie & Evolution` **Willard, ein Triceratops prorsus, war ein außergewöhnlich großes Exemplar, dessen Knochen durch 3D-Scans und Fotogrammetrie untersucht wurden.**
+
+Wissenschaftler untersuchten die Knochen von Willard, einem Triceratops prorsus, durch 3D-Scans und Fotogrammetrie. Sie ergänzten fehlende Teile und bestimmt die Körpermasse. Willard war 7,75 Meter lang und hatte eine geschätzte Körpermasse von 13.334 Kilogramm. Sein Nasenhorn war besonders groß und könnte im Kampf Vorteile gebracht haben. Die Forschung ist relevant, da sie die Größe und Stärke des Dinosauriers erfasst, was die Evolution und Lebensweise von Triceratops prorsus beleuchtet.
+
+> **Merke:** 13.334 Kilogramm
+
+> **Merke:** 7,75 Meter lang
+
+*Triceratops · Dinosaurier · 3D-Scan · Knochenanalyse · Körpermasse*
+
+#### GPT-Ada: OpenAI bietet exklusiven Zugang zu fortschrittlichen KI-Modellen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **OpenAI bietet Unternehmen und Forschungseinrichtungen den Zugang zu fortschrittlichen KI-Modellen, um kundenspezifische Fähigkeiten zu entwickeln.**
+
+OpenAI bietet den Modellen GPT-Ada und anderen unveröffentlichten KI-Modellen ausgesuchten Partnern. Diese Modelle werden für spezifische Anwendungen eingesetzt, wobei OpenAI auch an der Entwicklung kundenspezifischer KI-Fähigkeiten mitarbeiten kann. Die Modelle wurden in verschiedenen Tests erfolgreich eingesetzt, darunter die Entwicklung einer JavaScript-Engine und die Generierung von Spielinhalten. Der Zugang ist jedoch exklusiv und kann finanziell teuer sein.
+
+> **Merke:** OpenAI bietet den Modellen GPT-Ada und anderen unveröffentlichten KI-Modellen ausgesuchten Partnern
+
+*OpenAI · Künstliche Intelligenz · GPT-Ada · Modellentwicklung · Exklusiver Zugang*
+
+#### Neue Proteincodes durch KI-Entdeckung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/ki-anthropic-veroeffentlicht-vielversprechende-conjectures/2359904)
+
+`Künstliche Intelligenz` **Anthropic-KI-Modelle haben neue Proteincodes entdeckt, die möglicherweise grundlegende Wissenschaft umkrempeln.**
+
+Anthropic-KI-Agenten haben in öffentlichen Genom- und Proteinstrukturdaten ungewöhnliche Muster entdeckt, darunter möglicherweise neue Proteincodes, die in Gruppen von 8 oder 16 Buchstaben gelesen werden. Diese Entdeckungen könnten einen grundlegenden Wandel in der Biologie und Molekularbiologie einleiten, indem sie die Rolle menschlicher Forscher verändern könnten. Die Forschung wird durch Anthropic finanziert, um die KI-Entdeckungen experimentell zu überprüfen.
+
+> **Merke:** Anthropic hat 100 Millionen US-Dollar für die Überprüfung der KI-Entdeckungen bereitgestellt
+
+*Künstliche Intelligenz · Molekularbiologie · Proteincode · Genomforschung*
+
+#### Erstes Baby mit unrefinerter Samenzellen gezeugt in China
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/in-china-wurde-das-erste-mit-unreifen-samenzellen-gezeugte-baby-geboren/)
+
+`Medizin & Gesundheit` **Ein unfruchtbarer Mann wurde erfolgreich mit unrefinerter Samenzellen gezeugt, was eine neue Methode zur Behandlung von Fruchtbarkeitsproblemen darstellt.**
+
+In China wurde das erste Baby gezeugt, bei dem unrefinerter Samenzellen in Eizellen injiziert wurden. Die Methode, ROSI genannt, wurde bei zwei Paaren angewendet, bei denen traditionelle Methoden fehlgeschlagen waren. Die Forscher untersuchten die Chromosomenzahl und bestätigten die Genetik des Vaters. Obwohl die Erfolgsquote gering ist, hoffen die Wissenschaftler auf zukünftige Verbesserungen durch künstliche Intelligenz und Laborreifung von Keimzellen.
+
+> **Merke:** Erstes dokumentiertes ROSI-Verfahren
+
+> **Merke:** 38,7% Befruchtungsrate pro injizierter Eizelle
+
+*Unfruchtbarkeit · Reproduktionsmedizin · ROSI · Spermatiden*
+
+#### Todesfälle durch Bornavirus in Bayern
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/bayern-zwei-todesfaelle-nach-bornavirus-infektion-a-338c14f0-0e46-493f-b2bc-0f6447747de6#ref=rss)
+
+`Medizin & Gesundheit` **In Bayern starben zwei Menschen an einer seltenen Bornavirus-Infektion.**
+
+In Bayern wurden zwei Menschen im Jahr 2026 an Bornavirus infektiert und an ihren Folgen gestorben. Das Landratsamt Pfaffenhofen und die Stadt Augsburg meldeten jeweils einen Todesfall. Das Virus wird von Feldspitzmäusen übertragen und kann eine Entzündung im Gehirn verursachen. Eine Impfung oder Therapie gibt es nicht. Das Landesamts für Gesundheit und Lebensmittelsicherheit (LGL) empfiehlt Vorsicht, wenn mit den Tieren in Kontakt gekommen ist.
+
+*Bornavirus · Todesfälle · Feldspitzmäuse · Infektion · Gesundheit*
+
+#### Mistral veröffentlicht kleinere, offene KI-Modelle
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Mistral hat zwei neue, kleinere offene KI-Modelle veröffentlicht, die trotz ihrer Größe bessere Leistungen zeigen.**
+
+Mistral hat Mistral 5 Flash und Nano veröffentlicht, die kleiner als ihre Vorgänger sind, aber trotzdem bessere Leistungen zeigen. Die Modelle sind für eigene Serverbetrieb geeignet, was Datenschutz verbessert. Sie sind jedoch zu groß für die meisten Heim-PCs. Die Modelle wurden in Zusammenarbeit mit Nvidia entwickelt und sind Teil der Nemotron Coalition. Sie sind die stärksten offenen Modelle außerhalb Chinas.
+
+> **Merke:** Nano benötigt eine Profi-Grafikkarte, Flash sogar mehrere
+
+*offene KI-Modelle · Mistral · Nemotron Coalition · Datenschutz*
+
+#### Kosmische Zeitmaschinen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/im-fruehen-universum-koennten-natuerliche-zeitmaschinen-existiert-haben/)
+
+`Physik` **Ein Physiker hat ein Modell entwickelt, das geschlossene zeitartige Kurven im frühen Universum ermöglichen könnte.**
+
+Jaime Mendoza Hernández hat ein Modell entwickelt, das geschlossene zeitartige Kurven im frühen Universum ermöglichen könnte. Dies basiert auf einem Tipler-Zylinder, der sich unter bestimmten Bedingungen rotieren und die Raumzeit verzerren könnte. Die Forschung ist idealisiert und basiert auf theoretischen Überlegungen, da physikalische Realisierung noch ungewiss ist.
+
+> **Merke:** Negativenergiebereiche
+
+> **Merke:** Gravitationswellen
+
+*Zeitmaschinen · Raumzeit · Tipler-Zylinder*
+
+#### Geopolitische Konflikte in der Arktis
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/robert-habeck-europa-sollte-naeher-an-die-arktis-ruecken-100.html)
+
+`Gesellschaft & Politik` **Die Arktis wird zu einem geopolitischen Brennglas, da sie neue Schifffahrtswege und Rohstoffe bietet.**
+
+Robert Habeck untersucht die geopolitischen Konflikte in der Arktis, die durch das Schmelzen des Eises entstehen. Russland, China und die USA haben unterschiedliche Interessen, darunter militärische und wirtschaftliche. Habeck betont, dass Europa eine aktive Rolle bei der Sicherung kritischer Rohstoffe und der Reduzierung Abhängigkeit von China spielen muss. Die Forschung basiert auf Beobachtungen und Analysen in der Arktis und im dänischen Institut für Internationale Studien. Es ist relevant, da es die zukünftige geopolitische Situation beeinflusst, aber die genaue Ausrichtung der Interessen der Mächte ist nicht vollständig klar.
+
+> **Merke:** Europa muss kritische Rohstoffe sichern, obwohl das dreimal so teuer ist wie aus China.
+
+*Arktis · geopolitische Konflikte · Klimawandel · Rohstoffe · Militärstrategie*
+
+#### Arktische Erwärmung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Klima & Atmosphäre` **Die Arktis erwärmt sich viermal schneller als der globale Durchschnitt.**
+
+Seit den 1970er Jahren hat die Arktis eine Temperatursteigerung von etwa 3°C erfahren, was deutlich schneller ist als das globale Erwärmungsphänomen. Diese Erkenntnis stammt aus dem Alfred-Wegner-Institut für Polarforschung in Bremerhaven. Die Definition der Arktis kann klimatisch oder geografisch erfolgen, wobei die klimatische Definition als Durchschnittstemperatur im Juli unter 10°C oder als Gebiet, in dem Bäume nicht mehr wachsen, definiert wird. Die Arktis ist ein wichtiger Indikator für den globalen Klimawandel, da sie als Kanarienvogel fungiert, um die Auswirkungen des Klimas zu signalisieren.
+
+> **Merke:** Die Arktis erwärmt sich viermal schneller als der globale Durchschnitt.
+
+*Arktis · Klimawandel · Erwärmung*
+
+#### Arktischer Eisbedarf
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Klima & Atmosphäre` **Das arktische Eis schrumpft im Sommer extrem, reduziert sich aber im Winter.**
+
+Das arktische Eis schrumpft im Sommer extrem, reduziert sich aber im Winter. Die Fläche des Eisbedarfs im September, also im Minima, beträgt etwa die Größe von Europa. Im Winter erreicht das Eis eine größere Ausdehnung, aber immer noch um 5% pro Jahr weniger als vor 1970. Die Arktis könnte bis zum Jahr 2030 komplett Eisfrei sein, was einen dramatischen Umwandel des Regionencharakters bedeuten würde. Diese Erkenntnisse stammen aus dem Nature-Studie aus dem Jahr 2023.
+
+> **Merke:** Das arktische Eis schrumpft im Sommer extrem, reduziert sich aber im Winter.
+
+*Arktis · Eisbedarf · Klimawandel*
+
+#### TARA-Mission
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Biologie & Evolution` **Die TARA-Mission untersucht die Biologie und Chemie des Nordpolarmäres.**
+
+Die TARA-Mission untersucht die Biologie und Chemie des Nordpolarmäres, um die Veränderungen mit den Jahreszeiten zu dokumentieren. Die Forscherin Nina Schuback berichtet von der Existenz lebender Pflanzen im arktischen Winter, obwohl es stockdunkel ist. Die Ergebnisse werden mit denen der Mosaik-Expedition kombiniert, die im Winter 2019-2020 mit dem Forschungsschiff Polarstern die Arktis untersucht hat. Die Mission wird alle zwei Jahre wiederholt, um die Veränderungen zu dokumentieren.
+
+> **Merke:** Die TARA-Mission untersucht die Biologie und Chemie des Nordpolarmäres, um die Veränderungen mit den Jahreszeiten zu dokumentieren.
+
+*TARA-Mission · Arktis · Biologie*
+
+#### Gletscher in Grönland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Gletscher in Grönland schmelzen schnell, was den Meeresspiegel anhebt.**
+
+Gletscher in Grönland schmelzen schnell, was den Meeresspiegel anhebt. Das Meereis, das nur wenige Zentimeter bis einige Meter dick ist, schmilzt schneller als der Eischild auf Grönland, der 1.000 Meter dick ist. Das Abschmelzen des Eischilds würde den Meeresspiegel um gut 7 Meter anheben, was bedeutendes Bremen, Hamburg und die deutsche Nordseeküste unter Wasser bringen würde. Die Eischild ist jedoch so dick, dass es Jahrtausende hält, selbst wenn der Klimawandel weiter geht. Die Veränderungen in der Arktis haben weitreichende Auswirkungen auf das Klimasystem und die Geopolitik.
+
+> **Merke:** Das Abschmelzen des Eischilds würde den Meeresspiegel um gut 7 Meter anheben.
+
+*Gletscher · Grönland · Meeresspiegel*
+
+#### Fischerboote und internationales Abkommen in der Arktis
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Ein internationales Abkommen verbot die Fischerei in internationalen arktischen Gebieten.**
+
+Ein internationales Abkommen, unterzeichnet auch von Russland und China, verbot die Fischerei in internationalen arktischen Gebieten. Dies wurde vor ein paar Jahren beschlossen, um die Fischbestände vor dem Klimawandel zu schützen. Die Arktis ist strategisch wichtig, da sie militärische und zivile Nutzung erleichtert.
+
+*Arktis · Fischerei · internationales Abkommen*
+
+#### Militärische Nutzung der Arktis
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Die militärische Nutzung der Arktis ist wenig bekannt, da sie geheim ist.**
+
+Die militärische Nutzung der Arktis ist wenig bekannt, da sie geheim ist. Russische U-Boote unter dem Eis sind ein Beispiel für militärische Aktivitäten. Die Arktis ist strategisch wichtig, da sie sowohl militärische als auch zivile Nutzung erleichtert.
+
+*Arktis · Militär · U-Boote*
+
+#### Robert Habecks Forschung und Buch 'Arctic Meltdown'
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Robert Habecks Buch 'Arctic Meltdown' untersucht die politischen und wirtschaftlichen Implikationen des Klimawandels in der Arktis.**
+
+Robert Habecks Buch 'Arctic Meltdown' untersucht die politischen und wirtschaftlichen Implikationen des Klimawandels in der Arktis. Er besucht verschiedene Orte, um die politische und wirtschaftliche Nutzung der Arktis zu dokumentieren. Sein Arbeitsplatz in Kopenhagen zeugt von seiner neuen Forschungsrichtung.
+
+*Arktis · Klimawandel · Geopolitik*
+
+#### Rohstoffe in der Arktis
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Die Arktis enthält reiche Rohstoffvorkommen, insbesondere seltene Erden.**
+
+Die Arktis enthält reiche Rohstoffvorkommen, insbesondere seltene Erden. Die Arktis ist strategisch wichtig, da sie sowohl militärische als auch zivile Nutzung erleichtert. Die Rohstoffe sind jedoch zu teuer abzubauen, da die Infrastruktur fehlt und die Kosten hoch sind. Europa sollte sich die Rechte an den kritischen Rohstoffen sichern, um Abhängigkeit von China zu reduzieren.
+
+*Arktis · Rohstoffe · seltene Erden*
+
+#### Meereis in Cambridge Bay
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Klima & Atmosphäre` **Das Meereis in Cambridge Bay wurde um 32 cm dicker gemacht.**
+
+RealEyes, eine Firma, hat versucht, das Meereis in Cambridge Bay dicker zu machen, indem sie Löcher ins Eis bohrten und Wasser hochpumpften. Die Ergebnisse wurden von Wissenschaftlern der Universität Washington ausgewertet und zeigten, dass das Meereis um 32 cm dicker wurde, was die verlorene Eisfläche des letzten Jahrhunderts wiederholte. Diese Methode wird weiterhin getestet, um ihre Effektivität zu ermitteln.
+
+*Meereis · Klimawandel · Cambridge Bay · RealEyes*
+
+#### Politische Dimension der Arktisforschung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Gesellschaft & Politik` **Die Arktisforschung ist politisch belastet und umfasst Fragen der Ressourcenverteilung.**
+
+Die Arktisforschung wird von politischen Interessen beeinflusst, insbesondere in Bezug auf Ressourcen, wie Metalle und Mineralien, die im Meeresboden unter der Arktis vermutet werden. Russland, Kanada und Dänemark beanspruchen teilweise dieselben Gebiete. Die Frage, wer die Schätze im Boden nutzen darf, ist eine komplexe und oft umstrittene Angelegenheit. Geheimdienste beobachten Cyberangriffe auf Forschungsinstitute, die Daten über die Arktis sammeln.
+
+*Arktis · Ressourcen · Politik · Cyberangriffe*
+
+#### Unterwassergebirge und Bodenschätze
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Geowissenschaften` **Unterwassergebirge im arktischen Ozean könnten zu wertvollen Rohstoffen führen.**
+
+Unterwassergebirge im arktischen Ozean, wie der Gackelrücken, könnten zu wertvollen Rohstoffen führen, obwohl es noch nicht klar ist, ob diese Lagerstätten wirtschaftlich ausbeutbar sind. Russland beansprucht die Gebirgszüge als Teil des Festlandsockels, was umstritten ist. Geologen und Experten prüfen die Daten, um zu bestimmen, ob diese Gebiete tatsächlich Teil des Festlandsockels sind. Die Frage der Nutzung der Bodenschätze ist komplex und umstritten.
+
+*Unterwassergebirge · Rohstoffe · Gackelrücken · Festlandsockel*
+
+#### Klimawandel und Arktis
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-21-12-2026-klimawandel-am-nordpol-100.html)
+
+`Klima & Atmosphäre` **Der Klimawandel beeinflusst die Arktis stark, was politische und ökologische Herausforderungen mit sich bringt.**
+
+Der Klimawandel hat die Arktis stark beeinflusst, was politische und ökologische Herausforderungen mit sich bringt. Die Meereisdecke schmilzt, Gletscher werden kleiner, und neue Tiere tauchen auf, während alte verschwinden. Menschen, die mit Schneemobilen fahren, müssen neue Wege finden, da alte brechen. Tsunamis in Grönland und andere geophysikalische Phänomene sind häufiger geworden. Die Arktis ist schneller erwärmt als der Rest der Erde, was die Anpassungsfähigkeit der Menschen dort beeinflusst.
+
+*Klimawandel · Arktis · Ökologie · Tsunamis*
+
+#### Marines Eis kriecht schneller als künstlich hergestelltes Eis
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/salzhaltige-schelfeise-kriechen-schneller-als-bisher-angenommen/)
+
+`Geowissenschaften` **Marines Eis verformt sich im Labor schneller als künstlich hergestelltes Eis.**
+
+Forscher der Cardiff University untersuchten das Verhalten marines Eis unter anhaltender Belastung im Labor. Sie fanden heraus, dass marines Eis im sekundären Kriechphasen schneller verformt wird als künstlich hergestelltes Eis, insbesondere bei niedriger Temperatur. Die Unterschiede könnten auf die Kristallstruktur und das Salzgehalt des Eis zurückzuführen sein. Die Ergebnisse sind relevant für die Modellierung des Eisflusses auf der Erde und im Weltraum.
+
+> **Merke:** Marines Eis verformt sich schneller als künstlich hergestelltes Eis
+
+*Marines Eis · Kriechen · Eisverformung · Antarktis · Laborversuche*
+
+#### Pulsar-System mit extrem exzentrischer Umlaufbahn
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/pulsarsystem-mit-extremer-umlaufbahn-ermoeglicht-neue-ueberpruefung-der-relativitaetstheorie/)
+
+`Astronomie & Raumfahrt` **Ein Pulsar-System wurde entdeckt, das eine neue Prüflinie für die Relativitätstheorie bietet.**
+
+Wissenschaftler haben ein Pulsar-System mit einer extrem exzentrischen Umlaufbahn entdeckt, die eine neue Prüflinie für die Relativitätstheorie darstellt. Das System wurde mit dem FAST-Teleskop beobachtet und ermöglicht die Messung von relativistischen Effekten. Die Masse der Sterne und die Bahnparameter wurden bestimmt, und es wird erwartet, dass Gravitationswellenabstrahlung in der Zukunft nachgewiesen werden kann.
+
+> **Merke:** 85 Sekunden ohne Radiosignal
+
+> **Merke:** 79-Tage-Umlaufdauer
+
+*Pulsar · Relativitätstheorie · Gravitationswellen · Neutronenstern*
+
+#### Neurogenese im erwachsenen Gehirn
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/neurogenese-kann-das-erwachsene-gehirn-neue-nervenzellen-bilden/2352112)
+
+`Medizin & Gesundheit` **Neuere Studien debattieren die Existenz der Neurogenese im erwachsenen Menschen.**
+
+Die Neurogenese im erwachsenen Gehirn wird von verschiedenen Forschern kontrovers diskutiert. Rusty Gage und Shawn Sorrells fanden Hinweise auf die Existenz neuer Nervenzellen im Hippocampus, während Sorrells in der Amygdala keine Nachweise fand. Die Methode der BrdU-Markierung und andere Antikörper-Methoden werden verwendet. Die Frage ist noch nicht abschließend geklärt, was die Forschung in diesem Bereich weiter voranbringt.
+
+*Neurogenese · Gehirn · Erwachsene · Neurone · BrdU-Markierung*
+
+#### Meereisverlust und Krillverschiebung
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/meereisverlust-geht-mit-veraenderten-krillvorkommen-an-der-antarktischen-halbinsel-einher/)
+
+`Ökologie & Artenvielfalt` **Der Rückgang des Meereises an der Antarktischen Halbinsel führt zu einer Verschiebung der Planktongemeinschaften, einschließlich Krill.**
+
+Forscher der University of California, Santa Cruz, haben untersucht, wie sich das Zooplankton an der nördlichen und westlichen Antarktischen Halbinsel im Zusammenhang mit den Schwankungen der Meereisbedeckung verändert. Die Studie, veröffentlicht in Global Change Biology, kombiniert biologische Messdaten mit Satellitenbeobachtungen und identifiziert eine Veränderung der Lebensgemeinschaften. Der Meereisverlust hat zu einer Verschiebung der Krillvorkommen geführt, was Auswirkungen auf die Nahrungsnetze und die Fischerei hat.
+
+*Antarktis · Meereis · Krill · Plankton · Klimawandel*
+
+#### UV-Licht und Eiswolken auf Titan
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/wie-koennen-die-eiswolken-des-saturnmondes-titan-komplexe-organische-molekuele-bilden/)
+
+`Astronomie & Raumfahrt` **UV-Licht kann in Eiswolken komplexere organische Moleküle bilden.**
+
+Wissenschaftler haben gezeigt, dass UV-Licht in Eiswolken komplexere organische Moleküle wie Biphenyl und Naphthalin erzeugen kann, indem es Bindungen in Benzolmolekülen aufbricht. Dies könnte einen Reaktionsweg erklären, über den Eispartikel zum Kohlenwasserstoffkreislauf des Titan beitragen. Die Studie wurde durch das Institut für Astronomie der Universität Hawaii durchgeführt. Die Ergebnisse sind relevant für die Suche nach chemischen Voraussetzungen des Lebens auf Titan und anderen Himmelskörpern.
+
+> **Merke:** UV-Licht zerstört Bindungen in Benzolmolekülen, erzeugt Radikale, die zu komplexeren Molekülen verbinden können
+
+*Titan · UV-Licht · organische Moleküle · Biphenyl · Naphthalin*
+
+#### Eisbären getötet in Island
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/island-zwei-eisbaeren-erschossen-behoerden-bestaetigen-abschuss-a-8a3b6ca1-53e3-4107-be7c-f1ca67d057e9#ref=rss)
+
+`Ökologie & Artenvielfalt` **Die isländischen Behörden erschossen zwei Eisbären, die in das Land eingedrungen waren.**
+
+Die isländischen Behörden erschossen zwei Eisbären, ein Jungtier und ein Weibchen, die in das Land eingedrungen waren. Die Tiere wurden auf der Halbinsel Skagi im Nordwesten von Island entdeckt. Die Behörden führten die Ermordung durch, um die Menschen in der Gegend zu schützen und um Krankheiten einzudämmen. Die Eisbären konnten aufgrund der fehlenden Meereis und begrenzten Nahrungsangebote auf Island nicht überleben. Die Tiere wurden durch Drohnen, Wärmebildkameras und Hubschrauber gesucht. Die Obduktion soll Aufschluss darüber geben, wie lange sich die Eisbären auf der Insel aufgehalten hatten. Die letzte Sichtung von Eisbären auf Island war 2024 und 2016.
+
+> **Merke:** Eisbären können nicht auf Island überleben
+
+> **Merke:** Obduktion wird durchgeführt
+
+*Eisbären · Island · Abschuss · Naturprotection · Meereis*
+
+#### Neue Mers-Fälle in China
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-infektionen-und-eine-tote-a-6ab768e2-c870-4a9d-a3d2-02636f1bb749#ref=rss)
+
+`Medizin & Gesundheit` **China meldet drei neue Mers-Fälle, darunter eine Todesfall.**
+
+China hat drei neue Mers-Fälle bestätigt, darunter eine Todesfall. Die Patienten, eine 79-jährige Frau, ein 54-jähriger Mann und eine 83-jährige Frau, hatten alle Vorerkrankungen. Die Übertragung der Krankheit von Mensch zu Mensch konnte bisher nicht nachgewiesen werden. Die WHO bittet um Informationen zu Mers-Tests bei Kamelen, da das Erbgut der verstorbenen Frau sich stark mit Mers-Viren in Kasachstan im Dezember 2025 vergleichen lässt.
+
+> **Merke:** Vorerkrankungen der Patienten
+
+> **Merke:** Keine direkte Übertragung von Mensch zu Mensch
+
+*Mers · China · Infektionen · Todesfall · Kamelen · Genetik*
+
+#### OpenAI-KI beweist Birch-Swinnerton-Dyer-Vermutung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796)
+
+`Künstliche Intelligenz` **OpenAI hat mit KI-Sprachmodellen die Birch-Swinnerton-Dyer-Vermutung bewiesen.**
+
+OpenAI hat die Birch-Swinnerton-Dyer-Vermutung, eine wichtige Vermutung in der Mathematik, mit KI-Sprachmodellen bewiesen. Die Veröffentlichung umfasst 900 Seiten und enthält eine Lean-Fassung des Beweises. Die Arbeit basiert auf Methoden der arithmetischen Tensorgeometrie, die KI-Modelle unabhängig voneinander entwickelt haben. Dies ist der vierte KI-generierte Beweis eines Millennium-Problems und könnte den Kurs der Mathematik des 21. Jahrhunderts verändern.
+
+> **Merke:** 900 Seiten Beweis
+
+> **Merke:** Lean-Fassung des Beweises
+
+*Birch-Swinnerton-Dyer-Vermutung · OpenAI · Künstliche Intelligenz in Mathematik · Millennium-Probleme*
+
+#### Unsterbliche Qualle: Rückentwicklung durch molekulare Veränderungen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/qualle-wie-ein-unsterbliches-nesseltier-dem-tod-entkommt/2358527)
+
+`Biologie & Evolution` **Die Qualle Turritopsis dohrnii kann durch molekulare Veränderungen in ein jüngeres Lebensstadium zurückkehren.**
+
+Ein internationales Team untersuchte die unsterbliche Qualle Turritopsis dohrnii, um zu verstehen, wie sie ihre Gewebe in einen jüngeren Zustand umwandelt. Dabei schrumpfen die Tiere zu einer Kugel zusammen, verringern die Zellenzahl und wandeln sich in neue Zelltypen. Die Forscher fanden Hinweise auf eine Aktivität bestimmter Genen und Transposons, die an der Rückentwicklung beteiligt sein könnten. Diese Erkenntnisse könnten Zellen anderer Tiere beeinflussen.
+
+> **Merke:** T. dohrnii kann ihre Gewebe in einen jüngeren Zustand umwandeln
+
+> **Merke:** Transposons und Genkopien spielen eine Rolle in der Rückentwicklung
+
+*Unsterbliche Qualle · Rückentwicklung · Genetik · Zellregeneration*
+
+#### Ein alter Stern mit seltsamer Zusammensetzung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/ein-alter-stern-mit-seltsamer-zusammensetzung/2359570)
+
+`Astronomie & Raumfahrt` **DESI 1917, ein alter Stern, enthält ungewöhnlich hohe Anteile an schweren Elementen wie Barium und Strontium, obwohl es extrem eisenarm ist.**
+
+DESI 1917, ein alter Stern im Sternbild Fische, enthält ungewöhnlich hohe Anteile an schweren Elementen wie Barium und Strontium, obwohl es extrem eisenarm ist. Die Forscher vom Instituto de Astrofísica de Canarias untersuchen, wie dies möglich ist, und planen weitere Beobachtungen. Die Erklärung könnte exotische Kernreaktionen oder die Überströmmen von Materie durch einen Begleitstern sein.
+
+> **Merke:** DESI 1917 ist älter als 13 Milliarden Jahre
+
+> **Merke:** Strontium in DESI 1917 ist 360-fach erhöht
+
+> **Merke:** Barium in DESI 1917 ist 1600-fach erhöht
+
+*DESI 1917 · alten Stern · eisenarme Sterne · schwere Elemente · Supernova-Explosionen*
+
+#### SpaceX-Testflug abgesagt
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/starship-testflug-abgesagt-problem-am-boden/2359763)
+
+`Astronomie & Raumfahrt` **Ein Treibstoffleck am Boden führte zum Abbruch des 16. Starship-Testfluges.**
+
+SpaceX musste den 16. Testflug der Starship-Rakete abblasen, da bei der Betankung ein Treibstoffleck entdeckt wurde. Das Unternehmen plant den Start auf den folgenden Montag. Die Tests sind wichtig für die Zukunft der Raumfahrt und der Wiederverwendung von Raketen. NASA plant mit Starship Astronauten zum Mond zu schicken, während SpaceX den Mars als Ziel hat. Die Tests verliefen bisher mit unterschiedlichem Erfolg.
+
+> **Merke:** Treibstoffleck bei Betankung
+
+> **Merke:** Testflug verschoben auf Montag
+
+*SpaceX · Starship · Raumfahrt · Testflug · Treibstoffleck*
 
 ### Sonntag, 20. Dezember 2026
 
