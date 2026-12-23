@@ -1,11 +1,16 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1058 Themen · Stand 22.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1100 Themen · Stand 23.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Masern können sich über die Luft verbreiten. *(22.12.2026)*
+- Infizierte gelten vier Tage vor bis vier Tage nach Auftreten des Hautausschlags als ansteckend. *(22.12.2026)*
+- 367 Kontaktpersonen ermittelt *(22.12.2026)*
+- Abwehrstoffe in Blut nach 2 Jahren noch relativ hoch *(22.12.2026)*
+- Keine eindeutig belegten Aussagen *(22.12.2026)*
 - Erstes dokumentiertes ROSI-Verfahren *(21.12.2026)*
 - 38,7% Befruchtungsrate pro injizierter Eizelle *(21.12.2026)*
 - Vorerkrankungen der Patienten *(21.12.2026)*
@@ -124,6 +129,10 @@
 
 ### Biologie & Evolution
 
+- 30 Aminosäuren im Protein Asx lenken PR-DUB an Entwicklungsgenen *(22.12.2026)*
+- BAP1 ist ein wichtiger Tumorsuppressor *(22.12.2026)*
+- Bissspuren an Knochen deuten auf Aasfresserei hin *(22.12.2026)*
+- Abelisauride als möglicher Verursacher *(22.12.2026)*
 - 13.334 Kilogramm *(21.12.2026)*
 - 7,75 Meter lang *(21.12.2026)*
 - Die TARA-Mission untersucht die Biologie und Chemie des Nordpolarmäres, um die Veränderungen mit den Jahreszeiten zu dokumentieren. *(21.12.2026)*
@@ -237,6 +246,10 @@
 
 ### Klima & Atmosphäre
 
+- CO₂-Konzentration stieg im September 2026 um 4,80 ppm *(22.12.2026)*
+- Starkster El-Niño-Ereignis seit vier Jahrzehnten *(22.12.2026)*
+- Schneekristalle bestehen aus mehreren Eisplättchen *(22.12.2026)*
+- Oberflächenstruktur beeinflusst durch Wolkentröpfchen *(22.12.2026)*
 - Die Arktis erwärmt sich viermal schneller als der globale Durchschnitt. *(21.12.2026)*
 - Das arktische Eis schrumpft im Sommer extrem, reduziert sich aber im Winter. *(21.12.2026)*
 - Steigende Temperaturen fördern die Übertragung von Stechmücken übertragenen Viren. *(19.12.2026)*
@@ -301,6 +314,8 @@
 
 ### Geowissenschaften
 
+- 14 neue Felder entdeckt *(22.12.2026)*
+- 9 aktive, 5 inaktive Felder *(22.12.2026)*
 - Das Abschmelzen des Eischilds würde den Meeresspiegel um gut 7 Meter anheben. *(21.12.2026)*
 - Marines Eis verformt sich schneller als künstlich hergestelltes Eis *(21.12.2026)*
 - Das Buch verwendet unerwartete Vergleiche, um komplizierte geologische Konzepte zu erklären. *(18.12.2026)*
@@ -320,6 +335,20 @@
 
 ### Astronomie & Raumfahrt
 
+- Beide Raketenstufen wurden aufgefangen *(22.12.2026)*
+- Ziel ist der Mars *(22.12.2026)*
+- Beide Raketenstufen wurden erfolgreich aufgefangen *(22.12.2026)*
+- NASA plant Astronauten zum Mond zu schicken *(22.12.2026)*
+- 6 Meter hoch, 20 Tonnen schwer *(22.12.2026)*
+- 39 Meter Durchmesser des Hauptspiegels *(22.12.2026)*
+- Das NIRSpec hat die meisten beweglichen Teile aller Instrumente an Bord des JWST. *(22.12.2026)*
+- Hunderte Gesteinsbrocken um Didymos und Dimorphos *(22.12.2026)*
+- Gestaltet die Umgebung der Asteroiden *(22.12.2026)*
+- Das neuronale Netzwerk erkannte Fehler in Bruchteilen einer Millisekunde. *(22.12.2026)*
+- Euclid erkannte Sterne, die frühere Durchmusterungen übersahen *(22.12.2026)*
+- Die zehn Kandidaten liegen im Bereich von 36.000 bis 120.000 Lichtjahren entfernt *(22.12.2026)*
+- 14 Funktionsauswertungen statt 52 *(22.12.2026)*
+- 56,9 Tage Flugzeit *(22.12.2026)*
 - Boosterstufe am Startturm aufgefangen *(21.12.2026)*
 - Teil des Starship-Raketenprojekts *(21.12.2026)*
 - 85 Sekunden ohne Radiosignal *(21.12.2026)*
@@ -416,6 +445,8 @@
 
 ### Chemie & Materialien
 
+- Material ist nur bei sehr hohen Drücken stabil *(22.12.2026)*
+- Erstellt wurde von Forschern des Max-Planck-Instituts für Chemie in Mainz und des Max-Planck-Instituts für Struktur und Dynamik der Materie in Hamburg *(22.12.2026)*
 - Wissenschaftler identifizierten Radikale beim Abbau von PFAS-Verbindungen *(20.12.2026)*
 - Erkenntnisse könnten zu effizienteren Abfallbehandlungsanlagen führen *(20.12.2026)*
 - 20 aromaaktive Stoffe identifiziert *(20.12.2026)*
@@ -464,6 +495,7 @@
 
 ### Energie
 
+- Altkristall-Solarmodule enthalten wertvolle Metalle wie Silicium und Gallium. *(22.12.2026)*
 - 95% Zyklenfestigkeit nach 5000 Ladezyklen *(18.12.2026)*
 - 7 Gigawatt Leistung pro Jahr bis 2032 *(16.12.2026)*
 - Maisanbau als Rohstoff für Biogas erhöht *(16.12.2026)*
@@ -557,6 +589,7 @@
 
 ### Künstliche Intelligenz
 
+- 13 von 20 untersuchten Apps geben 13-Meter-Daten weiter, bevor Nutzer Zustimmung gegeben haben. *(22.12.2026)*
 - OpenAI bietet den Modellen GPT-Ada und anderen unveröffentlichten KI-Modellen ausgesuchten Partnern *(21.12.2026)*
 - Anthropic hat 100 Millionen US-Dollar für die Überprüfung der KI-Entdeckungen bereitgestellt *(21.12.2026)*
 - Nano benötigt eine Profi-Grafikkarte, Flash sogar mehrere *(21.12.2026)*
@@ -625,6 +658,9 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Gespräche, in denen echtes Interesse signalisiert wurde, führten zu einem größeren Gefühl, verstanden zu werden. *(22.12.2026)*
+- Strukturierte Vergebungstraining können Groll reduzieren *(22.12.2026)*
+- 846 Filme, 3,5 Millionen Nutzer, 5 Persönlichkeitsdimensionen *(22.12.2026)*
 - Singen erhöht Oxytocin und Dopamin im Körper *(20.12.2026)*
 - Singen kann als physische Aktivität dienen *(20.12.2026)*
 - 85% der Probanden wählten den falschen Fall in der Linda-Studie aus. *(19.12.2026)*
@@ -752,6 +788,14 @@
 
 ### Sonstiges
 
+- Eine Megatonnenexplosion im All würde innerhalb einiger Wochen 96 bis 97% aller Satelliten zerstören. *(22.12.2026)*
+- Die Technologie für den Nachweis würde nur wenige Kilogramm wiegen und könnte in günstige Satelliten eingebaut werden. *(22.12.2026)*
+- Russland plant, Atomwaffen im All zu stationieren, um seine militärische Unabhängigkeit von Satellitendiensten zu erhöhen. *(22.12.2026)*
+- Eine Atombombe im All würde bis zu 100 Millionen Neutronen pro Sekunde ausstrahlen, was ein sehr starkes Signal wäre. *(22.12.2026)*
+- Supraleiter funktionieren bei -3 Grad Celsius, was eine Verbesserung im Vergleich zu -200 Grad Celsius ist. *(22.12.2026)*
+- Material supraleitend bei 0 Grad Celsius *(22.12.2026)*
+- Erstellt aus Wasserstoff, Lanthan und Scandium *(22.12.2026)*
+- Erhöhte Drücke nötig *(22.12.2026)*
 - Kettenwurzeln können Zahlen in komplizierten Formen darstellen *(20.12.2026)*
 - Susan Landau entwickelte einen Algorithmus zur Vereinfachung von Kettenwurzeln *(20.12.2026)*
 - Magnetfelder verändern Exzitonenenergien um mehrere Prozent der Lichtenergie *(20.12.2026)*
@@ -780,6 +824,516 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Dienstag, 22. Dezember 2026
+
+#### Raketenwiederverwertung bei Starship-Test
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9#ref=rss)
+
+`Astronomie & Raumfahrt` **SpaceX gelingt das erste Mal das Auffangen beider Raketenstufen des Starship-Tests.**
+
+Bei einem Testflug des Starship-Raketenystems konnte SpaceX erstmals beide Raketenstufen wieder aufgefangen werden. Die untere Stufe wurde am Startturm in Texas abgefangen, während die obere Raketenstufe umrundete und danach ebenfalls aufgefangen wurde. Dies ist ein wichtiger Schritt zur Wiederverwertung von Raketen, die Raumfahrt kostengünstiger machen soll. Die Tests werden von der US-Raumfahrtbehörde NASA unterstützt, die mit dem Starship Astronauten zum Mond schicken will. Die Tests sind Teil von Elon Musks Vision, den Mars zu erreichen.
+
+> **Merke:** Beide Raketenstufen wurden aufgefangen
+
+> **Merke:** Ziel ist der Mars
+
+*Starship · Raketenwiederverwertung · SpaceX · Raumfahrt*
+
+#### SpaceX erreicht wichtigen Wiederverwendungs-Schritt
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html)
+
+`Astronomie & Raumfahrt` **SpaceX gelingt das Auffangen beider Raketenstufen der Starship-Rakete, ein erster Schritt zur wiederverwendbaren Raumfahrt.**
+
+SpaceX gelang es, bei einem Testflug der Starship-Rakete beide Raketenstufen wieder zur Erde zurückzufangen. Dieser Erfolg ist ein wichtiger Schritt zur wiederverwendbaren Raumfahrt und könnte die Kosten der Raumfahrt drastisch senken. Die NASA plant, mit dem Starship Astronauten zum Mond zu schicken, während SpaceX den Mars als Ziel hat. Das Auffangen der Raketenstufen ist ein zentrales Element, um die Raumfahrt kostengünstiger zu gestalten.
+
+> **Merke:** Beide Raketenstufen wurden erfolgreich aufgefangen
+
+> **Merke:** NASA plant Astronauten zum Mond zu schicken
+
+*SpaceX · Starship · wiederverwendbare Raketen · Raumfahrt*
+
+#### Masernepidemie in der Schweiz
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc#ref=rss)
+
+`Medizin & Gesundheit` **Mehr als 70 Menschen in Quarantäne wegen Masern.**
+
+In der Schweiz und umliegenden Ländern wurden mehrere Dutzend Menschen wegen Masern in Quarantäne gestellt. Die Behörden in Basel-Stadt und Basel-Landschaft ermittelten 300 Kontaktpersonen. Die Masernkrankheit ist hochansteckend und kann zu schweren Folgeschäden führen, insbesondere bei ungeimpften Säuglingen und Schwangeren. Die Quarantäne dient der Verhinderung weiterer Ausbrüche.
+
+> **Merke:** Masern können sich über die Luft verbreiten.
+
+> **Merke:** Infizierte gelten vier Tage vor bis vier Tage nach Auftreten des Hautausschlags als ansteckend.
+
+*Masern · Quarantäne · Impfung · Ansteckung*
+
+#### Ukrainische Raketenentwicklung
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss)
+
+`Technik & Informatik` **Die Ukraine meldet den erfolgreichen Einsatz einer selbst entwickelten ballistischen Rakete FP-7.**
+
+Der ukrainische Präsident Wolodymyr Selenskyj meldet den erfolgreichen Einsatz einer heimisch produzierten ballistischen Rakete FP-7, die eine russische Stellung im Süden des Landes getroffen hat. Diese Erfolgsmeldung ist bedeutsam, da sie zeigt, dass die Ukraine in der Lage ist, komplexe Waffenklasse zu entwickeln und zu produzieren. Die genaue Entwicklungsmethode und die genaue Institution, die an der Entwicklung beteiligt war, werden nicht im Artikel genannt. Es ist jedoch wichtig zu beachten, dass solche Erfolgsmeldungen oft politisch motiviert sein können und die genaue Effektivität der Rakete nicht unbedingt bestätigt ist.
+
+*Ukraine · Raketenentwicklung · FP-7 · Selenskyj · Russland*
+
+#### MERS-Fälle in China
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html)
+
+`Medizin & Gesundheit` **China meldet drei MERS-Fälle, bei denen keine direkte Verbindung zum Ausland besteht.**
+
+China hat drei MERS-Fälle gemeldet, bei denen keine direkte Verbindung zum Ausland besteht. Die Behörden haben bisher keine Verbindung zwischen den Patienten hergestellt. Das MERS-Virus ist weniger ansteckend als Sars-CoV-2, aber weitaus tödlicher. Die Quelle des Virus bleibt unklar, obwohl es Indizien gibt, dass Trampeltiere eine Rolle spielen könnten. Ein Impfstoff ist noch nicht zugelassen, aber Studien zeigen, dass Abwehrstoffe nach mehreren Jahren noch relativ hoch sind.
+
+> **Merke:** 367 Kontaktpersonen ermittelt
+
+> **Merke:** Abwehrstoffe in Blut nach 2 Jahren noch relativ hoch
+
+*MERS · Coronavirus · China · Impfstoff · Trampeltiere*
+
+#### Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Biologie & Evolution` **Ein kurzer Abschnitt von 30 Aminosäuren im Protein Asx ermöglicht die gezielte Anreicherung des Enzyms PR-DUB an bestimmten Genregionen.**
+
+Ein Forscherteam um Jürg Müller am Max-Planck-Institut für Biochemie hat festgestellt, dass ein kurzer Abschnitt von 30 Aminosäuren im Protein Asx den Enzymkomplex PR-DUB an bestimmte Entwicklungsgenen lenkt. Dies ermöglicht eine gezielte Regulierung der Genaktivität. Das Protein Pho bindet an DNA-Sequenzen, während Asx die Verbindung zwischen Pho und PR-DUB herstellt. Diese Entdeckung ist wichtig für die Verständigung der Genregulation und könnte in der Zukunft auch für die Behandlung von Krankheiten mit Mutationen in ASXL-Proteinen relevant sein.
+
+> **Merke:** 30 Aminosäuren im Protein Asx lenken PR-DUB an Entwicklungsgenen
+
+> **Merke:** BAP1 ist ein wichtiger Tumorsuppressor
+
+*Fruchtfliegen · PR-DUB · Asx · Genregulation · Mutationen · BAP1*
+
+#### Erste Aufnahme der Kamera Micado
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Die Kamera Micado des ELT hat ihre erste Aufnahme geliefert, obwohl noch kein Himmelsobjekt abgebildet wurde.**
+
+Die Kamera Micado, Teil des Extremely Large Telescope, hat ihre erste Aufnahme im Labor erstellt. Das Bild zeigte keine Sterne, sondern eine künstliche Lichtquelle. Die Kamera arbeitet im Nahinfrarotbereich unter extremen Bedingungen. Sie wird zum ersten wissenschaftlichen Licht des ELT beitragen, das 2030 erwartet wird.
+
+> **Merke:** 6 Meter hoch, 20 Tonnen schwer
+
+> **Merke:** 39 Meter Durchmesser des Hauptspiegels
+
+*Micado · ELT · Nahinfrarot · Kosmische Beobachtungen*
+
+#### Verständnis als Schlüssel für konstruktive Diskussionen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/familienstreit-an-weihnachten-wie-sie-richtig-reagieren/2299147)
+
+`Psychologie & Neurowissenschaft` **Verständnis für die Sichtweise anderer kann Gegenargumente überzeugender machen.**
+
+Eine Studie der Universität Bern untersuchte, wie man Menschen mit starken Meinungen über Themen wie Klimawandel und Impfungen erreichen kann. Es zeigte sich, dass das Gefühl, verstanden zu werden, die Offenheit für Gegenargumente erhöht. Echte Interesse und Verständnis signalisieren, Fragen stellen und gemeinsame Werte betonen, sind effektive Strategien. Faktenbasierte Korrekturen wirken erst, wenn eine positive Grundlage geschaffen wurde.
+
+> **Merke:** Gespräche, in denen echtes Interesse signalisiert wurde, führten zu einem größeren Gefühl, verstanden zu werden.
+
+*Verständnis · Diskussionen · Gegenargumente · Klimawandel · Impfungen*
+
+#### Entdeckung mysteriöser roter Himmelsobjekte
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/little-red-dots-die-frau-die-nach-kosmischen-rubinen-sucht/2352903)
+
+`Astronomie & Raumfahrt` **Die Astronomin Anna de Graaff und ihr Kollege Gabriel Brammer haben mit dem NIRSpec-Teleskop mysteriöse rote Himmelsobjekte im frühen Universum untersucht.**
+
+Anna de Graaff und Gabriel Brammer haben mit dem NIRSpec-Teleskop des JWST hochaufgelöste Spektren von roten Himmelsobjekten im frühen Universum aufgenommen. Diese Objekte, auch als Little Red Dots (LRD) bezeichnet, weisen ungewöhnliche Eigenschaften auf und könnten extrem sternreiche Galaxien oder Aktive Galaktische Kerne sein. Die Daten helfen, das kosmologische Standardmodell zu überprüfen und die Entwicklung des Weltalls zu verstehen.
+
+> **Merke:** Das NIRSpec hat die meisten beweglichen Teile aller Instrumente an Bord des JWST.
+
+*James-Webb-Weltraumteleskop · Little Red Dots · NIRSpec · kosmologisches Standardmodell*
+
+#### Klimawandel und Nordmannstanne
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/weihnachtsbaeume-wie-der-klimawandel-die-nordmanntanne-beeintraechtigt-100.html)
+
+`Ökologie & Artenvielfalt` **Die Nordmannstanne ist empfindlich gegenüber Klimawandelbedingter Trockenheit.**
+
+Die Nordmannstanne, ein beliebter Weihnachtsbaum, ist durch den Klimawandel in bestimmten Regionen Deutschlands empfindlicher geworden. Trockenheit führt zu Ausfällen jüngerer Bäume. Forscher wie Dr. Bernd Degen, Leiter des Tünen-Instituts für Forstgenetik, sehen eine mögliche Verlagung des Anbaus zu klimatisch günstigeren Regionen. Alternativen wie die Türken-Tanne könnten in der Zukunft eine Rolle spielen. Forschung wird weiterhin erforderlich, um die Auswirkungen und mögliche Lösungen zu verstehen.
+
+*Nordmannstanne · Klimawandel · Weihnachtsbaum · Trockenheit · Anbauverlagung*
+
+#### Starfish Prime: Der 1962 geplante Atomtest im All
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atombombe-im-all-wie-man-sie-nachweisen-koennte-100.html)
+
+`Sonstiges` **Der Starfish Prime-Test zeigte, dass eine nukleare Explosion im All einen dauerhaften Strahlungsgürtel und Schaden an Satelliten verursachen kann.**
+
+Im Juli 1962 testeten die USA eine nukleare Waffe im All, um die Auswirkungen einer solchen Explosion zu untersuchen. Der Test, bekannt als Starfish Prime, führte zu einem elektromagnetischen Puls, der Straßenlaternen und Telefonverbindungen in Hawaii ausfielen. In der Umlaufbahn von heute würde eine Megatonnenexplosion innerhalb einiger Wochen etwa 96 bis 97% aller Satelliten zerstören. Dies zeigte, dass nukleare Waffen im All eine ernsthafte Bedrohung für Raumfahrtinfrastruktur darstellen könnten.
+
+> **Merke:** Eine Megatonnenexplosion im All würde innerhalb einiger Wochen 96 bis 97% aller Satelliten zerstören.
+
+*Starfish Prime · Atomtest im All · Strahlungsgürtel · Satellitenzerstörung*
+
+#### Nachweis von Atomwaffen im All: Die Herausforderung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atombombe-im-all-wie-man-sie-nachweisen-koennte-100.html)
+
+`Sonstiges` **Die Nachweismöglichkeiten für Atomwaffen im All sind noch in der Theorie, aber die Technologie könnte in vergleichsweise günstige Satelliten integriert werden.**
+
+Die Existenz von Atomwaffen im All ist bisher nur als theoretisches Konzept bekannt. Eine Technologie, die den Nachweis ermöglichen würde, würde nur wenige Kilogramm wiegen und könnte in günstige Satelliten eingebaut werden. Der Nachweis wäre ein erster Schritt, der dann diplomatische Maßnahmen erfordern würde. Die internationale Rüstungskontrolle steht vor der Herausforderung, rechtliche und technische Schwierigkeiten zu überwinden, um solche Waffen zu verhindern.
+
+> **Merke:** Die Technologie für den Nachweis würde nur wenige Kilogramm wiegen und könnte in günstige Satelliten eingebaut werden.
+
+*Atomwaffen im All · Nachweis · Technologie · Rüstungskontrolle*
+
+#### Die Bedrohung durch Atomwaffen im All: Russlands Kalkül
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atombombe-im-all-wie-man-sie-nachweisen-koennte-100.html)
+
+`Sonstiges` **Russland plant, Atomwaffen im All zu stationieren, um seine militärische Unabhängigkeit von Satellitendiensten zu erhöhen, was eine erhebliche Eskalation darstellt.**
+
+Russland plant, Atomwaffen im All zu stationieren, um seine militärische Unabhängigkeit von Satellitendiensten zu erhöhen. Die USA und andere Nationen, die stark von Satellitendiensten abhängig sind, sehen in dieser Drohung eine erhebliche Eskalation. Russland nutzt den internationalen Weltraumvertrag von 1967, der nukleare Waffen im All verboten, aber rechtlich unsicher ist. Ein Nachweis der Existenz einer solchen Waffe würde diplomatische Maßnahmen erfordern, um die internationale Raumfahrtinfrastruktur zu schützen.
+
+> **Merke:** Russland plant, Atomwaffen im All zu stationieren, um seine militärische Unabhängigkeit von Satellitendiensten zu erhöhen.
+
+*Atomwaffen im All · Russland · Militärische Unabhängigkeit · Weltraumvertrag*
+
+#### Die Idee für den Nachweis: Die natürliche Strahlung des Erdstrahlungsgürtels
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/atombombe-im-all-wie-man-sie-nachweisen-koennte-100.html)
+
+`Sonstiges` **Ein Kernphysiker schlug vor, dass eine Atombombe im All eine auffällige Strahlung zurückwerfen würde, die leicht zu identifizieren wäre.**
+
+Ein Kernphysiker schlug vor, dass eine Atombombe im All eine auffällige Strahlung zurückwerfen würde, die leicht zu identifizieren wäre. Diese Methode basiert auf der natürlichen Strahlung des Erdstrahlungsgürtels, in dem geladene Teilchen durch das irdische Magnetfeld gefangen sind. Die Bombe würde bis zu 100 Millionen Neutronen pro Sekunde ausstrahlen, was ein sehr starkes Signal wäre. Dies könnte eine effektive Methode zur Identifizierung von Atomwaffen im All sein, obwohl rechtliche und technische Herausforderungen bestehen.
+
+> **Merke:** Eine Atombombe im All würde bis zu 100 Millionen Neutronen pro Sekunde ausstrahlen, was ein sehr starkes Signal wäre.
+
+*Atombombe im All · Strahlung · Kernphysik · Nachweis*
+
+#### Digitale Showrooms für Berufsorientierung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ausbildungsmarkt-wie-junge-menschen-und-unternehmen-zusammenkommen-100.html)
+
+`Technik & Informatik` **Digitale Showrooms können die Berufsorientierung von Jugendlichen verbessern.**
+
+Die Berliner Industrie- und Handelskammer hat digitale Showrooms entwickelt, in denen Schülerinnen und Schüler in virtuelle Welten eintauchen können, um verschiedene Berufe kennenzulernen. Diese Methode ist besonders nützlich, da praktische Erfahrungen in Unternehmen schwierig zu realisieren sind. Die Bertelsmann-Stiftung betont, dass solche virtuellen Erlebnisse eine gute Einstiegsmöglichkeit sind, um das Interesse an verschiedenen Berufen zu wecken, aber realistische Praktika sind unerlässlich, um die Erwartungen der Jugendlichen zu vermeiden, die zu enttäuscht sein können. Diese Methode kann helfen, die Berufsorientierung von Jugendlichen zu verbessern, indem sie ihnen die Möglichkeit bietet, verschiedene Berufe auszuprobieren, ohne dass sie einen realen Job machen müssen.
+
+*digitale Showrooms · Berufsorientierung · virtuelle Welten*
+
+#### Ausbildungsplatzversagen und ihre Ursachen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ausbildungsmarkt-wie-junge-menschen-und-unternehmen-zusammenkommen-100.html)
+
+`Gesellschaft & Politik` **Es gibt einen Versagen an Ausbildungsplätzen, der durch wirtschaftliche Herausforderungen und fehlende schulische Grundkompetenzen verursacht wird.**
+
+In Deutschland gibt es eine Versorgungslosigkeit an Ausbildungsplätzen, bei der 48.000 Plätze offen stehen, während 46.000 junge Menschen keinen Platz bekommen. Die Ursachen sind vielfältig, darunter wirtschaftliche Schwierigkeiten, fehlende schulische Grundkompetenzen und das Mangel an Unterstützung für jungen Menschen mit niedrigen Schlappstößen. Es wird vorgeschlagen, mehr auf die Berufsorientierung zu achten, um die Chancen für junge Menschen zu verbessern. Die Bertelsmann-Stiftung betont, dass Unternehmen unterstützt werden müssen, um genug Plätze zu schaffen, und dass die Ausbildungsbetriebe besser darin sein müssen, junge Menschen mit unterschiedlichen Hintergründen zu qualifizieren. Dies kann durch eine bessere Berufsorientierung und eine Unterstützung von Unternehmen erreicht werden, die sich auf die Ausbildung von jungen Menschen konzentrieren.
+
+*Ausbildungsplatzversagen · Berufsorientierung · Unternehmen*
+
+#### Ausbildungsabbrüche und ihre Ursachen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/ausbildungsmarkt-wie-junge-menschen-und-unternehmen-zusammenkommen-100.html)
+
+`Gesellschaft & Politik` **Ausbildungsabbrüche sind ein Problem, das durch fehlende Berufsorientierung und unzureichende Unterstützung von Unternehmen verursacht wird.**
+
+In Deutschland gibt es einen hohen Prozentsatz von Ausbildungsabbrüchen, bei denen etwa jeder dritte Vertrag vorzeitig gekündigt wird. Die Ursachen sind vielfältig, darunter fehlende Berufsorientierung, unzureichende Unterstützung von Unternehmen und die Mangel an praktischer Erfahrung. Es wird vorgeschlagen, dass Unternehmen mehr auf die Motivation und die Entwicklungspotenziale von jungen Menschen schauen, um die Chancen für eine erfolgreiche Ausbildung zu verbessern. Die Bertelsmann-Stiftung betont, dass es wichtig ist, die Ausbildungsbetriebe zu unterstützen, um genug Plätze zu schaffen, und dass die Ausbildungsbetriebe besser darin sein müssen, junge Menschen mit unterschiedlichen Hintergründen zu qualifizieren. Dies kann durch eine bessere Berufsorientierung und eine Unterstützung von Unternehmen erreicht werden, die sich auf die Ausbildung von jungen Menschen konzentrieren.
+
+*Ausbildungsabbrüche · Berufsorientierung · Unternehmen*
+
+#### Hunderte Gesteinsbrocken um Asteroiden Hera
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/hunderte-gesteinsbrocken-erschweren-die-asteroidenmission-hera/)
+
+`Astronomie & Raumfahrt` **Hera hat Hunderte von Gesteinsbrocken um die Asteroiden Didymos und Dimorphos beobachtet.**
+
+Das Missionsteam hat während des Anflugs zahlreiche Gesteinsbrocken um die Asteroiden Didymos und Dimorphos beobachtet. Diese Brocken, die von der Größe eines Fußballes bis zur Größe einer Waschmaschine reichen, könnten entweder vor dem Einschlag freigesetzt worden sein oder später hinzugekommen sein. Die Herausforderungen dieser Umgebung waren bekannt, aber die Vielzahl der Objekte bietet wissenschaftliche Chancen. Die ESA schätzt die Wahrscheinlichkeit eines Zusammenstoßes mit den Brocken als vergleichsweise niedrig ein.
+
+> **Merke:** Hunderte Gesteinsbrocken um Didymos und Dimorphos
+
+> **Merke:** Gestaltet die Umgebung der Asteroiden
+
+*Asteroiden · Gesteinsbrocken · Hera-Mission · DART-Einschlag · Raumfahrt*
+
+#### Gesundheitsdaten in Chatbots und KI-Apps
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/gesundheitsapps-und-chatbots-sind-die-daten-sicher-100.html)
+
+`Künstliche Intelligenz` **Gesundheitsdaten in Chatbots und KI-Apps sind begehrt, aber auch schutzbedürftig.**
+
+Maximilian Brose untersucht die Sicherheit von Gesundheitsdaten in Chatbots und KI-Apps. In den USA gibt es Health-Funktionen in Chatbots, die elektronische Patientenakten integrieren können. In Deutschland gibt es keine solchen Schnittstellen. Die Datenschutzgrundverordnung schützt die Daten, aber die Praxis zeigte Lücken. Forscher fanden, dass einige Apps Daten vor Zustimmung weitergeben, was gegen die DSGVO verstößt.
+
+> **Merke:** 13 von 20 untersuchten Apps geben 13-Meter-Daten weiter, bevor Nutzer Zustimmung gegeben haben.
+
+*Gesundheitsdaten · Chatbots · KI-Apps · Datenschutz · DSGVO*
+
+#### Neuer Supraleiter bei relativ hoher Temperatur
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wichtiger-durchbruch-supraleiter-bei-null-grad-celsius-100.html)
+
+`Sonstiges` **Wissenschaftler haben einen neuen Supraleiter entwickelt, der bei -3 Grad Celsius funktioniert.**
+
+Eine Forschungsgruppe der Jilin University in China hat einen Supraleiter entwickelt, der bei -3 Grad Celsius Supraleitung aufweist. Die Materialien Lantan, Skandium und Wasserstoff kombiniert wurden. Die bisherige Temperaturrekordeinhaberin war Lantan hydrit. Das neue Material erlaubt höhere Temperaturen, was einen Fortschritt in der Supraleitungstechnologie darstellt. Allerdings ist die Praxisanwendung noch weit entfernt, da die Herstellung komplex und die Kühlung noch notwendig ist. Die Forschung zielt auf Raumtemperatur-Supraleitung.
+
+> **Merke:** Supraleiter funktionieren bei -3 Grad Celsius, was eine Verbesserung im Vergleich zu -200 Grad Celsius ist.
+
+*Supraleiter · Lantan · Skandium · Wasserstoff · Kühlung*
+
+#### Neuer Supra-Leiter für höhere Temperaturen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Sonstiges` **Wissenschaftler haben einen neuen Supra-Leiter entwickelt, der bei minus 3 Grad Celsius funktioniert.**
+
+Wissenschaftlerinnen und Wissenschaftler aus der Jilin University in China haben einen neuen Supra-Leiter vorgestellt, der bei minus 3 Grad Celsius funktioniert. Dies ist ein erster Schritt in Richtung Raumtemperatur-Supra-Leitung, was die Stromübertragung revolutionieren könnte. Das Max-Planck-Institut für Chemie und das Max-Planck-Institut für Struktur und Dynamik der Materie haben die Experimente bestätigt. Der Supra-Leiter besteht aus Lantan, Skandium und Wasserstoff. Die Entwicklung ist noch in den Anfängen, da die Supra-Leitung nur bei extrem hohen Drücken funktioniert, was praktische Anwendungen noch lange Zeit verhindert.
+
+*Supraleiter · Supra-Leitung · Klimawandel · Stromübertragung*
+
+#### Gesundheitsdaten und KI
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Sonstiges` **Gesundheitsdaten werden zunehmend von KI-Anwendungen ausgewertet, was zu Datenschutzproblemen führen kann.**
+
+KI-Anwendungen wie Chatbots sammeln zunehmend Gesundheitsdaten, was zu Datenschutzproblemen führen kann. In den USA gibt es bereits integrierte Health-Funktionen, die Gesundheitsdaten aus elektronischen Patientenakten und Chatbots kombinieren. In der EU, insbesondere in Deutschland, gibt es noch keine Schnittstellen, die dies ermöglichen. Gesundheitsdaten sind besonders schutzbedürftig, da sie zu einem Riesendatenschatz führen können, der Forschung und Werbung nutzen kann. Die Datenschutzgrundverordnung (DSGVO) schützt Gesundheitsdaten in der EU, aber die praktische Durchsetzbarkeit ist oft schwierig. Es gibt Lücken in der Datensicherheit und -übertragung, insbesondere bei Gesundheits-Apps, die mit KI-Hilfe entwickelt werden.
+
+*Gesundheitsdaten · KI · DSGVO · Datenschutz · Gesundheits-Apps*
+
+#### Ausbildungsmarkt und Ausbildungsstellen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Sonstiges` **Deutschland hat 48.000 Ausbildungsstellen, aber gleichzeitig gibt es 46.000 junge Menschen ohne Ausbildungsplatz.**
+
+In Deutschland gibt es aktuell 48.000 Ausbildungsstellen, aber gleichzeitig gibt es 46.000 junge Menschen, die keinen Ausbildungsplatz bekommen. Dies ist ein Problem sowohl für die jungen Menschen als auch für den Wirtschaftsstandort Deutschland. Die Bertelsmann-Stiftung hat das Projekt Chance Ausbildung ins Leben gerufen, um die Anpassung von Ausbildungsstellen und Ausbildungsbedürfnissen zu verbessern. Claudia van Laak hat sich angesehen, wie das Land Berlin auf dieses Problem reagiert. Es ist notwendig, dass die Ausbildungsmarkt besser mit Ausbildungsstellen und jungen Menschen verkoppelt wird, um die Arbeitsmarktkonkurrenz zu verbessern.
+
+*Ausbildungsmarkt · Ausbildungsstellen · Jugendliche · Ausbildungsmarkt*
+
+#### Digitale Berufsorientierung durch virtuelle Welten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Technik & Informatik` **Computerprogramme können Jugendliche in verschiedene virtuelle Welten eintauchen lassen, um ihnen Berufsorientierung zu ermöglichen.**
+
+Das Unternehmen Smart Cave Solutions hat ein virtuelles Erlebnis entwickelt, in dem Schülerinnen und Schüler in verschiedene Berufe eintauchen können. Die Berliner Industrie- und Handelskammer hat diese Methode als hilfreich für die Berufsorientierung bezeichnet, da praktische Erfahrungen in Unternehmen nicht immer möglich sind. Diese Methode kann als Ergänzung zu realen Praktika dienen, um das Interesse an verschiedenen Berufen zu wecken.
+
+*virtuelle Welten · Berufsorientierung · digitale Erlebnisse*
+
+#### Steigendes Interesse an Handwerksausbildung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Technik & Informatik` **Die Zahl der geschlossenen Ausbildungsverträge im Handwerk ist gestiegen, während die Zahl der Verträge in anderen Bereichen gesunken ist.**
+
+Die Zahl der geschlossenen Ausbildungsverträge im Handwerk ist in der Hauptstadt gestiegen, während die Zahl in anderen Bereichen gesunken ist. Dies ist auf das Interesse der Jugendlichen an dem Berufszweig zurückzuführen. Die Handwerkskammer hat beobachtet, dass Ängste vor KI und deren Ersatz für Tätigkeiten die Entscheidung für oder gegen eine Ausbildung beeinflusst. Allerdings bleibt die Zahl der Jugendlichen, die ihre Ausbildung vorzeitig abbrechen, hoch.
+
+*Handwerksausbildung · Künstliche Intelligenz · Berufswahl*
+
+#### Passungsprobleme im Ausbildungsmarkt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Gesellschaft & Politik` **Es gibt eine Menge von offenen Ausbildungsstellen, aber viele Jugendliche finden keinen Platz.**
+
+Es gibt eine Menge von offenen Ausbildungsstellen, aber viele Jugendliche finden keinen Platz. Die Ausbildungsbetriebe beklagen sich über die wirtschaftliche Lage und die Herausforderungen, die sie dadurch haben. Es gibt auch eine Menge von Jugendlichen, die ihre Ausbildung vorzeitig abbrechen. Die Ausbildungsbetriebe müssen sich auf die Entwicklungspotenziale der Jugendlichen konzentrieren, um die Menge von offenen Plätzen zu reduzieren. Es gibt auch eine Menge von Jugendlichen, die ihre Ausbildung vorzeitig abbrechen, aber nicht unbedingt vor dem Abschluss.
+
+*Ausbildungsplatz · Passungsprobleme · Jugendliche*
+
+#### Nukleare Waffen im Weltraum
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Astronomie & Raumfahrt` **Russland plant, Atomwaffen im Weltraum zu stationieren, was eine neue Herausforderung für die Rüstungskontrolle darstellt.**
+
+Russland plant, Atomwaffen im Weltraum zu stationieren, was eine neue Herausforderung für die Rüstungskontrolle darstellt. Russland hat bereits einen Satelliten in eine ungewöhnliche Bahnhöhe geschossen, die mutmaßlich für die Zündung einer nuklearen Waffe im Weltraum geeignet ist. Die US-Amerikaner haben vor langer Zeit eine solche Waffe im Weltraum getestet und die Folgen sind verblüffend. Russlands Kalkül scheint klar, da das Land mit seinen weniger als 250 aktiven Satelliten unabhängig von Satellitendiensten wie die Streitkräfte der USA oder europäischer Staaten ist.
+
+*Atomwaffen · Weltraum · Rüstungskontrolle*
+
+#### Nukleare Waffen im All: Rechtliche und technische Herausforderungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Sonstiges` **Russland könnte nukleare Waffen im All einsetzen, was rechtliche und technische Herausforderungen aufwirft.**
+
+Die internationale Weltraumvertrag von 1967 verbietet nukleare Waffen im All, obwohl die technischen Mittel zur Nachweisung solcher Waffen noch nicht perfekt sind. Russland könnte trotzdem nukleare Waffen im All einsetzen, was diplomatische Konsequenzen nach sich ziehen könnte. Die Amerikanischen Geheimdienste und das Militär werden verantwortlich sein, die Existenz einer solchen Waffe zu verifizieren oder zu falsifizieren. Die technische Realisierung und Nachweisbarkeit solcher Waffen sind noch unklar, aber die diplomatischen Konsequenzen könnten erheblich sein.
+
+*Nukleare Waffen · Weltraum · Rechtliche Rahmenbedingungen · Technische Nachweisbarkeit*
+
+#### Nordmannstanne: Klimawandel und Zukunft der Weihnachtsbäume
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-22-12-2026-ausbildungsmarkt-supraleiter-nordmanntannenkrise-100.html)
+
+`Ökologie & Artenvielfalt` **Die Nordmannstanne steht vor einer Krise durch den Klimawandel, was die Zukunft des Weihnachtsbäumemarkts beeinflusst.**
+
+Die Nordmannstanne, ein beliebter Weihnachtsbaum, ist empfindlich gegenüber Trockenheit und könnte durch den Klimawandel kleiner oder teurer werden. Die Branche hat jedoch mehrere Anbaubetriebe in Deutschland, die sich auf günstigere Regionen konzentrieren könnten. Alternativen wie andere Tannenarten könnten in den Horizont gerückt, aber eine vollständige Verlagerung der Marktposition der Nordmannstanne ist noch nicht vorstellbar. Die NASA hat ähnliche Herausforderungen bei der Mondlandung, was die technischen und wirtschaftlichen Herausforderungen der Nordmannstanne verdeutlicht.
+
+*Nordmannstanne · Klimawandel · Weihnachtsbäume · Anbau · Alternativen*
+
+#### Neues Material wird bei knapp unter 0 Grad Celsius supraleitend
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Chemie & Materialien` **Max-Planck-Forscher haben ein Material entwickelt, das bei Temperaturen zwischen minus 15 und minus 6 Grad Celsius supraleitend wird, unter extrem hohen Drücken.**
+
+Max-Planck-Forscher haben ein Supraleiter hergestellt, der bei Temperaturen zwischen minus 15 und minus 6 Grad Celsius supraleitend wird, unter Drücken von über 2 Millionen Bar. Das Material besteht aus einer Verbindung von Scandium, Lanthan und Wasserstoff. Obwohl die Entdeckung bedeutend ist, ist der Einsatz des Materials wegen der extremen Drücke noch nicht alltagstauglich.
+
+> **Merke:** Material ist nur bei sehr hohen Drücken stabil
+
+> **Merke:** Erstellt wurde von Forschern des Max-Planck-Instituts für Chemie in Mainz und des Max-Planck-Instituts für Struktur und Dynamik der Materie in Hamburg
+
+*Supraleiter · Wasserstoff · Druck · Max-Planck-Institut*
+
+#### Mers-Fälle in China
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss)
+
+`Medizin & Gesundheit` **China meldet drei neue Mers-Fälle, aber Experten sehen keine akute Pandemiegefahr.**
+
+China meldet drei neue Fälle des Mers-Coronaviruses. Experten schätzen, dass der Erreger in der Allgemeinbevölkerung nicht in China ausbreitet. Die Volksrepublik meldet die Fälle, um die Situation transparent zu gestalten. Die Forschung wird weiterhin beobachten, ob sich der Erreger in der Region verändert oder sich in der Allgemeinbevölkerung ausbreitet.
+
+> **Merke:** Keine eindeutig belegten Aussagen
+
+*Mers · Coronavirus · China · Pandemie*
+
+#### KI-Unterstützung bei der Ausrichtung von Teleskopspiegeln
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/ki-kann-die-ausrichtung-grosser-teleskopspiegel-beschleunigen/)
+
+`Astronomie & Raumfahrt` **Ein neuronales Netzwerk erkannte Fehler in Teleskopspiegeln in Bruchteilen einer Millisekunde.**
+
+Forscher untersuchten die Ausrichtung von Spiegeln im Teleskop Small ExoLife Finder (SELF) mit einem neuronalen Netzwerk. Das Netzwerk erkannte Fehler in den Spiegeln in Millisekunden und konnte die korrekten Justierungen vorhersagen. Das Vorgehen könnte in zukünftigen Teleskopen eingesetzt werden, um die Genauigkeit der Spiegel zu verbessern.
+
+> **Merke:** Das neuronale Netzwerk erkannte Fehler in Bruchteilen einer Millisekunde.
+
+*KI · Teleskop · Ausrichtung · Neuronales Netz*
+
+#### 66-Millionen-Jahre-alte Bissspuren deuten auf Aasfresserei hin
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/66-millionen-jahre-alte-bissspuren-an-dinosaurierknochen-deuten-auf-aasfrass-hin/)
+
+`Biologie & Evolution` **Wissenschaftler entdeckten Bissspuren an Dinosaurierknochen, die auf Aasfresserei schließen lassen.**
+
+Wissenschaftler fanden an Knochen von Hadrosaurierknochen flache Kratzer und tiefe Rillen, die darauf hinweisen, dass ein Raubsaurier kurz nach dem Tod des Pflanzenfressers an dessen Kadaver fraß. Der Fundort liegt im Tremp-Becken in der katalanischen Region Pallars Jussà. Die Spuren deuten darauf hin, dass der Abelisauride, ein Raubsaurier, verantwortlich war, obwohl kein Zahn gefunden wurde. Die Knochen verrieten keine Anzeichen einer Heilung, was darauf schließen lässt, dass der Aasfresser den Pflanzenfresser nicht selbst erlegt hatte.
+
+> **Merke:** Bissspuren an Knochen deuten auf Aasfresserei hin
+
+> **Merke:** Abelisauride als möglicher Verursacher
+
+*Dinosaurier · Bissspuren · Aasfresserei · Abelisauride · Hadrosaurier*
+
+#### Supraleitung bei Raumtemperatur
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362)
+
+`Sonstiges` **Ein Material wurde bei Raumtemperatur supraleitend, was ein bahnbrechender Durchbruch in der Supraleitungsforschung ist.**
+
+Ein Team der Jilin-Universität in China hat ein Material aus Wasserstoff, Lanthan und Scandium hergestellt, das elektrischen Strom ohne Widerstand leitet, und das in einem Bereich, der als relativ nahe an Raumtemperatur betrachtet wird. Zwei weitere Labore bestätigten die Ergebnisse. Obwohl das Material nur unter extrem hohen Drücken supraleitend wird, ist die Entdeckung ein wichtiger Fortschritt, da sie die psychologische Barriere der Raumtemperatur durchbrochen hat und neue Möglichkeiten für Materialien mit erhöhter Supraleitungs温度已超过显示限制，以下是摘要的英文版本，您可以告诉我是否需要翻译回德语，或者您希望我继续用英文完成这个JSON格式的回答吗？The discovery was made by a team at Jilin University in China, who created a material composed of hydrogen, lanthanum, and scandium that can conduct electricity without resistance at temperatures close to room temperature. Two other laboratories confirmed the results, which were published in the scientific journal Nature. While the material can only achieve superconductivity under extremely high pressures, this breakthrough is significant as it breaks the psychological barrier of room-temperature superconductivity and opens new possibilities for materials with enhanced superconducting properties. The findings are important for the field of superconductivity research, as they could lead to more practical applications of superconductors in the future.
+
+> **Merke:** Material supraleitend bei 0 Grad Celsius
+
+> **Merke:** Erstellt aus Wasserstoff, Lanthan und Scandium
+
+> **Merke:** Erhöhte Drücke nötig
+
+*Supraleitung · Raumtemperatur · Materialien · Druck · Forschung*
+
+#### Neue Sternströme im Halo der Milchstraße
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/euclid-hat-zehn-moegliche-neue-sternstroeme-im-halo-der-milchstrasse-entdeckt/)
+
+`Astronomie & Raumfahrt` **Euclid entdeckte zehn mögliche neue Sternströme im Halo der Milchstraße.**
+
+Euclid, ein Astronomieprojekt, entdeckte zehn mögliche neue Sternströme im Halo der Milchstraße. Die Wissenschaftler suchten nach lang gestreckten Sternhäufungen und identifizierten zehn Kandidaten, die sich im Bereich von 36.000 bis 120.000 Lichtjahren von der Erde entfernt befinden. Sieben der Kandidaten sind relativ schmal, während drei breiter sind. Die Herkunft der Ströme ist noch nicht abschließend geklärt, da weitere Messungen der Geschwindigkeiten und Metallgehalte der Sterne notwendig sind.
+
+> **Merke:** Euclid erkannte Sterne, die frühere Durchmusterungen übersahen
+
+> **Merke:** Die zehn Kandidaten liegen im Bereich von 36.000 bis 120.000 Lichtjahren entfernt
+
+*Sternströme · Milchstraße · Euclid*
+
+#### Neue Methode für optimale Raumflüge
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/neue-methode-berechnet-treibstoffsparende-flugbahnen-im-erde-mond-system-fast-doppelt-so-rasch/)
+
+`Astronomie & Raumfahrt` **Eine neue Methode ermöglicht schnelleren und effizienteren Berechnungen von Raumflugbahnen.**
+
+Koya Yamamoto und sein Team haben eine neue Methode entwickelt, um Flugbahnen im Erde-Mond-System zu berechnen. Sie reduziert die Rechenzeit um etwa die Hälfte, ohne die mathematische Präzision einzubüßen. Die Methode basiert auf der Gruppierung unabhängiger Variablen und wird in der Fachzeitschrift Aerospace Science and Technology veröffentlicht. Sie könnte auch für andere Umlaufbahnen und interplanetare Missionen relevant sein.
+
+> **Merke:** 14 Funktionsauswertungen statt 52
+
+> **Merke:** 56,9 Tage Flugzeit
+
+*Raumflug · Bahnoptimierung · Rechenzeitreduktion*
+
+#### CO₂-Konzentration steigt durch El-Niño-Ereignis
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/co%e2%82%82-steigt-durch-super-el-nino-etwa-doppelt-so-schnell/)
+
+`Klima & Atmosphäre` **Die CO₂-Konzentration stieg im September 2026 um 4,80 ppm, was dem 1,91-fachen des langjährigen Referenzwerts entspricht.**
+
+Die CO₂-Konzentration stieg im September 2026 um 4,80 ppm, was dem 1,91-fachen des langjährigen Referenzwerts entspricht. Dies ist das schnellste Steigen seit vier Jahrzehnten mit El-Niño-Ereignissen. Die Erhöhung wird hauptsächlich durch veränderte Kohlenstoffflüsse an Land erklärt, insbesondere durch Brände in Indonesien und dem Amazonasgebiet. Die Meere nehmen trotzdem CO₂ auf, aber die globale Landbilanz stagniert langfristig.
+
+> **Merke:** CO₂-Konzentration stieg im September 2026 um 4,80 ppm
+
+> **Merke:** Starkster El-Niño-Ereignis seit vier Jahrzehnten
+
+*CO₂-Konzentration · El-Niño · Klimawandel · Kohlenstoffflüsse · Brände*
+
+#### Untersuchung von Schneekristallen unter Hochauflösung
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/wie-entstehen-die-filigranen-muster-von-schneekristallen/)
+
+`Klima & Atmosphäre` **Forscher haben die Struktur von Schneekristallen mit Hochauflösungsmikroskopen untersucht und neue Details über ihre Formation entdeckt.**
+
+Forscher untersuchten frisch gefallenen Schnee in einer Schneehöhle auf Hokkaido, Japan, mit Licht- und Elektronenmikroskopen. Sie fanden heraus, dass Schneekristalle aus mehreren Eisplättchen bestehen können und dass ihre Oberflächenstruktur durch die Verteilung von gefrorenen Wolkentröpfchen beeinflusst wird. Die Erkenntnisse könnten die Wettervorhersage verbessern und neue Wege in der Mikroskopie eröffnen.
+
+> **Merke:** Schneekristalle bestehen aus mehreren Eisplättchen
+
+> **Merke:** Oberflächenstruktur beeinflusst durch Wolkentröpfchen
+
+*Schneekristalle · Mikroskopie · Wettervorhersage*
+
+#### Neue Hydrothermalfelder im Indischen Ozean
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/schwarze-raucher-grosse-hydrothermalfelder-im-indischen-ozean-wurden-entdeckt/)
+
+`Geowissenschaften` **Wissenschaftler entdeckten 14 neue hydrothermale Felder im Indischen Ozean.**
+
+Die BGR kartierte neun aktive und fünf inaktive Felder in 2.375 bis 3.680 Metern Wassertiefe. Die Felder liegen am Zentralindischen und Südostindischen Rücken. Die Wärmequelle ist entweder vulkanisches Magma oder tiefe Brüche. Unterschiedliche Untergrundgesteine beeinflussen den Metallgehalt der Erze.
+
+> **Merke:** 14 neue Felder entdeckt
+
+> **Merke:** 9 aktive, 5 inaktive Felder
+
+*Hydrothermale Felder · Indischer Ozean · BGR · Erzvorkommen · Magma · Untergrundgestein*
+
+#### Altkristall-Solarmodule: Herausforderungen und Chancen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817)
+
+`Energie` **Altkristall-Solarmodule bieten wertvolle Rohstoffe, aber ihre Entsorgung ist ein Umweltproblem.**
+
+In Deutschland sind etwa 5 Millionen Photovoltaikanlagen installiert, und viele Module werden in den kommenden Jahren ausgetauscht. Die Entsorgung dieser Altkristall-Solarmodule ist ein umweltbezogener und wirtschaftlicher Herausforderung, da sie wertvolle Rohstoffe enthalten, die jedoch schwer zu recyceln sind. Forscher untersuchen, wie diese Module effizient entsorgt und die Rohstoffe wieder in den Wertschöpfungskreislauf integriert werden können. Dies ist besonders relevant, da die Anzahl der Solarmodule stetig wächst und die Nachhaltigkeit des Solarenergiesektors gefragt ist.
+
+> **Merke:** Altkristall-Solarmodule enthalten wertvolle Metalle wie Silicium und Gallium.
+
+*Solarmodule · Altkristall · Rohstoffrecycling · Nachhaltigkeit · Entsorgung*
+
+#### Vergebung und psychische Gesundheit
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771)
+
+`Psychologie & Neurowissenschaft` **Vergebung kann psychische Gesundheit fördern und Groll reduzieren.**
+
+Eine Studie von John Hebl und Robert Enright zeigte, dass Frauen, die an einem Vergebungstraining teilnahmen, weniger Groll gegenüber Schuldigen hatten und weniger depressive Symptome erlitten. Die Forschung, die sich seit den 1980er-Jahren entwickelt hat, zeigt, dass Vergebung mit weniger depressiven Symptomen und posttraumatischer Belastung in Verbindung steht. Diese Erkenntnisse wurden in der dritten Auflage der 'Encyclopedia of Mental Health' zusammengefasst.
+
+> **Merke:** Strukturierte Vergebungstraining können Groll reduzieren
+
+*Vergebung · psychische Gesundheit · Groll · Wohlbefinden*
+
+#### Filme spiegeln Persönlichkeit
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886)
+
+`Psychologie & Neurowissenschaft` **Filme, die Menschen mögen, verraten ihre Persönlichkeit.**
+
+Eine Forschungsgruppe untersuchte, welche Filme Menschen bevorzugen, und wie dies mit ihren Persönlichkeitsprofilen zusammenhängt. Sie analysierten Daten von 3,5 Millionen Facebook-Nutzern, die Persönlichkeitstests und ihre Nutzungsdaten für eine App freigaben. Die Ergebnisse deuten darauf hin, dass bestimmte Filme bestimmte Persönlichkeitsprofile ansprechen, was wichtige Erkenntnisse für die Filmindustrie und die Verständigung von Publikum und Filmproduzenten liefert.
+
+> **Merke:** 846 Filme, 3,5 Millionen Nutzer, 5 Persönlichkeitsdimensionen
+
+*Persönlichkeitsprofile · Filme · Nutzerdaten · Psychologie*
 
 ### Montag, 21. Dezember 2026
 
