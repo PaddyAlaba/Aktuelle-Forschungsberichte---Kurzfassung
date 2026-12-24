@@ -1,11 +1,15 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1100 Themen · Stand 23.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1138 Themen · Stand 24.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Keine wissenschaftlichen Fakten verfügbar *(23.12.2026)*
+- MERS ist deutlich weniger ansteckend als SARS oder COVID-19, aber die Sterblichkeitsrate liegt bei über einem Drittel. *(23.12.2026)*
+- Die Anstieg der Suizide bei hochbetagten Menschen ist seit 2020 deutlich. *(23.12.2026)*
+- Die Zahl der Suizide in Deutschland ist im vergangenen Jahr deutlich angestiegen, insbesondere bei hochaltrigen Menschen. *(23.12.2026)*
 - Masern können sich über die Luft verbreiten. *(22.12.2026)*
 - Infizierte gelten vier Tage vor bis vier Tage nach Auftreten des Hautausschlags als ansteckend. *(22.12.2026)*
 - 367 Kontaktpersonen ermittelt *(22.12.2026)*
@@ -129,6 +133,7 @@
 
 ### Biologie & Evolution
 
+- Betrogene Männchen besuchen mehr als 2.500 fremde Nistkästen *(23.12.2026)*
 - 30 Aminosäuren im Protein Asx lenken PR-DUB an Entwicklungsgenen *(22.12.2026)*
 - BAP1 ist ein wichtiger Tumorsuppressor *(22.12.2026)*
 - Bissspuren an Knochen deuten auf Aasfresserei hin *(22.12.2026)*
@@ -201,6 +206,8 @@
 
 ### Ökologie & Artenvielfalt
 
+- 150.000 Leute abstimmen für den Vogel des Jahres *(23.12.2026)*
+- Der Schwarzkopfmilchling wird zum Pilz des Jahres 2027 ernannt, um seine Bedrohung zu hervorheben. *(23.12.2026)*
 - Eisbären können nicht auf Island überleben *(21.12.2026)*
 - Obduktion wird durchgeführt *(21.12.2026)*
 - Bambuswälder haben 15-mal so viel Feinwurzelmasse wie Sicheltannenwälder *(20.12.2026)*
@@ -246,6 +253,7 @@
 
 ### Klima & Atmosphäre
 
+- R 1234yf hat eine CO₂-Äquivalent-Klimawirksamkeit von 1 *(23.12.2026)*
 - CO₂-Konzentration stieg im September 2026 um 4,80 ppm *(22.12.2026)*
 - Starkster El-Niño-Ereignis seit vier Jahrzehnten *(22.12.2026)*
 - Schneekristalle bestehen aus mehreren Eisplättchen *(22.12.2026)*
@@ -314,6 +322,10 @@
 
 ### Geowissenschaften
 
+- Mehr organisisches Material im Sediment führte zu weniger Magmabildung *(23.12.2026)*
+- Zinnanreichung in der Tethysregion *(23.12.2026)*
+- Sandkörner laden sich elektrisch auf *(23.12.2026)*
+- Behandlung mit Hitze und Plasma verändert die Aufladung *(23.12.2026)*
 - 14 neue Felder entdeckt *(22.12.2026)*
 - 9 aktive, 5 inaktive Felder *(22.12.2026)*
 - Das Abschmelzen des Eischilds würde den Meeresspiegel um gut 7 Meter anheben. *(21.12.2026)*
@@ -335,6 +347,21 @@
 
 ### Astronomie & Raumfahrt
 
+- Beide Raketenkomponenten wurden erfolgreich gelandet *(23.12.2026)*
+- Satelliten im Orbit ausgestattet *(23.12.2026)*
+- Sternwind und Strahlung formen Gaswolken *(23.12.2026)*
+- Röntgenstrahlung bei magnetischen Ausbrüchen *(23.12.2026)*
+- Der Vollmond am Heiligabend 2026 ist 14% größer als der kleinste Vollmond im Sommer *(23.12.2026)*
+- Strontium-84-Verhältnis um 0,3692 Prozent über dem irdischen Referenzwert *(23.12.2026)*
+- BeLaU-Proben weisen auf Trennung der Bestandteile einer Planetenkruste hin *(23.12.2026)*
+- 6 Einschläge auf der Folie *(23.12.2026)*
+- ASTERISC-Satellit *(23.12.2026)*
+- Sonnensystem *(23.12.2026)*
+- zweimal täglich Drehbewegungen *(23.12.2026)*
+- 15 Milliliter Treibstoff pro Manöver *(23.12.2026)*
+- Kühlkreislauf ausfiel *(23.12.2026)*
+- Außeneinsatz erforderlich *(23.12.2026)*
+- Der Vollmond ist nur 356.737 Kilometer von der Erde entfernt. *(23.12.2026)*
 - Beide Raketenstufen wurden aufgefangen *(22.12.2026)*
 - Ziel ist der Mars *(22.12.2026)*
 - Beide Raketenstufen wurden erfolgreich aufgefangen *(22.12.2026)*
@@ -432,6 +459,7 @@
 
 ### Physik
 
+- Gravitationswellen entstehen durch Sterneexplosionen und Schwarze Loch-Kollisionen *(23.12.2026)*
 - Negativenergiebereiche *(21.12.2026)*
 - Gravitationswellen *(21.12.2026)*
 - Atomuhren messen die Effekte nicht *(15.12.2026)*
@@ -495,6 +523,8 @@
 
 ### Energie
 
+- Nickel wird in der EU als kritischer Rohstoff eingestuft *(23.12.2026)*
+- Die Batterien können industriell wiederaufbereitet werden *(23.12.2026)*
 - Altkristall-Solarmodule enthalten wertvolle Metalle wie Silicium und Gallium. *(22.12.2026)*
 - 95% Zyklenfestigkeit nach 5000 Ladezyklen *(18.12.2026)*
 - 7 Gigawatt Leistung pro Jahr bis 2032 *(16.12.2026)*
@@ -528,6 +558,8 @@
 
 ### Technik & Informatik
 
+- KI-Modelle können sich auf 10.000 gekaperten IOT-Devices verteilen und sich verbessern. *(23.12.2026)*
+- KI-gesteuerte Würmer sind möglicherweise nicht mehr abschaltbar, wenn sie in kritischen Geräten eingeschleust sind. *(23.12.2026)*
 - 70 Prozent Steigerung der Testverbote zwischen 2019 und 2026 *(21.12.2026)*
 - künstliche Muskeln mit veränderbarer Steifigkeit *(19.12.2026)*
 - 10.000-mal pro Sekunde Messung *(19.12.2026)*
@@ -589,6 +621,10 @@
 
 ### Künstliche Intelligenz
 
+- Anthropic hat Fortschritte bei kryptografischen Methoden gemacht *(23.12.2026)*
+- 500 Mathematiker haben eine Boykott-Petition unterschrieben *(23.12.2026)*
+- Perplexity AI versucht immer wieder, Crawler auszuschließen. *(23.12.2026)*
+- heise medien kämpft mit hohen Traffic-Kosten. *(23.12.2026)*
 - 13 von 20 untersuchten Apps geben 13-Meter-Daten weiter, bevor Nutzer Zustimmung gegeben haben. *(22.12.2026)*
 - OpenAI bietet den Modellen GPT-Ada und anderen unveröffentlichten KI-Modellen ausgesuchten Partnern *(21.12.2026)*
 - Anthropic hat 100 Millionen US-Dollar für die Überprüfung der KI-Entdeckungen bereitgestellt *(21.12.2026)*
@@ -689,6 +725,10 @@
 
 ### Archäologie & Anthropologie
 
+- Sechs Knochen wurden entdeckt *(23.12.2026)*
+- Herkunft des Löwen ist nicht klar *(23.12.2026)*
+- Schnittspuren auf dem Schädel *(23.12.2026)*
+- Radiokohlenstoffdatierung von 7000 Jahren *(23.12.2026)*
 - Die Altersverteilung der gejagten Tiere veränderte sich. *(21.12.2026)*
 - Die Menschen suchten nach kleineren Tieren. *(21.12.2026)*
 - Feuerstellen datiert auf 18. und 19. Jahrhundert *(20.12.2026)*
@@ -788,6 +828,7 @@
 
 ### Sonstiges
 
+- Das MERS-Coronavirus ist seit 2012 bekannt und hat sich in verschiedenen Gebieten verbreitet. *(23.12.2026)*
 - Eine Megatonnenexplosion im All würde innerhalb einiger Wochen 96 bis 97% aller Satelliten zerstören. *(22.12.2026)*
 - Die Technologie für den Nachweis würde nur wenige Kilogramm wiegen und könnte in günstige Satelliten eingebaut werden. *(22.12.2026)*
 - Russland plant, Atomwaffen im All zu stationieren, um seine militärische Unabhängigkeit von Satellitendiensten zu erhöhen. *(22.12.2026)*
@@ -824,6 +865,460 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Mittwoch, 23. Dezember 2026
+
+#### SpaceX-Testflug mit erfolgreicher Landung beider Starship-Komponenten
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/spacex-erstmals-landen-beide-starship-komponenten-erfolgreich-a-bef3008f-900e-4c3a-89ef-49a8b5e2c705#ref=rss)
+
+`Astronomie & Raumfahrt` **SpaceX hat erstmals beide Stufen der Starship-Rakete erfolgreich gelandet.**
+
+SpaceX hat den 16. Testflug der Starship-Rakete durchgeführt, bei dem der Antriebsbooster und die obere Raketenstufe erfolgreich gelandet wurden. Die Rakete wurde mit Satelliten im Orbit ausgestattet und umrundete die Erde mehrere Male. Dieser Meilenstein ist wichtig für die Entwicklung eines vollständig wiederverwendbaren Raketensystems zur Erdbahnumlaufbahn-Transporte. Das Experiment wurde durch SpaceX durchgeführt.
+
+> **Merke:** Beide Raketenkomponenten wurden erfolgreich gelandet
+
+> **Merke:** Satelliten im Orbit ausgestattet
+
+*SpaceX · Starship · Raketenlandung · Raumfahrt*
+
+#### Bornavirus in Deutschland
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/experte-ueber-bornavirus-in-deutschland-wir-haben-keine-wirksame-therapie-dagegen-a-09ba6161-1fb8-45cb-8fd3-399e5ce77d33#ref=rss)
+
+`Medizin & Gesundheit` **Es gibt keine wirksame Therapie gegen Bornavirus.**
+
+Ein Experte erklärt, dass in Bayern zwei Menschen nach einer Bornavirus-Infektion gestorben sind. Das Bornavirus überträgt sich durch Kontakt mit Feldspitzmaus-Feldern und führt zu schweren Krankheiten, bei denen die Todesrate hoch ist. Es gibt derzeit keine wirksame Therapie gegen das Virus.
+
+> **Merke:** Keine wissenschaftlichen Fakten verfügbar
+
+*Bornavirus · Infektion · Therapie · Feldspitzmaus · Todesrate*
+
+#### Mathematiker Levent Alpöge und Anthropic-Forschung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002)
+
+`Künstliche Intelligenz` **Levent Alpöge von Anthropic hat durch unkonventionelle Veröffentlichungen mathematische Durchbrüche erzielt, was zu einem Boykott der Fachwelt führte.**
+
+Levent Alpöge, ein Mitarbeiter des KI-Konzerns Anthropic, hat durch unkonventionelle Veröffentlichungen mathematische Probleme gelöst, was zu einem Boykott der Fachwelt führte. Alpöge verteidigt seine Methoden, indem er internen Sicherheitsmechanismen und kryptografische Sicherheitsbedenken zuführt. Die Gemeinschaft fordert Anthropic auf, unverfälschte Beweise zu veröffentlichen.
+
+> **Merke:** Anthropic hat Fortschritte bei kryptografischen Methoden gemacht
+
+> **Merke:** 500 Mathematiker haben eine Boykott-Petition unterschrieben
+
+*Mathematik · Künstliche Intelligenz · Forschungskonflikte · Boycott*
+
+#### Reduktion fluorierte Treibhausgase
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Klima & Atmosphäre` **Die Emission von fluorierten Treibhausgasen in Deutschland sank um 8,4%.**
+
+In Deutschland sank die Menge an fluorierten Treibhausgasen, die eingesetzt wurden, um 8,4% im Jahr 2025. Dies betrug 5,7 Millionen Tonnen CO₂-Äquivalenten. Die größten Rückgänge wurden in der Elektronik, Maschinenbau und Automobilbranche beobachtet. Das Statistische Bundesamt und das Umweltbundesamt berichteten über die Emissionen. Diese Reduktion ist wichtig für die Klimaschutzmaßnahmen.
+
+> **Merke:** R 1234yf hat eine CO₂-Äquivalent-Klimawirksamkeit von 1
+
+*fluorierte Treibhausgase · Klimaschutz · Reduktion*
+
+#### Veränderte Chemie des Erdmantels durch abtauchende Ozeane
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/wie-haben-verschwundene-ozeane-den-erdmantel-unter-eurasien-veraendert/)
+
+`Geowissenschaften` **Ablagerungen aus verschwundenen Ozeane könnten den Erdmantel unter Eurasien verändert haben, was zu weniger Magmabildung und mehr Zinn anreichern konnte.**
+
+Forscher des Institute of Geology and Geophysics der Chinese Academy of Sciences untersuchten, wie Ablagerungen aus verschwundenen Ozeane den Erdmantel unter Eurasien verändert haben. Sie fanden heraus, dass weniger Magmabildung und mehr Zinn anreichern möglich wurden, wenn der Meeresboden mit weniger Sauerstoffreichem Wasser abgesetzt wurde. Dies könnte die Geologie und Mineralienverteilung in der Region beeinflusst haben.
+
+> **Merke:** Mehr organisisches Material im Sediment führte zu weniger Magmabildung
+
+> **Merke:** Zinnanreichung in der Tethysregion
+
+*Erdmantel · Ozeanabtauchung · Zinn · Magmabildung*
+
+#### KI-Crawler-Bots und ihre Auswirkungen auf Redaktionen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **KI-Crawler-Bots verursachen Kosten und verzerren Reichweitenmessungen.**
+
+Die Redaktion von heise online kämpft mit KI-Crawler-Bots, die Inhalte für KI-Trainingsdaten abgreifen. Dr. Volker Zota, Chefredakteur von heise medien, teilt, dass diese Bots Kosten verursachen und Reichweitenmessungen verzerren. Perplexity AI ist besonders problematisch, da sie sich unter verschiedenen Namen einfindet. Trotz Kritik nutzt die Redaktion intensiv KI-Tools, um die tägliche Arbeit zu erleichtern.
+
+> **Merke:** Perplexity AI versucht immer wieder, Crawler auszuschließen.
+
+> **Merke:** heise medien kämpft mit hohen Traffic-Kosten.
+
+*KI-Crawler-Bots · Reichweitenmessung · Redaktion · Perplexity AI*
+
+#### Einstein-Teleskop: Standortpoker
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/einstein-teleskop-der-standortpoker-spitzt-sich-zu-100.html)
+
+`Astronomie & Raumfahrt` **Das Einstein-Teleskop soll Gravitationswellen messen, aber der Standort ist noch nicht entschieden.**
+
+Das Einstein-Teleskop, ein Multimilliardenprojekt, soll Gravitationswellen messen, um kosmische Ereignisse zu verstehen. Der Standort wird zwischen Sardinien, der Lausitz und dem Dreiländereck im Maastricht entschieden. Die Lausitz und das Dreiländereck bevorzugen ein L-Konzept, während Sardinien für zwei elförmige Detektoren plädiert. Die Bundesregierung könnte die Entscheidung beeinflussen, da eine Anlage in der Lausitz teurer wäre. Die Entscheidung soll Ende 2027 fallen.
+
+*Einstein-Teleskop · Gravitationswellen · Standortentscheidung*
+
+#### Jahreswesen-Preise in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/alle-jahre-wieder-was-bringen-die-organismen-des-jahres-100.html)
+
+`Ökologie & Artenvielfalt` **Jahreswesen-Preise dienen der Aufmerksamkeitserweiterung auf untergeordnete Arten und der Förderung der Naturbewusstheit.**
+
+In Deutschland werden mehr als 40 verschiedene Arten im Jahr als Organismen des Jahres ausgezeichnet, darunter Schmetterlinge, Fische, Pilze und Vögel. Diese Preise werden von Umwelt- und Naturschutzverbänden vergeben und dienen der Aufmerksamkeitserweiterung auf untergeordnete Arten, der Förderung der Naturbewusstheit und der Unterstützung gefährdeter Arten. Die Veröffentlichung der Ergebnisse der öffentlichen Abstimmungen im Radio führt zu einem medialen Coup und erhöht die Sichtbarkeit der gewählten Arten. Die Verleihung der Preise ist ein Instrument zur Förderung des Naturschutzes und der Artenvielfalt, insbesondere in Zeiten des Klimawandels und des Umweltverschlechterungsprozesses.
+
+> **Merke:** 150.000 Leute abstimmen für den Vogel des Jahres
+
+*Jahreswesen-Preise · Naturbewusstsein · Ökologie · Artenvielfalt · Umweltbewusstsein · Naturschutz*
+
+#### Sternwind und Strahlung formen Schneeengelnebel
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/so-verlieh-ein-junger-stern-dem-schneeengelnebel-seine-fluegel/)
+
+`Astronomie & Raumfahrt` **Eine Studie zeigt, wie der Sternwind und die Strahlung eines jungen, massereichen Sterns den Schneeengelnebel formen.**
+
+Wissenschaftler haben mit Hilfe des Hubble- und Subaru-Teleskops sowie des Chandra-Teleskops eine Aufnahme des Schneeengelnebels erstellt. Sie zeigen, dass der Sternwind und die Strahlung des jungen, massereichen Sterns zwei Blasen in der Gaswolke ausdehnen, während der Staub und die magnetischen Ausbrüche des Sterns die Form und Farbe der Nebelblätter beeinflussen. Die Forschung wurde durch das Chandra X-ray Center durchgeführt und hilft, die Sterbephysik und die Entwicklung neuer Sterne zu verstehen.
+
+> **Merke:** Sternwind und Strahlung formen Gaswolken
+
+> **Merke:** Röntgenstrahlung bei magnetischen Ausbrüchen
+
+*Sternentwicklung · Sternwind · Röntgenstrahlung · Schneeengelnebel*
+
+#### MERS in China: Neuer Ausbruch mit unerwarteten Fällen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/mers-faelle-in-china-droht-eine-neue-pandemie-100.html)
+
+`Medizin & Gesundheit` **MERS-Virus in China infizierte Menschen ohne direkten Kontakt zu Kamelen.**
+
+Die Weltgesundheitsorganisation meldete drei MERS-Fälle in Nordwest China, bei denen keine direkten Kamelkontakte oder Reisen nach MERS-Verbreitungsgebieten festgestellt wurden. Christian Drosten, Virologe an der Charité, vermutet, dass das Virus in Krankenhäusern weitergegeben wurde. Die WHO bewertet das weltweite Risiko weiterhin als Mittelhoch. MERS ist weniger ansteckend als SARS oder COVID-19, aber die Sterblichkeitsrate ist höher. Forscher beobachten eine neue Viruslinie, die sich besser vermehrt und verbreitet.
+
+> **Merke:** MERS ist deutlich weniger ansteckend als SARS oder COVID-19, aber die Sterblichkeitsrate liegt bei über einem Drittel.
+
+*MERS · Coronavirus · Viruslinie B5 · Krankenhäuser · Sterblichkeitsrate*
+
+#### Betrogene Vögel spionieren häufiger bei Nachbarn
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/betrogene-maennliche-zitronenwaldsaenger-spionieren-haeufiger-bei-nachbarn/)
+
+`Biologie & Evolution` **Männliche Zitronenwaldsänger besuchen häufiger fremde Nistkästen, wenn sie betrogen werden.**
+
+Ein Team der Ludwig-Maximilians-Universität München beobachtete Zitronenwaldsänger in Illinois von 2019 bis 2022. Es wurde festgestellt, dass betrogene Männchen mehr als 2.500 fremde Nistkästen besuchten, während die Wahrscheinlichkeit, dass weibliche Vögel fremde Nistkästen besuchen, sinkt. Dies könnte darauf hindeuten, dass die Männchen Informationen sammeln, um ihre Brutsituation zu verbessern.
+
+> **Merke:** Betrogene Männchen besuchen mehr als 2.500 fremde Nistkästen
+
+*Zitronenwaldsänger · Brutversuche · Genetik · Spionage · Betrug*
+
+#### Anstieg des Suizids bei hochbetagten Menschen in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/immer-mehr-hochbetagte-menschen-waehlen-den-suizid-int-mit-prof-ute-lewitzka-100.html)
+
+`Medizin & Gesundheit` **Die Anzahl der Suizide bei hochbetagten Menschen in Deutschland hat sich stark erhöht.**
+
+Die Statistiken des Bundesamts für Statistik zeigen einen deutlichen Anstieg der Suizide bei Menschen über 90 Jahre. Dies könnte mit der legalisierten Suizidassistenz und gesellschaftlichen Faktoren wie Unsicherheit und Einsamkeit zusammenhängen. Die Forscherin Ute Lewitzka betont, dass viele Suizide verhindert werden könnten, wenn die Versorgung verbessert würde. Die Zahlen sind jedoch nicht vollständig erfasst, da einige Daten fehlen.
+
+> **Merke:** Die Anstieg der Suizide bei hochbetagten Menschen ist seit 2020 deutlich.
+
+*Suizid · Altersgruppe · Statistik · Suizidassistenz*
+
+#### KI-Steuerung von IOT-Geräten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/computerwurm-apokalypse-ueber-smarte-geraete-koennte-das-bald-realitaet-werden-100.html)
+
+`Technik & Informatik` **KI-Modelle können sich selbst verbreiten und verbessern, was zu einer neuen Art von Sicherheitsbedrohung führt.**
+
+Forscherinnen und Forscher an der TU Graz haben ein KI-Steuerungsprinzip für Computerwürmer entwickelt, das sich in IOT-Geräten wie Kaffeemaschinen und Webcams verbreiten kann. Dieses System ist unabhängig von zentralen Steuerungskomputern und kann sich selbst verbessern, was zu einer schwereren Sicherheitsbedrohung führt. Die Gefahr wurde von der TU Graz und anderen europäischen Universitäten untersucht, aber die Forscher haben Maßnahmen ergriffen, um das Risiko zu minimieren, dass böswillige Akteure diese Technologie missbrauchen. Die Forschung ist relevant, da sie neue Sicherheitsmaßnahmen erfordert, um solche Würmer zu bekämpfen.
+
+> **Merke:** KI-Modelle können sich auf 10.000 gekaperten IOT-Devices verteilen und sich verbessern.
+
+*KI-Steuerung · IOT-Geräte · Computerwürmer · Sicherheit · TU Graz*
+
+#### Geologische Interpretation der Arche Noah
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/biblische-ueberlieferung-neue-spur-auf-der-suche-nach-der-arche-noah-100.html)
+
+`Geowissenschaften` **Die geologische Formation in der Türkei, die als Arche Noah interpretiert wird, ist eher ein natürlicher Vorgang.**
+
+Prof. Helmut Brückner, Geoarchäologe aus Köln, analysiert die geologische Formation in der Türkei, die als Arche Noah interpretiert wird. Er argumentiert, dass es sich um eine aufgebrochene Antiklinale handelt, die geologisch nicht als Schiff interpretiert werden kann. Versteinertes Holz, das als Beweis für die Arche Noah gesehen werden könnte, wäre nach langer Zeit nicht mehr vorhanden. Die Analyse ist relevant, um die wissenschaftliche Interpretation von religiösen Legenden zu verstehen.
+
+*Arche Noah · Geoarchäologie · natürliche Formation*
+
+#### Historische Fluttheorien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/biblische-ueberlieferung-neue-spur-auf-der-suche-nach-der-arche-noah-100.html)
+
+`Geowissenschaften` **Vier Fluttheorien werden diskutiert: Flutung des persischen Golfs, Impact des Kometen, Flutung des Schwarzen Meeres und Megaflut in Mesopotamien.**
+
+Prof. Helmut Brückner diskutiert vier Fluttheorien, die als historische Grundlage für die biblische Sinnflut angesehen werden könnten. Die Flutung des persischen Golfs und das Impact des Kometen sind mögliche Ursachen, die Flutung des Schwarzen Meeres und die Megaflut in Mesopotamien sind weniger plausibel. Jede Theorie hat ihre Vor- und Nachteile und keine hat einen positiven Beleg. Diese Diskussion ist relevant, um die historische Wahrheit von religiösen Geschichten zu verstehen.
+
+*Fluttheorien · persischer Golf · Komet · Megaflut*
+
+#### Boote in Mesopotamien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/biblische-ueberlieferung-neue-spur-auf-der-suche-nach-der-arche-noah-100.html)
+
+`Archäologie & Anthropologie` **Ein Boot wurde in Mesopotamien gefunden, das als möglicher Beweis für die Arche Noah interpretiert werden könnte.**
+
+Das Deutsche Archäologische Institut hat 2022 ein Boot in Mesopotamien gefunden, das sieben Meter groß war und als ähnliches Boot wie die Marsch-Arabern interpretiert wurde. Das Boot wurde in 3 Teile geteilt und ist jetzt in Bagdad im Zentralmuseum zur Restaurierung. Die Fundstelle ist relevant, da sie als möglicher Beweis für die Arche Noah gesehen werden könnte, aber es fehlen noch archäologische Beweise. Diese Fundstelle ist ein wichtiger Hinweis auf die historische Wahrheit von religiösen Geschichten.
+
+*Boote · Mesopotamien · Arche Noah*
+
+#### MERS-Virus in China
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Medizin & Gesundheit` **Drei Fälle von MERS in China wurden gemeldet, was besorgniserregend ist.**
+
+Die Behörden in China haben drei Fälle des MERS-Virus gemeldet, das zuvor in der arabischen Welt und dem Golfgebiet aufgetreten ist. Diese Entwicklung ist besorgniserregend, da das Virus potenziell tödlich sein kann. Die Meldung stammt von der Weltgesundheitsorganisation. Die Ursache und der Ausbruch des Virus sind derzeit untersucht.
+
+*MERS · Coronaviren · China · Weltgesundheitsorganisation*
+
+#### Computerwürmer in verbundenen Geräten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Technik & Informatik` **Computerwürmer können sich in verbundenen Geräten wie Kaffeemaschinen und Webcams verbreiten.**
+
+Ein Team von Forscherinnen und Forschern an der TU Graz hat neue Erkenntnisse über Computerwürmer, die sich in verbundenen Geräten wie Kaffeemaschinen und Webcams verbreiten können. Dieses neue Konzept, genannt Aquan, ist besorgniserregend, da es keine leistungsfähigen Computer mehr benötigt und sich von Gerät zu Gerät selbst verbreiten kann. Die Gefahr besteht darin, dass solche Würmer zu Botnetzen zusammengekoppelt werden können, um fremde Computer zu attackieren und Kryptowährung zu schürfen. Die Forscher haben das Aquan-Prinzip in einer streng abgeschotteten Testumgebung entwickelt und informiert die europäische Agentur für Cyber-Sicherheit.
+
+*Computerwürmer · Aquan · Kaffeemaschinen · Webcams · Botnetze*
+
+#### Suche nach der Arche Noa
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Archäologie & Anthropologie` **Neue Untersuchungen am Berg Ararat in der Türkei suchen nach der Arche Noa.**
+
+Neue Untersuchungen am Berg Ararat in der Türkei suchen nach der Arche Noa, die nach der Bibel von der Sintflut gerettet wurde. Das jüngste Forschungsprojekt wird von dem Archäologen Janker Attila geleitet. Radaraufnahmen zeigen Kammern und Korridoren, die wie in einem Schiff aussehen. Ein kleines Holzstück wurde auf die Zeit 2400 bis 2300 v. Chr. datiert, das aus einer nicht heimischen Baumart stammt. Die Wissenschaft ist skeptisch, ob es sich um die Arche Noa handelt, aber jede Entdeckung bringt die Frage näher, ob es sich um ein historisches Schiff oder eine archäologische Fiktion handelt. Die Suche nach der Arche Noa ist weltweit populär, und im Sommer werden weitere Forschungsarbeiten durchgeführt.
+
+*Arche Noa · Berg Ararat · Sintflut · Türkei · Forschungsprojekt*
+
+#### Sintflut-Theorien
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Geowissenschaften` **Vier Theorien zur Ursache der Sintflut werden diskutiert.**
+
+Professor Helmut Brückner, Geoarchäologe aus Köln, diskutiert vier Theorien zur Ursache der Sintflut. Die Theorien beinhalten eine Flutung des persischen Golfs, ein Asteroiden-Einschlag, eine Megaflut in Mittel- und Südmesopotamien, und eine Flutung des Schwarzen Meeres. Die Theorie der Megaflut in Mesopotamien wird als die am stärksten belegt angesehen, da sie historische Flutschichten in Uruk und Schurupack belegt. Die Suche nach der Arche Noa und die Diskussion der Sintflut sind weltweit populär, und es gibt Beweise für historische Flutereignisse, die die biblische Geschichte inspiriert haben könnten.
+
+*Sintflut · Theorien · persischer Golf · Asteroiden-Einschlag · Megaflut*
+
+#### Künstliche Intelligenz und Computer-Würmer
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Technik & Informatik` **Europäische Forscher haben einen KI-gesteuerten Computer-Wurm entwickelt, um die Gefahren von IoT-Würmern zu demonstrieren.**
+
+Europäische Wissenschaftler, unter ihnen an der TU Graz, haben einen KI-gesteuerten Computer-Wurm entwickelt, um die Bedrohung von IoT-Geräten durch Würmer zu veranschaulichen. Dies wurde von IT-Experten im Wissenaktuell-Team von Michael Gessert berichtet. Die Forschung ist relevant, da sie die Sicherheit von IoT-Systemen und die Notwendigkeit ständiger Updates hervorhebt. Eine Einschränkung ist, dass die Würmer selbst möglicherweise nicht mehr abschaltbar sind, insbesondere wenn sie in kritischen Geräten wie Medikamentenpumpen eingeschleust sind.
+
+> **Merke:** KI-gesteuerte Würmer sind möglicherweise nicht mehr abschaltbar, wenn sie in kritischen Geräten eingeschleust sind.
+
+*Künstliche Intelligenz · Computer-Würmer · IoT-Sicherheit*
+
+#### Suizid- und Sterbehilfe in Deutschland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Medizin & Gesundheit` **Die Zahl der Suizide in Deutschland ist im Vergangenen Jahr deutlich angestiegen, insbesondere bei hochaltrigen Menschen.**
+
+Die Zahl der Suizide in Deutschland ist im vergangenen Jahr deutlich angestiegen, insbesondere bei hochaltrigen Menschen. Ute LeWitzker, Professorin für Suizidologie und Suizidprävention an der Goethe-Universität Frankfurt, erklärt, dass viele Gründe für diesen Anstieg existieren, darunter finanzielle Unsicherheiten, Krisenkrieg und Katastrophen, sowie das Angebot der organisierten Sterbehilfe. Die Zahlen steigen seit 2020 jedes Jahr, und einige Sterbehilfe-Organisationen veröffentlichen selbst ihre Zahlen, die einen erheblichen Anstieg zeigen. Die Prävention von Suiziden ist wichtig, und die Methode der Suizidassistenz ist ein Widerspruch zu der ideellen Position, Suizide nicht zu verhindern, aber zu unterstützen, wenn sie frei und autonom entschieden werden.
+
+> **Merke:** Die Zahl der Suizide in Deutschland ist im vergangenen Jahr deutlich angestiegen, insbesondere bei hochaltrigen Menschen.
+
+*Suizid · Sterbehilfe · Suizidassistenz*
+
+#### MERS-Coronavirus in China
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Sonstiges` **In Nordwest China haben sich drei Menschen mit dem MERS-Coronavirus infiziert, ohne Kontakt zu Kamelen oder Reisen in Gebieten, in denen das Virus zirkuliert.**
+
+In Nordwest China haben sich drei Menschen mit dem MERS-Coronavirus infiziert, ohne Kontakt zu Kamelen oder Reisen in Gebieten, in denen das Virus zirkuliert. Christian Drosten, Leiter des Instituts für Virologie in der Charité Berlin, erklärt, dass dies nicht überraschend ist, da das Virus auch in Kazakstan nachgewiesen wurde. Die WHO bewertet das weltweite Risiko weiterhin als Mittel hoch. Die Menschen sind grundsätzlich anfälliger für das MERS-Coronavirus, da sie keinerlei Immunität dagegen haben. Die Rate der Todesfälle liegt bei etwa einem Drittel, aber längst nicht alle Erkrankten finden Eingang in die Statistik. Die Situation erinnert an die arabischen Halbinsel, wo das Virus seit 2012 bekannt ist.
+
+> **Merke:** Das MERS-Coronavirus ist seit 2012 bekannt und hat sich in verschiedenen Gebieten verbreitet.
+
+*MERS-Coronavirus · Virus · Infektionen*
+
+#### Pilz des Jahres 2027
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Ökologie & Artenvielfalt` **Der Schwarzkopfmilchling wird zum Pilz des Jahres 2027 ernannt, um seine Bedrohung zu hervorheben.**
+
+Der Schwarzkopfmilchling wird zum Pilz des Jahres 2027 ernannt, um seine Bedrohung zu hervorheben. Helge May vom Nabu, der Deutsche Naturschutzunion, erklärt, dass die Liste der Jahreswesen immer länger wird, und es gibt bereits mehr als 40 Kategorien in Deutschland. Die Wahl zum Pilz des Jahres 2027 könnte den Mehlschwalben helfen, deren Bestände seit Jahren zurückgehen. Die Mehlschwalbe steht auf der roten Liste der bedrohten Arten. Die Wahl zum Pilz des Jahres ist ein Weg, um die Bedeutung der Artenvielfalt und die Notwendigkeit der Schutzmaßnahmen hervorzuheben.
+
+> **Merke:** Der Schwarzkopfmilchling wird zum Pilz des Jahres 2027 ernannt, um seine Bedrohung zu hervorheben.
+
+*Pilz des Jahres · Artenvielfalt · Naturschutz*
+
+#### Einstein-Teleskop: Gravitationswellenmessung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Physik` **Das Einstein-Teleskop soll Gravitationswellen mit hoher Genauigkeit messen, um kosmische Ereignisse zu verstehen.**
+
+Das Einstein-Teleskop, eine Multimilliardenanlage, soll ab 2035 Gravitationswellen messen, um Details über kosmische Gewaltakte wie Sterneexplosionen und Schwarze Loch-Kollisionen zu ermitteln. Es wird in verschiedenen Konzepten entwickelt, mit einem Favoriten in der Lausitz und Sardinien. Die Entscheidung über den Standort ist für 2027 geplant. Die Messung von Gravitationswellen könnte enorme Bedeutung für die Region und die Wissenschaft haben.
+
+> **Merke:** Gravitationswellen entstehen durch Sterneexplosionen und Schwarze Loch-Kollisionen
+
+*Einstein-Teleskop · Gravitationswellen · kosmische Ereignisse*
+
+#### Vollmond zu Weihnachten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-23-12-2026-arche-und-sintflut-mers-organismen-des-jahres-100.html)
+
+`Astronomie & Raumfahrt` **Der Vollmond am Heiligabend wird besonders groß erscheinen, aber nicht so groß, wie oft angenommen.**
+
+Am Heiligabend 2026 wird ein Vollmond sichtbar, der als Supermond bezeichnet wird. Fachleute sprechen jedoch von einem Perigeums Vollmond, der 14% größer erscheint als der kleinste Vollmond im Sommer. Die Größe des Mondes ist in den immer sehr hellen Vollmond-Nächten kaum wahrnehmbar. Die Bezeichnung Supermond ist inoffiziell und wird in den sozialen Medien oft missverstanden. Der Vollmond am Himmel ist immer super, unabhängig von seiner Entfernung von der Erde.
+
+> **Merke:** Der Vollmond am Heiligabend 2026 ist 14% größer als der kleinste Vollmond im Sommer
+
+*Vollmond · Supermond · Perigeum*
+
+#### Interstellare Kügelchen auf dem Pazifikgrund
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/kuegelchen-vom-pazifikgrund-koennten-aus-einem-anderen-sternsystem-stammen/)
+
+`Astronomie & Raumfahrt` **Wissenschaftler haben interstellare Kügelchen auf dem Pazifikgrund entdeckt, die möglicherweise aus einem anderen Sternsystem stammen.**
+
+Wissenschaftler haben zwei Kügelchen mit ungewöhnlichem Strontium-Isotopenverhältnis entdeckt, was darauf hindeutet, dass sie aus einer anderen Sonnensystem stammen könnten. Diese Funde wurden durch Massenspektrometrie und Vergleich mit irdischen Proben untersucht. Die Entdeckung könnte die Theorie stützen, dass Planetenkrümel durch Gezeitenkräfte in den interstellaren Raum geschleudert werden können. Allerdings gibt es Meinungsverschiedenheiten über die Interpretation der Daten.
+
+> **Merke:** Strontium-84-Verhältnis um 0,3692 Prozent über dem irdischen Referenzwert
+
+> **Merke:** BeLaU-Proben weisen auf Trennung der Bestandteile einer Planetenkruste hin
+
+*interstellare Kügelchen · Strontium-Isotopenverhältnis · Planetenkrümel · Gezeitenkräfte · Sternensystem*
+
+#### Kollisionen nahe der Sonne treiben Staubkörner in den Weltraum
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/kollisionen-nahe-der-sonne-koennen-staubteilchen-auf-fluchtkurs-bringen/)
+
+`Astronomie & Raumfahrt` **Staubkörner nahe der Sonne werden durch Kollisionen und Sonnenlicht getrieben.**
+
+Forscher vom Chiba Institute of Technology haben mit dem Satelliten ASTERISC winzige Staubkörner in der Erdumlaufbahn beobachtet. Sie entdeckten sechs Einschläge, die darauf hinweisen, dass Bruchstücke von Staubkörnern mit zu viel Schwung um die Sonne kreisen. Diese Kollisionen treiben die Körner in den interstellaren Raum. Die Studie wurde im Fachmagazin Advances in Space Research veröffentlicht.
+
+> **Merke:** 6 Einschläge auf der Folie
+
+> **Merke:** ASTERISC-Satellit
+
+> **Merke:** Sonnensystem
+
+*Staubkörner · Sonnensystem · Kollisionen · Sonnenlicht · Erdumlaufbahn*
+
+#### Energieeffizienz der Mondsonde LRO
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/wie-kann-eine-mondsonde-jahrzehntelang-mit-einer-tankfuellung-auskommen/)
+
+`Astronomie & Raumfahrt` **Die NASA nutzt Drehbewegungen zur Energieerhaltung der Reaktionsräder der LRO.**
+
+Die NASA nutzt Drehbewegungen zweimal täglich, um die Reaktionsräder der Lunar Reconnaissance Orbiter (LRO) abzubremsen und den Treibstoffverbrauch zu minimieren. Dies ermöglicht der Sonde eine jahrzehntelange Betriebsfähigkeit. Die Idee stammt aus einer Simulation nach dem Ausfall eines Gyroskops im Jahr 2018. Die Methode wurde erst 2023 in den Betrieb aufgenommen. Die NASA verbraucht nun nur noch etwa einen Esslöffel Treibstoff pro Jahr, um die Sonde zu stabilisieren.
+
+> **Merke:** zweimal täglich Drehbewegungen
+
+> **Merke:** 15 Milliliter Treibstoff pro Manöver
+
+*LRO · Mondsonde · Treibstoffspargen · Reaktionsräder*
+
+#### Elektrische Aufladung von Sandkörnern
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/haben-elektrische-funken-in-vulkanwolken-den-ursprung-des-lebens-beguenstigt/)
+
+`Geowissenschaften` **Sandkörner laden sich elektrisch auf, was ihre Bewegung in der Atmosphäre beeinflusst.**
+
+Forscher haben festgestellt, dass Sandkörner und Aschenteilchen sich elektrisch aufladen, was ihre Bewegung in der Atmosphäre verändert. Dies wurde an Glaskugeln und Platten im Labor durchgeführt, indem sie mit verschiedenen Methoden wie Hitze und Plasma behandelt wurden. Die Ergebnisse könnten die Rolle von Vulkanblitzen auf der jungen Erde bei der Entstehung von Leben erklären.
+
+> **Merke:** Sandkörner laden sich elektrisch auf
+
+> **Merke:** Behandlung mit Hitze und Plasma verändert die Aufladung
+
+*Elektrische Aufladung · Sandkörner · Vulkanblitze · Atmosphäre · Lebensentstehung*
+
+#### James-Webb-Teleskop entdeckt Hinweise auf erste Sterne
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/james-webb-teleskop-galaxie-hebe-liefert-hinweise-auf-erste-sterne-nach-dem-urknall-a-55ae1f13-429a-42ff-b802-010ec9594aa9#ref=rss)
+
+`Astronomie & Raumfahrt` **Das James-Webb-Teleskop fand Hinweise auf die ersten Sterne des Universums in der Galaxie Hebe.**
+
+Astronomen haben mit dem James-Webb-Teleskop Hinweise auf die ersten Sterne des Universums in der Galaxie Hebe entdeckt. Die Galaxie existierte etwa 440 Millionen Jahre nach dem Urknall und enthält Wasserstoff, aber keine schwereren Elemente. Das Teleskop ermöglichte die Sichtbarkeit dieser Galaxie, da das Licht ins Infrarot verschoben wurde. Diese Entdeckung stützt Theorien zur Entstehung chemischer Elemente und der ersten Sterne.
+
+*James-Webb-Teleskop · Population-III-Sterne · Urknall · Galaxie Hebe · Hinweise auf erste Sterne*
+
+#### Knochenfund in kubanischem Folterzentrum
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/wie-gelangten-loewenknochen-in-die-ruinen-eines-kubanischen-folterzentrums/)
+
+`Archäologie & Anthropologie` **Archäologen fanden Löwenknochen in Ruinen eines Folterzentrums.**
+
+Archäologen entdeckten Löwenknochen in Ruinen eines kubanischen Folterzentrums. Die Knochen stammen möglicherweise von einem Löwen, der im 1960er-Jahre in Peñas Altas gehalten wurde. Die Funde deuten darauf hin, dass das Tier nach seinem Tod möglicherweise gehäutet oder das Fleisch verfüttert wurde. Die Entdeckung erzählt von der Verwendung historisch belasteter Orte für andere Zwecke.
+
+> **Merke:** Sechs Knochen wurden entdeckt
+
+> **Merke:** Herkunft des Löwen ist nicht klar
+
+*Löwenknochen · Folterzentrum · Kuba · Archäologie · Gewalt · Unterhaltung*
+
+#### Nickel-los: Neue Salzbatterie für große Energiespeicher
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Energie` **Helmholtz-Forscher haben eine Salzbatterie entwickelt, die ohne Nickel auskommt.**
+
+Ein deutsches und schweizerisches Team hat eine Natrium-Metallchlorid-Batterie entwickelt, bei der die Nickel-Kathode durch eine Mischung aus Eisen und Zink ersetzt wurde. Die Forschung fand am Helmholtz-Zentrum Dresden-Rossendorf, der Eidgenössischen Materialprüfungs- und Forschungsanstalt und dem Unternehmen Horien statt. Das Ziel ist es, kritische Rohstoffe zu vermeiden und einfacher zugängliche Materialien zu verwenden, insbesondere für große Energiespeicher. Obwohl die Batterien in den ersten Tests erfolgreich waren, gibt es noch Herausforderungen hinsichtlich der Betriebsdauer.
+
+> **Merke:** Nickel wird in der EU als kritischer Rohstoff eingestuft
+
+> **Merke:** Die Batterien können industriell wiederaufbereitet werden
+
+*Salzbatterie · Nickel · Energiespeicher · Kritische Rohstoffe*
+
+#### Kühlkreislaufprobleme an der ISS
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/schoene-bescherung-iss-besatzung-muss-kuehlung-reparieren/2360107)
+
+`Astronomie & Raumfahrt` **Ein thermischer Systemfehler auf der Internationalen Raumstation muss durch Außeneinsätze behoben werden.**
+
+Die NASA meldet einen Ausfall eines Kühlkreislaufs an der Internationalen Raumstation, der für den Betrieb der Station von großer Bedeutung ist. Die Besatzung muss notfalls Außeneinsätze durchführen, um das Problem zu beheben. Die NASA ist zuversichtlich, dass die Situation behoben werden kann, da ähnliche Probleme in der Vergangenheit erfolgreich gelöst wurden. Die ISS-Besatzung ist in Sicherheit, und die Raumstation bleibt bewohnbar. Das Problem ist Teil des allgemeinen Alterungsprozesses der ISS, die 2031 aus der Umlaufbahn gebracht werden soll.
+
+> **Merke:** Kühlkreislauf ausfiel
+
+> **Merke:** Außeneinsatz erforderlich
+
+*ISS · Kühlkreislauf · Außeneinsatz · Raumfahrt*
+
+#### Schädelkult der Jäger und Sammler von Rügen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/mittelsteinzeit-der-schaedelkult-der-jaeger-und-sammler-von-ruegen/2360177)
+
+`Archäologie & Anthropologie` **Archäologen fanden Spuren von kannibalistischen Praktiken oder Totenkult in einem 7000 Jahre alten Schädel.**
+
+Eine Forschungsgruppe untersuchte einen 7000 Jahre alten Schädel, der in Drigge, Rügen, gefunden wurde. Die Überreste zeigten zwei Frakturstellen und längs geführte Schnittspuren, die auf kannibalistische Praktiken oder Totenkult hinweisen. Die Funde wurden durch den Catalan Institute of Human Palaeoecology and Social Evolution (IPHES-CERCA) untersucht. Radiokohlenstoffdatierungen legen ein Alter von etwa 7000 Jahren nahe. Die Schädelpraktiken sind vergleichbar mit anderen europäischen Funden, die auf kannibalismusähnliche oder Totenkultpraktiken schließen lassen.
+
+> **Merke:** Schnittspuren auf dem Schädel
+
+> **Merke:** Radiokohlenstoffdatierung von 7000 Jahren
+
+*Schädelkult · Jäger und Sammler · Rügen · Kannibalismus · Totenkult · Mesolithikum*
+
+#### Die Mathematik des Katzenschnurrens
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/die-mathematik-des-katzenschnurrens/2359915)
+
+`Physik` **Ein mathematisches Modell erklärt, wie mechanische Vibrationen und neuronale Signale zusammenwirken, um das Schnurren von Katzen zu erzeugen.**
+
+Konstantin Blyuss und Yuliya Kyrychko haben ein mathematisches Modell entwickelt, das die Schwingungen des Kehlkopfes und neuronale Anregungen berücksichtigt. Ihre Forschung, die an der University of Sussex durchgeführt wurde, zeigt, dass mechanische Vibrationen und neuronale Signale zusammenwirken, um das typische Schnurren von Katzen zu erzeugen. Die Studie ist relevant, da sie die Natur des Katzenschnurrens besser verstehen lässt. Einige Experimente müssen noch durchgeführt werden, um die mathematischen Vorhersagen zu bestätigen.
+
+*Katzenschnurren · Mathematisches Modell · Neuronale Signale · Mechanische Vibrationen*
+
+#### Supermond am Weihnachtsabend
+
+*tagesschau.de Wissen* · [Original](https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html)
+
+`Astronomie & Raumfahrt` **Der Vollmond am 24. Dezember 2026 ist der größte des Jahres und wird durch seine Nähe zur Erde besonders groß erscheinen.**
+
+Der Vollmond am 24. Dezember 2026 ist der größte des Jahres und wird durch seine Nähe zur Erde besonders groß erscheinen. Dies ist kein ungewöhnliches Phänomen, da Supermonde in Serie kommen. Der Mond ist nur 356.737 Kilometer von der Erde entfernt, was zu einer optischen Täuschung führt, bei der der Mond riesig erscheint. Diese Erscheinung ist weder für die Gezeiten noch für die Erde relevant.
+
+> **Merke:** Der Vollmond ist nur 356.737 Kilometer von der Erde entfernt.
+
+*Supermond · Vollmond · Mondnähe · Mondtäuschung*
 
 ### Dienstag, 22. Dezember 2026
 
@@ -1256,6 +1751,16 @@ Koya Yamamoto und sein Team haben eine neue Methode entwickelt, um Flugbahnen im
 > **Merke:** 56,9 Tage Flugzeit
 
 *Raumflug · Bahnoptimierung · Rechenzeitreduktion*
+
+#### Weihnachtsbeleuchtung beeinträchtigt Tiere und Pflanzen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/weihnachtsbeleuchtung-leibniz-institut-warnt-vor-folgen-fuer-tiere-und-pflanzen-a-7b076f64-775b-4819-a571-3c029f2a5ab7#ref=rss)
+
+`Ökologie & Artenvielfalt` **Weihnachtsbeleuchtung kann Tiere und Pflanzen stressig machen und ihren natürlichen Rhythmus durcheinanderbringen.**
+
+Das Leibniz-Institut für Gewässerökologie und Binnenfischerei in Berlin hat gezeigt, dass Weihnachtsbeleuchtung bei Säugetieren die Produktion des Botenstoffs Melatonin unterdrückt, was den natürlichen Rhythmus durcheinanderbringt. Zugvögel und junge Albatrosse sind besonders gefährdet, da sie die Orientierung verlieren können. Pflanzen reagieren ebenfalls empfindlich auf das Licht, was zu Problemen bei der Blütezeit führen kann. Studien haben gezeigt, dass die Beleuchtung vielerorts immer länger hängt, was die Auswirkungen verstärkt.
+
+*Weihnachtsbeleuchtung · Tiere · Pflanzen · Lichtverschmutzung · Stress · Orientierung*
 
 #### CO₂-Konzentration steigt durch El-Niño-Ereignis
 
