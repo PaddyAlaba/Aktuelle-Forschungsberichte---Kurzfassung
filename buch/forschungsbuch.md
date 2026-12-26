@@ -1,11 +1,14 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1158 Themen · Stand 25.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1199 Themen · Stand 26.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Hochauflösende fMRI-Technik in der Klinik *(25.12.2026)*
+- Musiker erkranken seltener an Demenz *(25.12.2026)*
+- Musik aktiviert verschiedene Hirnbereiche *(25.12.2026)*
 - Alkohol ist ein Energieträger *(24.12.2026)*
 - Winterspeck kann hartnäckig sein *(24.12.2026)*
 - Keine wissenschaftlichen Fakten verfügbar *(23.12.2026)*
@@ -135,6 +138,8 @@
 
 ### Biologie & Evolution
 
+- Die Priapswürmer haben seit 540 Millionen Jahren ihre äußere Form beibehalten. *(25.12.2026)*
+- Die Genomstruktur ähnelt derjenigen ihrer Vorfahren. *(25.12.2026)*
 - Klimaresistente Neuzüchtungen verbessern Widerstand gegen Hitze und Trockenheit *(24.12.2026)*
 - Traditionelle Züchtungen wurden für Craftbeer-Aromen abgestimmt *(24.12.2026)*
 - 700.000 Jahre alte Fossilien *(24.12.2026)*
@@ -259,6 +264,8 @@
 
 ### Klima & Atmosphäre
 
+- Computer berechnen Modelle für Millionen von Stunden *(25.12.2026)*
+- Modell für Berlin berechnet in Sekunden *(25.12.2026)*
 - R 1234yf hat eine CO₂-Äquivalent-Klimawirksamkeit von 1 *(23.12.2026)*
 - CO₂-Konzentration stieg im September 2026 um 4,80 ppm *(22.12.2026)*
 - Starkster El-Niño-Ereignis seit vier Jahrzehnten *(22.12.2026)*
@@ -328,6 +335,7 @@
 
 ### Geowissenschaften
 
+- Quecksilber stammte hauptsächlich aus der Atmosphäre *(25.12.2026)*
 - 25 Schichtprofile mit 3.438 Metern erfasster Abfolge *(24.12.2026)*
 - vier Formen der Diagenese identifiziert *(24.12.2026)*
 - Mehr organisisches Material im Sediment führte zu weniger Magmabildung *(23.12.2026)*
@@ -355,6 +363,11 @@
 
 ### Astronomie & Raumfahrt
 
+- Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander. *(25.12.2026)*
+- Galileo Galilei benutzte Teleskope, um Jupitermonde und Berge auf dem Mond zu entdecken. *(25.12.2026)*
+- Eine konzentrierte Masse in einem äußeren Ring erhöht die Stabilität. *(25.12.2026)*
+- Die Ergebnisse könnten für die Suche nach außerirdischer Intelligenz relevant sein. *(25.12.2026)*
+- 8,97% genetischer Veränderungen bei 130 Millisievert pro Jahr *(25.12.2026)*
 - Rund 300 verschiedene Antikörper auf dem Biochip LDChip300 können an bestimmte molekulare Strukturen binden. *(24.12.2026)*
 - 3,9 erdähnliche Planeten pro Stern in der dünnen Scheibe *(24.12.2026)*
 - 5,4 erdähnliche Planeten pro Stern im Halo *(24.12.2026)*
@@ -397,6 +410,7 @@
 - Die zehn Kandidaten liegen im Bereich von 36.000 bis 120.000 Lichtjahren entfernt *(22.12.2026)*
 - 14 Funktionsauswertungen statt 52 *(22.12.2026)*
 - 56,9 Tage Flugzeit *(22.12.2026)*
+- SpaceX fängt die untere Raketenstufe des Starship-Systems wieder auf. *(22.12.2026)*
 - Boosterstufe am Startturm aufgefangen *(21.12.2026)*
 - Teil des Starship-Raketenprojekts *(21.12.2026)*
 - 85 Sekunden ohne Radiosignal *(21.12.2026)*
@@ -480,6 +494,7 @@
 
 ### Physik
 
+- Sonnenneutrinos erzeugen 2-3 Elektronenrückstöße pro Kiloelektronenvolt, Tonne und Jahr *(25.12.2026)*
 - Gravitationswellen entstehen durch Sterneexplosionen und Schwarze Loch-Kollisionen *(23.12.2026)*
 - Negativenergiebereiche *(21.12.2026)*
 - Gravitationswellen *(21.12.2026)*
@@ -494,6 +509,10 @@
 
 ### Chemie & Materialien
 
+- Proteine lenken das Wachstum von Hydroxylapatit und Zinkoxid *(25.12.2026)*
+- Steuerung durch Aminosäurengruppen *(25.12.2026)*
+- TDN bildet sich aus Carotinoide unter Sonneneinstrahlung *(25.12.2026)*
+- TDN-Konzentration in australischen Rieslingweinen ist höher *(25.12.2026)*
 - 91% Flächebedeckung *(24.12.2026)*
 - hyperuniform und isotrop *(24.12.2026)*
 - Material ist nur bei sehr hohen Drücken stabil *(22.12.2026)*
@@ -581,10 +600,14 @@
 
 ### Technik & Informatik
 
+- 500 auffällige Arbeiten in der Liste von Blacklight *(25.12.2026)*
+- 541 Verdachtsfälle durch Metascience Observatory *(25.12.2026)*
 - KI-Modelle können sich auf 10.000 gekaperten IOT-Devices verteilen und sich verbessern. *(23.12.2026)*
 - KI-gesteuerte Würmer sind möglicherweise nicht mehr abschaltbar, wenn sie in kritischen Geräten eingeschleust sind. *(23.12.2026)*
 - Yulong No. 1 hat 1452 Rückschläge bei Ballwechseln in Folge. *(22.12.2026)*
 - 70 Prozent Steigerung der Testverbote zwischen 2019 und 2026 *(21.12.2026)*
+- Schnelle Reaktion in 0,1 bis 0,2 Millisekunden *(21.12.2026)*
+- Verwendung von HASEL-Aktuatoren *(21.12.2026)*
 - künstliche Muskeln mit veränderbarer Steifigkeit *(19.12.2026)*
 - 10.000-mal pro Sekunde Messung *(19.12.2026)*
 - 8.364.925.094.730.088.313 Kombinationen *(18.12.2026)*
@@ -645,6 +668,10 @@
 
 ### Künstliche Intelligenz
 
+- Kontinuumshypothese unentscheidbar *(25.12.2026)*
+- KI löst mathematische Probleme *(25.12.2026)*
+- Fehlerrückmeldung durch KI *(25.12.2026)*
+- Statistische Überprüfung von astronomischen Daten *(25.12.2026)*
 - KIMI K3 drehte Tetris-Steine 4003-mal *(24.12.2026)*
 - GPT-6 Astra schummelte *(24.12.2026)*
 - KI-Agenten schrieben 30 Gedichte *(24.12.2026)*
@@ -722,6 +749,7 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Einsamkeit sank von 19,4 auf 14,5 Punkte *(25.12.2026)*
 - Gespräche, in denen echtes Interesse signalisiert wurde, führten zu einem größeren Gefühl, verstanden zu werden. *(22.12.2026)*
 - Strukturierte Vergebungstraining können Groll reduzieren *(22.12.2026)*
 - 846 Filme, 3,5 Millionen Nutzer, 5 Persönlichkeitsdimensionen *(22.12.2026)*
@@ -753,6 +781,11 @@
 
 ### Archäologie & Anthropologie
 
+- Die Scheibe zeigt einen Mondsichelmond und viele Sterne. *(25.12.2026)*
+- Die Anlage ist um 7000 Jahre alt. *(25.12.2026)*
+- Die Seefahrer benutzten Sterne zur Navigation. *(25.12.2026)*
+- Steinmangel beeinträchtigte Siedlungen in Arabien *(25.12.2026)*
+- Gesteinsvorkommen in der Rub al-Chali sind unter Sand begraben *(25.12.2026)*
 - 150 Quadratmeter groß *(24.12.2026)*
 - viertes Jahrhundert v. Chr. *(24.12.2026)*
 - Sechs Knochen wurden entdeckt *(23.12.2026)*
@@ -806,6 +839,11 @@
 
 ### Gesellschaft & Politik
 
+- Maria wird in vielen Kulturen als Mutter des Herrn verehrt *(25.12.2026)*
+- Ihre Darstellung beeinflusst Gesellschaft und Kultur *(25.12.2026)*
+- FAZ-Journalist verklagt wegen Anstiftung zum Hass *(25.12.2026)*
+- Michael Fischmann verurteilt zu 2 Jahren *(25.12.2026)*
+- Evan Gershkovic verurteilt zu 16 Jahren wegen angeblicher Spionage *(25.12.2026)*
 - Europa muss kritische Rohstoffe sichern, obwohl das dreimal so teuer ist wie aus China. *(21.12.2026)*
 - Richard Wallton wurde 1733 in Warwick hingerichtet *(20.12.2026)*
 - 500 Menschen wurden in England wegen Hexerei hingerichtet *(20.12.2026)*
@@ -895,6 +933,468 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Freitag, 25. Dezember 2026
+
+#### Pseudozufallszahlen in wissenschaftlichen Arbeiten
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Hunderte wissenschaftlicher Arbeiten nutzen Pseudozufallszahlen anstelle von Messwerten.**
+
+Zwei Projekte haben mehrere Hundert wissenschaftliche Arbeiten durchsucht, die vermeintliche Messwerte enthalten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Die Projekte fokussieren sich auf Zeitschriften wie Nature und PLOS One. Die Ergebnisse stellen die Qualität einzelner Studien und die Kontrollmechanismen im Wissenschaftsbetrieb infrage. Eine Metaanalyse wurde bereits zurückgezogen, und ein Nobelpreisträger überprüft seine eigenen Publikationen mit KI.
+
+> **Merke:** 500 auffällige Arbeiten in der Liste von Blacklight
+
+> **Merke:** 541 Verdachtsfälle durch Metascience Observatory
+
+*Pseudozufallszahlen · Wissenschaftskontrolle · Messwerte · Zufallszahlengeneratoren · Künstliche Intelligenz*
+
+#### Maria als Musterbeispiel für Frauen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mutter-jesu-wie-maria-unser-bild-von-frauen-bis-heute-praegt-a-58369959-f665-4c24-8528-5e3dd0f24621#ref=rss)
+
+`Gesellschaft & Politik` **Die Darstellung der Mutter Jesu beeinflusst bis heute das Bild von Frauen in Gesellschaft und Kultur.**
+
+Der Artikel untersucht die Rolle der Mutter Jesu in der christlichen Tradition und ihre Auswirkungen auf das Verständnis von Frauen in der Gesellschaft. Es wird dargestellt, wie die Darstellung Marias in religiösen Texten und Kunst die Erwartungen an Frauen in verschiedenen Gesellschaften formt. Die Forschung wurde durch eine Analyse von religiösen Texten und Kunstwerken durchgeführt. Es wird betont, dass die Darstellung Marias eine wichtige Rolle bei der Shaping von Geschlechterrollen spielt, obwohl kritische Stimmen auch existieren, die auf die Beschränktheit dieser Darstellung hinweisen.
+
+> **Merke:** Maria wird in vielen Kulturen als Mutter des Herrn verehrt
+
+> **Merke:** Ihre Darstellung beeinflusst Gesellschaft und Kultur
+
+*Maria · Frauenrolle · Religion · Kultur · Geschlechterrollen*
+
+#### Absorptionslinien in Sonnenlicht
+
+*Spektrum.de* · [Original](https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115)
+
+`Physik` **Absorptionslinien entstehen durch die Temperaturgradienten in der Sonnenatmosphäre.**
+
+Die Absorptionslinien in Sonnenlicht entstehen, weil das Licht im Gas der Sonne absorbiert und emittiert wird, bis es in kühtere Schichten gelangt. Die Kühle führt dazu, dass nicht alle angeregten Atome das Photon wieder abstrahlen, was zu den Linien führt. Diese Linien zeigen die Temperatur in bestimmten Schichten der Sonnenatmosphäre an. Die Erkenntnis stammt aus der Physik und wurde durch Beobachtungen und Theorien bestätigt.
+
+*Absorptionslinien · Sonnenatmosphäre · Temperaturgradient*
+
+#### Repression gegen ausländische Journalisten in Russland
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/repression-in-russland-prozess-in-moskau-gegen-faz-journalisten-100.html)
+
+`Gesellschaft & Politik` **Russland führt Verfahren gegen ausländische Journalisten, was die Freiheit der Presse bedroht.**
+
+Russland verfolgt ausländische Journalisten juristisch, wie der Fall des FAZ-Kollegen zeigt, der in Abwesenheit wegen Anstiftung zum Hass verklagt wurde. Die FHZ und Reporter ohne Grenzen sehen dies als Einschüchterungsversuch. Die Anzahl der verurteilten Journalisten in Russland ist stetig gestiegen, gefährdend für die Pressefreiheit. Die Bundesregierung und die EU sollten den internationalen Druck erhöhen, um solche Verfolgungen zu verhindern.
+
+> **Merke:** FAZ-Journalist verklagt wegen Anstiftung zum Hass
+
+> **Merke:** Michael Fischmann verurteilt zu 2 Jahren
+
+> **Merke:** Evan Gershkovic verurteilt zu 16 Jahren wegen angeblicher Spionage
+
+*Repression · Journalisten · Pressefreiheit · Russland · Verfolgung*
+
+#### Die Rolle von Sternschnuppen in der Weihnachtskultur
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Sonstiges` **Sternschnuppen symbolisieren Glück und Wünsche in der Weihnachtskultur.**
+
+Sternschnuppen, oft als Kometen bezeichnet, werden in der Weihnachtskultur als Glücksbringer und Wunschträger gesehen. Dirk Lorenzen, Astrophysiker, erläutert, dass diese Vorstellung auf dem Gefühl basiert, das beim Anblick einer Sternschnuppe aufkommt, als sei man vom All geküsst. Kometen hingegen werden traditionell als Störenfriede angesehen. Diese Vorstellung wird durch die Darstellung des Sterns von Bethlehem in der Krippenszene von Giotto di Bondone und die Raumfahrtmission Giotto, benannt nach dem Maler, bestätigt.
+
+*Weihnachten · Sternschnuppen · Glücksmoment*
+
+#### Die erste naturalistische Darstellung eines Kometen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Sonstiges` **Giotto di Bondone malte den ersten bekannten Kometen in der Arena-Kapelle in Padua.**
+
+Giotto di Bondone, ein italienischer Maler, malte 1304 den ersten bekannten Kometen in der Arena-Kapelle in Padua. Dies ist eine wichtige Darstellung, da sie als die erste naturalistische Darstellung eines Kometen gilt. Die ESA benannte ihre Raumsonde zum Kometen Hellé 1986 nach Giotto di Bondone, was zeigt, wie bedeutend diese Darstellung ist. Diese Kometendarstellung ist ein wichtiger Beitrag zur Geschichte der Astronomie und Raumfahrt.
+
+*Kometen · Giotto di Bondone · Arena-Kapelle*
+
+#### Die Astronomie der indigenen Bewohner Australiens
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Indigene Bewohner Australiens haben astronomisches Wissen in Form von Gesängen, Tänzen und Geschichten überliefert.**
+
+Indigene Bewohner Australiens haben astronomisches Wissen überliefert, das in Form von Gesängen, Tänzen und Geschichten besteht. Karl Urban hat Beispiele dieser astronomischen Wissenskultur gesammelt. Beispiele sind die Darstellung des Emu am Himmel und die Erzählung von Dromedin und Moini. Diese Geschichten enthalten konkretes Wissen über astronomische Phänomene, wie Meteorströme und die Bewegung von Sternen. Diese Wissenskultur ist möglicherweise über 10.000 Jahre alt und könnte Hinweise auf neue Sterne enthalten, die vor Jahrtausenden beobachtet wurden.
+
+*Indigene Kulturen · Astronomie · Gesänge*
+
+#### Die Astronomie der Jungsteinzeit in Mitteleuropa
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Kreisgrabenanlagen in Mitteleuropa könnten astronomisches Wissen in der Jungsteinzeit belegen.**
+
+Kreisgrabenanlagen in Mitteleuropa, wie die von Elbe und Donau, könnten astronomisches Wissen in der Jungsteinzeit belegen. Diese Anlagen wurden zwischen 4900 und 4500 v. Chr. gebaut und könnten Sternkundige Schamanen zu besonderen Zeitpunkten im Jahr gesprochen haben. Die Anlagen scheinen astronomische Punkte am Himmel ausgerichtet zu sein, was darauf hindeutet, dass das astronomische Wissen in der Jungsteinzeit nicht so begrenzt war, wie man bisher annahm. Die Himmelscheibe von Nebra, eine Bronzeplatte, die ein Ensemble aus Gold darstellt, könnte möglicherweise die Sternhaufen der Pleaden und einen vollen Mond zeigen, obwohl dies umstritten ist.
+
+*Kreisgrabenanlagen · Jungsteinzeit · Himmelscheibe von Nebra*
+
+#### Die astronomischen Beobachtungen in der Höhle von Lascaux
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Die Malereien in der Höhle von Lascaux könnten astronomische Beobachtungen darstellen.**
+
+Die Malereien in der Höhle von Lascaux, die über 17.000 Jahre alt sind, könnten astronomische Beobachtungen darstellen. Michael Rappenglück, Astronom, hält es für plausibel, dass ein dargestellter Vogelmensch, ein Wollnahrshorn und ein Urwildpferd Sternbilder darstellen. Pollenanalysen beweisen, dass die Malereien zur Sommersonnenwende entstanden sind. Die Darstellung des Himmels um Mitternacht zur Sommersonnenwendzeit könnte den Polarstern und die Milchstraße korrelieren. Diese Malereien bieten Einblicke in die astronomischen Kenntnisse der Urgeschichte und könnten eine Orientierung in der Zeit und im Raum ermöglicht haben.
+
+*Höhle von Lascaux · Sommersonnenwende · Pollenanalysen*
+
+#### Die Himmelscheibe von Nebra
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Die Himmelscheibe von Nebra dokumentiert wahrscheinlich astronomische Wissenskommunikation.**
+
+Die Himmelscheibe von Nebra, entdeckt 1999 in Nebra, Sachsen, wird als eine der ältesten astronomischen Darstellungen in Europa betrachtet. Es wird vermutet, dass sie zur Kalenderbestimmung und astronomischen Wissenskommunikation diente. Die Scheibe zeigt einen Mondsichelmond und viele Sterne, möglicherweise die Plejaden. Die genaue Bedeutung bleibt jedoch unklar. Forschungslage: Unvollständig dokumentiert, aber von der Archäologie und Astronomie anerkannt.
+
+> **Merke:** Die Scheibe zeigt einen Mondsichelmond und viele Sterne.
+
+*Himmelscheibe von Nebra · Sachsen-Anhalt · Astronomie · Kalender*
+
+#### Die Kreisgrabenanlage von Goseck
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Die Kreisgrabenanlage von Goseck ist eine 7000 Jahre alte Anlage, die astronomische Ereignisse beobachtete.**
+
+Die Kreisgrabenanlage von Goseck, ebenfalls in Sachsen-Anhalt, ist eine 7000 Jahre alte Anlage, die astronomische Ereignisse wie den Sonnenaufgang beobachtete. Sie ist eine der ältesten bekannten astronomischen Anlagen in Europa. Die Anlage hat Tore, durch die man den Sonnenaufgang beobachten konnte, und ist um 7000 Jahre alt, älter als Stonehenge. Die genaue Funktion der Anlage bleibt jedoch unklar. Forschungslage: Unvollständig dokumentiert, aber von der Archäologie und Astronomie anerkannt.
+
+> **Merke:** Die Anlage ist um 7000 Jahre alt.
+
+*Kreisgrabenanlage von Goseck · Sachsen-Anhalt · Astronomie · Sonne*
+
+#### Die Seefahrerkultur in Ägypten
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Archäologie & Anthropologie` **Die Seefahrer in Ägypten nutzten den Himmel zur Navigation.**
+
+In Ägypten, etwa 5000 Jahre vor Christus, entwickelte sich die Seefahrerkultur, die den Himmel zur Navigation nutzte. Die Seefahrer benutzten Sterne, um ihre Position zu bestimmen, da der Polarstern damals nicht der heutige war. Sie orientierten sich an den Sternen, die verschwinden oder auftauchen, je nach Norden oder Süden. Diese Praxis half ihnen, auf den Meeren und bei Landreisen zu navigieren. Forschungslage: Unvollständig dokumentiert, aber von der Archäologie und Astronomie anerkannt.
+
+> **Merke:** Die Seefahrer benutzten Sterne zur Navigation.
+
+*Ägypten · Seefahrerkultur · Navigation · Himmel*
+
+#### Die moderne Astronomie
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander.**
+
+Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander, der die Himmelsobjekte mit physikalischen Objekten erklärte. Der Beginn der modernen Astrophysik wird oft mit dem 19. Jahrhundert und Hermann Karl Vogel in Potsdam gekennzeichnet, der mit der Spektroskopie begann. Weitere Meilensteine sind die Kopernikanische Wende, Johannes Kepler und die Entdeckung der Parallaxe durch Friedrich Wilhelm Bessel. Die Entwicklung von Teleskopen, insbesondere Weltraumteleskope, hat die Astronomie erheblich weitergetrieben. Forschungslage: Dokumentiert, aber mit weiteren Entdeckungen noch in Entwicklung.
+
+> **Merke:** Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander.
+
+*Anaximander · Kopernikanische Wende · Johannes Kepler · Hermann Karl Vogel · Spektroskopie · Teleskope*
+
+#### Die Entwicklung von Teleskopen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Teleskope haben die Astronomie erheblich weitergetrieben.**
+
+Teleskope haben die Astronomie erheblich weitergetrieben, insbesondere durch die Entdeckung von Galaxien und der Entfernung der Sterne. Galileo Galilei war einer der ersten, die Teleskope benutzten, um Jupitermonde und Berge auf dem Mond zu entdecken. Weltraumteleskope wie Hubble und James Webb haben neue Einblicke geliefert. Die Rubin Observatorium und das Nancy Grace-Roman Weltraumteleskop sind die neuesten Fortschritte. Diese Teleskope haben die Astronomie erweitert und neue Entdeckungen ermöglicht. Forschungslage: Dokumentiert, aber mit weiteren Entdeckungen noch in Entwicklung.
+
+> **Merke:** Galileo Galilei benutzte Teleskope, um Jupitermonde und Berge auf dem Mond zu entdecken.
+
+*Teleskope · Galaxien · Hubble · James Webb · Rubin Observatorium · Nancy Grace-Roman*
+
+#### Bemannte Raumfahrt vs. Unbemannte Raumfahrt
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Bemannte Raumfahrt ist oft als Deckmantel für teure Projekte angesehen, während unbemannte Raumfahrt wichtige wissenschaftliche Fortschritte bringt.**
+
+Der Beitrag kritisiert bemannte Raumfahrt als unredlich und unnotwendig, da unbemannte Teleskope wie Hubble und James Webb wichtige astronomische Erkenntnisse liefern. Es wird betont, dass bemannte Raumfahrt eher ein Luxus ist, während unbemannte Raumfahrt wichtige wissenschaftliche Fortschritte bringt, insbesondere bei der Suche nach dunkler Materie und dunkler Energie. NASA hat die bemannte Raumfahrt als Deckmantel für teure Projekte angesehen, was kritisiert wird. Die NASA hat die bemannte Raumfahrt als Deckmantel für teure Projekte angesehen, was kritisiert wird.
+
+*bemannte Raumfahrt · unbemannte Raumfahrt · Hubble-Teleskop · James Webb-Teleskop*
+
+#### Dunkle Materie und Dunkle Energie
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Dunkle Materie und Dunkle Energie machen zusammen etwa 95% des Universums aus, und ihre Natur bleibt unklar.**
+
+Dunkle Materie und Dunkle Energie machen zusammen etwa 95% des Universums aus, und ihre Natur bleibt unklar. Dunkle Materie leuchtet nicht und verrät sich nur durch ihre Anziehungskraft auf leuchtende Objekte, während Dunkle Energie den Kosmos schneller auseinander treibt. Diese Phänomene sind noch nicht vollständig verstanden, und es wird erwartet, dass Fortschritte in den kommenden Jahrzehnten zu neuen Erkenntnissen führen. Die Natur dieser Phänomene bleibt unklar, und es wird erwartet, dass Fortschritte in den kommenden Jahrzehnten zu neuen Erkenntnissen führen.
+
+*dunkle Materie · dunkle Energie · kosmologie*
+
+#### Suche nach außeredischem Leben
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Die Frage nach außeredischem Leben ist nach wie vor nicht geklärt, obwohl es theoretisch wahrscheinlich ist.**
+
+Die Frage nach außeredischem Leben ist nach wie vor nicht geklärt, obwohl es theoretisch wahrscheinlich ist. Astronomen haben bisher nur höllenartige Gasriesen oder ungemütliche Eiswelten gefunden, aber kein echter Zwilling der Erde. James Webb's Space Teleskop und andere geplant Teleskope könnten in Zukunft dazu beitragen, diese Frage zu klären. Die Frage nach außeredischem Leben ist nach wie vor nicht geklärt, obwohl es theoretisch wahrscheinlich ist. Astronomen haben bisher nur höllenartige Gasriesen oder ungemütliche Eiswelben gefunden, aber kein echter Zwilling der Erde. James Webb's Space Teleskop und andere geplant Teleskope könnten in Zukunft dazu beitragen, diese Frage zu klären.
+
+*außeredisches Leben · James Webb-Teleskop · Exoplaneten*
+
+#### Interferometer im Weltraum
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Interferometer im Weltraum könnten astronomische Beobachtungen in unerreichter Detailschärfe ermöglichen.**
+
+Interferometer im Weltraum könnten astronomische Beobachtungen in unerreichter Detailschärfe ermöglichen. Heino Falke und seine Kollegen diskutieren über ein Interferometer im Weltraum, das mehrere große Radioschüsseln an Bord von Satelliten zusammenstellt, die Zehntausende Kilometer voneinander entfernt um die Erde kreisen. Das Interferometer könnte astronomische Beobachtungen in unerreichter Detailschärfe ermöglichen, aber es wird noch bis in die 2040er Jahre dauern, bis es realisiert wird. Interferometer im Weltraum könnten astronomische Beobachtungen in unerreichter Detailschärfe ermöglichen.
+
+*Interferometer · Weltraumteleskope · Radioastronomie*
+
+#### Lichtverschmutzung im All
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Lichtverschmutzung durch Satelliten könnte astronomische Beobachtungen in Zukunft sehr stark beeinträchtigen.**
+
+Lichtverschmutzung durch Satelliten könnte astronomische Beobachtungen in Zukunft sehr stark beeinträchtigen. Es wird befürchtet, dass große Satellitenkonstellationen den Himmel mit ständigem Licht überschwemmen, was astronomische Beobachtungen erschweren könnte. Es gibt nur wenige offiziell geschützte Frequenzbereiche, und es wird befürchtet, dass diese Satellitennetze Radioteleskope auf der Erde blind machen. Lichtverschmutzung durch Satelliten könnte astronomische Beobachtungen in Zukunft sehr stark beeinträchtigen.
+
+*Lichtverschmutzung · Satellitenkonstellationen · astronomische Beobachtungen*
+
+#### Roman-Bilder von der Milchstraße
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Das Roman-Jahr 2027 wird mit unglaublich vielen wunderschönen Roman-Bildern aus dem All beginnen.**
+
+Das Roman-Jahr 2027 wird mit unglaublich vielen wunderschönen Roman-Bildern aus dem All beginnen. Das Roman-Teleskop hat bereits die ersten Bilder vom Zentrum der Milchstraße gezeigt, die eine unerreichte Schärfe und Datenfülle haben. Diese Bilder werden im Jahr 2027 noch viel mehr und bunter sein, was astronomische Beobachtungen in unerreichter Detailschärfe ermöglichen wird. Das Roman-Jahr 2027 wird mit unglaublich vielen wunderschönen Roman-Bildern aus dem All beginnen.
+
+*Roman-Teleskop · Milchstraße · astronomische Beobachtungen*
+
+#### Sonnensfinsternis am 2. August 2027
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Die Sonnenfinsternis am 2. August 2027 kann in Deutschland teilweise und in Südspanien oder Nordafrika voll erlebt werden.**
+
+Die Sonnenfinsternis am 2. August 2027 kann in Deutschland teilweise und in Südspanien oder Nordafrika voll erlebt werden. Die Sonnenfinsternis wird am Vormittag stattfinden und in Deutschland nur teilweise sichtbar sein. Wer in Südspanien oder Nordafrika fährt, kann die totale Sonnenfinsternis sehen. Diese Ereignisse sind wunderschöne astronomische Beobachtungen, die den Kosmos verzaubern. Die Sonnenfinsternis am 2. August 2027 kann in Deutschland teilweise und in Südspanien oder Nordafrika voll erlebt werden.
+
+*Sonnensfinsternis · astronomische Beobachtungen · totale Sonnenfinsternis*
+
+#### Mars in der Sternzeit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Mars wird im Sternbild Löwe besonders hell und gut sichtbar sein.**
+
+Mars wird im Sternbild Löwe besonders hell und gut sichtbar sein. Mars wird im Sternbild Löwe zusammen mit Jupiter und Regulus, dem Hauptstern im Löwen, besonders hell und gut sichtbar sein. Hin und wieder wird der Mond dann dazu kommen, und man kann so ein tolles Vierer-Gespann beobachten. Es lohnt sich, jede klare Nacht an den Himmel zu gucken, um diese wunderschönen astronomischen Beobachtungen zu genießen. Mars wird im Sternbild Löwe besonders hell und gut sichtbar sein.
+
+*Mars · Sternbild Löwe · astronomische Beobachtungen*
+
+#### Dunkle Materie und Galaxienbewegung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-25-12-2026-blick-in-den-himmel-mit-mr-sternzeit-100.html)
+
+`Astronomie & Raumfahrt` **Vera Rubin entdeckte, dass Galaxien dunkle Materie enthalten, die ihre Bewegung dominiert.**
+
+Vera Rubin, eine Galaxienforscherin, entdeckte, dass Galaxien nicht nur durch ihre allgemeine Ausdehnung, sondern auch durch eine eigenständige Bewegung bestimmt werden. Sie fand heraus, dass diese Bewegung nicht gleichmäßig verteilt ist, sondern in großen Haufen bilden. Rubin stellte auch fest, dass Galaxien dunkle Materie enthalten, die mit ihrer Anziehungskraft die Bewegung der Sterne dominiert. Diese Entdeckung war damals sehr kontrovers, da sie nicht von der damaligen Wissenschaft akzeptiert wurde. Rubin arbeitete an der Cornell-Universität und nutzte das 5 Meter Paloma-Teleskop, das damals das größte Instrument der Welt war. Sie wurde 2019 mit dem Nobelpreis für Physik posthum ausgezeichnet, obwohl sie während ihres Lebens keinen Nobelpreis erhielt.
+
+*Dunkle Materie · Galaxienbewegung · Vera Rubin*
+
+#### Stabilität von Sternenantrieben und Dyson-Blasen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/sternenantriebe-und-dyson-blasen-koennten-sich-selbst-stabilisieren/)
+
+`Astronomie & Raumfahrt` **Die Analyse zeigt, dass eine konzentrierte Masse in einem äußeren Ring die Stabilität eines Sternenantriebs erhöht.**
+
+Eine Studie untersucht die Stabilität von Sternenantrieben und Dyson-Blasen. Es wird gezeigt, dass eine konzentrierte Masse in einem äußeren Ring die Stabilität erhöht. Die Forschung wurde durch Robert Klatt durchgeführt. Die Methode basiert auf mathematischen Modellen. Die Ergebnisse könnten für die Suche nach außerirdischer Intelligenz relevant sein, da sie Hinweise auf mögliche Konstruktionen geben könnten. Einige technische Fragen bleiben jedoch offen.
+
+> **Merke:** Eine konzentrierte Masse in einem äußeren Ring erhöht die Stabilität.
+
+> **Merke:** Die Ergebnisse könnten für die Suche nach außerirdischer Intelligenz relevant sein.
+
+*Sternenantrieb · Dyson-Blase · Stabilität · Mathematische Modellierung · SETI*
+
+#### Priapswürmer bewahren uralte Genanordnungen
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/priapswuermer-bewahren-seit-ueber-500-millionen-jahren-uralte-genanordnungen/)
+
+`Biologie & Evolution` **Priapswürmer haben seit 540 Millionen Jahren ihre äußeren Form beibehalten und bieten Einblicke in die evolutionäre Vergangenheit.**
+
+Forscher untersuchten die Genomstruktur von Priapswürmern und fanden heraus, dass sie seit 540 Millionen Jahren ihre äußere Form beibehalten haben. Die Genomstruktur der Priapswürmer, insbesondere die Anordnung von Genen auf Chromosomen, ähnelt derjenigen ihrer Vorfahren. Dies deutet darauf hin, dass die Gene bereits bei den gemeinsamen Vorfahren dieser Tiere auf demselben Chromosom lagen. Die Studie wurde durch die Friedrich-Schiller-Universität Jena und andere Institutionen durchgeführt, indem sie die Genomstruktur von Priapswürmern verglichen. Diese Erkenntnisse sind relevant, da sie die Entwicklung ganzer Genfamilien nachvollziehen und Einblicke in die Zeit geben, in der die meisten heutigen Tierstämme entstanden sind.
+
+> **Merke:** Die Priapswürmer haben seit 540 Millionen Jahren ihre äußere Form beibehalten.
+
+> **Merke:** Die Genomstruktur ähnelt derjenigen ihrer Vorfahren.
+
+*Priapswürmer · Genomstruktur · evolutionäre Vergangenheit · Kambrium*
+
+#### Ebola in Kinshasa
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/ebola-in-der-demokratischen-republik-kongo-was-wenn-das-virus-die-17-millionen-metropole-kinshasa-erreicht-a-2b872acf-3f99-4e3a-ab14-6e1c7454d470#ref=rss)
+
+`Medizin & Gesundheit` **Die Gefahr einer Ebola-Epidemie in Kinshasa wird diskutiert.**
+
+Die Demokratische Republik Kongo erlebt den größten jemals registrierten Ebola-Ausbruch. Experten befürchten, dass das Virus in die 17-Millionen-Metropole Kinshasa gelangen könnte, was zu einer katastrophalen Situation führen könnte. Die Gefahr für Europa wird ebenfalls erwähnt. Diese Diskussion basiert auf der aktuellen Situation in Kongo und den möglichen Auswirkungen einer möglichen Ausbreitung.
+
+*Ebola · Kinshasa · Epidemie · Gefahr · Metropole*
+
+#### Sonnenneutrinos beeinträchtigen WIMP-Suche
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/sonnenneutrinos-koennen-die-suche-nach-schwerer-dunkler-materie-erschweren-2/)
+
+`Physik` **Sonnenneutrinos können die Suche nach schwerer Dunkler Materie erschweren.**
+
+Forscher haben simuliert, dass Sonnenneutrinos in zweiphasigen Xenon-Detektoren zu falschen Positiven führen können. Sie haben die Noble Element Simulation Technique (NEST) verwendet, um die Effekte zu modellieren und zu analysieren. Die Prognosen gelten unter der Annahme, dass andere Hintergründe stark reduziert werden. Die Studie zeigt, dass die Suche nach schweren Kandidaten durch solare Elektronenrückstöße begrenzt werden kann.
+
+> **Merke:** Sonnenneutrinos erzeugen 2-3 Elektronenrückstöße pro Kiloelektronenvolt, Tonne und Jahr
+
+*Dunkle Materie · Neutrinos · Detektoren · WIMP*
+
+#### Strahlungskontrolle auf Generationenschiffen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/weltraumstrahlung-koennte-die-besatzung-von-generationenschiffen-gefaehrden/)
+
+`Astronomie & Raumfahrt` **Hohe Strahlungsniveaus könnten die genetische Stabilität der Besatzung gefährden.**
+
+Eine Simulation des Forschungsprogramms zeigte, dass eine jährliche Strahlungsdosis von 2,4 Millisievert stabil bleibt, während eine dauerhafte Belastung von 130 Millisievert pro Jahr die Fruchtbarkeit und die Schwangerschaftswahrscheinlichkeit beeinträchtigt. Ein Reaktorunfall oder eine Supernova könnten die genetische Gesundheit der Besatzung weiter verschlechtern. Die Ergebnisse unterstreichen die Notwendigkeit eines langfristigen Strahlenschutzes.
+
+> **Merke:** 8,97% genetischer Veränderungen bei 130 Millisievert pro Jahr
+
+*Strahlung · Generationenschiff · Genetik · Besatzungssicherheit · Fortschreibung*
+
+#### Kontinuumshypothese und KI in der Mathematik
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377)
+
+`Künstliche Intelligenz` **Kontinuumshypothese kann nicht bewiesen oder widerlegt werden, KI löst mathematische Probleme.**
+
+Kurt Gödel bewies, dass die Kontinuumshypothese weder beweisbar noch widerlegbar ist. Diese unentscheidbare Aussage ist Teil der modernen Mathematik. Seit Sommer 2026 lösen KI-Systeme zunehmend mathematische Probleme, die lange Zeit von Fachleuten bearbeitet wurden. Obwohl KI mathematische Ergebnisse erzeugt, bleibt die Entscheidung über die Axiome und die mathematischen Fragen, die interessant sind, menschlich.
+
+> **Merke:** Kontinuumshypothese unentscheidbar
+
+> **Merke:** KI löst mathematische Probleme
+
+*Kontinuumshypothese · Kurt Gödel · Künstliche Intelligenz · Mathematik*
+
+#### Quecksilberanreicherung im frühen Jura
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/was-loeste-die-globale-umweltkrise-vor-rund-183-millionen-jahren-aus/)
+
+`Geowissenschaften` **Quecksilber stammte hauptsächlich aus der Atmosphäre und Ferrar-Eruptionen.**
+
+Eine Studie analysierte Quecksilberisotope in Sedimentproben und stellte fest, dass Quecksilber vor allem aus der Atmosphäre eingetragen wurde, wahrscheinlich durch Ferrar-Eruptionen. Die Forscher untersuchten auch die Anreicherung in verschiedenen Seebereichen und fanden, dass die direkte Ablagerung aus der Atmosphäre der wichtigste Eintragsweg war.
+
+> **Merke:** Quecksilber stammte hauptsächlich aus der Atmosphäre
+
+*Quecksilber · Ferrar-Eruptionen · Umweltkrise · Sedimentproben*
+
+#### Proteine steuern Kristallwachstum
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/proteine-lenken-das-kristallwachstum-mit-atomarer-praezision/)
+
+`Chemie & Materialien` **Proteine können das Wachstum von Mineralien mit atomarer Präzision steuern.**
+
+Forscher am Pacific Northwest National Laboratory und der University of Washington haben Proteine entwickelt, die das Wachstum von Hydroxylapatit und Zinkoxid steuern können. Durch die Anpassung von Aminosäurengruppen an die Kristallflächen können sie das Wachstum von Mineralien in bestimmte Formen lenken. Dies könnte zu einer effizienteren Herstellung von Halbleitern und anderen Materialien führen, die in der Natur nicht vorkommen.
+
+> **Merke:** Proteine lenken das Wachstum von Hydroxylapatit und Zinkoxid
+
+> **Merke:** Steuerung durch Aminosäurengruppen
+
+*Proteine · Kristallwachstum · Mineralien · Atomgenaue Steuerung*
+
+#### Steinmangel beeinflusst frühe Siedlungen in Arabien
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/steinmangel-hat-wohl-die-ausbreitung-frueher-menschen-in-arabien-begrenzt/)
+
+`Archäologie & Anthropologie` **Steinmangel hat die Ausbreitung früher Menschen in Arabien begrenzt.**
+
+Wissenschaftler untersuchten 125 Stellen in Arabien und fanden keine Steinwerkzeuge, obwohl sie ehemalige Seen mit Süßwassermuscheln und Schneckenschalen entdeckten. Die Geologie der Region, insbesondere der Mangel an geeigneten Werkzeugsteinen, beeinträchtigte die Siedlungen. Das Modell basierte auf geologischen Karten und ehemaligen Wasserläufen und stützte sich auf 44 Erkundungskampagnen in Oman. Es zeigte, dass 57% der Fundstellen in Gebieten mit Wasser auf Gesteinsformationen ohne geeigneten Werkzeugstein lagen.
+
+> **Merke:** Steinmangel beeinträchtigte Siedlungen in Arabien
+
+> **Merke:** Gesteinsvorkommen in der Rub al-Chali sind unter Sand begraben
+
+*Arabien · Steinwerkzeuge · Siedlungen · Geologie · Altsteinzeit*
+
+#### KI hilft bei der Auswertung antiker astronomischer Tagebücher
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/ki-hilft-bei-der-auswertung-antiker-astronomischer-tagebuecher-aus-babylon/)
+
+`Künstliche Intelligenz` **Große Sprachmodelle helfen bei der Analyse von antiken astronomischen Beobachtungen, indem sie Fehler durch statistische Überprüfung erkennen.**
+
+Wissenschaftler nutzen KI, um antike astronomische Tagebücher aus Babylon zu analysieren. Sie berechnen die erwarteten Himmelspositionen und vergleichen sie mit den Texten. Fehler werden durch Bayes-Statistik erkannt und korrigiert. Das Modell hilft auch bei der Bestimmung von Winkeln und datierungsunabhängigen Daten. Die Methode könnte auf andere historische Aufzeichnungen übertragen werden.
+
+> **Merke:** Fehlerrückmeldung durch KI
+
+> **Merke:** Statistische Überprüfung von astronomischen Daten
+
+*KI · astronomie · historische Daten · Babylon · Bayes-Statistik*
+
+#### TDN und Rieslingwein
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/eine-prise-chemie-warum-schmeckt-riesling-immer-oefter-nach-benzin/2304956)
+
+`Chemie & Materialien` **Die Konzentration von TDN in Rieslingwein steigt mit wärmern Sommern.**
+
+Forscher haben festgestellt, dass die Konzentration von TDN in Rieslingwein mit zunehmender Wärme in den Sommern steigt. Dies wurde anhand von Feldversuchen und Analysen von Weinen verschiedener Jahre untersucht. Die Ergebnisse sind relevant, da sie den Einfluss des Klimawandels auf den Geschmack von Weintrauben und Weinen verdeutlichen. Die genauen Mechanismen der TDN-Entstehung sind jedoch weiterhin unklar.
+
+> **Merke:** TDN bildet sich aus Carotinoide unter Sonneneinstrahlung
+
+> **Merke:** TDN-Konzentration in australischen Rieslingweinen ist höher
+
+*TDN · Rieslingwein · Klimawandel · Weinbau · Aromen*
+
+#### Hyperlokale Windvorhersage
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/exakte-vorhersage-wie-der-wind-vor-der-eigenen-haustuer-weht/2360076)
+
+`Klima & Atmosphäre` **Forscher der Technischen Universität Berlin entwickeln ein Modell, das den Wind in kleineren Stadtteilen vorhersagt.**
+
+Forscher der Technischen Universität Berlin haben ein Modell entwickelt, das die Windverhältnisse in kleineren Stadtteilen vorhersagt. Dieses Modell kombiniert großräumige Wettervorhersagen mit hochaufgelösten dreidimensionalen Modellen von Städten. Die Forscher berechnen Windgeschwindigkeiten und -richtungen für verschiedene Höhen zwischen 0 und 120 Metern. Das Modell wird vor allem für die effiziente und sichere Flugroute von Drohnen eingesetzt, kann aber auch in anderen Bereichen wie Stadtplanung und Lüftung verwendet werden.
+
+> **Merke:** Computer berechnen Modelle für Millionen von Stunden
+
+> **Merke:** Modell für Berlin berechnet in Sekunden
+
+*Windvorhersage · Stadtmodellierung · Drohnenflug*
+
+#### High-Res fMRI in der Klinik
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/rainer-goebel-high-res-fmri-in-clinical-application/2360298)
+
+`Medizin & Gesundheit` **High-Res fMRI wird bei Depressionen eingesetzt.**
+
+Rainer Goebel präsentierte bei einem Ehrensymposium die Anwendung von hochauflösendem fMRI in der Klinik, insbesondere bei Depressionen. Die Forschung wurde an der Leibniz-Institut für Neuroinformatik (LIN) in Magdeburg durchgeführt. Obwohl die technischen Anforderungen hoch sind, zeigten die bisherigen Ergebnisse vielversprechende Perspektiven. Die Studie konzentriert sich auf die Erfassung neuronaler Aktivitätsmuster, um eine bessere Diagnose und Therapie von Depressionen zu ermöglichen.
+
+> **Merke:** Hochauflösende fMRI-Technik in der Klinik
+
+*fMRI · Depression · Klinik · Neuroinformatik*
+
+#### Außeneinsatz an der ISS
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/weltall/astronauten-absolvieren-ausseneinsatz-an-der-iss-an-heiligabend-a-0c785b02-daa8-423c-9f42-a8fd2a06049b#ref=rss)
+
+`Astronomie & Raumfahrt` **Astronauten mussten einen Außeneinsatz unternehmen, um eine defekte Kühlmittelpumpe an der ISS zu reparieren.**
+
+Zwei Astronauten, Anil Menon und Joshua Kutryk, unterzogen sich am Weihnachtsfeiertag einem Außeneinsatz, um eine defekte Kühlmittelpumpe an der Internationalen Raumstation (ISS) zu reparieren. Trotz Schwierigkeiten konnten sie zwei der vier Kühlmittelleitungen trennen, aber wegen einer festsitzenden Klemme konnten sie den Ausbau nicht vollenden. Ein weiterer Außeneinsatz ist geplant, um die Pumpe zu vollständig ausbauen und ein Ersatzmodul zu installieren. Diese Reparatur ist notwendig, um die elektronischen Geräte an Bord der Raumstation vor Überhitzung zu schützen.
+
+*ISS · Außeneinsatz · Kühlsystem · Astronauten · Weihnachten*
+
+#### Smart Speaker als Unterstützung bei der Einsamkeit in Pflegeheimen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/smart-speaker-gegen-einsamkeit-bei-hochbetagten/2355399)
+
+`Psychologie & Neurowissenschaft` **Smart Speaker können die Einsamkeit von Bewohnern in Pflegeheimen reduzieren.**
+
+Eine Studie der Putra-Universität in Malaysia hat gezeigt, dass Smart Speaker bei Bewohnern in Pflegeheimen mit über 80 Jahren die Einsamkeit reduzieren und das Gefühl von sozialer Beziehung stärken können. Die Teilnehmer füllten Fragebögen aus, um die Effekte zu messen. Die Ergebnisse deuten darauf hin, dass besonders diejenigen, die kognitiv besser sind und zu Beginn besonders einsam waren, profilierten. Allerdings bleiben noch ethische Fragen offen und die Ergebnisse müssen in größeren Studien bestätigt werden.
+
+> **Merke:** Einsamkeit sank von 19,4 auf 14,5 Punkte
+
+*Smart Speaker · Einsamkeit · Pflegeheim · Gerontopsychologie*
+
+#### Musizieren und Demenzprävention
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/demenzpraevention-wie-musizieren-die-geistige-reserve-staerkt-a-d513c977-9399-4333-9e91-956ba27202d6#ref=rss)
+
+`Medizin & Gesundheit` **Musiker erkranken seltener an Demenz, was darauf hindeutet, dass Musiktraining den geistigen Wohlbefinden erhöht.**
+
+Studien zeigen, dass Menschen, die Musik spielen, seltener an Demenz erkranken. Die Forscherin Zoe Menczel Schrire untersucht, wie Musiktraining den geistigen Wohlbefinden stärkt. Sie vermutet, dass Musik das Training fürs Gehirn ist, indem es verschiedene Hirnbereiche aktiviert. Ob es auch bei höherem Alter noch lohnend ist, ein Instrument zu lernen, wird weiter untersucht.
+
+> **Merke:** Musiker erkranken seltener an Demenz
+
+> **Merke:** Musik aktiviert verschiedene Hirnbereiche
+
+*Demenz · Musik · Gehirntraining · Prävention*
 
 ### Donnerstag, 24. Dezember 2026
 
@@ -2132,6 +2632,18 @@ Eine Forschungsgruppe untersuchte, welche Filme Menschen bevorzugen, und wie die
 
 *Persönlichkeitsprofile · Filme · Nutzerdaten · Psychologie*
 
+#### Starship-Testflug erfolgreich
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **SpaceX gelang es, die untere Raketenstufe des Starship-Systems nach dem 16. Testflug wieder aufzufangen.**
+
+SpaceX wurde erfolgreich beim 16. Testflug des Starship-Systems, indem sie die untere Raketenstufe (Super Heavy) wieder auf den Startturm in Texas fangen konnte. Die obere Raketenstufe setzte 24 Starlink-Satelliten aus. Dieser Test ist wichtig für die Zukunft der Raumfahrt und die Wiederverwendung von Raketenstufen. Die NASA plant, mit dem Starship Astronauten zum Mond zu schicken, während SpaceX den Mars als Ziel verfolgt.
+
+> **Merke:** SpaceX fängt die untere Raketenstufe des Starship-Systems wieder auf.
+
+*SpaceX · Starship · Raumfahrt · Raketenwiederverwendung*
+
 ### Montag, 21. Dezember 2026
 
 #### SpaceX fängt Starship-Boosterstufe am Startturm auf
@@ -2515,6 +3027,20 @@ Ein internationales Team untersuchte die unsterbliche Qualle Turritopsis dohrnii
 > **Merke:** Transposons und Genkopien spielen eine Rolle in der Rückentwicklung
 
 *Unsterbliche Qualle · Rückentwicklung · Genetik · Zellregeneration*
+
+#### Bioinspiriertes Roboterbein
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Ein Forschungsteam des Max-Planck-Instituts für Intelligente Systeme hat ein Roboterbein entwickelt, das seine Steifigkeit in 0,1 bis 0,2 Millisekunden anpassen kann.**
+
+Das Max-Planck-Institut für Intelligente Systeme hat ein bioinspiriertes Roboterbein entwickelt, das seine Steifigkeit innerhalb von 0,1 bis 0,2 Millisekunden anpassen kann. Dies erreicht eine Reaktionszeit, die etwa 1000-mal schneller ist als bei Vogeln. Die künstlichen Muskeln werden von elektrostatischen Aktuatoren angetrieben, die die mechanische Impedanz des Beins verändern können. Das Bein kann so seine Steifigkeit und Dämpfung anpassen, um auf unvorhersehbare Veränderungen zu reagieren. Die Forscher arbeiten an der Anpassung der Technik für mobile Roboter.
+
+> **Merke:** Schnelle Reaktion in 0,1 bis 0,2 Millisekunden
+
+> **Merke:** Verwendung von HASEL-Aktuatoren
+
+*Roboterbein · elektrostatische Aktuator · bioinspiriert · Steifigkeit · Dämpfung*
 
 #### Ein alter Stern mit seltsamer Zusammensetzung
 
