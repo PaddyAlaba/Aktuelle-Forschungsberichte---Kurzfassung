@@ -1,11 +1,15 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1199 Themen · Stand 26.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1216 Themen · Stand 26.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Makrophagen verschlingen Acanthamoeba polyphaga mit 40-50% Aufnahmerate *(26.12.2026)*
+- Entamoeba histolytica wird nur teilweise aufgenommen *(26.12.2026)*
+- 2012 wurde das glymphatische System entdeckt *(26.12.2026)*
+- Es ist besonders aktiv im Tiefschlaf *(26.12.2026)*
 - Hochauflösende fMRI-Technik in der Klinik *(25.12.2026)*
 - Musiker erkranken seltener an Demenz *(25.12.2026)*
 - Musik aktiviert verschiedene Hirnbereiche *(25.12.2026)*
@@ -138,6 +142,9 @@
 
 ### Biologie & Evolution
 
+- Ranghöhere Männchen zeugen mehr Junge *(26.12.2026)*
+- Alte Männchen haben mehr Weibchen *(26.12.2026)*
+- Die Krapina-Gruppe war morphologisch vielfältiger als die Sima-Gruppe. *(26.12.2026)*
 - Die Priapswürmer haben seit 540 Millionen Jahren ihre äußere Form beibehalten. *(25.12.2026)*
 - Die Genomstruktur ähnelt derjenigen ihrer Vorfahren. *(25.12.2026)*
 - Klimaresistente Neuzüchtungen verbessern Widerstand gegen Hitze und Trockenheit *(24.12.2026)*
@@ -264,6 +271,7 @@
 
 ### Klima & Atmosphäre
 
+- 15 große Wirbel bestanden über fünf Jahre *(26.12.2026)*
 - Computer berechnen Modelle für Millionen von Stunden *(25.12.2026)*
 - Modell für Berlin berechnet in Sekunden *(25.12.2026)*
 - R 1234yf hat eine CO₂-Äquivalent-Klimawirksamkeit von 1 *(23.12.2026)*
@@ -363,6 +371,7 @@
 
 ### Astronomie & Raumfahrt
 
+- 72,1 Prozent der verfügbaren Phaseninformationen können nun gewonnen werden *(26.12.2026)*
 - Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander. *(25.12.2026)*
 - Galileo Galilei benutzte Teleskope, um Jupitermonde und Berge auf dem Mond zu entdecken. *(25.12.2026)*
 - Eine konzentrierte Masse in einem äußeren Ring erhöht die Stabilität. *(25.12.2026)*
@@ -373,6 +382,7 @@
 - 5,4 erdähnliche Planeten pro Stern im Halo *(24.12.2026)*
 - Gezeiten können Bahnneigung verändern *(24.12.2026)*
 - 10 Systeme mit 90-Grad-Winkeln *(24.12.2026)*
+- Der Mond erreichte seinen erdnächsten Punkt um 9:29 Uhr am 24. Dezember 2026. *(24.12.2026)*
 - 650 Millionen Lichtjahre *(24.12.2026)*
 - 100 neue Ereignisse *(24.12.2026)*
 - Erste direkte Hinweise auf Population-III-Sterne *(24.12.2026)*
@@ -441,6 +451,8 @@
 - 260 Millionen Jahre alte Sterne *(17.12.2026)*
 - Gaia BH15 ist mindestens 11,5 Milliarden Jahre alt *(17.12.2026)*
 - Begleiter hat 0,8 Sonnenmassen *(17.12.2026)*
+- 260 Millionen Euro für Vorbereitungsarbeiten *(17.12.2026)*
+- Ziel: eigenständiges Astronautenflugsystem ab 2036 *(17.12.2026)*
 - Kohlenstoff und Sauerstoff in UMP-DLA-1 sind nur etwa ein Fünftausendstel des Sonnenwerts *(16.12.2026)*
 - Gemini South ist eines von zwei Großteleskopen des International Gemini Observatory *(16.12.2026)*
 - 100 neue Gravitationswellensignale *(16.12.2026)*
@@ -608,6 +620,8 @@
 - 70 Prozent Steigerung der Testverbote zwischen 2019 und 2026 *(21.12.2026)*
 - Schnelle Reaktion in 0,1 bis 0,2 Millisekunden *(21.12.2026)*
 - Verwendung von HASEL-Aktuatoren *(21.12.2026)*
+- Leck im Boden-System verhinderte Start *(21.12.2026)*
+- Plan für Montag oder Dienstag *(21.12.2026)*
 - künstliche Muskeln mit veränderbarer Steifigkeit *(19.12.2026)*
 - 10.000-mal pro Sekunde Messung *(19.12.2026)*
 - 8.364.925.094.730.088.313 Kombinationen *(18.12.2026)*
@@ -696,6 +710,7 @@
 - Anthropic fördert experimentelle Überprüfungen von KI-generierten Vermutungen in der Biologie mit bis zu 100 Millionen US-Dollar *(18.12.2026)*
 - Siemens beisteuert 927 IPFs *(17.12.2026)*
 - Deutschland und USA sind wichtigste Zentren *(17.12.2026)*
+- Die Dokumente belegen die Zusammenarbeit zwischen Shakespeare und Burbage 1593 und 1594 *(17.12.2026)*
 - 45 Seiten Beweis *(17.12.2026)*
 - 1 Million US-Dollar Preisgeld *(17.12.2026)*
 - Thomas Jarzombek hält private Anteile an einem KI-Startup *(16.12.2026)*
@@ -749,6 +764,8 @@
 
 ### Psychologie & Neurowissenschaft
 
+- Stille hat ähnliche Effekte wie psychedelische Drogen *(26.12.2026)*
+- Floating-Tank-Test *(26.12.2026)*
 - Einsamkeit sank von 19,4 auf 14,5 Punkte *(25.12.2026)*
 - Gespräche, in denen echtes Interesse signalisiert wurde, führten zu einem größeren Gefühl, verstanden zu werden. *(22.12.2026)*
 - Strukturierte Vergebungstraining können Groll reduzieren *(22.12.2026)*
@@ -781,6 +798,9 @@
 
 ### Archäologie & Anthropologie
 
+- Zwei der vier Tiere lebten in Gebieten wie dem Harz oder Erzgebirge. *(26.12.2026)*
+- 167.000 bis 134.000 Jahre alte Funde *(26.12.2026)*
+- 1360 Steinartefakte untersucht *(26.12.2026)*
 - Die Scheibe zeigt einen Mondsichelmond und viele Sterne. *(25.12.2026)*
 - Die Anlage ist um 7000 Jahre alt. *(25.12.2026)*
 - Die Seefahrer benutzten Sterne zur Navigation. *(25.12.2026)*
@@ -792,6 +812,8 @@
 - Herkunft des Löwen ist nicht klar *(23.12.2026)*
 - Schnittspuren auf dem Schädel *(23.12.2026)*
 - Radiokohlenstoffdatierung von 7000 Jahren *(23.12.2026)*
+- Sarkophag aus Rosengranit *(22.12.2026)*
+- zweiter Sarkophag für Mutter von Chaemwaset *(22.12.2026)*
 - Die Altersverteilung der gejagten Tiere veränderte sich. *(21.12.2026)*
 - Die Menschen suchten nach kleineren Tieren. *(21.12.2026)*
 - Feuerstellen datiert auf 18. und 19. Jahrhundert *(20.12.2026)*
@@ -896,6 +918,8 @@
 
 ### Sonstiges
 
+- 260 bis 309 Gigawattstunden Strom pro Saison *(26.12.2026)*
+- 1,6 bis 1,7 Prozent des jährlichen Wasserbedarfs *(26.12.2026)*
 - Das MERS-Coronavirus ist seit 2012 bekannt und hat sich in verschiedenen Gebieten verbreitet. *(23.12.2026)*
 - Eine Megatonnenexplosion im All würde innerhalb einiger Wochen 96 bis 97% aller Satelliten zerstören. *(22.12.2026)*
 - Die Technologie für den Nachweis würde nur wenige Kilogramm wiegen und könnte in günstige Satelliten eingebaut werden. *(22.12.2026)*
@@ -933,6 +957,160 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Samstag, 26. Dezember 2026
+
+#### Jupiters Polarstürme könnten Jahrzehnte bestehen
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/jupiters-polarstuerme-koennten-mehr-als-70-jahre-andauern/)
+
+`Klima & Atmosphäre` **Jupiters Polarstürme könnten mehr als 70 Jahre andauern.**
+
+Eine Studie beobachtete die Polarstürme von Jupiter über fünf Jahre und fand, dass 15 große Wirbel, einschließlich der beiden zentralen Polarzyklone, weitgehend bestehen blieben. Die Forscher schätzten, dass die Zyklone Jahrzehnte bestehen könnten, basierend auf einem statistischen Modell. Ein einfaches Modell konnte die Bewegungen der Zyklone nicht vollständig erklären.
+
+> **Merke:** 15 große Wirbel bestanden über fünf Jahre
+
+*Jupiter · Polarstürme · Atmosphäre · Wissenschaft · Beobachtungen*
+
+#### Rang und Alter beeinflussen Fortpflanzungsmöglichkeiten bei Guinea-Pavianen
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/alter-oder-rang-was-entscheidet-bei-guinea-pavianen-ueber-den-paarungserfolg/)
+
+`Biologie & Evolution` **Rang und Alter sind entscheidend für die Fortpflanzungsmöglichkeiten bei Guinea-Pavianen.**
+
+Forscher untersuchten die Fortpflanzungsmöglichkeiten von Guinea-Pavianen durch DNA-Analysen und Verhaltensbeobachtungen. Sie fanden heraus, dass ranghöhere und ausgewachsene Männchen mehr Junge zeugen. Der Rang und das Alter beeinflussen die Anzahl der Weibchen, mit denen sich ein Männchen paart, was wiederum seine Fortpflanzungschancen bestimmt. Die Studie wurde von Federica Dal Pesco und Christof Neumann durchgeführt.
+
+> **Merke:** Ranghöhere Männchen zeugen mehr Junge
+
+> **Merke:** Alte Männchen haben mehr Weibchen
+
+*Guinea-Pavianen · Fortpflanzung · Rang · Alter · DNA-Analyse*
+
+#### Dunkle Materie in Zwerggalaxien untersucht
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/laesst-sich-dunkle-materie-in-zwerggalaxien-durch-gammastrahlung-nachweisen/)
+
+`Astronomie & Raumfahrt` **Kein deutliches Gammastrahlungs-Signal von Dunkler Materie in Zwerggalaxien wurde gefunden.**
+
+Forscher untersuchten, ob Dunkle Materie in Zwerggalaxien durch Gammastrahlung nachgewiesen werden kann. Sie analysierten Daten von fünf Instrumenten in 20 Zwerggalaxien und fanden kein statistisch signifikantes Signal. Die Ergebnisse erlauben die Feststellung von Obergrenzen für die Reaktionsstärke, die je nach Teilchenmasse variieren.
+
+*Dunkle Materie · Gammastrahlung · Zwerggalaxien*
+
+#### Genetischer Engpass der Neandertaler
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/wann-kam-es-zum-genetischen-engpass-der-neandertaler/)
+
+`Biologie & Evolution` **Die Vielfalt der Neandertaler-Genetik sank nach dem Krapina-Phase.**
+
+Eine Studie verglich die genetische Vielfalt von Neandertalern aus verschiedenen Zeiträumen, indem sie die Form des Innenohrs analysierte. Die Krapina-Gruppe zeigte mehr Variation als die Sima-Gruppe, während die späten Neandertaler deutlich weniger Variation aufwiesen. Die Unterschiede sind eindeutig und deuten auf einen genetischen Flaschenhals hin, der nach dem Krapina-Phase eintrat. Die genaue Zeit und Ursache des Engpasses bleiben unklar.
+
+> **Merke:** Die Krapina-Gruppe war morphologisch vielfältiger als die Sima-Gruppe.
+
+*Neandertaler · genetischer Flaschenhals · Innenohrform · Morphologische Vielfalt*
+
+#### Neandertaler jagten Waldelefanten
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/neandertaler-haben-waehrend-der-letzten-warmzeit-waldelefanten-gejagt/)
+
+`Archäologie & Anthropologie` **Neandertaler haben während der letzten Warmzeit Waldelefanten in Mittelgebirgsregionen gejagt.**
+
+Forscher analysierten Strontium- und Amelogenin-Isotope in den Zähnen von Waldelefanten, um ihre Bewegungswege und Lebensräume zu rekonstruieren. Dabei wurden drei Tiere als Bullen und eines als wahrscheinliche Kuh identifiziert. Die Untersuchungen deuten darauf hin, dass zwei der Bullen in Gebieten wie dem Harz oder Erzgebirge gelebt haben, während die Kuh in offenerer Landschaft lebte. Diese Erkenntnisse könnten die Jagdstrategien der Neandertaler auf diese Tiere erläutern.
+
+> **Merke:** Zwei der vier Tiere lebten in Gebieten wie dem Harz oder Erzgebirge.
+
+*Neandertaler · Waldelefanten · Isotope · Bewegungswege · Jagdstrategien*
+
+#### Österreichs Kunstschnee verbraucht weniger Energie als angenommen
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/oesterreichs-kunstschnee-benoetigt-weniger-strom-als-vielfach-angenommen/)
+
+`Sonstiges` **Die Kunstschneemanagementanlagen in Österreich benötigen weniger Energie als bisher angenommen.**
+
+Eine Studie des Journal of Sustainable Tourism untersuchte den Wasserverbrauch und den Energiebedarf der Kunstschneemanagementanlagen in Österreich. Es wurden 1,6 bis 1,7 Prozent des jährlichen Wasserbedarfs und etwa 87.000 bis 103.000 Haushalte an Strom pro Saison verbraucht. Die Ergebnisse deuten darauf hin, dass der Energiebedarf in vielen bisherigen Untersuchungen überschätzt wurde. Die Studie wurde durch die Methodenteil der Forscher durchgeführt und berücksichtigte fünf Wintersaisons von 2014/15 bis 2022/23.
+
+> **Merke:** 260 bis 309 Gigawattstunden Strom pro Saison
+
+> **Merke:** 1,6 bis 1,7 Prozent des jährlichen Wasserbedarfs
+
+*Kunstschnee · Energieverbrauch · Österreich*
+
+#### Fresszellen verschlingen große Amöben
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/fresszellen-koennen-selbst-amoeben-verschlucken-die-groesser-sind-als-sie-selbst/)
+
+`Medizin & Gesundheit` **Makrophagen und Neutrophile können Amöben aufnehmen, selbst wenn diese größer sind als die Zellen selbst.**
+
+Wissenschaftler untersuchten, wie Makrophagen und Neutrophile Amöben aufnehmen, insbesondere die krankheitserregende Acanthamoeba polyphaga und den Entamoeba histolytica. Makrophagen konnten Acanthamoeba in membranumhüllten Bläschen aufnehmen, während Entamoeba histolytica nur teilweise eingeschlossen wurden. Die Untersuchungen erweitern das Verständnis der zellulären Immunabwehr und könnten neue Forschung zur Behandlung von Amöbeninfektionen anstoßen.
+
+> **Merke:** Makrophagen verschlingen Acanthamoeba polyphaga mit 40-50% Aufnahmerate
+
+> **Merke:** Entamoeba histolytica wird nur teilweise aufgenommen
+
+*Fresszellen · Amöben · Phagozytose · Immunabwehr · Infektionen*
+
+#### Pflanzen und die PETM
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/haben-pflanzen-vor-56-millionen-jahren-eine-extreme-warmzeit-verlaengert/)
+
+`Klima & Atmosphäre` **Pflanzen konnten während der PETM nicht schnell genug anpassen, um Kohlenstoff aufzunehmen.**
+
+Eine Studie der ETH Zürich untersuchte, wie Pflanzen während des PETM (Paläozän-Eozän-Temperaturmaximum) reagiert haben. Durch das Modellieren der Ausbreitung und evolutionären Anpassung der Pflanzen zeigte sich, dass diese nicht in der Lage waren, die Kohlenstoffaufnahme zu erhalten. Die Kohlenstoffspeicherung an Land reichte erst nach 70.000 bis 100.000 Jahren wieder auf das ursprüngliche Niveau an. In der Arktis profitierten die Pflanzen jedoch von den höheren Temperaturen und längeren Wachstumsperioden. Die Ergebnisse sind relevant für den heutigen Klimawandel, da Pflanzen weniger Zeit haben, sich anzupassen.
+
+*PETM · Pflanzen · Kohlenstoffaufnahme · Klimawandel · Evolution · Modellierung*
+
+#### Quantenphysik und KI für bessere Teleskope
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/ki-findet-quanten-trick-fuer-bessere-teleskope/2360187)
+
+`Astronomie & Raumfahrt` **Künstliche Intelligenz hat ein neues Prinzip für die Nutzung von Quantenphänomenen in Teleskopen vorgeschlagen, das die Effizienz um 22,1 Prozent erhöht.**
+
+Ein Team um Mario Krenn von der Universität Tübingen hat mit Hilfe einer künstlichen Intelligenz ein neues Prinzip entwickelt, das es ermöglicht, 72,1 Prozent der verfügbaren Phaseninformationen aus dem Sternlicht zu gewinnen. Dies erreicht eine Verbesserung der bisherigen 50-Prozent-Grenze. Die Methode basiert auf dem Einsatz von Squeezer-Optik, die es ermöglicht, Messergebnisse zu erzeugen, die nicht mehr erkennen lassen, ob ursprünglich beide Photonen bei Teleskop A oder B eingetroffen sind. Das Prinzip wurde noch nicht im Labor getestet.
+
+> **Merke:** 72,1 Prozent der verfügbaren Phaseninformationen können nun gewonnen werden
+
+*Quantentechnologie · Künstliche Intelligenz · Teleskope · Phasenunterschied · Interferometrie*
+
+#### Glymphatisches System im Tiefschlaf
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/gehirnwaesche-im-tiefschlaf-schutz-vor-alzheimer-verena-dzialas-sc/2360388)
+
+`Medizin & Gesundheit` **Das glymphatische System hilft dem Gehirn, verklumptes Protein abzubauen, was für die Prävention von Alzheimer relevant ist.**
+
+Die Neurowissenschaftlerin Verena Dzialas erläutert das glymphatische System, ein Reinigungsnetzwerk im Gehirn, das besonders im Tiefschlaf aktiv ist. Es hilft, verklumptes Protein abzubauen, was für die Prävention von neurodegenerativen Erkrankungen wie Alzheimer wichtig ist. Die Entdeckung wurde 2012 durch Forscher an Alzheimer-Patienten und -Patientinnen bestätigt.
+
+> **Merke:** 2012 wurde das glymphatische System entdeckt
+
+> **Merke:** Es ist besonders aktiv im Tiefschlaf
+
+*glymphatisches System · Tiefschlaf · Alzheimer · Reinigung des Gehirns · verklumptes Protein*
+
+#### Neue Funde über Denisovaner in China
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209)
+
+`Archäologie & Anthropologie` **Forscher entdeckten in der Bianfu-Höhle in China Werkzeuge und Überreste von Denisovanern, die das Bild der Frühmenschenfamilie erweitern.**
+
+In der Bianfu-Höhle im Südwesten Chinas fanden Forscher Werkzeuge und Überreste von Denisovanern, die etwa 167.000 bis 134.000 Jahre alt sind. Die Teams um Qiaomei Fu und Fahu Chen untersuchten mehr als 1360 Steinartefakte und erhielten Einblicke in die Lebensweise dieser Frühmenschen. Die Entdeckung liefert wichtige Informationen über die Verbreitung und die Lebensweise der Denisovaner, die bislang nur vereinzelt bekannt waren.
+
+> **Merke:** 167.000 bis 134.000 Jahre alte Funde
+
+> **Merke:** 1360 Steinartefakte untersucht
+
+*Denisovaner · Fossilien · Frühmenschen · Bianfu-Höhle*
+
+#### Stille und ihre Therapeutischen Wirkungen
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/psychologie-heilkraft-des-schweigens-was-stille-unserer-psyche-bringt-a-ed860c58-91fa-434f-b532-041ea0f49754#ref=rss)
+
+`Psychologie & Neurowissenschaft` **Stille kann psychische Heilung fördern, wie neuere Studien zeigen.**
+
+Wissenschaftler untersuchten, wie Menschen in geräuschlose Momente eintauchen und fanden heraus, dass Stille ähnliche Effekte wie psychedelische Drogen hat. Ein Floating-Tank-Test ergab, dass die Teilnehmer fast so gut wie nach der Einnahme einer psychedelischen Droge fühlten. Diese Ergebnisse könnten neue Wege in der Therapie eröffnen, insbesondere für Menschen mit psychischen Erkrankungen.
+
+> **Merke:** Stille hat ähnliche Effekte wie psychedelische Drogen
+
+> **Merke:** Floating-Tank-Test
+
+*Stille · Psychotherapie · Floating-Tank · Psychedelische Drogen*
 
 ### Freitag, 25. Dezember 2026
 
@@ -1565,6 +1743,18 @@ Eine Studie analysierte 205 Planetensysteme und fand, dass Gasriesen mit mehr al
 > **Merke:** 10 Systeme mit 90-Grad-Winkeln
 
 *Gezeiten · Planetensysteme · Bahnneigung · Sternrotation · Gasriesen*
+
+#### Supermond 2026
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/natur/supermond-bilder-aus-stuttgart-spanien-brasilien-a-e65872b6-445a-4b98-bb08-e40567bc899f#ref=rss)
+
+`Astronomie & Raumfahrt` **Der Supermond 2026 war der erdnächste Vollmond seit fast neun Jahren.**
+
+Der Supermond 2026, der am 24. Dezember 2026 stattfand, war der erdnächste Vollmond seit fast neun Jahren, erscheint etwa acht Prozent größer und 16 Prozent heller als ein durchschnittlicher Vollmond. Dieses Himmelsphänomen wurde in verschiedenen Teilen der Welt beobachtet, insbesondere in Deutschland, Spanien und Brasilien. Die Voraussagen des Deutschen Wetterdienstes und der Sternfreunde halfen bei der Bestimmung der besten Beobachtungsorte.
+
+> **Merke:** Der Mond erreichte seinen erdnächsten Punkt um 9:29 Uhr am 24. Dezember 2026.
+
+*Supermond · Vollmond · Himmelsphänomen*
 
 #### Gravitationswellen: 490 neue Ereignisse dokumentiert
 
@@ -2596,6 +2786,20 @@ In Deutschland sind etwa 5 Millionen Photovoltaikanlagen installiert, und viele 
 
 *Solarmodule · Altkristall · Rohstoffrecycling · Nachhaltigkeit · Entsorgung*
 
+#### Ägyptische Archäologie: Familie Ramses II. entdeckt
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss)
+
+`Archäologie & Anthropologie` **Archäologen fanden den Sarkophag von Kronprinz Chaemwaset und dessen Mutter in Sakkara.**
+
+Archäologen in Ägypten haben in der Nekropole von Sakkara einen Grabschacht, mehrere Kammern und Artefakte entdeckt, die mit dem Sohn von Ramses II., Kronprinz Chaemwaset, in Verbindung stehen. Die Ausgrabungen wurden durch den ägyptischen Regierungschef Mustafa Madbuli bekanntgegeben. Der Sarkophag von Chaemwaset, aus Rosengranit und farbig gestaltet, wurde identifiziert, ebenso wie der von seiner Mutter, der zweiten Ehefrau Ramses II. Die Entdeckung ist wegen ihrer Verbindung zur königlichen Familie von Ramses II. von außergewöhnlicher Bedeutung.
+
+> **Merke:** Sarkophag aus Rosengranit
+
+> **Merke:** zweiter Sarkophag für Mutter von Chaemwaset
+
+*Ägypten · Ramses II. · Archäologie · Sarkophag · Sakkara*
+
 #### Badminton-Roboter besiegt ehemaligen Weltmeister
 
 *heise online Wissen* · [Original](https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
@@ -3071,6 +3275,20 @@ SpaceX musste den 16. Testflug der Starship-Rakete abblasen, da bei der Betankun
 > **Merke:** Testflug verschoben auf Montag
 
 *SpaceX · Starship · Raumfahrt · Testflug · Treibstoffleck*
+
+#### Starship-Testflug verschoben
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Starship-Testflug-verschoben-Problem-am-Boden-11567456.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Ein Leck im Boden-System verhinderte den 16. Testflug der Starship-Rakete.**
+
+Die Starship-Rakete von SpaceX musste ihren 16. Testflug aufgrund eines Lecks im Boden-System verschoben werden. Das Problem tritt bei der Betankung auf. Die Rakete sollte ursprünglich am Sonntagnachmittag in Texas starten, um anschließend in die Erdumlaufbahn zu schwenken. SpaceX plant den nächsten Versuch für den 21. Dezember.
+
+> **Merke:** Leck im Boden-System verhinderte Start
+
+> **Merke:** Plan für Montag oder Dienstag
+
+*Starship · SpaceX · Raumfahrt · Testflug · Leck*
 
 ### Sonntag, 20. Dezember 2026
 
@@ -4386,6 +4604,20 @@ JabRef 6.0 integriert Git, um Änderungen bei gemeinsamer Bearbeitung von BibTeX
 
 *JabRef · Git · BibTeX · Literaturverwaltung · Zusammenarbeit · LibreOffice · Zotero*
 
+#### Europas eigenes Astronautenflugsystem
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Die ESA plant, ein eigenes Transportsystem für Astronauten ins All zu entwickeln.**
+
+Die Europäische Raumfahrtbehörde ESA hat beschlossen, ein eigenes Transportsystem für Astronauten ins All zu entwickeln. 260 Millionen Euro werden für die Vorbereitungsarbeiten zur Verfügung gestellt. Das Ziel ist es, ab 2036 selbstständig Astronauten ins All zu befördern, um Abhängigkeiten zu vermeiden. Die ESA will sich auf eine Referenz-Rakete basieren, um die Technik zu entwickeln, ohne sich bereits auf eine spezifische Technologie festzulegen.
+
+> **Merke:** 260 Millionen Euro für Vorbereitungsarbeiten
+
+> **Merke:** Ziel: eigenständiges Astronautenflugsystem ab 2036
+
+*Europa · Raumfahrt · Astronauten · Transportsystem*
+
 #### Ähnlichkeit im taktischen Spielverhalten von Frauen- und Männerfußball
 
 *SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/taktisches-spielverhalten-frauenfussball-und-maennerfussball-aehneln-sich-staerker-als-selbst-fachleute-vermuten-a-05da4f78-6d55-4253-a5ff-384da50db8d8#ref=rss)
@@ -4399,6 +4631,18 @@ Eine Studie der Deutschen Sporthochschule Köln hat gezeigt, dass Fachleute nur 
 > **Merke:** Keine verlässlichen taktischen Unterschiede gefunden
 
 *Fußball · Taktik · Geschlechtsunterschiede · Forschung · Spielverhalten*
+
+#### KI-Forschung in der Geschichtswissenschaft
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **KI-Modelle finden unbekannte Informationen über William Shakespeare in alten Gerichtsakten.**
+
+Ein Geschichtsprofessor aus Kalifornien nutzte KI-Modelle, um in digitalisierten Rechtsdokumenten aus dem 13. bis 18. Jahrhundert nach Erwähnungen von William Shakespeare zu suchen. Dabei fand er zwei neue Aufzeichnungen, die die Zusammenarbeit zwischen Shakespeare und Richard Burbage früher als bisher bekannt erläutern. Die KI-Modelle Claude Fable von Anthropic und GPT-Astra von OpenAI benötigten nur eine Stunde, um von mehr als 54.000 Zeilen auf 39 relevanten Einträge zu kommen. Diese Entdeckungen sind von großer wissenschaftlicher Bedeutung, da sie Einblicke in das Leben des Dichters vor seinem Ruhm geben.
+
+> **Merke:** Die Dokumente belegen die Zusammenarbeit zwischen Shakespeare und Burbage 1593 und 1594
+
+*KI · Geschichtswissenschaft · William Shakespeare · Gerichtsakten · Recherchetechniken*
 
 #### Widerlegung des Schlagzeuger-Fluchs
 
