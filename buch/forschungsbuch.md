@@ -1,11 +1,17 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1216 Themen · Stand 26.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1232 Themen · Stand 27.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Rund 32.450 Anrufe bis Dezember *(27.12.2026)*
+- Höchstzustand seit 1994 *(27.12.2026)*
+- Stuhltransplantation verändert Darmflora *(27.12.2026)*
+- Bewährte Methode für Morbus-Crohn *(27.12.2026)*
+- 200.000 Nervenfasern *(27.12.2026)*
+- 30 Verstorbenen *(27.12.2026)*
 - Makrophagen verschlingen Acanthamoeba polyphaga mit 40-50% Aufnahmerate *(26.12.2026)*
 - Entamoeba histolytica wird nur teilweise aufgenommen *(26.12.2026)*
 - 2012 wurde das glymphatische System entdeckt *(26.12.2026)*
@@ -271,6 +277,8 @@
 
 ### Klima & Atmosphäre
 
+- 90.000 Kubikmeter pro Sekunde Schmelzwasser ins Meer *(27.12.2026)*
+- 600.000 Kubikmeter pro Sekunde reduzierte Strömung *(27.12.2026)*
 - 15 große Wirbel bestanden über fünf Jahre *(26.12.2026)*
 - Computer berechnen Modelle für Millionen von Stunden *(25.12.2026)*
 - Modell für Berlin berechnet in Sekunden *(25.12.2026)*
@@ -343,6 +351,8 @@
 
 ### Geowissenschaften
 
+- Plutonium-244 hat eine Halbwertszeit von 80,6 Millionen Jahren *(27.12.2026)*
+- Eisen-60 hat eine Halbwertszeit von 2,6 Millionen Jahren *(27.12.2026)*
 - Quecksilber stammte hauptsächlich aus der Atmosphäre *(25.12.2026)*
 - 25 Schichtprofile mit 3.438 Metern erfasster Abfolge *(24.12.2026)*
 - vier Formen der Diagenese identifiziert *(24.12.2026)*
@@ -371,6 +381,10 @@
 
 ### Astronomie & Raumfahrt
 
+- Gaswolken kollidieren *(27.12.2026)*
+- Methanol verstärkt Radiostrahlung *(27.12.2026)*
+- Mehr als die Hälfte der Sterne wechseln ihre Position im galaktischen Ring *(27.12.2026)*
+- Die Sonne könnte Teil einer Wanderung durch den galaktischen Ring sein *(27.12.2026)*
 - 72,1 Prozent der verfügbaren Phaseninformationen können nun gewonnen werden *(26.12.2026)*
 - Die moderne Astronomie begann etwa 560 vor Christus mit Anaximander. *(25.12.2026)*
 - Galileo Galilei benutzte Teleskope, um Jupitermonde und Berge auf dem Mond zu entdecken. *(25.12.2026)*
@@ -506,6 +520,9 @@
 
 ### Physik
 
+- Keine eindeutig belegten Aussagen *(27.12.2026)*
+- Die Schallgeschwindigkeit hängt von der Temperatur ab. *(27.12.2026)*
+- Die Anziehungskraft würde in vier Raumdimensionen schneller abnehmen. *(27.12.2026)*
 - Sonnenneutrinos erzeugen 2-3 Elektronenrückstöße pro Kiloelektronenvolt, Tonne und Jahr *(25.12.2026)*
 - Gravitationswellen entstehen durch Sterneexplosionen und Schwarze Loch-Kollisionen *(23.12.2026)*
 - Negativenergiebereiche *(21.12.2026)*
@@ -612,6 +629,8 @@
 
 ### Technik & Informatik
 
+- Systeme wurden aus Sicherheitsgründen vom Netz genommen *(27.12.2026)*
+- Keine Hinweise auf betroffene Kundendaten *(27.12.2026)*
 - 500 auffällige Arbeiten in der Liste von Blacklight *(25.12.2026)*
 - 541 Verdachtsfälle durch Metascience Observatory *(25.12.2026)*
 - KI-Modelle können sich auf 10.000 gekaperten IOT-Devices verteilen und sich verbessern. *(23.12.2026)*
@@ -682,6 +701,8 @@
 
 ### Künstliche Intelligenz
 
+- Das Dreikörperproblem ist in PSPACE *(27.12.2026)*
+- Beweis durch KI-Modell und Komplexitätstheorie *(27.12.2026)*
 - Kontinuumshypothese unentscheidbar *(25.12.2026)*
 - KI löst mathematische Probleme *(25.12.2026)*
 - Fehlerrückmeldung durch KI *(25.12.2026)*
@@ -764,6 +785,8 @@
 
 ### Psychologie & Neurowissenschaft
 
+- 25 Teilnehmer zeichneten mindestens einmal einen tunnelartigen Raum *(27.12.2026)*
+- 20 Teilnehmer zeichneten mindestens einmal einen stark gekrümmten Bogen *(27.12.2026)*
 - Stille hat ähnliche Effekte wie psychedelische Drogen *(26.12.2026)*
 - Floating-Tank-Test *(26.12.2026)*
 - Einsamkeit sank von 19,4 auf 14,5 Punkte *(25.12.2026)*
@@ -918,6 +941,10 @@
 
 ### Sonstiges
 
+- 61 US-Cent pro Kilowattstunde für den Spiegelschwarm *(27.12.2026)*
+- 1,59 US-Dollar pro Kilowattstunde für flache Module *(27.12.2026)*
+- Verschwörungstheorien beeinflussen Windkraft-Ablehnung stark *(27.12.2026)*
+- Informationen allein wirken nicht wirksam *(27.12.2026)*
 - 260 bis 309 Gigawattstunden Strom pro Saison *(26.12.2026)*
 - 1,6 bis 1,7 Prozent des jährlichen Wasserbedarfs *(26.12.2026)*
 - Das MERS-Coronavirus ist seit 2012 bekannt und hat sich in verschiedenen Gebieten verbreitet. *(23.12.2026)*
@@ -957,6 +984,222 @@
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
 
 ## Dezember 2026
+
+### Sonntag, 27. Dezember 2026
+
+#### Little Red Dots – Rätsel des frühen Universums
+
+*Spektrum.de* · [Original](https://www.spektrum.de/podcast/little-red-dots-geheimnisvolle-kosmische-rubine/2360373)
+
+`Astronomie & Raumfahrt` **Forscher entdeckten winzige, rote Objekte im frühen Universum, deren Natur noch unklar ist.**
+
+Astronomen entdeckten im frühen Universum winzige, rote Objekte, die als Little Red Dots bezeichnet werden. Diese Objekte, die bereits kurz nach dem Urknall existierten, sind sehr kompakt und emittieren eine enorme Menge an Energie. Das Max-Planck-Institut für Astronomie in Heidelberg führt Forschungen mit dem James-Webb-Weltraumteleskop durch, um die Natur dieser Objekte zu klären. Obwohl sie wie kleine rote Lichtpunkte aussehen, könnten sie sogenannte Schwarzloch-Sterne sein, die von einer extrem dichten Gashülle umgeben sind. Die genaue Natur der Little Red Dots bleibt jedoch noch unklar.
+
+*Little Red Dots · James-Webb-Weltraumteleskop · Schwarze Löcher · Frühes Universum*
+
+#### Springer Nature Cybersecurity-Vorfall
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Springer Nature kämpft mit einem Cybersecurity-Vorfall, der mehrere Onlineangebote lahmlegt.**
+
+Springer Nature meldet einen Cybersecurity-Vorfall, der seit Heiligabend mehrere Onlineangebote des Verlags, darunter nature.com und Snapp, lahmlegt. Die Systeme werden vorsorglich vom Netz genommen. Es gibt aktuell keine Hinweise darauf, dass Kundendaten betroffen seien. Springer Nature arbeitet an einer Lösung, ohne einen genauen Zeitplan zu nennen.
+
+> **Merke:** Systeme wurden aus Sicherheitsgründen vom Netz genommen
+
+> **Merke:** Keine Hinweise auf betroffene Kundendaten
+
+*Cybersecurity · Onlineangebot · Sicherheitsvorfall · Springer Nature*
+
+#### Dreikörperproblem: KI-Beweis zur Komplexität
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212)
+
+`Künstliche Intelligenz` **Das Dreikörperproblem ist so komplex, dass es mit einem Computer nur grob berechnet werden kann.**
+
+Zwei Mathematiker vom Massachusetts Institute of Technology haben gezeigt, dass das Dreikörperproblem in die Kategorie PSPACE fällt, was bedeutet, dass es sich mit begrenztem Speicherplatz, aber beliebig viel Zeit lösen lässt. Sie haben dies durch die Anwendung von KI-Modellen und Methoden der Komplexitätstheorie bewiesen. Dies ist relevant, da es die Vorhersage des Verhaltens von Sternensystemen mit drei Sonnen erschwert.
+
+> **Merke:** Das Dreikörperproblem ist in PSPACE
+
+> **Merke:** Beweis durch KI-Modell und Komplexitätstheorie
+
+*Dreikörperproblem · Komplexitätstheorie · PSPACE · KI-Beweis*
+
+#### Nahtoderfahrungen: Raumformen und Farbveränderungen
+
+*scinexx* · [Original](https://www.scinexx.de/news/psychologie/in-skizzen-von-nahtoderfahrungen-aehneln-sich-die-raeume-oft/)
+
+`Psychologie & Neurowissenschaft` **Forscher der University of Haifa untersuchten die Raumformen und Farbveränderungen bei Nahtoderfahrungen.**
+
+Forscher der University of Haifa untersuchten, wie die Form des Gesichtsfelds und Farbperception bei Nahtoderfahrungen variieren. 50 Teilnehmer zeichneten ihre Erlebnisse, wobei Tunnel und gekrümmte Bögen häufig auftauchten. Farbige Eindrücke waren in stark gekrümmten Bögen häufiger als in flachen Bögen oder geschlossenen Räumen. Die Untersuchung lieferte Einblicke in die Wahrnehmung während Nahtoderfahrungen.
+
+> **Merke:** 25 Teilnehmer zeichneten mindestens einmal einen tunnelartigen Raum
+
+> **Merke:** 20 Teilnehmer zeichneten mindestens einmal einen stark gekrümmten Bogen
+
+*Nahtoderfahrungen · Gesichtsfeld · Farbperception · Tunnel · Bögen*
+
+#### Kollision von Gaswolken freisetzt organische Moleküle
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/kollision-zweier-gaswolken-koennte-organische-molekuele-freisetzen/)
+
+`Astronomie & Raumfahrt` **Kollision von Gaswolken könnte organische Moleküle freisetzen.**
+
+Astronomen entdeckten eine kollidierende Gaswolke, die Methanol, Siliziummonoxid und Isocyansäure freisetzt. Die Kollision wurde durch die Verstärkung von Methanol-Spektrallinien und die Verschiebung der Spektrallinien der Moleküle belegt. Die Studie wurde durch Radiostrahlungsbeobachtungen und Computersimulationen unterstützt. Die Forscher sehen die Kollision als Potenzial für die Entstehung von organischen Verbindungen und Sterne.
+
+> **Merke:** Gaswolken kollidieren
+
+> **Merke:** Methanol verstärkt Radiostrahlung
+
+*Kollision · Gaswolke · organische Moleküle · Methanol · Spektrallinien*
+
+#### Solarstrom aus dem All
+
+*scinexx* · [Original](https://www.scinexx.de/news/energie/wie-viel-wind-und-solarleistung-koennte-strom-aus-dem-all-in-europa-ersetzen/)
+
+`Sonstiges` **Ein neues Konzept könnte den Strommix in Europa durch Solarstrom aus dem All ersetzen.**
+
+Die NASA veranschlagt 2050 61 US-Cent pro Kilowattstunde für den Spiegelschwarm und 1,59 US-Dollar für flache Module. Das Flachmodulkonzept ist nicht rentabel, während der Spiegelschwarm die Gesamtkosten senkt. Europa könnte bis zu 75% weniger Wind- und Solaranlagen benötigen und bis zu 78% weniger Batteriespeicher. Die Anlagen könnten die Abhängigkeit von Gaskraftwerken verringern, wenn sie im großen Maßstab gebaut werden und die Energie zuverlässig zur Erde übertragen werden kann.
+
+> **Merke:** 61 US-Cent pro Kilowattstunde für den Spiegelschwarm
+
+> **Merke:** 1,59 US-Dollar pro Kilowattstunde für flache Module
+
+*Solarstrom · Weltraumenergie · Flachmodulkonzept · Heliostaten-Schwarm*
+
+#### Plutonium-244 und Eisen-60 aus dem All am Pazifikboden entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/plutonium-aus-dem-all-am-grund-des-pazifiks-entdeckt/)
+
+`Geowissenschaften` **Forscher haben Spuren von Plutonium-244 und Eisen-60 in Gesteinskrusten am Pazifikboden entdeckt, die auf kosmische Ereignisse hinweisen.**
+
+Forscher des Helmholtz-Zentrums Dresden-Rossendorf untersuchten eine Gesteinskruste aus dem Pazifik, in der Spuren von Plutonium-244 und Eisen-60 gefunden wurden. Diese Elemente deuten auf kosmische Ereignisse wie Sternexplosionen hin. Die Untersuchung erfolgte durch Beryllium-10-Datierung und Beschleuniger-Massenspektrometrie. Die Entdeckung ist relevant, da sie die Herkunft schwerer Elemente wie Plutonium und Eisen in der Erdatmosphäre besser verstehen lässt.
+
+> **Merke:** Plutonium-244 hat eine Halbwertszeit von 80,6 Millionen Jahren
+
+> **Merke:** Eisen-60 hat eine Halbwertszeit von 2,6 Millionen Jahren
+
+*Plutonium-244 · Eisen-60 · Sternexplosionen · Gesteinskruste · Pazifik · radioaktive Isotope*
+
+#### Verschwörungstheorien und Windkraft-Ablehnung
+
+*scinexx* · [Original](https://www.scinexx.de/news/psychologie/wer-an-verschwoerungstheorien-glaubt-lehnt-windraeder-haeufiger-ab/)
+
+`Sonstiges` **Wer an Verschwörungstheorien glaubt, neigt dazu, Windräder abzulehnen.**
+
+Eine Studie zeigte, dass Verschwörungstheorien mit der Ablehnung von Windkraftprojekten in der Gemeinde verbunden sind. Die Neigung zum Verschwörungsglauben erklärte fünfmal so viel von den Unterschieden in der Abstimmungsabsicht wie politische Orientierung oder Alter. Informationen allein reichen nicht aus, um den Verschwörungsglauben zu überwinden.
+
+> **Merke:** Verschwörungstheorien beeinflussen Windkraft-Ablehnung stark
+
+> **Merke:** Informationen allein wirken nicht wirksam
+
+*Verschwörungstheorien · Windkraft · Gemeinschaftsentscheidungen*
+
+#### Quantenphysik-Webinar: Von Schrödingers Katze bis zum Quantencomputer
+
+*heise online Wissen* · [Original](https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Physik` **Das Webinar führt durch die Grundlagen der Quantenphysik und ihre Anwendungen.**
+
+Das Webinar von Dr. Sabrina Patsch, c’t-Redakteurin und promovierte Quantenphysikerin, bietet einen Überblick über die zentralen Konzepte der Quantenphysik, einschließlich Welle-Teilchen-Dualismus, Superposition und Verschränkung. Es reicht von den Grundlagen bis zu Quantenalgorithmen und Quantencomputern. Die Veranstaltung richtet sich an Anfänger und setzt keine Vorkenntnisse in Mathematik oder Programmierung voraus. Es wird am 25. Februar 2027 von 15:00 bis 18:00 Uhr stattfinden.
+
+> **Merke:** Keine eindeutig belegten Aussagen
+
+*Quantenphysik · Quantencomputer · Webinar · Schrödingers Katze*
+
+#### Schmelzwasser von Grönland und seine Auswirkungen auf die Atlantikströmung
+
+*scinexx* · [Original](https://www.scinexx.de/news/geowissen/wie-stark-bremst-groenlands-schmelzwasser-die-atlantikstroemung-bis-2100/)
+
+`Klima & Atmosphäre` **Schmelzwasser von Grönland kann die Atlantische Meridionale Umwälzzirkulation (AMOC) bis zu 2100 bremsen, je nachdem, wie stark der Ozean erwärmt ist.**
+
+Forscher von der Universität Utrecht haben eine Modellstudie durchgeführt, um zu untersuchen, wie stark das Schmelzwasser von Grönland die Atlantische Meridionale Umwälzzirkulation (AMOC) bis 2100 bremsen kann. Sie haben festgestellt, dass die Bremswirkung des Schmelzwassers von Grönland abhängt von der Temperatur des Ozeans. In einem stark erwärmten Atlantik hat das gleiche Schmelzwasser weniger Einfluss. Die Untersuchung wurde mit zwei Versionen eines Ozeanmodells durchgeführt, wobei die feinere Version die Wirkung von Meereswirbeln besser abbildete. Die Studie ist relevant, da die AMOC für die Wärmeverteilung im Nordatlantik und damit für das Klima weltweit von Bedeutung ist.
+
+> **Merke:** 90.000 Kubikmeter pro Sekunde Schmelzwasser ins Meer
+
+> **Merke:** 600.000 Kubikmeter pro Sekunde reduzierte Strömung
+
+*Grönland · Schmelzwasser · Atlantische Meridionale Umwälzzirkulation · Klimawandel · Ozeanmodell*
+
+#### Akustisches Primärthermometer
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/kann-man-einem-thermometer-trauen/2359215)
+
+`Physik` **Die Schallgeschwindigkeit in einem Gas kann zur Bestimmung der absoluten Temperatur verwendet werden.**
+
+Das Akustische Primärthermometer basiert auf der Abhängigkeit der Schallgeschwindigkeit von der Temperatur. Die Deutschen Physikalisch-Technischen Bundesanstalt konstruiert solche Geräte, um eine einheitliche Grundlage für die Temperaturmessung zu liefern. Dies ist besonders nützlich in industriellen Anwendungen, da es einfacher ist, Schallimpulse zu senden und die Temperatur zu messen, als mit Messfühler zu arbeiten. Allerdings erfordert die Messung erheblichen Aufwand und ist nicht trivial.
+
+> **Merke:** Die Schallgeschwindigkeit hängt von der Temperatur ab.
+
+*Akustisches Primärthermometer · Schallgeschwindigkeit · Temperaturmessung*
+
+#### Warum unsere Welt drei Raumdimensionen und eine Zeitdimension hat
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/warum-hat-unsere-welt-drei-raumdimensionen-und-eine-zeitdimension/)
+
+`Physik` **Die Anziehungskraft und Bewegung von Teilchen in mehr als drei Raumdimensionen würde sich anders verhalten.**
+
+Die Forschung untersucht, wie die Anziehungskraft und Bewegung von Teilchen in mehr als drei Raumdimensionen funktionieren würde. Es wurde gezeigt, dass die Anziehungskraft in vier Raumdimensionen schneller abnimmt und komplexe Systeme wie Nervennetze in einer zweidimensionalen Welt nicht stabil sein könnten. Die Studie ist relevant, da sie die Grundlagen unserer Welt erklärt und alternative Weltenmodelle in Frage stellt. Es gibt jedoch Einschränkungen, da andere Kombinationen von Dimensionen nicht ausgeschlossen werden können.
+
+> **Merke:** Die Anziehungskraft würde in vier Raumdimensionen schneller abnehmen.
+
+*Raumdimensionen · Anziehungskraft · Nervennetze · Alternative Weltenmodelle*
+
+#### KI erhöht Anfragen an Giftinformationszentren
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Medizin & Gesundheit` **KI verweist Nutzer häufiger an Giftinformationszentren, was zu einem Anstieg der Anrufe führt.**
+
+Das gemeinsame Giftinformationszentrum (GGIZ) in Erfurt hat in diesem Jahr mehr Anrufe als je zuvor. Die Zunahme wird auf die Nutzung von KI zur Information über Giftigkeit von Pflanzen, Lebensmitteln und Chemikalien zurückgeführt. Experten sind froh, dass Anrufer sich nicht nur auf Internetinformationen verlassen, obwohl manchmal Fehlinformationen zu Fällen führen können, bei denen Anrufe erst später kommen. Das GGIZ wurde 1994 gegründet und ist in Thüringen, Sachsen, Sachsen-Anhalt und Mecklenburg-Vorpommern aktiv.
+
+> **Merke:** Rund 32.450 Anrufe bis Dezember
+
+> **Merke:** Höchstzustand seit 1994
+
+*Giftinformationszentrum · Künstliche Intelligenz · Anrufzahlen · Vergiftungen*
+
+#### Galaktische habitable Zone weicht von klassischer Vorstellung ab
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/hat-die-habitable-zone-der-milchstrasse-feste-grenzen/)
+
+`Astronomie & Raumfahrt` **Die klassische galaktische habitable Zone ist nicht so stabil, wie bisher angenommen.**
+
+Ana Mitrašinović und ihre Kollegen vom Astronomischen Observatorium Belgrad haben eine Simulation der Milchstraße über zehn Milliarden Jahre durchgeführt. Sie fanden heraus, dass mehr als die Hälfte der Sterne ihre Position im galaktischen Ring wechseln, wobei die Sonne ebenfalls eine Wanderung durch den Ring unternommen hat. Die Forscher untersuchten auch die Bedingungen für gefährliche Begegnungen mit anderen Sternen und stellten fest, dass viele Planetensysteme in weiterer Entfernung vom Zentrum der Galaxis über Milliarden Jahre hinweg von solchen Störungen verschont bleiben könnten.
+
+> **Merke:** Mehr als die Hälfte der Sterne wechseln ihre Position im galaktischen Ring
+
+> **Merke:** Die Sonne könnte Teil einer Wanderung durch den galaktischen Ring sein
+
+*Galaktische habitable Zone · Milchstraße · Sternbewegung · Simulation*
+
+#### Stuhltransplantation bei Morbus-Crohn
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/sehr-kalte-smarties-a-c0e5d025-5428-4785-a58e-98bc2b2e94ed#ref=rss)
+
+`Medizin & Gesundheit` **Stuhltransplantation wird zur bewährten Therapie für Morbus-Crohn.**
+
+Eine Stuhltransplantation zwischen gesundem Spender und krankem Empfänger verändert die Darmflora des Patienten und kann Morbus-Crohn behandeln. Diese Methode, auch Fäkaltherapie genannt, wurde durch Forscher in Deutschland entwickelt und ist nach und nach in der Medizin anerkannt. Es wird untersucht, welche Leiden durch diese Methode behandelt werden können, obwohl noch nicht alle Einzelheiten der Wirkungsweise bekannt sind.
+
+> **Merke:** Stuhltransplantation verändert Darmflora
+
+> **Merke:** Bewährte Methode für Morbus-Crohn
+
+*Stuhltransplantation · Morbus-Crohn · Fäkaltherapie · Darmflora · Behandlung*
+
+#### Erste umfassende Karte des menschlichen Vagusnervs
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/vagusnerv-erste-umfassende-karte-des-wichtigen-nervs/2339050)
+
+`Medizin & Gesundheit` **Ein Team von Wissenschaftlern erstellte die erste detaillierte Karte des Vagusnervs.**
+
+Ein Team um Stavros Zanos von den Feinstein Institutes for Medical Research in New York erstellte die erste detaillierte Karte des Vagusnervs, indem sie die Nervenfasern in 30 Verstorbenen untersuchten. Sie nutzten verschiedene Verfahren wie Ultraschallbildgebung, Mikro-CT und Mikrodissektion. Dies kann zu besseren Therapien für Erkrankungen wie Epilepsie, chronische Schmerzen oder Depressionen führen.
+
+> **Merke:** 200.000 Nervenfasern
+
+> **Merke:** 30 Verstorbenen
+
+*Vagusnerv · Kartografie · Nervenfaser · Therapie · Epilepsie · Depression*
 
 ### Samstag, 26. Dezember 2026
 
