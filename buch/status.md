@@ -1,16 +1,16 @@
-# Verarbeitungsstand (30.12.2026 03:05)
+# Verarbeitungsstand (31.12.2026 02:15)
 
-- **fertig**: 746 Beiträge (2025-06-17 bis 2026-12-29)
-- **Themen im Buch**: 1303
-- **Fakten**: 1010
+- **fertig**: 771 Beiträge (2025-06-17 bis 2026-12-30)
+- **Themen im Buch**: 1341
+- **Fakten**: 1053
 
 ## Themen je Quelle
 
-- Deutschlandfunk: 885 (zuletzt 2026-12-29)
-- scinexx: 145 (zuletzt 2026-12-29)
-- Spektrum.de: 88 (zuletzt 2026-12-29)
-- SPIEGEL Wissenschaft: 64 (zuletzt 2026-12-29)
-- heise online Wissen: 52 (zuletzt 2026-12-28)
+- Deutschlandfunk: 903 (zuletzt 2026-12-30)
+- scinexx: 153 (zuletzt 2026-12-30)
+- Spektrum.de: 93 (zuletzt 2026-12-30)
+- SPIEGEL Wissenschaft: 68 (zuletzt 2026-12-30)
+- heise online Wissen: 55 (zuletzt 2026-12-30)
 - tagesschau.de Wissen: 44 (zuletzt 2026-12-29)
 - Fraunhofer: 25 (zuletzt 2026-12-01)
 

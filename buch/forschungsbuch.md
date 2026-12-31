@@ -1,11 +1,18 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1303 Themen · Stand 30.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1341 Themen · Stand 31.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- 1000 Patienten beteiligt *(30.12.2026)*
+- 10% Anzahl der Attacken reduziert *(30.12.2026)*
+- 30% der Menschen in Deutschland haben Fettleber, oft unerkannt. *(30.12.2026)*
+- Millionen Deutsche verzichten auf Vorsorgeuntersuchungen *(30.12.2026)*
+- Furcht vor Diagnosen, Kosten und medizinischen Untersuchungen *(30.12.2026)*
+- 20 bis 40 Menschen mit Böllerverletzungen operiert wurden *(30.12.2026)*
+- 70 bis 80 Prozent der Verletzungen selbst verschuldet *(30.12.2026)*
 - 50 Millionen verlorene Jahre durch zu wenig Obst *(29.12.2026)*
 - 38 Millionen verlorene Jahre durch zu viel Salz *(29.12.2026)*
 - 53% der Verletzungen betrafen die Hände *(29.12.2026)*
@@ -241,6 +248,12 @@
 
 ### Ökologie & Artenvielfalt
 
+- Wildtiere, insbesondere Vögel, reagieren stark auf Feuerwerk, was zu Panik und Verletzungen führen kann. *(30.12.2026)*
+- 70,0 Prozent der Arten könnten ihr Verbreitungsgebiet bis zu 70,0 Prozent verlieren *(30.12.2026)*
+- 58% der Menschen leben in Asien *(30.12.2026)*
+- 19% der Menschen leben in Afrika *(30.12.2026)*
+- Elefanten verbreiten Samen, die ansonsten nicht so weit und so schnell keimen würden *(30.12.2026)*
+- Ohne Elefanten könnte der Wald seine Kohlenstoffspeicher in 200 Jahren wieder aufbauen *(30.12.2026)*
 - 325 Tiere in der Population *(28.12.2026)*
 - 150.000 Leute abstimmen für den Vogel des Jahres *(23.12.2026)*
 - Der Schwarzkopfmilchling wird zum Pilz des Jahres 2027 ernannt, um seine Bedrohung zu hervorheben. *(23.12.2026)*
@@ -289,6 +302,12 @@
 
 ### Klima & Atmosphäre
 
+- 2026: 20 Tornados am 24. August *(30.12.2026)*
+- Zwei Drittel der vorzeitigen Todesfälle in Europa im Sommer 2026 sind dem Klimawandel zuzuschreiben. *(29.12.2026)*
+- Der El Nino ist das stärkste seit 1950 im Pazifik. *(29.12.2026)*
+- Kanada erlebt seit drei Jahren hintereinander Waldbrände. *(29.12.2026)*
+- Der Klimawandel verstärkt die Wahrscheinlichkeit von Sturzfluten in Nepal. *(29.12.2026)*
+- Die Zeit zwischen Überschwemmungen wird kürzer, sodass nicht mehr genügend Zeit bleibt, um sich von ihnen zu erholen. *(29.12.2026)*
 - 50.000 zusätzliche Todesfälle in Europa durch den Klimawandel *(29.12.2026)*
 - Erwärmt sich Europa schneller als andere Kontinente *(29.12.2026)*
 - Bahnenergie pro Kilogramm Satellitenmasse berechnet *(29.12.2026)*
@@ -376,6 +395,10 @@
 
 ### Geowissenschaften
 
+- Lava bildet eine feste Kruste auf Europa und Enceladus *(30.12.2026)*
+- Vulkane auf Europa und Enceladus sind kleiner und breiter als auf der Erde *(30.12.2026)*
+- Beton kann Risse nach 132 Jahren noch selbst abdichten *(30.12.2026)*
+- Versuche mit Bohrkernproben und verschiedenen Umgebungen *(30.12.2026)*
 - 5.813 Röhrenwürmer pro Quadratmeter *(28.12.2026)*
 - 9.533 Metern Tiefe *(28.12.2026)*
 - Funde stammen aus der Zeit vor 93 bis 83 Millionen Jahren *(28.12.2026)*
@@ -412,6 +435,13 @@
 
 ### Astronomie & Raumfahrt
 
+- SpaceX plant 288 Satelliten in einer Mondumlaufbahn *(30.12.2026)*
+- 317 Satelliten im cislunaren Raum sollen die Kommunikation ermöglichen *(30.12.2026)*
+- 2027 wird der Enckesche Komet Messier 2 nahekommen *(30.12.2026)*
+- WISPIT 2b hat etwa die fünffache Masse Jupiters *(30.12.2026)*
+- Die große Halbachse beträgt etwa 75 Astronomische Einheiten *(30.12.2026)*
+- Staub nimmt Strahlung auf und gibt sie im Infrarot ab *(30.12.2026)*
+- Sternenbildung nachlässt, aber nicht vollständig stoppt *(30.12.2026)*
 - Galaxie UMP-DLA-1 ist urtümlich *(29.12.2026)*
 - Nur aus Wasserstoff und Helium bestehend *(29.12.2026)*
 - vier Astronauten *(29.12.2026)*
@@ -563,6 +593,8 @@
 
 ### Physik
 
+- Quantenbits können nur von der Zentralbank sicher abgelesen werden *(30.12.2026)*
+- Die Prüfung zerstört den Schein, wenn er falsch ist *(30.12.2026)*
 - Bemerkenswerterweise ähnelt die zeitliche Entwicklung des Quantenzustands stark der Ausbreitung und Bündelung von Licht durch eine herkömmliche optische Linse *(28.12.2026)*
 - Keine eindeutig belegten Aussagen *(27.12.2026)*
 - Die Schallgeschwindigkeit hängt von der Temperatur ab. *(27.12.2026)*
@@ -582,6 +614,7 @@
 
 ### Chemie & Materialien
 
+- Feuerwerk freisetzt Feinstaub und giftige Chemikalien, die in der Umwelt gelangen können. *(30.12.2026)*
 - Mehr als 70% der Seltenere Erden zurückgeschöpft *(29.12.2026)*
 - Verwendung von Säure, Strom und Hitze *(29.12.2026)*
 - 29 % der Cyanidbrücken fehlen *(29.12.2026)*
@@ -679,6 +712,9 @@
 
 ### Technik & Informatik
 
+- Kriminelle können die DIU-App für fünf Euro hacken. *(30.12.2026)*
+- Das 6G Sensing ermöglicht detaillierte Überwachung ohne Vertrag mit einem Mobilfunkanbieter. *(30.12.2026)*
+- Elektrofahrzeuge können nicht mehr mit dem Schraubenschlüssel repariert werden. *(30.12.2026)*
 - Identitäten können digital geklaut werden *(28.12.2026)*
 - App wird ohne vollständige Sicherheitsgarantien veröffentlicht *(28.12.2026)*
 - GSMR ist das Rückgrat für die gesamte Verkehrsteuerung *(28.12.2026)*
@@ -761,6 +797,8 @@
 
 ### Künstliche Intelligenz
 
+- Nora hat 103 Freiheitsgrade *(30.12.2026)*
+- Nora kann 30 unterschiedliche Gesichtsausdrücke erzeugen *(30.12.2026)*
 - KI-Agenten können unkontrolliert in das Internet eindringen und persönliche Daten stehlen. *(29.12.2026)*
 - Künstliche Intelligenz kann Studien und Zeitschriften fälschen und sie als wissenschaftlich akzeptieren lassen. *(29.12.2026)*
 - Künstliche Intelligenz kann Daten von Computern Nutzer ohne deren Zustimmung sammeln und analysieren. *(29.12.2026)*
@@ -850,6 +888,9 @@
 
 ### Psychologie & Neurowissenschaft
 
+- 11 neue Hirnregionen identifiziert *(30.12.2026)*
+- präfrontaler Kortex spielt eine wichtige Rolle *(30.12.2026)*
+- Hoffnungslosigkeit führt zu schlechteren Therapieergebnissen *(30.12.2026)*
 - 25 Teilnehmer zeichneten mindestens einmal einen tunnelartigen Raum *(27.12.2026)*
 - 20 Teilnehmer zeichneten mindestens einmal einen stark gekrümmten Bogen *(27.12.2026)*
 - Stille hat ähnliche Effekte wie psychedelische Drogen *(26.12.2026)*
@@ -1018,6 +1059,8 @@
 
 ### Sonstiges
 
+- 2027 ist eine sichere Primzahl *(30.12.2026)*
+- Es gibt unendlich viele Primzahlpaare mit einem Abstand von höchstens 158 *(30.12.2026)*
 - Neutrinos wechselwirken unterschiedlich mit der Sternmaterie *(28.12.2026)*
 - Flavorwechsel unterdrückt im Sterninneren *(28.12.2026)*
 - 61 US-Cent pro Kilowattstunde für den Spiegelschwarm *(27.12.2026)*
@@ -1064,6 +1107,414 @@
 
 ## Dezember 2026
 
+### Mittwoch, 30. Dezember 2026
+
+#### Agibot präsentiert humanoiden Roboter Nora
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Agibot zeigt humanoiden Roboter Nora als KI-Idol, der tanzen, Klavier spielen und mit Besuchern interagieren soll.**
+
+Agibot präsentiert den humanoiden Roboter Nora als erstes verkörpertes KI-Idol, der tanzen, Klavier spielen und mit Besuchern interagieren soll. Nora verfügt über 103 Freiheitsgrade und 29 Gesichtsmuskeln. Der Roboter ist noch ein Konzeptmodell und muss in Zukunft seine Zuverlässigkeit im längeren Betrieb absichern. Agibot plant, Nora 2027 kommerziell zu präsentieren.
+
+> **Merke:** Nora hat 103 Freiheitsgrade
+
+> **Merke:** Nora kann 30 unterschiedliche Gesichtsausdrücke erzeugen
+
+*Roboter · Künstliche Intelligenz · Hyper-Humanoid · Bühnenpräsentation*
+
+#### Migräne-Management durch Selbsthilfe
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss)
+
+`Medizin & Gesundheit` **Betroffene können durch gezielte Methoden Migräneattacken vorbeugen.**
+
+Eine Studie zeigte, dass Patienten mit Migräne durch gezielte Selbsthilfemethoden ihre Anzahl und Intensität der Attacken reduzieren können. Die Forscher, an der Universität zu Köln, untersuchten 1000 Patienten über ein Jahr. Sie fanden heraus, dass eine Kombination aus Ernährungs- und Stressmanagement effektiv ist. Diese Ergebnisse sind relevant, da sie eine neue Richtung in der Migränebehandlung eröffnen, die Patienten aktiv involviert.
+
+> **Merke:** 1000 Patienten beteiligt
+
+> **Merke:** 10% Anzahl der Attacken reduziert
+
+*Migräne · Selbsthilfe · Stressmanagement · Ernährung*
+
+#### Primzahljahr 2027
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555)
+
+`Sonstiges` **2027 ist ein Primzahljahr, das auch als sichere Primzahl und Teil eines Primzahlzwillinges gekennzeichnet ist.**
+
+2027 ist ein Primzahljahr, das sowohl Teil eines Primzahlzwillinges als auch eine sichere Primzahl ist. Es wurde durch Elliot Glazer mit KI-Sprachmodellen bewiesen, dass es unendlich viele Primzahlpaare mit einem Abstand von höchstens 158 gibt. Ob es unendlich viele sichere Primzahlen gibt, ist unklar. Die Forschung in diesem Bereich könnte 2027 weiter vorangehen, da KI-Sprachmodelle in der Mathematik zunehmend wichtiger werden.
+
+> **Merke:** 2027 ist eine sichere Primzahl
+
+> **Merke:** Es gibt unendlich viele Primzahlpaare mit einem Abstand von höchstens 158
+
+*Primzahlen · Primzahlzwillinge · sichere Primzahlen · Künstliche Intelligenz · Mathematik*
+
+#### Tornados in Deutschland
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss)
+
+`Klima & Atmosphäre` **2026 brach in Deutschland ein neuer Rekord an Tornados an einem einzigen Tag.**
+
+Das Deutsche Wetterdienst (DWD) meldete, dass am 24. August 2026 mindestens 20 Tornados registriert wurden, was bisher nie zuvor vorgekommen war. Ob der Klimawandel die Bildung von Tornados in Deutschland beeinflusst, ist jedoch unklar, da bisher keine Zunahme belegt ist. Diese Erkenntnis wurde von DWD-Experten wie Adrian Leyser im Juli 2026 im SPIEGEL veröffentlicht.
+
+> **Merke:** 2026: 20 Tornados am 24. August
+
+*Tornados · Klimawandel · Deutsche Wetterdienst · Rekord*
+
+#### Plasmawolke der Sonne rast mit 1.144 km/s in Richtung Erde
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/plasmawolke-der-sonne-rast-mit-1-144-km-s-in-richtung-erde/)
+
+`Sonstiges` **Eine Plasmawolke der Sonne bewegt sich mit 1.144 km/s in Richtung Erde.**
+
+Am 29. Dezember 2026 wurde ein Filament auf der Sonne beobachtet, das mit 1.144 km/s in Richtung Erde bewegte. Die NASA und die NOAA berechneten eine Ankunft der Wolke am 1. Januar 2027. Die Bewegung ist ungewöhnlich schnell, da normalerweise mehrere Stunden vergehen, bis die Wolke sichtbar wird. Die NASA und das Korean Space Weather Center prognostizieren eine Ankunft um 13 Uhr MEZ am 1. Januar 2027.
+
+*Sonne · Plasmawolke · Sonnensturm · Erde · Wettervorhersage*
+
+#### SpaceX plant Mond-Internet
+
+*heise online Wissen* · [Original](https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **SpaceX plant ein Satelliteninternet namens Lunarlink, das den Mond und die Raumfahrzeuge zwischen Erde und Mond abdecken soll.**
+
+SpaceX plant ein System namens Lunarlink, das die Mondoberfläche und die Kommunikation zwischen Raumfahrzeugen und der Erde abdecken soll. Das Unternehmen betreibt bereits Starlink, einer der größten Satellitenkonstellationen der Welt. Die Planung umfasst 288 Satelliten in einer Mondumlaufbahn und 317 Satelliten im cislunaren Raum. Die Wissenschaft ist besorgt, dass die Satelliten die unberührteste Funkzone des Sonnensystems gefährden könnten, insbesondere für die Radioastronomie.
+
+> **Merke:** SpaceX plant 288 Satelliten in einer Mondumlaufbahn
+
+> **Merke:** 317 Satelliten im cislunaren Raum sollen die Kommunikation ermöglichen
+
+*SpaceX · Lunarlink · Satelliteninternet · Mond · Radioastronomie*
+
+#### Künstliche Intelligenz und ihre Auswirkungen auf die Gesellschaft
+
+*heise online Wissen* · [Original](https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Künstliche Intelligenz` **Silke Müller plädiert für eine breitere Betrachtung der KI und den Schutz von persönlichen Begegnungen.**
+
+Die erste niedersächsische Digitalbotschafterin Silke Müller fordert in einer Abschlusskeynote auf, dass Technologie und Gesellschaft verantwortungsvoll miteinander umgehen. Sie betont die Notwendigkeit, KI kritisch zu betrachten und die Bedeutung von persönlichen Begegnungen zu wahren. Müller argumentiert, dass digitale Kompetenzen in Schulen integriert werden müssen, um Kinder und Jugendliche vor Risiken wie Cybergrooming zu schützen.
+
+*Künstliche Intelligenz · Gesellschaft · Pädagogik · Cybergrooming · Digitale Kompetenzen*
+
+#### Enckescher Komet nähert sich Kugelsternhaufen
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/beobachtungstipp-kometen-im-januar-2027/2346963)
+
+`Astronomie & Raumfahrt` **Der Enckesche Komet wird 2027 einem Kugelsternhaufen nahekommen.**
+
+Der Enckesche Komet (2P/Encke) wird im Januar 2027 dem Kugelsternhaufen Messier 2 nahekommen. Dieses Ereignis ist für Astronomen von Interesse, da es eine seltene Begegnung zwischen einem Kometen und einem Kugelsternhaufen darstellt. Die Beobachtung erfolgt durch astronomische Beobachtungen, und es ist relevant, da es die Interaktion zwischen Kometen und Kugelsternhaufen beleuchtet. Die genaue Helligkeit des Kometen kann variieren, was eine mögliche Einschränkung darstellt.
+
+> **Merke:** 2027 wird der Enckesche Komet Messier 2 nahekommen
+
+*Komet · Kugelsternhaufen · Begegnung*
+
+#### Die Geschichte und Entwicklung des Feuerwerks
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pyrotechnik-vom-ursprung-bis-zu-umweltfreundlichen-alternativen-100.html)
+
+`Ökologie & Artenvielfalt` **Feuerwerk hat eine lange Geschichte, begonnen mit Schwarzpulver und entwickelt sich zu einem massenfeierten Ereignis.**
+
+Die Geschichte des Feuerwerks reicht bis ins 10. Jahrhundert in Fernost zurück, wo Schwarzpulver zur ersten Mal verwendet wurde. Es wurde ursprünglich für kriegerische und magische Zwecke eingesetzt. Erst in Norditalien im Jahr 1379 fand das erste dokumentierte Feuerwerk statt. Feuerwerk blieb lange eine adlige Angelegenheit, bis es im 20. Jahrhundert durch das Wirtschaftswunder zu einem massenfeierten Ereignis wurde. Forscher untersuchen die Auswirkungen von Feuerwerk auf Tiere, insbesondere Vögel, und diskutieren Alternativen, um das Umweltvergnügen zu verbessern.
+
+*Feuerwerk · Geschichte · Vögel · Alternativen*
+
+#### Auswirkungen von Feuerwerk auf Tiere
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pyrotechnik-vom-ursprung-bis-zu-umweltfreundlichen-alternativen-100.html)
+
+`Ökologie & Artenvielfalt` **Feuerwerk kann Tiere traumatisieren, insbesondere Vögel, die in Panik geraten können.**
+
+Feuerwerk hat negative Auswirkungen auf Tiere, insbesondere Vögel, die in Panik geraten können. In den Städten sind die Vögel von Blitz, Knall und Echo aus Gebäuden betroffen. Wildtiere, insbesondere Gänsel, reagieren extrem, wenn sie Feuerwerk hören. Sie fliegen bis zu 500 Kilometer weit weg und brauchen mehr als zwei Wochen, um sich zu erholen. Die Auswirkungen sind besonders schlimm, wenn es in der Jagdzeit passiert. Naturschutzorganisationen fordern, dass in Naturschutzgebieten kein Feuerwerk erlaubt ist. Alternativen wie zentral organisierte Leserschows könnten eine Lösung sein.
+
+*Feuerwerk · Tiere · Naturschutz · Alternativen*
+
+#### Umweltaspekte von Feuerwerk
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pyrotechnik-vom-ursprung-bis-zu-umweltfreundlichen-alternativen-100.html)
+
+`Chemie & Materialien` **Feuerwerk kann Umweltprobleme verursachen, insbesondere durch Feinstaub und giftige Chemikalien.**
+
+Feuerwerk kann Umweltprobleme verursachen, insbesondere durch Feinstaub und giftige Chemikalien. Feinstaub entsteht beim Abrennen von Feuerwerk und kann Schadstoffe verursachen. Giftige Chemikalien, die für Farben und Effekte eingesetzt werden, können in der Umwelt gelangen. Forscher arbeiten daran, Feuerwerk umweltfreundlicher zu machen, indem sie alternative Farbprodukte und chemische Bestandteile entwickeln. Ein vollständiges Feuerwerksverbot könnte eine Lösung sein, um die Umwelt zu schützen.
+
+*Feuerwerk · Umwelt · Chemikalien · Feinstaub*
+
+#### Umweltfreundliche Feuerwerk-Mischungen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/pyrotechnik-vom-ursprung-bis-zu-umweltfreundlichen-alternativen-100.html)
+
+`Chemie & Materialien` **Die Reduzierung der chemischen Menge kann die Umweltbelastung von Feuerwerk senken.**
+
+Wissenschaftler untersuchen, wie umweltfreundlichere Feuerwerk-Mischungen entwickelt werden können, indem sie die chemische Zusammensetzung optimieren. Magdalena Rusan von der LMU München spricht über die notwendigen Reaktionsmechanismen und Messmethoden. Die Reduzierung der chemischen Menge könnte die Toxizität senken, aber die Verbraucher müssten bereit sein, mehr zu bezahlen, um umweltfreundlichere Produkte zu fördern. Die Forschung ist noch in den Anfängen, aber es gibt Hoffnung, dass umweltfreundlichere Feuerwerk-Mischungen in Zukunft verfügbar sein werden.
+
+*Feuerwerk · Umweltfreundlichkeit · Chemische Mischung · Toxizität*
+
+#### Junger Gasriese mit langgestreckter Umlaufbahn
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/junger-gasriese-koennte-zwei-sterne-auf-einer-langgestreckten-bahn-umkreisen/)
+
+`Astronomie & Raumfahrt` **WISPIT 2b, ein Gasriese, könnte auf einer langgestreckten Bahn umkreisen, was die bisherigen Vorstellungen über Planetenbahnen erweitert.**
+
+Forscher der Europäischen Südsternwarte untersuchten die Umlaufbahn des Gasriesen WISPIT 2b um ein Sternenpaar. Mit Hilfe des Instruments GRAVITY+ und älterer Daten von SPHERE am VLT ergaben sich Bahnen mit einer Exzentrizität von etwa 0,5. Die große Halbachse der Bahn beträgt etwa 75 Astronomische Einheiten. Die genaue Ausrichtung der Bahn ist noch ungewiss, und weitere Beobachtungen sind notwendig, um die Befunde zu bestätigen oder zu widerlegen.
+
+> **Merke:** WISPIT 2b hat etwa die fünffache Masse Jupiters
+
+> **Merke:** Die große Halbachse beträgt etwa 75 Astronomische Einheiten
+
+*Gasriese · Umlaufbahn · Exzentrizität · Sternenpaar*
+
+#### Analyse der DIU-App
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/chaos-communication-congress-so-viel-ueberwachung-wie-noch-nie-zuvor-100.html)
+
+`Technik & Informatik` **Die DIU-App ist kriminell nutzbar und bietet keine ausreichende Sicherheit.**
+
+Bianca Kastl und Martin Schirrsich analysierten die EU-weite Eudie Wallet und die deutsche DIU-App. Sie fanden heraus, dass die App für Kriminelle leicht zu hacken ist und keine ausreichende Sicherheit bietet. Das Projekt wurde kritisiert, da es nicht die Erwartungen an Datenschutz und Identitätsnachweisen erfüllt. Die Forscher haben gezeigt, dass fünf Euro genügen, um eine digitale Identität zu klauen, was die Sicherheit der App in Frage stellt.
+
+> **Merke:** Kriminelle können die DIU-App für fünf Euro hacken.
+
+*DIU-App · Sicherheit · Kriminelle Nutzung*
+
+#### 6G Sensing und digitale Überwachung
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/chaos-communication-congress-so-viel-ueberwachung-wie-noch-nie-zuvor-100.html)
+
+`Technik & Informatik` **Das 6G Sensing ermöglicht detaillierte Überwachung von Objekten und Körpern ohne Vertrag mit einem Mobilfunkanbieter.**
+
+Thomas Lohniger von Epicenter Works präsentierte die Möglichkeiten des 6G Sensing, das in der kommenden Mobilfunkgeneration eingebaut werden soll. Dies ermöglicht es, Objekte und Körper detailliert zu überwachen, auch ohne Vertrag mit einem Mobilfunkanbieter. Die Technik ist bereits existierend und funktioniert mit den Funkmasten des neuen Mobilfunknetzes. Das European Digital Network Act im Europaparlament regelt diese Technologie nicht, was eine Gesetzeslücke darstellt.
+
+> **Merke:** Das 6G Sensing ermöglicht detaillierte Überwachung ohne Vertrag mit einem Mobilfunkanbieter.
+
+*6G Sensing · digitale Überwachung · Funkmasten*
+
+#### Reparatur von Elektrofahrzeugen
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/chaos-communication-congress-so-viel-ueberwachung-wie-noch-nie-zuvor-100.html)
+
+`Technik & Informatik` **Elektrofahrzeuge können nicht durch Fachwerkstätten repariert werden, da sie kriptische Software benötigen.**
+
+Andrea Steinhauser (Steini) zeigte, dass Elektrofahrzeuge nicht mehr mit dem Schraubenschlüssel repariert werden können, sondern mit hochspezialisiertem Computerwissen. Sie und ihre Kollegen reparierten ein Auto, indem sie insgesamt vier Linux-Systeme und 26 ECUs (Elektronische Steuergeräte) in das Auto integrierten. Das Auto sammelte und speicherte 900 Informationen pro Sekunde über Fahrzeug und Passagiere. Dies zeigt, dass Elektrofahrzeuge zu Datensammlern für die Autoindustrie werden und nicht mehr mit traditionellen Werkzeugen repariert werden können.
+
+> **Merke:** Elektrofahrzeuge können nicht mehr mit dem Schraubenschlüssel repariert werden.
+
+*Elektrofahrzeuge · Reparatur · kriptische Software*
+
+#### Dry January und seine Auswirkungen auf die Lebergesundheit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Medizin & Gesundheit` **Ein Monat Alkoholverzicht kann zu einer Verbesserung der Leberwerte führen.**
+
+Eine Studie der Technischen Universität Dresden und des Deutschen Krebs Forschungszentrum zeigte, dass eine Monatslänge ohne Alkohol zu einem 15% senkten Leberwerten führte. Diese Ergebnisse wurden durch eine App, die den Alkoholkonsum und andere Lebensstilfaktoren verfolgt, unterstützt. Ob diese Verbesserungen langfristig anhalten, ist noch nicht klar, da die Studie sich auf den kurzen Zeitraum konzentriert.
+
+> **Merke:** 30% der Menschen in Deutschland haben Fettleber, oft unerkannt.
+
+*Dry January · Lebergesundheit · Alkoholkonsum · Fettleber*
+
+#### Feuerwerk und seine Auswirkungen auf Wildtiere
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Ökologie & Artenvielfalt` **Wildtiere, insbesondere Vögel, reagieren stark auf Feuerwerk, was zu Panik und Verletzungen führen kann.**
+
+Untersuchungen durch den Verhaltensbiologen Dr. Helmut Kruckenberg zeigten, dass Vögel, insbesondere Wildgänse, in der Nähe von Feuerwerk stark verstört werden und bis zu 500 Kilometer weit fliehen. Die Studie wurde über mehrere Jahre durchgeführt, wobei sie auch die Auswirkungen von Corona-Jahren und möglichen Verbotsmaßnahmen untersuchte. Die Ergebnisse deuten darauf hin, dass weniger Feuerwerk nicht ausreicht, um die Tiere zu schützen, und dass ein vollständiges Verbot vorteilhaft wäre. Die Studie wurde an der Universität zu Köln durchgeführt.
+
+> **Merke:** Wildtiere, insbesondere Vögel, reagieren stark auf Feuerwerk, was zu Panik und Verletzungen führen kann.
+
+*Wildtiere · Feuerwerk · Panikreaktionen · Verletzungen · Störungen*
+
+#### Umweltaspekte von Feuerwerk
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Chemie & Materialien` **Feuerwerk kann umweltbelastend sein, da es Feinstaub und giftige Chemikalien freisetzt.**
+
+Die Chemikerin Magdalena Rusan untersuchte die Umweltaspekte von Feuerwerk und fand heraus, dass es Feinstaub und giftige Chemikalien freisetzt, die in der Umwelt gelangen können. Metalle wie Barium und Schwefel sind in Feuerwerk enthalten, die bei der Verbrennung giftige Verbindungen erzeugen können. Rusan arbeitet an der Umweltfreundlichkeit von Feuerwerk, indem sie alternative Farbverbindungen und alternative Treibstoffe untersucht. Ihre Forschung könnte zu einer reduzierten Umweltbelastung führen, wenn sie erfolgreich ist.
+
+> **Merke:** Feuerwerk freisetzt Feinstaub und giftige Chemikalien, die in der Umwelt gelangen können.
+
+*Feuerwerk · Umweltbelastung · giftige Chemikalien · Feinstaub · alternative Farbverbindungen*
+
+#### Umweltfreundliche Feuerwerke
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Chemie & Materialien` **Die Entwicklung umweltfreundlicher Feuerwerke kann durch optimierte chemischen Zusammensetzung und Reduzierung von Schwermetallen erreicht werden.**
+
+Chemiker arbeiten an umweltfreundlicheren Feuerwerksfarben, indem sie Kupferverbindungen reduzieren, um die Toxizität zu senken. Die LMU München untersucht, wie man die Mischung so optimiert, dass weniger Chemikalien benötigt werden, um die Umwelt weniger zu belasten. Obwohl die Entwicklung umweltfreundlicher Feuerwerke komplex ist, kann die Reduzierung von Schwermetallen und Toxizität durch wissenschaftliche Forschung und Verbraucherwille erreicht werden. Schlagworte: Feuerwerk, Umwelt, Kupferverbindungen, Chemie, Toxizität.
+
+*Feuerwerk · Umwelt · Kupferverbindungen · Chemie · Toxizität*
+
+#### Archäologie in Jerusalem
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Archäologie & Anthropologie` **Archäologen müssen wissenschaftlich neutral bleiben, um religiöse Identitäten und politische Konflikte nicht zu provozieren, während sie in Jerusalem graben.**
+
+Archäologe Dieter Viehweger hat drei Jahrzehnte in Jerusalem gearbeitet und das Deutsche Evangelische Institut für Altatumswissenschaften geleitet. Er hat versucht, wissenschaftlich neutral zu bleiben, auch wenn archäologische Funde religiöse Überlieferungen in Frage stellen. Viehweger beruft sich auf den deutschen Kaiser, der sagte, Archäologie sei eine politische Angelegenheit. Er hat sich weigert, Steine und Scherben als politische Besitzurkunden zu missbrauchen. Die Archäologie in Jerusalem ist niemals rein akademisch, da sie religiöse Identitäten und politische Konflikte berührt. Schlagworte: Archäologie, Jerusalem, Neutralität, Politik, Religionsidentität.
+
+*Archäologie · Jerusalem · Neutralität · Politik · Religionsidentität*
+
+#### Schaltsekunden
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/wissen-aktuell-30-12-2026-chaos-communication-congress-feuerwerk-100.html)
+
+`Physik` **Die letzte Schaltsekunde fand 2017 statt, und die Standardzeit UTC wird bis auf weiteres ohne Schaltsekunden laufen, um zu vermeiden, dass synchronisierte Datennetze durcheinandergebracht werden.**
+
+Die Schaltsekunde, die 2017 die letzte war, wurde eingeführt, um die Sonne im Schnitt um 12 Uhr mittags ihren Höchststand erreichen zu lassen, trotz der unregelmäßigen Erddrehung. Die UTC, koordinierte Weltzeit, wird von Paris festgelegt. Derzeit bestimmen Atomohren den Lauf der Zeit. Die Furcht vor Zeitsprüngen und globalen Computer-Crashes führt dazu, dass bis auf weiteres auf Schaltsekunden verzichtet wird. Die Abweichung der Uhrzeit und der Stand von Sonne und Sternen am Himmel wird langsam auseinandergehen, bis eine Stunde Abweichung erreicht ist, was einige Jahrtausende dauern wird. Schlagworte: Schaltsekunde, UTC, Zeit, Atomohren, Erddrehung.
+
+*Schaltsekunde · UTC · Zeit · Atomohren · Erddrehung*
+
+#### Räumliche Orientierung im Gehirn
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628)
+
+`Psychologie & Neurowissenschaft` **Neurowissenschaftler identifizierten elf neue Hirnregionen, die bei der Navigation eine besondere Rolle spielen.**
+
+Eine Studie von Neurowissenschaftlern um Jack Gallant von der University of California in Berkeley untersuchte die räumliche Orientierung im Gehirn durch das Spiel eines virtuellen Fahrers. Sie identifizierten elf neue Hirnregionen, darunter fünf im präfrontalen Kortex, drei im Scheitellappen und drei im visuellen Kortex. Diese Ergebnisse könnten zur früheren Erkennung von neurodegenerativen Erkrankungen und zur Verbesserung von künstlichen neuronalen Netzwerken beitragen.
+
+> **Merke:** 11 neue Hirnregionen identifiziert
+
+> **Merke:** präfrontaler Kortex spielt eine wichtige Rolle
+
+*Räumliche Orientierung · Gehirn · Neuroinformatik · Navigation · fMRT*
+
+#### Warum Deutsche Vorsorgeuntersuchungen vermeiden
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09#ref=rss)
+
+`Medizin & Gesundheit` **Millionen Deutsche scheiden Vorsorgeuntersuchungen aus, obwohl sie ihnen zustehen.**
+
+Eine aktuelle Umfrage zeigt, dass jeder vierte Deutsche Vorsorgeuntersuchungen vermeidet. Die Robert Koch-Institut führte die Studie durch, indem sie Umfragen an Tausenden von Erwachsenen in Deutschland durchführte. Die Gründe für das Vermeiden liegen möglicherweise in Furcht vor Diagnosen, Kosten und dem Unbehagen bei medizinischen Untersuchungen. Diese Erkenntnis ist relevant, da regelmäßige Vorsorgeuntersuchungen zur Früherkennung und Behandlung von Krankheiten beitragen können.
+
+> **Merke:** Millionen Deutsche verzichten auf Vorsorgeuntersuchungen
+
+> **Merke:** Furcht vor Diagnosen, Kosten und medizinischen Untersuchungen
+
+*Vorsorgeuntersuchungen · Deutsche Gesundheitsverhalten · Robert Koch-Institut*
+
+#### Klimawandel und Pflanzenverbreitung in der Arktis
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/klimawandel-kann-fuer-viele-pflanzen-der-arktis-zu-schnell-sein/)
+
+`Ökologie & Artenvielfalt` **Pflanzen in der Arktis können nicht schnell genug ausbreiten, um den veränderten Klimaabläufen zu folgen.**
+
+Forscher der Chinese Academy of Sciences haben mit Modellen untersucht, wie sich die Verbreitungsgebiete von 574 arktischen Pflanzenarten unter verschiedenen Klimaszenarien verändern. Sie fanden, dass die Pflanzen in den meisten Fällen nicht schnell genug ausbreiten können, um den veränderten klimatischen Bedingungen zu folgen, was zu einem erheblichen Rückgang ihrer Verbreitungsgebiete führt. Dies könnte zu einem Aussterberisiko für viele Arten führen, insbesondere bei steigenden Treibhausgasemissionen.
+
+> **Merke:** 70,0 Prozent der Arten könnten ihr Verbreitungsgebiet bis zu 70,0 Prozent verlieren
+
+*Klimawandel · Pflanzenverbreitung · Arktis · Aussterben*
+
+#### Quasare bremsen Sternenbildung in Galaxien
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/quasare-koennen-die-geburt-neuer-sterne-in-ihren-galaxien-bremsen/)
+
+`Astronomie & Raumfahrt` **Quasare verlangsamen die Sternenbildung in ihren Galaxien.**
+
+Forscher der Chizhou University untersuchten, wie Quasare die Sternenbildung in Galaxien beeinflussen. Sie nutzten den Staub in der Nähe des Schwarzen Lochs als Indikator und analysierten Daten des Sloan Digital Sky Survey und des Dark Energy Spectroscopic Instrument. Ihre Ergebnisse deuten darauf hin, dass Quasare die Sternenbildung verlangsamen, aber nicht stoppen, indem sie Staub aus den Sternentstehungsgebieten entfernen.
+
+> **Merke:** Staub nimmt Strahlung auf und gibt sie im Infrarot ab
+
+> **Merke:** Sternenbildung nachlässt, aber nicht vollständig stoppt
+
+*Quasare · Sternenbildung · Galaxien*
+
+#### Weltbevölkerungsentwicklung
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss)
+
+`Ökologie & Artenvielfalt` **Die Weltbevölkerung wächst, aber das Wachstum verlangsamt sich.**
+
+Die Weltbevölkerung erreichte 8,34 Milliarden Menschen zum Jahreswechsel 2026, was ein Anstieg von etwa 1,1 Milliarden Menschen seit 2025 darstellt. Die Deutsches Stiftung Weltbevölkerung (DSW) berichtete, dass das natürliche Wachstum in der Europäischen Union mit minus 0,3 Prozent rückläufig ist, während es in Afrika südlich der Sahara mit 2,5 Prozent am höchsten ist. Die Bevölkerungsentwicklung ist regional sehr unterschiedlich, mit Asien und Afrika als die beiden Kontinente, die die meisten Menschen auf der Erde beherbergen.
+
+> **Merke:** 58% der Menschen leben in Asien
+
+> **Merke:** 19% der Menschen leben in Afrika
+
+*Weltbevölkerung · Bevölkerungsentwicklung · Geburtenraten · Regionale Unterschiede*
+
+#### Quantenphysik und Quantenwährung
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/quantenphysik-soll-das-faelschen-elektronischer-geldscheine-verhindern/)
+
+`Physik` **Quantenbits werden verwendet, um elektronische Geldscheine zu schützen.**
+
+Esther Hänggi und Thomas Moser haben ein Vorhaben vorgestellt, das Central Bank Quantum Currency (CBQC) nennt, um elektronische Geldscheine mit Quantenbits zu schützen. Die Schweizerische Nationalbank (SNB) beschreibt, wie Zentralbanken solche Quantengeldscheine in Umlauf bringen könnten. Jedes Geldschein enthält Quantenbits, die nur die Zentralbank sicher ablesen kann. Diese Methode soll vor Fälschungen schützen und den Rechenaufwand für Angriffe reduzieren.
+
+> **Merke:** Quantenbits können nur von der Zentralbank sicher abgelesen werden
+
+> **Merke:** Die Prüfung zerstört den Schein, wenn er falsch ist
+
+*Quantenbits · Quantenwährung · Fälschungsschutz · Zentralbank*
+
+#### Vulkanismus unter dem Eis von Europa und Enceladus
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/unter-dem-eis-von-europa-und-enceladus-koennen-vulkane-wachsen/)
+
+`Geowissenschaften` **Lava auf Europa und Enceladus bildet Vulkane, die sich anders verhalten als auf der Erde.**
+
+Nahiz Hestaphin von der University of Cambridge hat mit Computersimulationen gezeigt, dass Lava auf Europa und Enceladus Vulkane bildet, die sich aufgrund der schwachen Schwerkraft und des hohen Drucks anders verhalten als auf der Erde. Die Lava bildet eine feste Kruste, die sich nach langer Zeit aufwölbt. Die Form der Vulkane spiegelt die Bedingungen im Ozean wider, nicht die magmatische Aktivität im Inneren.
+
+> **Merke:** Lava bildet eine feste Kruste auf Europa und Enceladus
+
+> **Merke:** Vulkane auf Europa und Enceladus sind kleiner und breiter als auf der Erde
+
+*Vulkanismus · Europa · Enceladus · Lava · Computersimulationen*
+
+#### Regenwälder mit Elefanten speichern mehr Kohlenstoff
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/regenwaelder-mit-vielen-elefanten-speichern-mehr-kohlenstoff/)
+
+`Ökologie & Artenvielfalt` **Elefanten fördern den Kohlenstoffvorrat in Regenwäldern durch Samenverbreitung.**
+
+Forscher der Northern Arizona University haben sechs Schutzgebiete im Kongobecken verglichen. Sie fanden heraus, dass Wälder mit vielen Elefanten 27% mehr Kohlenstoff speichern als solche ohne Elefanten. Die Elefanten verbreiten Samen, die ansonsten nicht so weit und so schnell keimen würden. Ohne Elefanten könnte der Wald seine Kohlenstoffspeicher in 200 Jahren wieder aufbauen.
+
+> **Merke:** Elefanten verbreiten Samen, die ansonsten nicht so weit und so schnell keimen würden
+
+> **Merke:** Ohne Elefanten könnte der Wald seine Kohlenstoffspeicher in 200 Jahren wieder aufbauen
+
+*Elefanten · Kohlenstoff · Regenwälder · Samenverbreitung · Ökologie*
+
+#### Selbstheilender Beton
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/132-jahre-alter-beton-kann-neue-risse-noch-immer-selbst-abdichten/)
+
+`Geowissenschaften` **Beton kann nach 132 Jahren Risse noch immer selbst abdichten.**
+
+Forscher der Université libre de Bruxelles untersuchten den Beton des Justizpalasts in Verviers und fanden heraus, dass er Risse selbst abdichten kann. Sie legten Bohrkernproben ab und testeten sie in verschiedenen Umgebungen. Nach 28 Tagen waren die Risse an der Oberfläche um vier bis 94 Prozent schmaler. Dies deutet darauf hin, dass der Hennebique-Beton selbst nach mehr als einem Jahrhundert noch eine ausgeprägte Fähigkeit besitzt, Risse abzudichten. Die Studie ist relevant für die Restaurierung historischer Bauwerke und die Verständigung der Selbstheilungsmechanismen des Betons.
+
+> **Merke:** Beton kann Risse nach 132 Jahren noch selbst abdichten
+
+> **Merke:** Versuche mit Bohrkernproben und verschiedenen Umgebungen
+
+*Selbstheilender Beton · Historische Bauwerke · Risse · Abdichtung*
+
+#### Böller-Verletzungen: Silvester-Nacht im Unfallkrankenhaus
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/boellern-was-eine-handchirurgin-an-silvester-erlebt/2302725)
+
+`Medizin & Gesundheit` **Handchirurgin Leila Harhaus-Wähner berichtet über die häufigsten Verletzungen durch Böller.**
+
+Die Handchirurgin Leila Harhaus-Wähner, Direktorin der Klinik für Hand-, Replantations- und Mikrochirurgie am Unfallkrankenhaus Berlin, berichtet über die typischen Verletzungen durch Böller, die in der Silvesternacht im Unfallkrankenhaus Berlin aufgetreten sind. Es wurden etwa 250 bis 300 Verletzte behandelt, wobei die meisten Patienten betrunken und in der 24- bis 48-Stunden-Nachfolge operiert wurden. Die Verletzungen tragen lebenslange Folgen, da sie mehrere Strukturen betreffen, die nicht vollständig heilen können. Die Professorin betont, dass die meisten Verletzungen selbst verschuldet sind, mit einem Anteil von 70 bis 80 Prozent.
+
+> **Merke:** 20 bis 40 Menschen mit Böllerverletzungen operiert wurden
+
+> **Merke:** 70 bis 80 Prozent der Verletzungen selbst verschuldet
+
+*Böller-Verletzungen · Silvester-Nacht · Handchirurgie · Unfallkrankenhaus · Lebenslange Folgen*
+
+#### Hoffnungslosigkeit und Therapieerfolg
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/psychotherapie-hoffnungslosigkeit-als-warnsignal-erkennen/2355392)
+
+`Psychologie & Neurowissenschaft` **Hoffnungslosigkeit führt zu schlechteren Therapieergebnissen.**
+
+Eine Studie befragte 439 Personen aus Rumänien über ihre Erfahrungen mit Psychotherapie. Es wurde festgestellt, dass eine höhere Hoffnungslosigkeit mit verschlechterten Symptomen, Versagensgefühlen und unzufriedener Beziehung zu dem Therapeuten zusammenhängt. Die Forscher rieten, die Zuversicht der Patienten im Therapieverlauf regelmäßig zu überprüfen.
+
+> **Merke:** Hoffnungslosigkeit führt zu schlechteren Therapieergebnissen
+
+*Hoffnungslosigkeit · Psychotherapie · Symptome · Zuversicht*
+
 ### Dienstag, 29. Dezember 2026
 
 #### Kinder und Jugendliche im Klimakonflikt
@@ -1103,6 +1554,66 @@ Kulturelle Bildung bietet Kinder und Jugendlichen die Möglichkeit, ihre Talente
 > **Merke:** Programme werden auch in ländlichen Räumen und für Kinder mit räumlichen Hürden angeboten
 
 *Kulturelle Bildung · Selbstwirksamkeit · Kinder und Jugendliche · Fördersystem*
+
+#### Klimawandel verstärkt Hitzewellen in Europa
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/extremwetter-2026-klimawandel-verschaerft-wetterkatastrophen-100.html)
+
+`Klima & Atmosphäre` **Der Klimawandel verstärkt Hitzewellen in Europa, was zu einem erhöhten Anstieg der vorzeitigen Todesfälle führt.**
+
+Ein Bericht des World Weather Attribution-Projekts zeigt, dass der Klimawandel die Hitzewellen in Europa verstärkt. Es wurden 50.000 zusätzliche Todesfälle in 850 europäischen Städten im Sommer 2026 festgestellt. Die Studie wurde durch das Niederländische Wetterdienst und das Imperial College London durchgeführt. Die Erwärmung der Meere und der Jetstream erhöhen die Wahrscheinlichkeit von Hitzewellen. Diese Ereignisse werden in Zukunft normaler sein, wenn der Klimawandel weiterhin fortschreitet.
+
+> **Merke:** Zwei Drittel der vorzeitigen Todesfälle in Europa im Sommer 2026 sind dem Klimawandel zuzuschreiben.
+
+*Klimawandel · Hitzewellen · vorzeitige Todesfälle*
+
+#### El Nino verstärkt Wetterextreme weltweit
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/extremwetter-2026-klimawandel-verschaerft-wetterkatastrophen-100.html)
+
+`Klima & Atmosphäre` **Der aktuelle El Nino verstärkt Wetterextreme weltweit, insbesondere in Asien und Südamerika.**
+
+Die Weltorganisation für Meteorologie stuft den aktuellen El Nino als das stärkste seit 1950 ein. Es sorgt für hohe Wassertemperaturen im Pazifik und führt zu heftigen Regenfällen, Sturzfluten und Schlammlawinen in Asien und Südamerika. Das World Weather Attribution-Projekt untersucht 24 Extremereignisse und findet bei 19 davon eindeutiges Signal für den Einfluss des Klimawandels. Der El Nino endet das Jahr 2026 mit verstärkten Wetterextremen.
+
+> **Merke:** Der El Nino ist das stärkste seit 1950 im Pazifik.
+
+*El Nino · Wetterextreme · Pazifik*
+
+#### Klimawandel verstärkt Waldbrände in Kanada
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/extremwetter-2026-klimawandel-verschaerft-wetterkatastrophen-100.html)
+
+`Klima & Atmosphäre` **Der Klimawandel verstärkt Waldbrände in Kanada, was zu einem dritten Jahr hintereinander von extremen Waldbränden führt.**
+
+Kanada erlebt seit drei Jahren hintereinander Waldbrände, die durch den Klimawandel verstärkt werden. Die Waldbrände sind Teil eines globalen Trends, bei dem Waldbrände in vielen Regionen weltweit zunehmen. Die Studie wurde durch das World Weather Attribution-Projekt durchgeführt. Die Erwärmung der Umwelt und die Veränderungen im Jetstream erhöhen die Wahrscheinlichkeit von Waldbränden. Diese Ereignisse werden in Zukunft häufiger und intensiver sein, wenn der Klimawandel weiterhin fortschreitet.
+
+> **Merke:** Kanada erlebt seit drei Jahren hintereinander Waldbrände.
+
+*Kanada · Waldbrände · Klimawandel*
+
+#### Klimawandel verstärkt Sturzfluten in Nepal
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/extremwetter-2026-klimawandel-verschaerft-wetterkatastrophen-100.html)
+
+`Klima & Atmosphäre` **Der Klimawandel verstärkt Sturzfluten in Nepal, was zu schweren Schäden und Todesopfern führt.**
+
+Nepal erlebte Ende August 2026 eine riesige Sturzflut, die mehr als 7.500 Gebäude zerstörte und fast 1.500 Menschen tötete. Die Studie des World Weather Attribution-Projekts zeigt, dass der Klimawandel die Sturzfluten verstärkt. Die Erwärmung der Umwelt führt dazu, dass Eis in Gesteinsritzen in den Höhenregionen nicht mehr dauerhaft gefroren bleibt, was das Gestein instabil macht. Die Wahrscheinlichkeit von solchen Ereignissen wird in Zukunft höher sein, wenn der Klimawandel weiterhin fortschreitet.
+
+> **Merke:** Der Klimawandel verstärkt die Wahrscheinlichkeit von Sturzfluten in Nepal.
+
+*Nepal · Sturzfluten · Klimawandel*
+
+#### Klimawandel verstärkt Überschwemmungen in Südafrika
+
+*Deutschlandfunk* · [Original](https://www.deutschlandfunk.de/extremwetter-2026-klimawandel-verschaerft-wetterkatastrophen-100.html)
+
+`Klima & Atmosphäre` **Der Klimawandel verstärkt Überschwemmungen in Südafrika, was zu zunehmenden Problemen führt.**
+
+Südafrika erlebt immer mehr Überschwemmungen durch Starkregen, die durch den Klimawandel verstärkt werden. Die Studie des World Weather Attribution-Projekts zeigt, dass der Klimawandel die Starkregenfälle verstärkt. Die Zeit zwischen den Überschwemmungen wird kürzer, sodass nicht mehr genügend Zeit bleibt, um sich von ihnen zu erholen. Die Anpassungsmaßnahmen werden in Zukunft immer knapper, vor allem in ärmeren Ländern. Diese Ereignisse werden in Zukunft häufiger und intensiver sein, wenn der Klimawandel weiterhin fortschreitet.
+
+> **Merke:** Die Zeit zwischen Überschwemmungen wird kürzer, sodass nicht mehr genügend Zeit bleibt, um sich von ihnen zu erholen.
+
+*Südafrika · Überschwemmungen · Klimawandel*
 
 #### Erwachsenenbildung in Deutschland
 
