@@ -1,6 +1,6 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1341 Themen · Stand 31.12.2026. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1357 Themen · Stand 01.01.2027. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
@@ -163,6 +163,11 @@
 
 ### Biologie & Evolution
 
+- Französische Frauen schrien bei Angst höher als bei Wut *(31.12.2026)*
+- Hirnraum der Labormäuse ist 8% größer *(31.12.2026)*
+- Jungen haben 3,6% größere Hirne *(31.12.2026)*
+- Wurzeln korrigieren eine frühere Schräglage *(31.12.2026)*
+- Verzögerung von etwa zwei Stunden bei Ackerschmalwand *(31.12.2026)*
 - Nacktmulle atmen durch Haut, was ungewöhnlich für Säugetiere ist. *(29.12.2026)*
 - Aufrechtes Laufen ermöglichte Hände für Tragen und Kommunikation. *(28.12.2026)*
 - Hunde wurden vor 14.000 Jahren als Haustiere gehalten. *(28.12.2026)*
@@ -248,6 +253,9 @@
 
 ### Ökologie & Artenvielfalt
 
+- Je dichter der Schnee, desto schlechter isoliert er. *(31.12.2026)*
+- Unter dicken Schneedecken sind Tiere windstill und die Luftfeuchtigkeit konstant. *(31.12.2026)*
+- In tropischen Seen produzieren Algen und Wasserpflanzen fast viermal so viel Sauerstoff wie in hohen Breiten. *(31.12.2026)*
 - Wildtiere, insbesondere Vögel, reagieren stark auf Feuerwerk, was zu Panik und Verletzungen führen kann. *(30.12.2026)*
 - 70,0 Prozent der Arten könnten ihr Verbreitungsgebiet bis zu 70,0 Prozent verlieren *(30.12.2026)*
 - 58% der Menschen leben in Asien *(30.12.2026)*
@@ -303,6 +311,9 @@
 ### Klima & Atmosphäre
 
 - 2026: 20 Tornados am 24. August *(30.12.2026)*
+- 2000 Tonnen Feinstaub pro Jahr *(30.12.2026)*
+- 1800 Tonnen PM2,5 *(30.12.2026)*
+- Höchste Werte in der ersten Stunde nach Mitternacht *(30.12.2026)*
 - Zwei Drittel der vorzeitigen Todesfälle in Europa im Sommer 2026 sind dem Klimawandel zuzuschreiben. *(29.12.2026)*
 - Der El Nino ist das stärkste seit 1950 im Pazifik. *(29.12.2026)*
 - Kanada erlebt seit drei Jahren hintereinander Waldbrände. *(29.12.2026)*
@@ -435,6 +446,14 @@
 
 ### Astronomie & Raumfahrt
 
+- Das Gas könnte bis zu 100 Billionen Jahre reichen *(31.12.2026)*
+- Sternenresten wie Weiße Zwerge und Neutronensterne könnten in leichtere Teilchen zerfallen *(31.12.2026)*
+- HD 254577 hat eine Masse zwischen 26 und 41 Sonnenmassen *(31.12.2026)*
+- Sternbedeckungen im Januar 2027 *(31.12.2026)*
+- Idealer Beobachtungszeitpunkt *(31.12.2026)*
+- Das nächste bekannte Schwarze Loch ist 420 Lichtjahren entfernt. *(31.12.2026)*
+- Magneträder *(31.12.2026)*
+- Aluminiumfahrbahn *(31.12.2026)*
 - SpaceX plant 288 Satelliten in einer Mondumlaufbahn *(30.12.2026)*
 - 317 Satelliten im cislunaren Raum sollen die Kommunikation ermöglichen *(30.12.2026)*
 - 2027 wird der Enckesche Komet Messier 2 nahekommen *(30.12.2026)*
@@ -442,6 +461,10 @@
 - Die große Halbachse beträgt etwa 75 Astronomische Einheiten *(30.12.2026)*
 - Staub nimmt Strahlung auf und gibt sie im Infrarot ab *(30.12.2026)*
 - Sternenbildung nachlässt, aber nicht vollständig stoppt *(30.12.2026)*
+- SpaceX bekam milliardenschwere Aufträge von NASA *(30.12.2026)*
+- Müllproblem auf dem Mond durch abgestürzte Satelliten *(30.12.2026)*
+- Reparatur in drei Außeneinsätzen *(30.12.2026)*
+- Kühlkreislauf wieder funktionsfähig *(30.12.2026)*
 - Galaxie UMP-DLA-1 ist urtümlich *(29.12.2026)*
 - Nur aus Wasserstoff und Helium bestehend *(29.12.2026)*
 - vier Astronauten *(29.12.2026)*
@@ -572,6 +595,8 @@
 - 6.200 Kandidaten identifiziert *(12.12.2026)*
 - Ältere Lavaebenen enthalten mehr Felsbrocken *(12.12.2026)*
 - Messungen mit Diviner-Instrument *(12.12.2026)*
+- Notizen aus dem Jahr 1981 halfen zur Lösung des Problems *(11.12.2026)*
+- Voyager 1 wurde 1977 gestartet *(11.12.2026)*
 - Das IceCube Neutrino-Observatorium hat 5000 Sensoren, die tief im Eis der Antarktis platziert wurden. *(10.12.2026)*
 - Das Projekt hat mehr als 20 Jahre gedauert, bis die ersten Neutrino-Nachweise gelungen sind. *(10.12.2026)*
 - Neutrinos sind Teilchen, die durch den Kosmos rasen und selten mit Materie interagieren. *(9.12.2026)*
@@ -1107,6 +1132,150 @@
 
 ## Dezember 2026
 
+### Donnerstag, 31. Dezember 2026
+
+#### Stimmtonunterschiede bei Angst und Wut in verschiedenen Kulturen
+
+*scinexx* · [Original](https://www.scinexx.de/news/psychologie/klingen-angst-und-wutschreie-in-allen-kulturen-gleich/)
+
+`Biologie & Evolution` **Die Tonhöhe unterscheidet sich bei Angst und Wut in verschiedenen Kulturen.**
+
+Forscher des CNRS untersuchten, ob sich Angst- und Wutschreie in verschiedenen Kulturen an der Tonhöhe unterscheiden. Sie fanden heraus, dass Französische Frauen bei Angst höhere Töne anhoben als bei Wut, während Hadza und Darkhad kaum Unterschiede in der Tonhöhe bemerkten. Die Studie wurde im Proceedings of the Royal Society B veröffentlicht.
+
+> **Merke:** Französische Frauen schrien bei Angst höher als bei Wut
+
+*Stimmton · Angst · Wut · Kulturen · Tonhöhe*
+
+#### Was bleibt vom Universum, wenn der letzte Stern erlischt
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/was-bleibt-vom-universum-wenn-der-letzte-stern-erlischt/)
+
+`Astronomie & Raumfahrt` **Die Astrophysiker berechnen, dass das Gas in Galaxien mehrmals zur Sternentstehung beitragen kann, was das Universum bis zu 100 Billionen Jahre lang beleuchtet.**
+
+Prof. Fred C. Adams und Prof. Gregory Laughlin der University of Michigan berechneten, dass der Gasvorrat in Galaxien bis zu 100 Billionen Jahre reichen könnte. Sie berücksichtigten, dass Gas aus Sternen abgestoßen und von außen in die Galaxie strömt. Die Rechnung basiert auf der Annahme, dass die Naturgesetze unverändert bleiben. Diese Studie ist relevant, da sie die langfristige Entwicklung des Universums vorhersagt. Ein Hauptbeschränkung ist, dass die Berechnungen auf der Stabilität der Naturgesetze basieren.
+
+> **Merke:** Das Gas könnte bis zu 100 Billionen Jahre reichen
+
+> **Merke:** Sternenresten wie Weiße Zwerge und Neutronensterne könnten in leichtere Teilchen zerfallen
+
+*Sternentstehung · Gasvorrat · Universum*
+
+#### Neutronenstern und Schnellläufersterne im Quallennebel
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418)
+
+`Astronomie & Raumfahrt` **Wissenschaftler identifizierten einen massereichen Stern, der mit dem Supernova-Überrest IC 443 in Verbindung steht.**
+
+Wissenschaftler fanden einen massereichen Stern, der mit dem Supernova-Überrest IC 443, auch bekannt als der Quallennebel, in Verbindung steht. Der Stern, HD 254577, wurde als Schnellläuferstern identifiziert und hat eine Masse zwischen 26 und 41 Sonnenmassen. Die Arbeit wurde im Fachmagazin Astronomy & Astrophysics veröffentlicht. Dieser Fund hilft, die Ursache der Supernova-Explosion zu verstehen, da der Stern weit vom Zentrum des Überrests entfernt ist.
+
+> **Merke:** HD 254577 hat eine Masse zwischen 26 und 41 Sonnenmassen
+
+*Supernova-Überrest · Neutronenstern · Schnellläuferstern · IC 443 · Quallennebel*
+
+#### Schneedecke schützt Mäuse vor Kälte
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/so-schuetzt-eine-dicke-schneedecke-maeuse-vor-extremer-kaelte/)
+
+`Ökologie & Artenvielfalt` **Eine dicke Schneedecke schützt Mäuse vor extremer Kälte durch Isolation und Luftfeuchtigkeit.**
+
+Forscher der University of Wisconsin–Madison untersuchten die Lebensbedingungen unter der Schneedecke und fanden heraus, dass eine dicke, lockere Schneedecke Mäuse vor Kälte schützt, indem sie Isolation und konstante Luftfeuchtigkeit bieten. Die Schneedecke bildet einen Lebensraum namens Subnivium, in dem Mäuse Futter und Schlafplätze finden können. Diese Erkenntnisse sind für Ökologie und Artenvielfalt relevant, da sie die Bedeutung der Schneedecke für die Überlebenschancen von Nagetieren in kalten Regionen betonen.
+
+> **Merke:** Je dichter der Schnee, desto schlechter isoliert er.
+
+> **Merke:** Unter dicken Schneedecken sind Tiere windstill und die Luftfeuchtigkeit konstant.
+
+*Schneedecke · Subnivium · Isolation · Mäuse · Kälte*
+
+#### Labormäuse haben größere Gehirne als ihre wilden Artgenossen
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/labormaeuse-haben-groessere-gehirne-als-ihre-wilden-artgenossen/)
+
+`Biologie & Evolution` **Labormäuse haben signifikant größere Gehirne als ihre wilden Verwandten.**
+
+Ein Team vom Max-Planck-Institut für Biologie untersuchte die Hirngröße von Labormäusen und wildlebenden Mäusen. Die Labormäuse zeigten einen acht-Prozent-Vorteil im Mittel, während die Hirngröße der Jungen um 3,6 Prozent größer war als bei den wilden Mäusen. Die Unterschiede wurden durch eine Mikrocomputertomografie gemessen. Die Forscher vermuten, dass eine bessere Nährstoffversorgung im Labor die Zunahme verursacht, aber weitere Studien sind erforderlich, um die Bedeutung der erhöhten Hirngröße zu verstehen.
+
+> **Merke:** Hirnraum der Labormäuse ist 8% größer
+
+> **Merke:** Jungen haben 3,6% größere Hirne
+
+*Hirngröße · Labormäuse · wildlebende Mäuse · Nährstoffversorgung*
+
+#### Silvesterböller und ihre Auswirkungen auf Tiere
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/silvesterboeller-wenn-voegel-tot-vom-himmel-fallen/2222328)
+
+`Ökologie & Artenvielfalt` **Silvesterböller verursachen einen großen Stress für Tiere, insbesondere Vögel, die in Massen fliehen oder sich verstecken.**
+
+Ein niederländisches Team dokumentierte, dass arktische Gänse während der Silvesternacht in der Umgebung von Amsterdam in der Luft aufstiegen, um dem plötzlichen Krach und Licht zu entkommen. Die Max-Planck-Institut für Verhaltensbiologie verfolgte fast 350 Gänse mit Satellitensendern und fand, dass sie bis zu 500 Kilometer fliegen konnten. Diese Massenflucht dauert oft noch mehr als zwei Wochen an, was negative Folgen für die Fortpflanzung und den Energieverlust der Tiere hat. Die Forschung bezieht sich auch auf andere Tiere, wie Hamster und Schweine, die unter dem Feuerwerk leiden können.
+
+*Tiere · Silvester · Stress · Feuerwerk · Gänse · Massenflucht*
+
+#### Sternbedeckungen durch den Mond im Januar 2027
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/sternbedeckungen-durch-den-mond-im-januar-2027/2346966)
+
+`Astronomie & Raumfahrt` **Beobachter können Sternbedeckungen durch den Mond im Januar 2027 beobachten, insbesondere in Deutschland.**
+
+Das Spektrum.de berichtet über Sternbedeckungen durch den Mond im Januar 2027, insbesondere in Deutschland. Die Beobachtungen finden am 12. und 16. Januar statt. Die Bedingungen sind ideal, da der Mond hell und der Himmel dunkel ist. Die Ereignisse sind für Astronomen interessant, da sie Sternbedeckungen in verschiedenen Längen und Breiten verfolgen können. Die Beobachtungen erfordern genaue Planung und können mit Hilfe von Software wie Grazprep durchgeführt werden.
+
+> **Merke:** Sternbedeckungen im Januar 2027
+
+> **Merke:** Idealer Beobachtungszeitpunkt
+
+*Sternbedeckungen · Mond · Beobachtung · Astronomie*
+
+#### Kohlenstoffbilanz in Seen
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/warum-laesst-sich-am-co%e2%82%82-ausstoss-eines-sees-kaum-ablesen-wie-viel-co%e2%82%82-in-ihm-entsteht/)
+
+`Ökologie & Artenvielfalt` **Algen und Wasserpflanzen binden jährlich 1,81 Milliarden Tonnen Kohlenstoff, während sie 3,84 Milliarden Tonnen freisetzen.**
+
+Forscher der Chinese Academy of Sciences untersuchten den Kohlenstoffwechsel in 4.163 Seen weltweit. Sie fanden heraus, dass in 3.968 Seen die Atmung mehr Kohlenstoff freisetzt als die Photosynthese bindet. Die Differenz von 2,03 Milliarden Tonnen pro Jahr ist jedoch ungenau, da sie von der Tiefe abhängt. In kalten Regionen überwiegt die Atmung, während in tropischen Regionen die Photosynthese stärker ist. Die Forscher plädieren für eine Berücksichtigung des Stoffwechsels in Klimamodellen.
+
+> **Merke:** In tropischen Seen produzieren Algen und Wasserpflanzen fast viermal so viel Sauerstoff wie in hohen Breiten.
+
+*Kohlenstoffbilanz · Seen · Photosynthese · Atmung · Klima*
+
+#### Nächstes Schwarzes Loch
+
+*scinexx* · [Original](https://www.scinexx.de/news/kosmos/so-nah-koennte-das-naechste-bekannte-schwarze-loch-unserem-planeten-sein/)
+
+`Astronomie & Raumfahrt` **Das nächste bekannte Schwarze Loch ist nur 420 Lichtjahren von der Erde entfernt.**
+
+Forscher des California Institute of Technology haben den Weißen Zwerg Gaia BH27 rekonstruiert, der um ein noch unsichtbares Schwarzes Loch kreist. Die Bahn wurde über 26 Jahre beobachtet, wobei die Helligkeitsschwankungen des Weißen Zwergs zur Bestimmung der Bahn verwendet wurden. Das System ist nur 129 Parsec entfernt, was es zum nächstgelegenen bekannten Schwarzen Loch macht. Die Entdeckung ist relevant, da sie die Häufigkeit von solchen Systemen in der Milchstraße erhöht und die Methode zur Bestimmung der Bahn von Schwarzen Löchern verbessert.
+
+> **Merke:** Das nächste bekannte Schwarze Loch ist 420 Lichtjahren entfernt.
+
+*Schwarzes Loch · Weißer Zwerg · Bahnrekonstruktion*
+
+#### Wellenbewegung in Wurzeln erklärt
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/verzoegerte-reaktion-auf-die-schwerkraft-laesst-wurzeln-in-wellen-wachsen/)
+
+`Biologie & Evolution` **Wurzeln können Wellenbewegungen zeigen, wenn sie auf verzögerte Schwerkraftreaktionen reagieren.**
+
+Forscher der University of Copenhagen untersuchten, ob verzögerte Reaktionen auf Schwerkraft Wellenbewegungen in Wurzeln verursachen. Ihr Modell zeigt, dass eine Verzögerung von etwa zwei Stunden bei der Ackerschmalwand zu regelmäßigen Wellenbewegungen führt. Die Ergebnisse helfen zur Verständigung des Wachstumsmechanismus von Pflanzen, insbesondere der Wurzeln, und könnten in Zukunft auch für Wurzeln im Boden relevant werden.
+
+> **Merke:** Wurzeln korrigieren eine frühere Schräglage
+
+> **Merke:** Verzögerung von etwa zwei Stunden bei Ackerschmalwand
+
+*Wurzeln · Wellenbewegung · Schwerkraftreaktion · Pflanzenwachstum*
+
+#### Schwebendes Auto für den Mond
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/china-entwickelt-ein-schwebendes-auto-fuer-den-mond/)
+
+`Astronomie & Raumfahrt` **Ein schwebendes Auto wird entwickelt, um Astronauten und Fracht auf dem Mond zu transportieren.**
+
+Forscher der Southwest Jiaotong University haben ein schwebendes Auto entwickelt, das auf einer Aluminiumfahrbahn durch magnetische Wechselwirkungen angetrieben wird. Das Auto könnte auf dem Mond ohne Luftwiderstand und mit höherer Tragfähigkeit arbeiten. Die Forscher planen, die Fahrbahn aus lokalen Rohstoffen zu bauen, um eine effiziente Mondbasis aufzubauen. Die Tragkraft und die Wirkung der Temperaturunterschiede auf die Fahrbahn sind noch zu untersuchen.
+
+> **Merke:** Magneträder
+
+> **Merke:** Aluminiumfahrbahn
+
+*Mond · schwebendes Auto · Raumfahrt*
+
 ### Mittwoch, 30. Dezember 2026
 
 #### Agibot präsentiert humanoiden Roboter Nora
@@ -1447,6 +1616,22 @@ Esther Hänggi und Thomas Moser haben ein Vorhaben vorgestellt, das Central Bank
 
 *Quantenbits · Quantenwährung · Fälschungsschutz · Zentralbank*
 
+#### Silvesterfeuerwerk und Feinstaub
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86#ref=rss)
+
+`Klima & Atmosphäre` **Die Silvesternacht kann zu Spitzenwerten an Feinstaub führen, insbesondere PM2,5.**
+
+Das Umweltbundesamt erwartet in der Silvesternacht 2026 Rekordwerte an Feinstaub, insbesondere PM2,5, die durch Feuerwerkskörper verursacht werden. Fachleute rechnen mit Konzentrationen von bis zu einem Milligramm pro Kubikmeter Luft in den ersten Stunden nach Mitternacht. Diese Spitzenwerte sind vor allem in Innenstädten von Ballungsräumen zu erwarten. Die Luftqualität verbessert sich in der Folge, wenn es regnet oder Wind weht. Die Partikel PM10 und PM2,5 können bis in die Bronchien und Lungenbläschen gelangen, was besonders gefährlich für Menschen mit bestehenden Erkrankungen ist. Die Erkenntnisse basieren auf der Erfahrung mit vergangenen Jahren und der Beobachtung der Wetterbedingungen.
+
+> **Merke:** 2000 Tonnen Feinstaub pro Jahr
+
+> **Merke:** 1800 Tonnen PM2,5
+
+> **Merke:** Höchste Werte in der ersten Stunde nach Mitternacht
+
+*Feinstaub · Silvesterfeuerwerk · Luftqualität · PM2,5 · Umweltbundesamt*
+
 #### Vulkanismus unter dem Eis von Europa und Enceladus
 
 *scinexx* · [Original](https://www.scinexx.de/news/kosmos/unter-dem-eis-von-europa-und-enceladus-koennen-vulkane-wachsen/)
@@ -1488,6 +1673,34 @@ Forscher der Université libre de Bruxelles untersuchten den Beton des Justizpal
 > **Merke:** Versuche mit Bohrkernproben und verschiedenen Umgebungen
 
 *Selbstheilender Beton · Historische Bauwerke · Risse · Abdichtung*
+
+#### SpaceX plant Satelliteninternet für den Mond
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss)
+
+`Astronomie & Raumfahrt` **SpaceX plant ein Satelliteninternet namens Lunarlink für den Mond.**
+
+SpaceX plant ein Satelliteninternet namens Lunarlink, das insgesamt mehr als 600 Satelliten umfassen soll. 288 Satelliten sollen zur Internetabdeckung des Mondes dienen, während weitere 317 Satelliten für Raumschiffe zwischen der Erde und dem Mond gedacht sind. Das Projekt soll in den nächsten Jahren aufgebaut werden. Die Firma plant, einen Teil der ausgedienten Satelliten in spezielle Umlaufbahnen zu befördern, andere an einer bestimmten Stelle auf dem Mond abstürzen zu lassen, um ein Müllproblem zu vermeiden.
+
+> **Merke:** SpaceX bekam milliardenschwere Aufträge von NASA
+
+> **Merke:** Müllproblem auf dem Mond durch abgestürzte Satelliten
+
+*SpaceX · Lunarlink · Satelliteninternet · Mond · Raumfahrt*
+
+#### ISS-Reparatur erfolgreich abgeschlossen
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **Nasa-Astronauten reparierten den Kühlkreislauf der ISS in drei Außeneinsätzen.**
+
+US-Astronauten Anil Menon und Joshua Kutryk reparierten den Kühlkreislauf der Internationalen Raumstation in drei Außeneinsätzen, die jeweils mehr als sechs Stunden dauerten. Die Reparatur war notwendig, um die Temperaturregulation der ISS sicherzustellen. Die ISS ist seit über 25 Jahren in Betrieb und die Technik an Bord zunehmend fehleranfällig.
+
+> **Merke:** Reparatur in drei Außeneinsätzen
+
+> **Merke:** Kühlkreislauf wieder funktionsfähig
+
+*ISS · Raumfahrt · Kühlkreislauf · Astronauten*
 
 #### Böller-Verletzungen: Silvester-Nacht im Unfallkrankenhaus
 
@@ -2740,6 +2953,16 @@ Ein Team um Mario Krenn von der Universität Tübingen hat mit Hilfe einer küns
 > **Merke:** 72,1 Prozent der verfügbaren Phaseninformationen können nun gewonnen werden
 
 *Quantentechnologie · Künstliche Intelligenz · Teleskope · Phasenunterschied · Interferometrie*
+
+#### Gleichberechtigte Elternschaft
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/mensch/wie-kann-gleichberechtigte-elternschaft-gelingen-a-540f9c9a-9af2-44f5-a083-c8500bfc791b#ref=rss)
+
+`Psychologie & Neurowissenschaft` **Psychologin Fabienne Becker-Stoll erklärt, wie Väter in der ersten Phase des Elternseins helfen können.**
+
+Die Psychologin Fabienne Becker-Stoll erläutert, dass Väter in den ersten drei Monaten des Säuglingslebens oft nicht viel tun können, wenn das Baby weint. Sie betont, dass es um den Rücken freihalten der Mütter geht, was bedeutet, dass Väter Unterstützung und Unterstützung bieten sollten, anstatt versuchen, das Weinen zu beenden. Diese Erkenntnis ist relevant für gleichberechtigte Elternschaft und die Unterstützung der Mütter in der ersten Phase des Elternseins. Es gibt jedoch keine spezifische Studie oder wissenschaftliche Entdeckung, die hier vorgestellt wird.
+
+*Elternschaft · Gleichberechtigung · Mütter · Väter · Säugling*
 
 #### Glymphatisches System im Tiefschlaf
 
@@ -8464,6 +8687,20 @@ Ein Forschungsteam der Purdue University in Zusammenarbeit mit dem Rüstungs- un
 Der Artikel zeigt, wie man Wallboxen selbst reparieren kann, indem man sie auseinandersetzt und mit einem Funktionstester prüft. Der Tester, der für etwa 20 Euro gebaut werden kann, hilft bei der Fehlersuche. Die Fehlersuche wurde durch den Redakteur Marcus Hansson durchgeführt, und es wurde herausgefunden, dass eine Komponente den Geist aufgegeben hatte. Dieses Wissen ist relevant für E-Auto-Fahrer, die ihre Wallboxen selbst reparieren möchten.
 
 *Wallbox · Fehlersuche · Ersatzteil · Selbstbau · Tester*
+
+#### Voyager 1 reaktiviert Datenübertragung
+
+*heise online Wissen* · [Original](https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Astronomie & Raumfahrt` **NASA hat Datenübertragung von Voyager 1 wiederhergestellt, indem sie 1981 verfasste Notizen nutzten.**
+
+Die NASA hat die Datenübertragung der Weltraumsonde Voyager 1 wiederhergestellt, indem sie Notizen aus dem Jahr 1981 benutzten. Diese Notizen halfen, die Ursache eines Kommunikationsproblems zu identifizieren. Die Sonde, die 1977 gestartet wurde, hatte seit Mitte November 2026 keine wissenschaftlichen Daten mehr zur Erde gesendet. Die NASA vermutet, dass der Fehler im Bordcomputer lag, und arbeitet nun an der Diagnose und Lösung des Problems.
+
+> **Merke:** Notizen aus dem Jahr 1981 halfen zur Lösung des Problems
+
+> **Merke:** Voyager 1 wurde 1977 gestartet
+
+*Voyager 1 · Weltraumsonde · Datenübertragung · Kommunikationsprobleme · Notizen*
 
 ### Donnerstag, 10. Dezember 2026
 
