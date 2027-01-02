@@ -1,11 +1,16 @@
 # Forschungsbuch
 
-*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1357 Themen · Stand 01.01.2027. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
+*Kurzfassungen aktueller Forschung · Quellen: Deutschlandfunk, Fraunhofer, heise online Wissen, scinexx, Spektrum.de, SPIEGEL Wissenschaft, tagesschau.de Wissen · 1372 Themen · Stand 02.01.2027. Maschinell erstellt – Details bitte im Originalbeitrag prüfen.*
 
 ## Kurz & knapp
 
 ### Medizin & Gesundheit
 
+- Genetische Faktoren und gesunde Ernährung schützen die Leber vor Alkoholschäden. *(1.1.2027)*
+- 4802 Gewebespenden registriert *(1.1.2027)*
+- 23% der Anfragen für Herzklappen bedient *(1.1.2027)*
+- Alte Mäuse lebten um sechs Wochen länger *(1.1.2027)*
+- Epigenetisches Alter in Blut und Leber war niedriger *(1.1.2027)*
 - 1000 Patienten beteiligt *(30.12.2026)*
 - 10% Anzahl der Attacken reduziert *(30.12.2026)*
 - 30% der Menschen in Deutschland haben Fettleber, oft unerkannt. *(30.12.2026)*
@@ -253,6 +258,8 @@
 
 ### Ökologie & Artenvielfalt
 
+- 60 Millionen aktive Nester *(1.1.2027)*
+- 420 bis 535 Metern Tiefe *(1.1.2027)*
 - Je dichter der Schnee, desto schlechter isoliert er. *(31.12.2026)*
 - Unter dicken Schneedecken sind Tiere windstill und die Luftfeuchtigkeit konstant. *(31.12.2026)*
 - In tropischen Seen produzieren Algen und Wasserpflanzen fast viermal so viel Sauerstoff wie in hohen Breiten. *(31.12.2026)*
@@ -310,6 +317,8 @@
 
 ### Klima & Atmosphäre
 
+- Die Luft in der Antarktis ist sauberer als in anderen Regionen. *(1.1.2027)*
+- Die Messungen seit 1989 sind von großer Bedeutung für die Klimaforschung. *(1.1.2027)*
 - 2026: 20 Tornados am 24. August *(30.12.2026)*
 - 2000 Tonnen Feinstaub pro Jahr *(30.12.2026)*
 - 1800 Tonnen PM2,5 *(30.12.2026)*
@@ -446,6 +455,10 @@
 
 ### Astronomie & Raumfahrt
 
+- Energiebedarf von mehreren Hundert Jupitermassen *(1.1.2027)*
+- Steuerung der Blase als Herausforderung *(1.1.2027)*
+- Sonne erscheint um 3% größer *(1.1.2027)*
+- Winter auf Nordhalbkugel kürzer *(1.1.2027)*
 - Das Gas könnte bis zu 100 Billionen Jahre reichen *(31.12.2026)*
 - Sternenresten wie Weiße Zwerge und Neutronensterne könnten in leichtere Teilchen zerfallen *(31.12.2026)*
 - HD 254577 hat eine Masse zwischen 26 und 41 Sonnenmassen *(31.12.2026)*
@@ -618,6 +631,10 @@
 
 ### Physik
 
+- Zwei Photonen wurden verwendet *(1.1.2027)*
+- Messungen zeigten Wellenlinie *(1.1.2027)*
+- Reibung maximal bei mittlerem Abstand *(1.1.2027)*
+- Magnete ändern gemeinsam ihre Ausrichtung *(1.1.2027)*
 - Quantenbits können nur von der Zentralbank sicher abgelesen werden *(30.12.2026)*
 - Die Prüfung zerstört den Schein, wenn er falsch ist *(30.12.2026)*
 - Bemerkenswerterweise ähnelt die zeitliche Entwicklung des Quantenzustands stark der Ausbreitung und Bündelung von Licht durch eine herkömmliche optische Linse *(28.12.2026)*
@@ -737,6 +754,10 @@
 
 ### Technik & Informatik
 
+- Mach 6 in luftleerer Röhre *(1.1.2027)*
+- Optimus kann Fußball spielen *(1.1.2027)*
+- Roboter sind autonom *(1.1.2027)*
+- Ziel ist allgemeine Nützlichkeit *(1.1.2027)*
 - Kriminelle können die DIU-App für fünf Euro hacken. *(30.12.2026)*
 - Das 6G Sensing ermöglicht detaillierte Überwachung ohne Vertrag mit einem Mobilfunkanbieter. *(30.12.2026)*
 - Elektrofahrzeuge können nicht mehr mit dem Schraubenschlüssel repariert werden. *(30.12.2026)*
@@ -913,6 +934,8 @@
 
 ### Psychologie & Neurowissenschaft
 
+- 1000 Versuchspersonen wurden in einer Online-Studie befragt *(1.1.2027)*
+- 15.000 Posts wurden analysiert *(1.1.2027)*
 - 11 neue Hirnregionen identifiziert *(30.12.2026)*
 - präfrontaler Kortex spielt eine wichtige Rolle *(30.12.2026)*
 - Hoffnungslosigkeit führt zu schlechteren Therapieergebnissen *(30.12.2026)*
@@ -952,6 +975,8 @@
 
 ### Archäologie & Anthropologie
 
+- Fünf Zähne steckten noch in der Unterkiefer *(1.1.2027)*
+- Erste Spur eines Zahnstochers an einem Neandertalerzahn *(1.1.2027)*
 - 24 Ellen Abstand zwischen den Türmen *(28.12.2026)*
 - 2600 Jahre alte Wehrtürme *(28.12.2026)*
 - 18 Strohreste wurden datiert *(28.12.2026)*
@@ -1011,6 +1036,8 @@
 
 ### Landwirtschaft & Ernährung
 
+- Höhere Fänge in den ersten Jahren, aber rascher Rückgang *(1.1.2027)*
+- Reserve könnte 43% des jährlichen Angebots ersetzen *(1.1.2027)*
 - Basalt freisetzt Kalzium und Magnesium *(18.12.2026)*
 - Hydrogencarbonat in Ozeanen gespeichert *(18.12.2026)*
 - Alternativen entstehen durch Herstellung aus Sonnenblumenkerne, Hafer und Zucker *(5.12.2026)*
@@ -1129,6 +1156,214 @@
 - Bei der Reerdigung wird ein Leichnam innerhalb von etwa 40 Tagen zu Erde. *(11.9.2026)*
 - KI von Anthropic löst mathematisches Rätsel *(29.7.2025)*
 - Gleichzeitig mit Börsengang von Anthropic *(29.7.2025)*
+
+## Januar 2027
+
+### Freitag, 1. Januar 2027
+
+#### Schutzfaktoren vor Alkoholschäden in der Leber
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc#ref=rss)
+
+`Medizin & Gesundheit` **Die Leber kann durch genetische Faktoren und gesunde Ernährung vor Alkoholschäden geschützt werden.**
+
+Eine Studie untersucht, wie die Leber von Alkoholschäden geschützt wird. Es wurde festgestellt, dass bestimmte genetische Faktoren und eine gesunde Ernährung eine wichtige Rolle spielen. Die Forschung wurde von der Universität Heidelberg durchgeführt und veröffentlicht in der Zeitschrift „Gastroenterology“. Obwohl die Ergebnisse interessant sind, sollten sie noch in weiteren Studien bestätigt werden.
+
+> **Merke:** Genetische Faktoren und gesunde Ernährung schützen die Leber vor Alkoholschäden.
+
+*Leberzirrhose · Alkoholkonsum · genetische Faktoren · gesunde Ernährung*
+
+#### Mondbeobachtung und innere Haltung
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/nachthimmel-der-blick-zum-mond-daempft-das-ego/2360735)
+
+`Psychologie & Neurowissenschaft` **Betrachtung des Mondes fördert ein stilles Ego und die Akzeptanz der eigenen Vergänglichkeit.**
+
+Eine Studienreihe der Universität Peking und der University of Southampton fand heraus, dass der Anblick des Mondes die Haltung zu sich selbst und anderen verändert, indem sie ein stilles Ego fördert. Dies wurde an 190 Studierenden in Peking und durch computergestützte Analyse von Online-Posts bestätigt. Die Forscher vermuten, dass die beeindruckende Natur des Mondes die Aufmerksamkeit von der eigenen Person ablenkt und das Gefühl vermittelt, Teil eines größeren Ganzen zu sein. Die Wirkung der Mondbeobachtung ist jedoch kurzlebig und ihre Anwendung auf andere Kulturen bleibt ungewiss.
+
+> **Merke:** 1000 Versuchspersonen wurden in einer Online-Studie befragt
+
+> **Merke:** 15.000 Posts wurden analysiert
+
+*Mondbeobachtung · stilles Ego · Akzeptanz der Vergänglichkeit*
+
+#### Fischerei nach Atomkrieg
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/koennte-das-meer-nach-einem-atomkrieg-die-ernaehrung-der-menschheit-sichern/)
+
+`Landwirtschaft & Ernährung` **Die Meeresfischerei könnte kurzfristig die Ernährung nach einem Atomkrieg unterstützen, aber die Auswirkungen sind begrenzt.**
+
+Forscher der Universitat Autònoma de Barcelona haben ein Modell für die Meeresfischerei und das Klima entwickelt, um die Auswirkungen eines Atomkrieges zu untersuchen. Sie fanden, dass die Fänge in den ersten Jahren um bis zu 31% steigen könnten, aber nach zwei Jahren sinken. Eine solche Reserve könnte nur einen kleinen Teil der fehlenden Kalorien aus dem Ackerbau ersetzen. Die Studie wurde im Proceedings of the National Academy of Sciences veröffentlicht.
+
+> **Merke:** Höhere Fänge in den ersten Jahren, aber rascher Rückgang
+
+> **Merke:** Reserve könnte 43% des jährlichen Angebots ersetzen
+
+*Atomkrieg · Meeresfischerei · Ernährungssicherheit · Klima · Fischbestände*
+
+#### Hyperloop-Technologie für Raumfahrt
+
+*scinexx* · [Original](https://www.scinexx.de/news/technik/hyperloop-soll-raketen-beim-start-beschleunigen/)
+
+`Technik & Informatik` **Eine elektrisch betriebene Startbahn beschleunigt Trägerraketen, um Treibstoff zu sparen.**
+
+Auriga Space entwickelt eine wiederverwendbare Startbahn, die Raketen mit Mach 6 in einer luftleeren Röhre beschleunigt. Das Ziel ist, den Startkosten zu reduzieren und häufigere Starts zu ermöglichen. Die Technik wird zunächst in einem Labormaßstab getestet und dann in freier Natur erprobt. Die Methode könnte den Treibstoffverbrauch reduzieren und mehr Masse für Satelliten zur Verfügung stellen.
+
+> **Merke:** Mach 6 in luftleerer Röhre
+
+*Hyperloop · Raumfahrt · Startbahn · Treibstoffspargen · Magnetkraft*
+
+#### Neandertaler im Altai
+
+*scinexx* · [Original](https://www.scinexx.de/news/archaeologie/wie-sehr-unterschieden-sich-die-neandertaler-sibiriens-von-ihren-verwandten-im-westen/)
+
+`Archäologie & Anthropologie` **Die Zähne der Neandertaler im Altai zeigten besondere Merkmale, die sie von ihren Verwandten im Westen unterschieden.**
+
+Ein internationales Team untersuchte 26 Zähne aus der Chagyrskaya-Höhle im Altai. Sie fanden, dass einige Zähne auffällig kurze Wurzeln hatten, was sie von anderen Neandertalern unterschied. Andere Zähne zeigten Spuren von Zahnstochern. Diese Untersuchungen helfen, die Evolution und die Verwandtschaft der Neandertaler zu verstehen.
+
+> **Merke:** Fünf Zähne steckten noch in der Unterkiefer
+
+> **Merke:** Erste Spur eines Zahnstochers an einem Neandertalerzahn
+
+*Neandertaler · Altai · Zähne · Evolution · Verwandtschaft*
+
+#### Zeit und Quantenmechanik
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/kann-zeit-vergehen-wenn-das-universum-als-ganzes-unveraendert-bleibt/)
+
+`Physik` **Physiker haben gezeigt, dass die Zeit durch die Interaktion von zwei Photonen entstehen kann.**
+
+Die Forscher haben gezeigt, dass die Zeit durch die Interaktion von zwei Photonen entstehen kann. Sie verwendeten zwei Photonen, die miteinander verschränkt waren, und lenkten sie auf getrennte Wege. Je nachdem, welcher Detektor ansprach, wurden die Uhrzeiten gemessen. Die Ergebnisse deuten darauf hin, dass die Zeit in unserem Universum möglicherweise auf eine ähnliche Weise entsteht.
+
+> **Merke:** Zwei Photonen wurden verwendet
+
+> **Merke:** Messungen zeigten Wellenlinie
+
+*Quantenmechanik · Zeit · Verschränkung · Photonen*
+
+#### Magnetische Reibung ohne Kontakt
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/magnetexperiment-hat-300-jahre-altes-reibungsgesetz-widerlegt/)
+
+`Physik` **Die magnetische Reibung erreicht bei magnetischen Schichten ohne Kontakt einen Maximum bei mittlerem Abstand.**
+
+Ein Team der Hong Kong University of Science and Technology untersuchte die magnetische Reibung zwischen zwei Schichten magnetischer Materialien. Sie fanden heraus, dass die Reibung bei mittlerem Abstand am stärksten war, da sich die Magnete gemeinsam neu ausrichteten. Dieser Effekt könnte für kontaktlose Steuerungen und Mikroelektronik relevant sein.
+
+> **Merke:** Reibung maximal bei mittlerem Abstand
+
+> **Merke:** Magnete ändern gemeinsam ihre Ausrichtung
+
+*Magnetische Reibung · Kontaktlose Technik · Hysterese*
+
+#### Warp-Antrieb ermöglicht Überlichtgeschwindigkeit
+
+*scinexx* · [Original](https://www.scinexx.de/news/physik/warp-modell-erlaubt-reisen-mit-ueberlichtgeschwindigkeit/)
+
+`Astronomie & Raumfahrt` **Ein neues Modell ermöglicht Raumfahrt mit Überlichtgeschwindigkeit durch Raumzeitkrümmung.**
+
+Der Astrophysiker Dr. Erik W. Lentz von der GAU hat ein neues Warp-Modell entwickelt, das Raumfahrt mit Überlichtgeschwindigkeit ermöglicht. Die Methode basiert auf Solitonen, die eine positive Energiedichte haben. Die Reisezeit zu Proxima Centauri könnte auf weniger als ein Jahr verkürzt werden. Der Energiebedarf ist jedoch noch umfangreich, mit einer Schätzung von mehreren Hundert Jupitermassen. Die Steuerung der Blase stellt eine weitere Herausforderung dar.
+
+> **Merke:** Energiebedarf von mehreren Hundert Jupitermassen
+
+> **Merke:** Steuerung der Blase als Herausforderung
+
+*Warp-Antrieb · Überlichtgeschwindigkeit · Raumzeitkrümmung · Solitonen*
+
+#### Größtes Fischbrutgebiet der Erde in der Antarktis entdeckt
+
+*scinexx* · [Original](https://www.scinexx.de/news/biowissen/60-millionen-nester-groesstes-fischbrutgebiet-der-erde-in-der-antarktis-entdeckt/)
+
+`Ökologie & Artenvielfalt` **Wissenschaftler kartieren das größte bekannte Fischbrutgebiet in der Antarktis mit 60 Millionen aktiven Nester.**
+
+Ein Forscherteam entdeckte ein riesiges Brutgebiet für Eisfische in der Antarktis, das etwa 60 Millionen aktive Nester umfasst. Die Ergebnisse wurden im Fachmagazin Current Biology veröffentlicht. Die Nester liegen in 420 bis 535 Metern Tiefe und enthalten im Durchschnitt 1.735 Eier. Das wärmere Wasser am Meeresgrund und die erhöhte Algenproduktion könnten die Fischbiomasse stützen. Die Forscher empfehlen ein dauerhaftes Schutzgebiet für die Region.
+
+> **Merke:** 60 Millionen aktive Nester
+
+> **Merke:** 420 bis 535 Metern Tiefe
+
+*Antarktis · Fischbrut · Eisfische · Meeresökologie · Schutzgebiet*
+
+#### Tesla stellt Optimus 3 vor
+
+*heise online Wissen* · [Original](https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html?wt_mc=rss.red.ho.beitrag.rdf.beitrag.beitrag)
+
+`Technik & Informatik` **Tesla zeigt, dass Optimus 3 in der Lage ist, Fußball zu spielen und einfache Aufgaben auszuführen.**
+
+Tesla hat Videos veröffentlicht, in denen der humanoider Roboter Optimus Gen 3 Fußball spielt und einfache Aufgaben wie Möbel umstellen kann. Die Roboter bewegen sich menschenähnlich und sind autonom, jedoch sind sie noch nicht imstande, den Geschwindigkeit und Präzision von Fußballprofis zu erreichen. Das Ziel von Tesla ist, Optimus als allgemein nützliches Produkt zu entwickeln, nicht als Spielzeug.
+
+> **Merke:** Optimus kann Fußball spielen
+
+> **Merke:** Roboter sind autonom
+
+> **Merke:** Ziel ist allgemeine Nützlichkeit
+
+*Tesla · Optimus · Roboter · Forschung · Autonomie*
+
+#### Erneuter Anstieg der Gewebespenden
+
+*SPIEGEL Wissenschaft* · [Original](https://www.spiegel.de/wissenschaft/medizin/transplantationen-zahl-der-gewebespenden-erneut-gestiegen-a-64e4b1f0-3345-459a-a5d1-b244c5540d99#ref=rss)
+
+`Medizin & Gesundheit` **Die Anzahl der Gewebespenden ist im vergangenen Jahr um 14,3% gestiegen.**
+
+Die Deutsche Gesellschaft für Gewebetransplantation (DGFG) registrierte 4802 Gewebespenden im vergangenen Jahr, was einen Anstieg von 14,3% gegenüber dem Vorjahr darstellt. Die Spenden umfassen Augenhornhaut, Herzklappen und Blutgefäße. Die DGFG vermittelt etwa die Hälfte aller Gewebetransplantate in Deutschland. Ein Engpass gibt es besonders bei Herzklappen, da nur 23% der Anfragen bedient werden konnten. Die Zahlen deuten darauf hin, dass die Nachfrage nach Spendergeweben größer ist als die Versorgungsmöglichkeiten.
+
+> **Merke:** 4802 Gewebespenden registriert
+
+> **Merke:** 23% der Anfragen für Herzklappen bedient
+
+*Gewebespenden · Transplantationen · DGFG · Engpass*
+
+#### Parabiose: Junges Blut verlängert die Lebensdauer von Mäusen
+
+*scinexx* · [Original](https://www.scinexx.de/news/medizin/parabiose-kann-junges-blut-das-leben-verlaengern/)
+
+`Medizin & Gesundheit` **Alte Mäuse, die mit Jungtieren parabiotisch verbunden wurden, lebten länger und zeigten epigenetische Veränderungen.**
+
+Eine Studie untersuchte die Effekte der Parabiose, indem alte Mäuse mit Jungtieren verbunden wurden. Die mediane Lebensdauer der alten Mäuse stieg um sechs Wochen, während das geschätzte epigenetische Alter in Blut und Leber niedriger lag. Die Analyse zeigte, dass Gene für Energiegewinnung in den Mitochondrien stärker abgelesen wurden. Ob die höhere Energieproduktion den Überlebensvorteil verursachte, blieb offen. Die Ergebnisse könnten zur Entwicklung von Wirkstoffen gegen altersbedingte Veränderungen führen, aber ihre Anwendung auf den Menschen ist noch ungewiss.
+
+> **Merke:** Alte Mäuse lebten um sechs Wochen länger
+
+> **Merke:** Epigenetisches Alter in Blut und Leber war niedriger
+
+*Parabiose · Lebensdauer · Epigenetik · Methylierung · Mäuse*
+
+#### Perihel der Erde
+
+*Spektrum.de* · [Original](https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257)
+
+`Astronomie & Raumfahrt` **Die Perihel der Erde hat keinen signifikanten Einfluss auf die Jahreszeiten.**
+
+Die Erde erreicht während des Perihels im Januar den minimalen Abstand zur Sonne, was jedoch keine Änderung der Jahreszeiten verursacht. Dies wird durch die Achsenneigung der Erde und die unterschiedlichen Einfallswinkel der Sonnenstrahlen erklärt. Forscher betonen, dass die Perihel-Effektivität auf der Erde gering ist und die Jahreszeiten hauptsächlich durch die Rotationsachse der Erde bestimmt werden.
+
+> **Merke:** Sonne erscheint um 3% größer
+
+> **Merke:** Winter auf Nordhalbkugel kürzer
+
+*Perihel · Erdbahn · Jahreszeiten · Aphel*
+
+#### Antarktis-Studie über Staubpartikel und CO2
+
+*Spektrum.de* · [Original](https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793)
+
+`Klima & Atmosphäre` **Die Luft in der Antarktis ist sauberer als in anderen Regionen, was Klimaforscher nutzen, um langfristige Messdaten zu sammeln.**
+
+Physikerin Helene Hoffmann verbrachte 14 Monate in der Antarktis, um Staubpartikel und CO2 in der Luft zu messen. Die saubere Luft in der Antarktis ermöglicht es, langfristige Messdaten zu sammeln, die Klimaforscher nutzen, um das Klima zu verstehen. Die Studie wurde am Spurenstoffobservatorium der deutschen Forschungsstation Neumayer durchgeführt, das wie ein gigantischer Staubsauger funktioniert. Diese Messungen seit 1989 sind von großer Bedeutung für die Klimaforschung.
+
+> **Merke:** Die Luft in der Antarktis ist sauberer als in anderen Regionen.
+
+> **Merke:** Die Messungen seit 1989 sind von großer Bedeutung für die Klimaforschung.
+
+*Antarktis · Staubpartikel · CO2 · Klimaforschung · Langfristige Messungen*
+
+#### Schneegirlanden: Ein neuer Schneeforschungserfolg
+
+*Spektrum.de* · [Original](https://www.spektrum.de/kolumne/schlichting-girlanden-aus-schnee/2351600)
+
+`Klima & Atmosphäre` **Wissenschaftler haben die Mechanismen der Schneegirlanden entdeckt, die Zugkräfte aufweisen, die bisher nicht verstanden wurden.**
+
+Wissenschaftler haben die physikalischen Prozesse untersucht, die es ermöglichen, dass Schnee auf Bäumen in Form von Girlanden hängt, anstatt herunterzufallen. Sie haben festgestellt, dass der Schnee durch Versinterung und viskoelastische Eigenschaften eine starke Zugfestigkeit aufweist. Diese Entdeckung wurde durch Beobachtungen und Experimente bestätigt. Sie ist relevant, da sie die Verständnis der Schneefestigkeit und -bewegung erweitert, was für die Wettervorhersage und -modellierung von Bedeutung sein kann.
+
+*Schneeforschung · Versinterung · viskoelastischer Schnee*
 
 ## Dezember 2026
 
